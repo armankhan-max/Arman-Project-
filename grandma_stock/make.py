@@ -48,17 +48,23 @@ def download_assets(p, work):
         fetch(f"https://assets.mixkit.co/music/{mid}/{mid}.mp3", f"{work}/music/{mid}.mp3")
 
 
-def zp(motion, n, strength):
+def zp(motion, n, strength, handheld=False):
     e = f"(0.5-0.5*cos(PI*min(on/{max(n-1,1)}\\,1)))"          # cosine ease
+    base = 1.04 if handheld else 1.0                          # handheld needs a little headroom
     cx, cy = "iw/2-(iw/zoom/2)", "ih/2-(ih/zoom/2)"
     if motion == "in":
-        z, x, y = f"1.0+{strength}*{e}", cx, cy
+        z, x, y = f"{base}+{strength}*{e}", cx, cy
     elif motion == "out":
-        z, x, y = f"{1+strength}-{strength}*{e}", cx, cy
+        z, x, y = f"{base+strength}-{strength}*{e}", cx, cy
+    elif motion == "punch":                                    # quick punch-in for hooks/reveals
+        z, x, y = f"{base}+{strength*1.6}*(1-pow(1-min(on/12\\,1)\\,3))", cx, cy
     elif motion == "left":
-        z, x, y = f"{1+strength*0.85:.3f}", f"(iw-iw/zoom)*(1-{e})", cy
+        z, x, y = f"{base+strength*0.85:.3f}", f"(iw-iw/zoom)*(1-{e})", cy
     else:
-        z, x, y = f"{1+strength*0.85:.3f}", f"(iw-iw/zoom)*{e}", cy
+        z, x, y = f"{base+strength*0.85:.3f}", f"(iw-iw/zoom)*{e}", cy
+    if handheld:                                              # gentle phone-in-hand drift
+        x = f"({x})+iw*0.0045*sin(on/19+1.3)+iw*0.002*sin(on/7.3)"
+        y = f"({y})+ih*0.0045*sin(on/23)+ih*0.002*sin(on/5.9+0.7)"
     return f"zoompan=z='{z}':x='{x}':y='{y}':d=1:s=1920x1080:fps={FPS}"
 
 
@@ -72,11 +78,13 @@ def shot_jobs(p, work):
         L = d + (T if i + 1 < len(S) else 0)
         n = int(round(L * FPS))
         out = f"{work}/segs/{i:03d}.mp4"
+        grade = getattr(p, "GRADE", GRADE)
+        hh = getattr(p, "HANDHELD", False)
         segs.append((out, d, L))
         if src.startswith("I:"):
             img = os.path.join(p.IMG_DIR, p.IMG_PATTERN.format(id=src[2:]))
             vf = (f"scale=3840:2160:force_original_aspect_ratio=increase:flags=lanczos,crop=3840:2160,"
-                  f"{zp(mot, n, 0.16)},{GRADE},format=yuv420p")
+                  f"{zp(mot, n, 0.16, hh)},{grade},format=yuv420p")
             cmd = ["ffmpeg", "-v", "error", "-y", "-loop", "1", "-framerate", str(FPS), "-i", img]
         else:
             cid, off = src[2:].split("@"); off = float(off)
@@ -88,7 +96,7 @@ def shot_jobs(p, work):
                 off, avail = 0.0, dur - 0.1
             speed = min(1.0, avail / L)                         # slow a short clip instead of freezing
             vf = (f"setpts=PTS/{speed:.4f},fps={FPS},scale=3840:2160:force_original_aspect_ratio=increase,"
-                  f"crop=3840:2160,{zp(mot, n, 0.08)},{GRADE},format=yuv420p")
+                  f"crop=3840:2160,{zp(mot, n, 0.08)},{grade},format=yuv420p")
             cmd = ["ffmpeg", "-v", "error", "-y", "-ss", str(off), "-i", clip]
         cmd += ["-vf", vf, "-frames:v", str(n), "-c:v", "libx264", "-preset", "veryfast", "-crf", "17", "-an", out]
         jobs.append(cmd)
@@ -117,6 +125,7 @@ def assemble(p, work, segs, out):
 
 def build_text(p, work):
     vtext.SPD = p.SPD
+    vtext.PROJECT_DIR = p.DIR
     vtext.reset()
     code = open(f"{p.DIR}/text_cues.py").read()
     exec(compile(code, f"{p.DIR}/text_cues.py", "exec"), vtext.__dict__)

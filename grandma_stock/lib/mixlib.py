@@ -15,7 +15,7 @@ VOICE_FX = ("atempo={spd},highpass=f=70,aecho=0.8:0.7:45|90|140:0.14|0.09|0.05,"
 SFX_LIB = {
     "pop": "2358", "swoosh": "1485", "whoosh": "1491", "hit": "490", "ding": "3116",
     "tick": "1133", "alert": "490", "click": "1109", "bell": "933", "whoosh2": "1489",
-    "impact": "2908", "thunder": "2390",
+    "impact": "2908", "thunder": "2390", "splash": "1311", "bubble": "1317",
 }
 
 
@@ -61,7 +61,7 @@ def mix(p, work, kit):
         mus = np.concatenate([mus[:-xf], mus[-xf:] * (1 - fade) + tr[:xf] * fade, tr[xf:]])
     while len(mus) < N:
         mus = np.concatenate([mus, mus])
-    mus = mus[:N] / (np.sqrt((mus[:N] ** 2).mean()) + 1e-9) * db(-21)
+    mus = mus[:N] / (np.sqrt((mus[:N] ** 2).mean()) + 1e-9) * db(getattr(p, "MUSIC_DB", -21))
     mus *= (db(-9) * (1 - duck) + db(-17) * duck)[:, None].astype(np.float32)
     t = np.arange(N) / SR
     env = np.clip((t - 1.0) / 2.5, 0.15, 1) * np.clip((total - t) / 3.0, 0, 1)
@@ -83,8 +83,8 @@ def mix(p, work, kit):
             out[i:j] += a[:j - i]
 
     # hook (attention grabber) + first-cut hit
-    sfx("impact", 0.0, -11)
-    sfx("thunder", 0.0, -15, dur=4.0)
+    for h in getattr(p, "HOOK_SFX", [("impact", 0.0, -11), ("thunder", 0.0, -15, 4.0)]):
+        sfx(h[0], h[1], h[2], dur=h[3] if len(h) > 3 else None)
     sfx("hit", p.SHOTS_S[1][0], -15)
     # soft whoosh on every cut, louder on flash cuts
     for st, _, _ in p.SHOTS_S[1:]:
