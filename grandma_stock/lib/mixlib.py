@@ -11,7 +11,7 @@ import numpy as np
 
 SR = 48000
 VOICE_FX = ("atempo={spd},highpass=f=70,aecho=0.8:0.7:45|90|140:0.14|0.09|0.05,"
-            "acompressor=threshold=-20dB:ratio=2.5:attack=10:release=150:makeup=2,loudnorm=I=-16:TP=-1.5:LRA=9")
+            "acompressor=threshold=-20dB:ratio=2.5:attack=10:release=150:makeup=2,loudnorm=I={lufs}:TP=-1.2:LRA=9")
 SFX_LIB = {
     "pop": "2358", "swoosh": "1485", "whoosh": "1491", "hit": "490", "ding": "3116",
     "tick": "1133", "alert": "490", "click": "1109", "bell": "933", "whoosh2": "1489",
@@ -43,7 +43,7 @@ def mix(p, work, kit):
     out = np.zeros((N, 2), np.float32)
 
     # voice
-    subprocess.run(["ffmpeg", "-v", "error", "-y", "-i", p.VO, "-af", VOICE_FX.format(spd=spd),
+    subprocess.run(["ffmpeg", "-v", "error", "-y", "-i", p.VO, "-af", VOICE_FX.format(spd=spd, lufs=getattr(p, "VOICE_LUFS", -16)),
                     "-ar", str(SR), "-ac", "2", f"{work}/vo_proc.wav"], check=True)
     vo = load(f"{work}/vo_proc.wav")[:N]
     out[:len(vo)] += vo
@@ -85,11 +85,12 @@ def mix(p, work, kit):
     # hook (attention grabber) + first-cut hit
     for h in getattr(p, "HOOK_SFX", [("impact", 0.0, -11), ("thunder", 0.0, -15, 4.0)]):
         sfx(h[0], h[1], h[2], dur=h[3] if len(h) > 3 else None)
-    sfx("hit", p.SHOTS_S[1][0], -15)
+    sfx("hit", p.SHOTS_S[1][0], getattr(p, "FIRST_HIT_DB", -15))
     # soft whoosh on every cut, louder on flash cuts
     for st, _, _ in p.SHOTS_S[1:]:
         flash = st in p.FLASH_S
-        sfx("whoosh" if flash else "whoosh2", max(0, st - 0.35), -21 if flash else -29)
+        wf, wn = getattr(p, "WHOOSH_DB", (-21, -29))
+        sfx("whoosh" if flash else "whoosh2", max(0, st - 0.35), wf if flash else wn)
     # text-driven sfx (already time-scaled + trimmed by vtext.save)
     for t0, name, g in json.load(open(f"{work}/sfx_text.json")):
         sfx(name, t0, g)
@@ -98,7 +99,7 @@ def mix(p, work, kit):
     for sid, t0, t1, gdb, off in p.AMBIENCE:
         t0, t1, gdb = t0 / spd, t1 / spd, gdb - 4
         a = load(f"{kit}/sfx/{sid}.mp3", start=off, dur=t1 - t0 + 0.1)
-        a = a / (np.sqrt((a ** 2).mean()) + 1e-9) * db(gdb)
+        a = a / (np.sqrt((a ** 2).mean()) + 1e-9) * db(gdb + getattr(p, "AMB_TRIM_DB", 0))
         a *= min(1.0, 0.12 / (np.abs(a).max() + 1e-9))      # cap crackle transients
         n = len(a); f = min(n // 3, int(1.0 * SR))
         e = np.ones(n, np.float32); e[:f] = np.linspace(0, 1, f); e[-f:] = np.linspace(1, 0, f)

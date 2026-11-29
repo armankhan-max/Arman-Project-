@@ -82,8 +82,14 @@ def shot_jobs(p, work):
         hh = getattr(p, "HANDHELD", False)
         segs.append((out, d, L))
         if src.startswith("I:"):
-            img = os.path.join(p.IMG_DIR, p.IMG_PATTERN.format(id=src[2:]))
-            vf = (f"scale=3840:2160:force_original_aspect_ratio=increase:flags=lanczos,crop=3840:2160,"
+            iid, _, cr = src[2:].partition("#")          # I:<id>#cx,cy,scale = close-up crop of a photo
+            img = os.path.join(p.IMG_DIR, p.IMG_PATTERN.format(id=iid))
+            pre = ""
+            if cr:
+                cx, cy, sc = (float(v) for v in cr.split(","))
+                pre = (f"crop=iw/{sc}:ih/{sc}:max(0\\,min(iw-iw/{sc}\\,iw*{cx}-iw/{sc}/2)):"
+                       f"max(0\\,min(ih-ih/{sc}\\,ih*{cy}-ih/{sc}/2)),")
+            vf = (f"{pre}scale=3840:2160:force_original_aspect_ratio=increase:flags=lanczos,crop=3840:2160,"
                   f"{zp(mot, n, 0.16, hh)},{grade},format=yuv420p")
             cmd = ["ffmpeg", "-v", "error", "-y", "-loop", "1", "-framerate", str(FPS), "-i", img]
         else:
@@ -103,29 +109,57 @@ def shot_jobs(p, work):
     return jobs, segs
 
 
-def assemble(p, work, segs, out):
-    args = ["ffmpeg", "-v", "error", "-stats", "-y"]
-    for s in segs:
-        args += ["-i", s[0]]
-    args += ["-i", f"{work}/mix.wav"]
+def _xfade_chunk(p, segs, idx, out, trim):
+    """Crossfade segs[idx[0]..idx[-1]] into one intermediate file (no audio/text)."""
+    args = ["ffmpeg", "-v", "error", "-y"]
+    for i in idx:
+        args += ["-i", segs[i][0]]
     parts, prev, acc = [], "[0:v]", 0.0
-    for i in range(1, len(segs)):
-        acc += segs[i - 1][1]
+    for k in range(1, len(idx)):
+        i = idx[k]
+        acc += segs[idx[k - 1]][1]
         tr = "fadewhite" if p.SHOTS_S[i][0] in p.FLASH_S else ("smoothleft" if i % 4 == 0 else "fade")
-        parts.append(f"{prev}[{i}:v]xfade=transition={tr}:duration={T}:offset={acc:.4f}[x{i}]")
-        prev = f"[x{i}]"
-    parts.append(f"{prev}ass={work}/text.ass:fontsdir={KIT}/fonts,fade=t=in:st=0:d=0.3,"
-                 f"fade=t=out:st={p.TOTAL-1.2}:d=1.2,format=yuv420p[v]")
-    open(f"{work}/graph.txt", "w").write(";\n".join(parts))
-    args += ["-filter_complex_script", f"{work}/graph.txt", "-map", "[v]", "-map", f"{len(segs)}:a",
-             "-c:v", "libx264", "-preset", "fast", "-crf", "21", "-maxrate", "4800k", "-bufsize", "9600k",
-             "-r", str(FPS), "-c:a", "aac", "-b:a", "192k", "-t", f"{p.TOTAL:.3f}", "-movflags", "+faststart", out]
+        parts.append(f"{prev}[{k}:v]xfade=transition={tr}:duration={T}:offset={acc:.4f}[x{k}]")
+        prev = f"[x{k}]"
+    total = sum(segs[i][1] for i in idx)
+    graph = (";".join(parts) + ";" if parts else "") + f"{prev}trim=0:{total if trim else total + 9:.4f},setpts=PTS-STARTPTS[v]"
+    args += ["-filter_complex", graph, "-map", "[v]", "-c:v", "libx264", "-preset", "veryfast", "-crf", "15",
+             "-r", str(FPS), "-pix_fmt", "yuv420p", out]
     subprocess.run(args, check=True)
+
+
+def assemble(p, work, segs, out, chunk=36):
+    """Chunked so long videos (250+ shots) don't run out of memory. Chunk joins are hard cuts,
+    placed on flash cuts when possible."""
+    n = len(segs)
+    bounds, start = [], 0
+    while start < n:
+        end = min(n, start + chunk)
+        if end < n:                                    # prefer to break on a flash cut nearby
+            for j in range(end, max(start + chunk // 2, end - 12), -1):
+                if p.SHOTS_S[j][0] in p.FLASH_S:
+                    end = j; break
+        bounds.append((start, end)); start = end
+    files = []
+    for k, (a, b) in enumerate(bounds):
+        f = f"{work}/chunk_{k:02d}.mp4"
+        _xfade_chunk(p, segs, list(range(a, b)), f, trim=(b < n))
+        files.append(f)
+    open(f"{work}/chunks.txt", "w").write("".join(f"file '{f}'\n" for f in files))
+    subprocess.run(["ffmpeg", "-v", "error", "-y", "-f", "concat", "-safe", "0", "-i", f"{work}/chunks.txt",
+                    "-c", "copy", f"{work}/video_only.mp4"], check=True)
+    vf = (f"ass={work}/text.ass:fontsdir={KIT}/fonts,fade=t=in:st=0:d=0.3,"
+          f"fade=t=out:st={p.TOTAL-1.2}:d=1.2,format=yuv420p")
+    subprocess.run(["ffmpeg", "-v", "error", "-stats", "-y", "-i", f"{work}/video_only.mp4", "-i", f"{work}/mix.wav",
+                    "-vf", vf, "-map", "0:v", "-map", "1:a", "-c:v", "libx264", "-preset", "fast", "-crf", "21",
+                    "-maxrate", "4800k", "-bufsize", "9600k", "-r", str(FPS), "-c:a", "aac", "-b:a", "192k",
+                    "-t", f"{p.TOTAL:.3f}", "-movflags", "+faststart", out], check=True)
 
 
 def build_text(p, work):
     vtext.SPD = p.SPD
     vtext.PROJECT_DIR = p.DIR
+    vtext.SFX_TRIM_DB = getattr(p, "SFX_TRIM_DB", -6)
     vtext.reset()
     code = open(f"{p.DIR}/text_cues.py").read()
     exec(compile(code, f"{p.DIR}/text_cues.py", "exec"), vtext.__dict__)
@@ -152,9 +186,11 @@ def main():
                             "-frames:v", "1", "-vf", f"setpts=PTS+{t}/TB,ass={work}/text.ass:fontsdir={KIT}/fonts",
                             f"{work}/frames/{t:.1f}.jpg"], check=True)
         print("frames in", f"{work}/frames"); return
+    todo = [c for c, sg in zip(jobs, segs) if not (os.path.exists(sg[0]) and os.path.getsize(sg[0]) > 1000)]
     with ThreadPoolExecutor(max_workers=os.cpu_count() or 4) as ex:
-        list(ex.map(lambda c: subprocess.run(c, check=True), jobs))
-    mix(p, work, KIT)
+        list(ex.map(lambda c: subprocess.run(c, check=True), todo))
+    if not os.path.exists(f"{work}/mix.wav"):
+        mix(p, work, KIT)
     out = f"{work}/{p.OUT_NAME}.mp4"
     assemble(p, work, segs, out)
     print("DONE ->", out)

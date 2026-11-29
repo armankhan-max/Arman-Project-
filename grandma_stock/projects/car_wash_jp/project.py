@@ -24,12 +24,17 @@ GRADE = ("eq=contrast=1.07:saturation=1.13:brightness=0.012:gamma=1.03,"
          "unsharp=5:5:0.55:5:5:0.0,vignette=angle=PI/7,noise=alls=2:allf=t")
 HANDHELD = True                # subtle hand-held drift on every still
 
-HOOK_SFX = [("impact", 0.0, -16)]
+HOOK_SFX = [("impact", 0.0, -36)]   # start SFX very soft (user request)
+FIRST_HIT_DB = -38
+VOICE_LUFS = -13.5             # louder, clear voice (user request)
+SFX_TRIM_DB = -14              # text/punch SFX much quieter
+WHOOSH_DB = (-35, -40)         # cut whooshes barely there
+AMB_TRIM_DB = -4
 MUSIC = ["655", "607", "27", "1028"]
-MUSIC_DB = -22
+MUSIC_DB = -25
 
 # (sfx id, start, end, gain_db, offset): birds in the driveway, hose water under rinse parts
-AMBIENCE = [("2473", 0.0, 60.0, -30, 0)]
+AMBIENCE = [("2473", 0.0, 60.0, -36, 0)]
 _secs = _plan["sections"] + [(VO_DURATION, "end")]
 for _i, (_t, _name) in enumerate(_secs[:-1]):
     if _name in ("wheels", "rinse", "final"):

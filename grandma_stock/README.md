@@ -91,3 +91,13 @@ Avoid vertical clips such as 3352 and 39767, which are 1080x1920.
 | thunder | 2390 |
 | wind | 1157 |
 | fire | 1330 |
+
+## Saved voice: MIDORI (Japanese grandma, English) — use this whenever the user says "Midori"
+
+- The user approved this voice for the car-wash video. Always reuse it for Midori videos; never pick a different voice.
+- Make it with `bash tools/midori_voice.sh <script.txt> <out_dir>`, which writes `vo.wav` and the transcript.
+- `voices/midori_reference.mp3` is a 25 s sample of the approved voice.
+- Engine: Kokoro-82M ONNX, voice `jf_gongitsune`, speed 0.95. It runs free on the CPU, with no credits. Install it with `pip install kokoro-onnx soundfile faster-whisper`.
+- Pauses are short: 0.12 s between sentences and 0.3 s between paragraphs, and any longer silence is squeezed to 0.25 s. The user asked for no long pauses.
+- Mix settings in `project.py`: `SPD = 1.0`, `VOICE_LUFS = -13.5` (loud and clear), `SFX_TRIM_DB = -14`, `WHOOSH_DB = (-35, -40)`, `HOOK_SFX = [("impact", 0, -36)]` and `FIRST_HIT_DB = -38`. The user wants a very soft start.
+- Use `projects/car_wash_jp/` as the template. It holds the word-synced planner `plan.py`, the candid iPhone grade, the handheld drift and the no-captions setup.
