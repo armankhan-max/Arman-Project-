@@ -7,6 +7,6 @@ YouTube video projects built entirely in code (ffmpeg + Python).
 
 User preferences:
 - Reply "ओके ओके" while assets arrive, and build only on the go-ahead.
-- Keep chat replies very short.
+- Keep chat replies very short, and always reply in English (not Hindi).
 - Send the final video directly.
 - **Midori voice is saved.** For any "Midori" video, generate the voiceover with `grandma_stock/tools/midori_voice.sh` (same approved voice every time). See `grandma_stock/README.md`.
