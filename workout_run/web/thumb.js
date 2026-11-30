@@ -6,7 +6,8 @@ import * as F from './figure.js';
 
 const TL = await (await fetch('timeline.json')).json();
 const W = 1920, H = 1080;
-const V = new URLSearchParams(location.search).get('v') || 'A';
+const V0 = new URLSearchParams(location.search).get('v') || 'A';
+const V = { D: 'A', E: 'B', F: 'C' }[V0] || V0; // D/E/F reuse the scenes of A/B/C
 const renderer = new THREE.WebGLRenderer({ canvas: document.getElementById('gl'), antialias: true, preserveDrawingBuffer: true });
 renderer.setSize(W, H, false);
 renderer.toneMapping = THREE.ACESFilmicToneMapping;
@@ -213,8 +214,139 @@ function vignette(a = 0.45) {
   ctx.fillStyle = g; ctx.fillRect(0, 0, W, H);
 }
 
-// ------------------------------------------------------------------ the three designs
-if (V === 'A') {
+// ------------------------------------------------------------------ original cartoon runner, seen from behind
+// (orange hoodie, teal backpack, backwards blue cap, jeans, white sneakers) — viewer = this runner
+function runner(x, y, s, mode = 'run') {
+  ctx.save(); ctx.translate(x, y); ctx.scale(s, s);
+  const OL = '#1a1020', LW = 7;
+  const shape = (fn, fill, stroke = true) => { ctx.beginPath(); fn(); ctx.fillStyle = fill; ctx.fill(); if (stroke) { ctx.lineWidth = LW; ctx.strokeStyle = OL; ctx.lineJoin = 'round'; ctx.stroke(); } };
+  const grad = (x0, y0, x1, y1, a, b) => { const g = ctx.createLinearGradient(x0, y0, x1, y1); g.addColorStop(0, a); g.addColorStop(1, b); return g; };
+  const limb = (pts, w, fill) => {
+    ctx.lineCap = 'round'; ctx.lineJoin = 'round';
+    ctx.strokeStyle = OL; ctx.lineWidth = w + LW * 2; ctx.beginPath(); pts.forEach((p, i) => (i ? ctx.lineTo(...p) : ctx.moveTo(...p))); ctx.stroke();
+    ctx.strokeStyle = fill; ctx.lineWidth = w; ctx.beginPath(); pts.forEach((p, i) => (i ? ctx.lineTo(...p) : ctx.moveTo(...p))); ctx.stroke();
+  };
+  const jump = mode === 'jump';
+  // ground shadow
+  if (!jump) { ctx.fillStyle = 'rgba(0,0,0,0.35)'; ctx.beginPath(); ctx.ellipse(0, 280, 150, 28, 0, 0, 7); ctx.fill(); }
+  // legs (jeans)
+  const jeans = grad(-80, 0, 80, 0, '#3b6fc4', '#24467f');
+  if (!jump) {
+    limb([[-45, 10], [-58, 140], [-52, 248]], 62, jeans);
+    limb([[45, 10], [66, 118], [74, 150]], 64, jeans);
+    // planted sneaker (heel view)
+    shape(() => ctx.ellipse(-52, 266, 46, 26, 0, 0, 7), '#f4f4f4');
+    shape(() => ctx.rect(-80, 250, 56, 10), '#e2312d', false);
+    // kicked-up sneaker: sole towards the camera
+    shape(() => ctx.ellipse(78, 176, 44, 58, 0.15, 0, 7), '#f4f4f4');
+    shape(() => ctx.ellipse(80, 182, 32, 44, 0.15, 0, 7), '#9aa1ab');
+    ctx.strokeStyle = '#6f7680'; ctx.lineWidth = 4;
+    for (let i = -2; i <= 2; i++) { ctx.beginPath(); ctx.moveTo(60, 182 + i * 14); ctx.lineTo(100, 178 + i * 14); ctx.stroke(); }
+  } else {
+    limb([[-45, 10], [-95, 95], [-60, 130]], 62, jeans);
+    limb([[45, 10], [95, 95], [60, 130]], 62, jeans);
+    for (const sd of [-1, 1]) {
+      shape(() => ctx.ellipse(sd * 62, 150, 44, 52, sd * -0.3, 0, 7), '#f4f4f4');
+      shape(() => ctx.ellipse(sd * 62, 155, 30, 38, sd * -0.3, 0, 7), '#9aa1ab');
+    }
+  }
+  // arms behind the torso first (forward-swinging arm)
+  const sleeve = grad(-150, -280, 150, -100, '#ff9a3c', '#e85a0c');
+  if (!jump) limb([[-112, -262], [-172, -178], [-140, -128]], 58, sleeve);
+  // hoodie torso
+  shape(() => {
+    ctx.moveTo(-122, -282); ctx.quadraticCurveTo(0, -300, 122, -282);
+    ctx.quadraticCurveTo(128, -130, 98, 18); ctx.quadraticCurveTo(0, 34, -98, 18);
+    ctx.quadraticCurveTo(-128, -130, -122, -282); ctx.closePath();
+  }, grad(-120, -280, 120, 20, '#ff8f2e', '#e2560a'));
+  shape(() => ctx.roundRect(-100, 0, 200, 30, 12), '#d24d08');
+  // backpack
+  for (const sd of [-1, 1]) limb([[sd * 66, -272], [sd * 74, -200]], 16, '#0e6f73');
+  shape(() => ctx.roundRect(-78, -240, 156, 170, 34), grad(0, -240, 0, -70, '#1fc3c8', '#0f8a8f'));
+  shape(() => ctx.roundRect(-56, -150, 112, 62, 18), '#0f9ca1');
+  ctx.strokeStyle = '#ffd21f'; ctx.lineWidth = 6; ctx.beginPath(); ctx.moveTo(-40, -130); ctx.lineTo(40, -130); ctx.stroke();
+  // hood bunched at the neck
+  shape(() => ctx.ellipse(0, -280, 92, 34, 0, 0, 7), '#cf4f08');
+  // arms in front (back-swinging arm / raised arms when jumping)
+  if (!jump) {
+    limb([[114, -262], [176, -160], [158, -62]], 60, sleeve);
+    shape(() => ctx.arc(156, -50, 26, 0, 7), '#c98b5e');
+  } else {
+    limb([[-112, -262], [-190, -330], [-215, -420]], 56, sleeve);
+    limb([[112, -262], [190, -330], [215, -420]], 56, sleeve);
+    shape(() => ctx.arc(-218, -440, 26, 0, 7), '#c98b5e');
+    shape(() => ctx.arc(218, -440, 26, 0, 7), '#c98b5e');
+  }
+  // neck, ears, back of the head, backwards cap
+  shape(() => ctx.roundRect(-26, -330, 52, 46, 14), '#c98b5e');
+  for (const sd of [-1, 1]) shape(() => ctx.ellipse(sd * 66, -368, 16, 22, 0, 0, 7), '#c98b5e');
+  shape(() => ctx.ellipse(0, -372, 68, 74, 0, 0, 7), grad(0, -440, 0, -300, '#3a2618', '#24160c'));
+  shape(() => { ctx.ellipse(0, -398, 72, 58, 0, Math.PI, 0); ctx.lineTo(72, -380); ctx.quadraticCurveTo(0, -368, -72, -380); ctx.closePath(); }, grad(-70, -450, 70, -380, '#3d8bff', '#1f55c9'));
+  shape(() => ctx.ellipse(0, -372, 64, 20, 0, 0, Math.PI), '#ffd21f');
+  shape(() => ctx.roundRect(-16, -392, 32, 14, 6), '#1a1020', false);
+  shape(() => ctx.arc(0, -452, 9, 0, 7), '#1f55c9');
+  ctx.restore();
+}
+
+// ------------------------------------------------------------------ the designs
+if (V0 === 'D') {
+  const sg = ctx.createLinearGradient(0, 0, 0, H);
+  sg.addColorStop(0, 'rgba(255,170,60,0.28)'); sg.addColorStop(0.5, 'rgba(255,200,120,0.05)'); sg.addColorStop(1, 'rgba(0,0,0,0)');
+  ctx.fillStyle = sg; ctx.fillRect(0, 0, W, H);
+  glow(W / 2, 560, 520, 'rgba(255,220,140,0.9)', 0.5);
+  speedLines(W / 2, 560, 70, ['#ffffff', '#ffe08a'], 0.55, 430);
+  vignette(0.4);
+  coin(300, 560, 70, -0.2); coin(1640, 560, 62, 0.25); coin(1500, 880, 48, 0.1); coin(420, 900, 54, -0.1);
+  ctx.save(); ctx.shadowColor = 'rgba(255,240,200,0.9)'; ctx.shadowBlur = 60; runner(W / 2, 800, 0.95); ctx.restore();
+  title('SUBWAY SURFERS', W / 2, 200, 170, ['#fff36b', '#ffd21f', '#ff9a00'], { rot: -0.02 });
+  title('MORNING RUN', W / 2, 380, 150, ['#ffffff', '#e8f4ff', '#bfe0ff'], { rot: -0.02, outer: '#ff8a00' });
+  sticker(1700, 820, 118, [['16', 110, 28], ['MIN', 48, 86]], '#ff2d55', 0.18);
+  tag(300, 1010, 'POV CARDIO WARM-UP', 52, '#2bd67b', '#062b16', -0.04);
+} else if (V0 === 'E') {
+  const cx = W / 2, cy = 560;
+  ctx.save(); ctx.globalCompositeOperation = 'lighter';
+  for (let i = 0; i < 24; i++) {
+    const a = i / 24 * Math.PI * 2;
+    ctx.fillStyle = i % 2 ? 'rgba(255,180,60,0.20)' : 'rgba(255,230,140,0.12)';
+    ctx.beginPath(); ctx.moveTo(cx, cy); ctx.lineTo(cx + Math.cos(a - 0.07) * 1600, cy + Math.sin(a - 0.07) * 1600); ctx.lineTo(cx + Math.cos(a + 0.07) * 1600, cy + Math.sin(a + 0.07) * 1600); ctx.fill();
+  }
+  ctx.restore();
+  glow(cx, cy, 480, 'rgba(255,200,90,1)', 0.7);
+  speedLines(cx, cy, 80, ['#ffffff', '#ffb347'], 0.5, 460);
+  vignette(0.5);
+  coin(250, 420, 78, -0.3); coin(1680, 400, 72, 0.3); coin(170, 840, 60, 0.1); coin(1760, 820, 56, -0.2);
+  const bx = cx, by = 940, bw = 820;
+  ctx.save();
+  ctx.shadowColor = 'rgba(0,0,0,0.6)'; ctx.shadowBlur = 30; ctx.shadowOffsetY = 12;
+  for (const sd of [-1, 1]) { ctx.fillStyle = '#4a4f58'; ctx.fillRect(bx + sd * bw / 2 - 34, by - 70, 68, 180); ctx.fillStyle = '#8a919c'; ctx.fillRect(bx + sd * bw / 2 - 40, by - 82, 80, 26); }
+  ctx.shadowColor = 'transparent';
+  ctx.beginPath(); ctx.roundRect(bx - bw / 2, by - 46, bw, 92, 12); ctx.save(); ctx.clip();
+  ctx.fillStyle = '#ffffff'; ctx.fillRect(bx - bw / 2, by - 46, bw, 92);
+  ctx.fillStyle = '#e2312d';
+  for (let i = -2; i < 13; i++) { const x0 = bx - bw / 2 + i * 80; ctx.beginPath(); ctx.moveTo(x0, by + 46); ctx.lineTo(x0 + 40, by + 46); ctx.lineTo(x0 + 120, by - 46); ctx.lineTo(x0 + 80, by - 46); ctx.fill(); }
+  ctx.restore();
+  ctx.lineWidth = 8; ctx.strokeStyle = '#2a2d33'; ctx.stroke();
+  for (const sd of [-1, 1]) { ctx.fillStyle = '#ff3b30'; ctx.shadowColor = '#ff3b30'; ctx.shadowBlur = 30; ctx.beginPath(); ctx.arc(bx + sd * bw / 2, by - 98, 18, 0, 7); ctx.fill(); }
+  ctx.restore();
+  ctx.save(); ctx.shadowColor = 'rgba(255,240,200,0.9)'; ctx.shadowBlur = 60; runner(cx, 700, 0.82, 'jump'); ctx.restore();
+  title('SUBWAY SURFERS', W / 2, 175, 150, ['#ffffff', '#ffffff', '#ffe0b0'], { rot: -0.03, outer: '#ff5a1f' });
+  title('CAN YOU KEEP UP?', W / 2, 335, 150, ['#fff36b', '#ffc21f', '#ff6a00'], { rot: -0.03 });
+  tag(W / 2, 1030, 'POV CARDIO RUN  •  16 MIN', 52, '#ffd21f', '#1b0b00');
+} else if (V0 === 'F') {
+  speedLines(W / 2, 520, 90, ['#ffffff', '#ff9d2e', '#ffd21f'], 0.6, 360);
+  vignette(0.45);
+  coin(330, 380, 66, -0.25); coin(1600, 380, 62, 0.2);
+  ctx.save(); ctx.shadowColor = 'rgba(180,230,255,0.95)'; ctx.shadowBlur = 60; runner(W / 2, 790, 0.92); ctx.restore();
+  title('SUBWAY SURFERS', W / 2, 190, 165, ['#fff36b', '#ffd21f', '#ff8a00'], { rot: -0.03 });
+  tag(W / 2, 330, 'REAL LIFE WORKOUT  •  16 MIN', 62, '#2a9de0', '#ffffff');
+  const cols = ['#2bd67b', '#2ad1ff', '#ffcf2e', '#b06bff', '#ff3b5c'];
+  cols.forEach((c, i) => {
+    const x = 120 + i * 78, y = 1000;
+    ctx.beginPath(); ctx.arc(x, y, 30, 0, 7); ctx.fillStyle = c; ctx.fill();
+    ctx.lineWidth = 7; ctx.strokeStyle = '#fff'; ctx.stroke();
+  });
+  sticker(1700, 900, 112, [['5', 120, 24], ['LEVELS', 40, 80]], '#ff2d55', -0.15);
+} else if (V === 'A') {
   // warm sunrise wash = "morning"
   const sg = ctx.createLinearGradient(0, 0, 0, H);
   sg.addColorStop(0, 'rgba(255,170,60,0.30)'); sg.addColorStop(0.5, 'rgba(255,200,120,0.05)'); sg.addColorStop(1, 'rgba(0,0,0,0)');
