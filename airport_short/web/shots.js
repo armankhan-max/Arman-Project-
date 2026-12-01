@@ -302,7 +302,7 @@ export function makeDirector({ scene, camera, W, env }) {
 
   // I2: staring at a rubber flap
   shot(29.3, 31.25, 'flapstare', (lt, t) => {
-    env.set({ ...HALL_ENV, focus: [186, 0, 2], shadow: 8, exposure: 1.02, sat: 1.0, vignette: 0.55, keyI: 1.5, keyFrom: [-0.3, 0.6, 0.7] });
+    env.set({ ...HALL_ENV, focus: [186, 0, 2], shadow: 8, exposure: 1.22, sat: 1.05, vignette: 0.45, keyI: 2.2, hemiI: 1.4, keyFrom: [-0.3, 0.6, 0.7] });
     const tw = lt > 1.05 && lt < 1.35 ? Math.sin((lt - 1.05) / 0.3 * PI) * 0.12 : 0;
     W.flaps[0].forEach((f, j) => { f.rotation.z = j === 3 ? -tw : 0; });
     const k = easeInOut(lt / 1.95);
