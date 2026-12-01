@@ -1,0 +1,13 @@
+import { createRequire } from 'node:module';
+const { chromium } = createRequire(import.meta.url)('playwright');
+import http from 'node:http'; import fs from 'node:fs'; import path from 'node:path';
+const ROOT = process.cwd();
+const server = http.createServer((req, res) => { const p = path.join(ROOT, decodeURIComponent(req.url.split('?')[0])); if (!fs.existsSync(p) || fs.statSync(p).isDirectory()) { res.writeHead(404); return res.end(); } res.writeHead(200, { 'Content-Type': p.endsWith('.js') ? 'text/javascript' : p.endsWith('.html') ? 'text/html' : 'application/octet-stream' }); fs.createReadStream(p).pipe(res); });
+await new Promise((r) => server.listen(0, r));
+const browser = await chromium.launch({ args: ['--use-gl=angle', '--use-angle=swiftshader', '--enable-unsafe-swiftshader'] });
+const page = await browser.newPage();
+await page.goto(`http://localhost:${server.address().port}/web/index.html?scale=0.5`);
+await page.waitForFunction(() => window.ready);
+const r = await page.evaluate(process.argv[2]);
+if (Array.isArray(r) && typeof r[0] === 'string' && r[0].startsWith('data:')) r.forEach((d, i) => fs.writeFileSync(process.env.OUT + '/dbg' + i + '.jpg', Buffer.from(d.split(',')[1], 'base64'))); else console.log(JSON.stringify(r, null, 1));
+await browser.close(); server.close();
