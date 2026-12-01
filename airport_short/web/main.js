@@ -14,7 +14,7 @@ const octx = out.getContext('2d');
 
 const renderer = new THREE.WebGLRenderer({ canvas: glc, antialias: false, preserveDrawingBuffer: true, powerPreference: 'high-performance' });
 renderer.setPixelRatio(1); renderer.setSize(W, H, false);
-renderer.shadowMap.enabled = true; renderer.shadowMap.type = THREE.PCFShadowMap; renderer.shadowMap.autoUpdate = false;
+renderer.shadowMap.enabled = true; renderer.shadowMap.type = THREE.PCFSoftShadowMap; renderer.shadowMap.autoUpdate = false;
 renderer.toneMapping = THREE.NoToneMapping;
 
 const scene = new THREE.Scene();
@@ -106,7 +106,7 @@ const comp = pass(`
       nn = max(nn, length(ni.rgb - c0.rgb));
     }
     float eD = smoothstep(0.045, 0.11, dn);
-    float eN = smoothstep(0.28, 0.55, nn);
+    float eN = smoothstep(0.22, 0.5, nn);
     float edge = max(eD, eN) * smoothstep(320.0, 40.0, d0);
     vec3 ink = mix(vec3(0.018,0.014,0.03), col*0.22, 0.25);
     return mix(col, ink, clamp(edge*lineS, 0.0, 1.0));
@@ -131,7 +131,7 @@ const comp = pass(`
     col = mix(vec3(lum(col)), col, sat);
     col = col / (1.0 + max(col - 0.85, 0.0) * 0.9);
     vec3 s = l2s(col);
-    s = (s - 0.5) * contrast + 0.5;
+    s = (s - 0.56) * contrast + 0.56;
     vec2 qv = (uv - 0.5) * vec2(1.0, 0.72);
     float v = smoothstep(0.62, 0.18, length(qv));
     s *= mix(1.0, v, vignette);
@@ -148,10 +148,11 @@ const comp = pass(`
 });
 
 // --------------------------------------------------------------- environment control
-const ENV0 = { sunI: 2.7, hemiI: 1.45, keyI: 0.85, keyFrom: [0.7, 0.6, 0.6], focus: [0, 0, 0], shadow: 16, exposure: 0.97, sat: 1.25, contrast: 1.1,
-  vignette: 0.45, tintS: [0.84, 0.9, 1.16], tintH: [1.04, 1.0, 0.94], bloom: 0.3, fade: 0, fadeColor: [0, 0, 0], whip: [0, 0], lineW: 2.0, lineS: 1,
-  fog: [180, 1100], fogColor: '#cfe6f7', spot: null, dof: null, hemiSky: '#a9c4ff', hemiGround: '#dcc49c', sunColor: '#fff0d2', grain: 0.035 };
+const ENV0 = { sunI: 3.4, hemiI: 0.78, keyI: 0.85, keyFrom: [0.7, 0.6, 0.6], focus: [0, 0, 0], shadow: 16, exposure: 1.0, sat: 1.22, contrast: 1.2,
+  vignette: 0.45, tintS: [0.72, 0.78, 1.08], tintH: [1.04, 1.0, 0.94], bloom: 0.3, fade: 0, fadeColor: [0, 0, 0], whip: [0, 0], lineW: 2.0, lineS: 1,
+  fog: [180, 1100], fogColor: '#cfe6f7', spot: null, dof: null, hemiSky: '#8fb0ff', hemiGround: '#d9bf95', sunColor: '#fff0d2', grain: 0.035 };
 let ENV = { ...ENV0 };
+const GLOBAL_EXPO = parseFloat(q.get("expo") || "0.97"), GLOBAL_HEMI = parseFloat(q.get('hemi') || '0.62');
 const env = { set(o) { ENV = { ...ENV0, ...o }; }, patch(o) { ENV = { ...ENV, ...o }; } };
 
 function applyEnv() {
@@ -160,7 +161,7 @@ function applyEnv() {
   const f = new THREE.Vector3(...e.focus);
   sun.target.position.copy(f); sun.position.copy(f).addScaledVector(SUN_DIR, 120);
   const sc = sun.shadow.camera; sc.left = -e.shadow; sc.right = e.shadow; sc.top = e.shadow; sc.bottom = -e.shadow; sc.updateProjectionMatrix();
-  hemi.intensity = e.hemiI; hemi.color.set(e.hemiSky); hemi.groundColor.set(e.hemiGround);
+  hemi.intensity = e.hemiI * GLOBAL_HEMI; hemi.color.set(e.hemiSky); hemi.groundColor.set(e.hemiGround);
   key.intensity = e.keyI;
   const kd = new THREE.Vector3(...e.keyFrom).applyQuaternion(camera.quaternion);
   key.position.copy(camera.position).addScaledVector(kd, 10); key.target.position.copy(camera.position).addScaledVector(kd, -10);
@@ -169,7 +170,7 @@ function applyEnv() {
   else spot.intensity = 0;
   scene.fog.near = e.fog[0]; scene.fog.far = e.fog[1]; scene.fog.color.set(e.fogColor);
   const u = comp.u;
-  u.exposure.value = e.exposure; u.sat.value = e.sat; u.contrast.value = e.contrast; u.vignette.value = e.vignette; u.bloom.value = e.bloom;
+  u.exposure.value = e.exposure * GLOBAL_EXPO; u.sat.value = e.sat; u.contrast.value = e.contrast; u.vignette.value = e.vignette; u.bloom.value = e.bloom;
   u.tintS.value.set(...e.tintS); u.tintH.value.set(...e.tintH); u.fade.value = e.fade; u.fadeColor.value.setRGB(...e.fadeColor);
   u.whip.value.set(...e.whip); u.lineW.value = e.lineW * SCALE; u.lineS.value = e.lineS; u.grain.value = e.grain;
   if (e.dof) { u.dofOn.value = 1; u.focusD.value = e.dof.target ? -new THREE.Vector3(...e.dof.target).applyMatrix4(camera.matrixWorldInverse).z : e.dof.d; u.focusR.value = e.dof.r; u.dofAmt.value = e.dof.a ?? 1; } else u.dofOn.value = 0;

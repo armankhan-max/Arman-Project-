@@ -477,6 +477,7 @@ export function buildWorld(scene) {
   const cert = mesh(new THREE.PlaneGeometry(0.9, 0.65), toon('#ffffff', { map: canvasTex(180, 130, (g, w, h) => { g.fillStyle = '#fff8e2'; g.fillRect(0, 0, w, h); g.strokeStyle = '#c99a2e'; g.lineWidth = 10; g.strokeRect(0, 0, w, h); g.fillStyle = '#2a2733'; g.font = '800 15px Montserrat'; g.textAlign = 'center'; g.fillText('BEST AIRPORT', w / 2, 50); g.fillText('MANAGER', w / 2, 72); g.fillStyle = '#d23b3b'; g.beginPath(); g.arc(w / 2, 100, 12, 0, 7); g.fill(); }) }), { cast: false });
   cert.position.set(O.x0 + 0.14, 1.9, -1.0); cert.rotation.y = Math.PI / 2; add(cert);
   W.oclockTex = canvasTex(256, 256, () => {});
+  for (const c of W.ceilings) c.castShadow = false;
   return W;
 }
 
