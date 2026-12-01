@@ -250,8 +250,8 @@ export function makeDirector({ scene, camera, W, env }) {
   // G: bosses grab a stopwatch and tail the passengers
   shot(20.95, 24.7, 'tail', (lt, t) => {
     env.set({ focus: [124, 0, 0], shadow: 14, exposure: 1.02 });
-    const grp = [[C.rosa, 0, 0.9], [C.ken, -1.0, 1.6], [C.tia, -2.0, 0.6]];
-    grp.forEach(([c, dx, z], i) => { show(c); const p = walkAlong(t, [125.2 + dx, z], [131.6 + dx, z], 20.95, 24.7, { ph0: i }); c.pose(pullBag(rollBags[i + 1], c, { ...p, expr: 'bored' })); });
+    const grp = [[C.rosa, 0, -0.2], [C.ken, 1.0, 0.5], [C.tia, 2.0, -0.6]];
+    grp.forEach(([c, dx, z], i) => { show(c); const p = walkAlong(t, [125.6 + dx, z], [131.2 + dx, z], 20.95, 24.7, { ph0: i }); c.pose(pullBag(rollBags[i + 1], c, { ...p, expr: 'bored' })); });
     show(C.boss, C.asst);
     const go = 22.7;
     const sneak = (c, x0, z, ph0, holdSW) => {
