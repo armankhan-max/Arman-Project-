@@ -1,7 +1,8 @@
 // Director: cast, props and 23 shots timed to the voice-over (seconds = audio time).
 import * as THREE from 'three';
-import { Char, suitcase, paper, stopwatch, clamp, lerp, ease, easeInOut, easeOut, easeIn, backOut, keys3, keys1, noise1, V3 } from './lib.js';
+import { suitcase, paper, stopwatch, clamp, lerp, ease, easeInOut, easeOut, easeIn, backOut, keys3, keys1, noise1, V3 } from './lib.js';
 import { CORR, HALL, BACK, OFFICE, CAROUSELS, CAR_L, CAR_R } from './world.js';
+import { Char } from './char2.js';
 
 const PI = Math.PI;
 const OX = (OFFICE.x0 + OFFICE.x1) / 2;
@@ -29,7 +30,7 @@ export function makeDirector({ scene, camera, W, env }) {
     const wrap = new THREE.Group(); const s = suitcase(c, { w: 0.5, h: 0.64 - (i % 3) * 0.06, d: 0.28 });
     s.rotation.x = -PI / 2; s.position.set(0, 0.14, 0.34); wrap.add(s); scene.add(wrap); wrap.visible = false; return wrap;
   });
-  const rollBags = BAGC.slice(0, 8).map((c) => { const s = suitcase(c, { w: 0.42, h: 0.58, d: 0.24 }); scene.add(s); s.visible = false; return s; });
+  const rollBags = BAGC.slice(0, 8).map((c) => { const s = suitcase(c, { w: 0.42, h: 0.58, d: 0.24, pull: true }); scene.add(s); s.visible = false; return s; });
   const papers = []; for (let i = 0; i < 46; i++) { const p = paper(i); scene.add(p); p.visible = false; papers.push(p); }
   const sw = stopwatch(); scene.add(sw); sw.visible = false;
   const swBig = stopwatch(); swBig.scale.setScalar(1); scene.add(swBig); swBig.visible = false;
@@ -45,7 +46,7 @@ export function makeDirector({ scene, camera, W, env }) {
     if (roll) camera.rotateZ(roll);
     camera.fov = fov; camera.updateProjectionMatrix();
   }
-  const STRIDE = 0.6;
+  const STRIDE = 0.5;
   // walker along straight line from a to b between t0..t1 (pos clamps); returns pose base
   function walkAlong(t, a, b, t0, t1, opt = {}) {
     const k = clamp((t - t0) / (t1 - t0));
@@ -61,10 +62,10 @@ export function makeDirector({ scene, camera, W, env }) {
   function pullBag(bag, c, pose) {
     bag.visible = true;
     const yaw = pose.yaw || 0;
-    const back = new V3(-0.24, 0, -0.5).applyAxisAngle(UP, yaw);
+    const back = new V3(-0.25, 0, -0.74).applyAxisAngle(UP, yaw);
     bag.position.set(pose.x + back.x, 0, pose.z + back.z);
-    bag.rotation.set(0, 0, 0); bag.rotation.order = 'YXZ'; bag.rotation.y = yaw; bag.rotation.x = 0.55;
-    pose.hands = [null, new V3(-0.25, 0.2, -0.28)];
+    bag.rotation.set(0, 0, 0); bag.rotation.order = 'YXZ'; bag.rotation.y = yaw; bag.rotation.x = 0.5;
+    pose.hands = [null, new V3(-0.25, 0.13, -0.3)];
     return pose;
   }
   function onBelt(bag, k, s) {
@@ -111,6 +112,7 @@ export function makeDirector({ scene, camera, W, env }) {
       else { p.position.set(x, y, z); p.rotation.set(Math.sin(dt * 4 + i) * 0.9, dt * 2 + i, Math.cos(dt * 3.3 + i) * 0.7); }
     }
   }
+  const focusOn = (c, r = 2.2, a = 0.75) => { const p = c.root.position; env.patch({ dof: { target: [p.x, p.y + 1.45 * c.root.scale.x, p.z], r, a } }); };
   const pop = (t, t0, d = 0.35) => (t < t0 ? 0.0001 : Math.max(0.0001, backOut((t - t0) / d)));
 
   // ------------------------------------------------------------ shots
@@ -142,6 +144,7 @@ export function makeDirector({ scene, camera, W, env }) {
     const k = easeInOut(clamp((lt - 0.7) / 2.5));
     const dx = p.x;
     cam([dx + lerp(2.3, 5.2, k), lerp(1.15, 3.7, k), lerp(0.5, 0.0, k)], [dx + lerp(0, -30, k), lerp(1.2, 1.0, k), lerp(-0.2, 0, k)], lerp(52, 62, k), { shake: 0.012, t });
+    focusOn(C.dave, lerp(2.5, 8, k), lerp(0.75, 0.25, k));
   });
 
   // C1: plane rolls in to the gate
@@ -167,6 +170,7 @@ export function makeDirector({ scene, camera, W, env }) {
     });
     const k = lt / 1.5;
     cam([lead.x + 3.3, 0.5, -0.9], [lead.x - 0.4, 1.25, 0.25], 56, { shake: 0.015, t, roll: 0.035 });
+    focusOn(C.dave, 2.4, 0.7);
   });
 
   // C3: ...and then just stand there (overhead, roof off)
@@ -188,6 +192,7 @@ export function makeDirector({ scene, camera, W, env }) {
     W.paperStack.scale.y = 0.35;
     const k = easeOut(lt / 1.8);
     cam([lerp(OX + 0.45, OX + 0.12, k), lerp(1.2, 1.4, k), lerp(1.3, -0.05, k)], [OX, 1.36, -2.25], lerp(54, 48, k), { t, shake: 0.006 });
+    env.patch({ dof: { target: [OX, 1.45, -2.3], r: 1.6, a: 0.8 } });
   });
 
   // D2: handlers pop in and throw bags onto the feed belt
@@ -212,6 +217,7 @@ export function makeDirector({ scene, camera, W, env }) {
     });
     const k = easeInOut(lt / 1.9);
     cam([lerp(198.0, 190.8, k), lerp(2.0, 2.15, k), -1.9], [lerp(197.0, 191.8, k), 1.15, 3.1], 54, { t, shake: 0.012 });
+    env.patch({ dof: { target: [lerp(197.0, 191.8, k), 1.3, 3.1], r: 3.0, a: 0.6 } });
   });
 
   // E1: bags punch through the flap onto the belt
@@ -265,6 +271,7 @@ export function makeDirector({ scene, camera, W, env }) {
     if (t > 21.55) { sw.visible = true; const hw = C.boss.handWorld(1); sw.position.copy(hw).add(new V3(0, 0.08, 0)); sw.lookAt(camera.position); sw.scale.setScalar(t < 21.8 ? backOut((t - 21.55) / 0.25) : 1); sw.userData.set(0); }
     const k = easeInOut(clamp((lt - 0.4) / 3.3));
     cam([bp.x + lerp(2.0, 1.2, k), lerp(1.45, 1.65, k), lerp(1.6, 2.2, k)], [bp.x + lerp(0.2, 0.7, k), 1.2, lerp(-2.0, -1.2, k)], 54, { t, shake: 0.012 });
+    focusOn(C.boss, 2.6, 0.7);
   });
 
   // H: stopwatch insert — 1:00 of walking
@@ -312,6 +319,7 @@ export function makeDirector({ scene, camera, W, env }) {
     const hw = C.boss.handWorld(1); sw.visible = lt >= 0.55; sw.position.copy(hw).add(new V3(0, 0.08, 0)); sw.userData.set(420);
     const k = easeOut(clamp(lt / 0.7));
     cam([lerp(177.7, 176.3, k), lerp(1.4, 1.48, k), lerp(-2.6, -3.05, k)], [175.0, 1.5, -3.25], lerp(50, 40, k), { t, shake: 0.01 });
+    focusOn(C.boss, 1.0, 0.9);
     sw.lookAt(camera.position);
   });
 
@@ -338,10 +346,11 @@ export function makeDirector({ scene, camera, W, env }) {
     const k = easeInOut(lt / 3.0);
     const z = lerp(-3, 20.8, k);
     W.tug.position.set(201.6, 0, z); W.tug.rotation.y = 0;
-    const d = HANDLERS[0]; show(d); d.pose({ t, x: 201.6, z: z - 0.3, y: 0.92, yaw: 0, sit: true, sitH: 0.5, expr: 'happy', hands: [new V3(0.18, 0.4, 0.42), new V3(-0.18, 0.4, 0.42)] });
+    const d = HANDLERS[0]; show(d); d.pose({ t, x: 201.6, z: z - 0.3, y: 0.92, yaw: 0, sit: true, sitH: 0.5, noBlob: true, expr: 'happy', hands: [new V3(0.18, 0.4, 0.42), new V3(-0.18, 0.4, 0.42)] });
     HANDLERS.slice(1, 3).forEach((h, i) => { show(h); h.pose({ t, x: 197 - i * 3, z: 21.0 + i * 0.3, yaw: PI * 0.75, expr: 'happy', action: lt > 2.2 ? 'up' : 'idle' }); });
     W.beacon.material.color.set(Math.sin(t * 14) > 0 ? '#ff9a3c' : '#a83c00');
     cam([lerp(198.7, 198.2, k), lerp(1.3, 2.1, k), z + lerp(4.8, 3.2, k)], [201.2, 1.0, z - 0.4], lerp(56, 60, k), { t, shake: 0.02 });
+    env.patch({ dof: { target: [201.6, 1.8, z - 0.3], r: 3.5, a: 0.6 } });
   });
 
   // L: the long walk
@@ -357,6 +366,7 @@ export function makeDirector({ scene, camera, W, env }) {
     });
     const k = easeInOut(lt / 3.15);
     cam([lead.x + lerp(1.0, -1.0, k), lerp(1.25, 2.6, k), lerp(-3.3, -3.4, k)], [lead.x + lerp(0.0, -1.6, k), 1.1, 0.6], lerp(56, 62, k), { t, shake: 0.01 });
+    focusOn(C.rosa, 3.0, 0.6);
   });
 
   // M: bags are already rolling out at carousel 3
@@ -384,6 +394,7 @@ export function makeDirector({ scene, camera, W, env }) {
     p.position.set(OX + 0.3 + Math.sin(dt * 2.5) * 0.3, Math.max(0.94, 2.6 - dt * 0.9), -1.15); p.rotation.set(dt > 1.85 ? -PI / 2 : Math.sin(dt * 3) * 0.8, dt, 0.4);
     const k = easeInOut(lt / 1.8);
     cam([lerp(OX + 0.2, OX + 0.9, k), lerp(1.35, 1.75, k), lerp(-0.2, 1.3, k)], [OX, 1.1, -1.7], lerp(48, 54, k), { t });
+    env.patch({ dof: { target: [OX, 1.4, -2.4], r: 1.8, a: 0.75 } });
   });
 
   // O1: the bags never got any faster
@@ -408,6 +419,7 @@ export function makeDirector({ scene, camera, W, env }) {
     rollBags[0].visible = true; rollBags[0].position.set(178.4, 0, -1.5); rollBags[0].rotation.set(0, 0, 0);
     const a = lerp(-0.7, 0.6, easeInOut(lt / 2.6));
     cam([178.8 + Math.sin(a) * 2.6, lerp(1.6, 1.3, lt / 2.6), -1.0 + Math.cos(a) * 2.6], [178.8, 1.15, -1.0], 46, { t });
+    focusOn(C.dave, 1.8, 0.85);
   });
 
   // P: it just hid it inside a very long hallway
@@ -422,6 +434,7 @@ export function makeDirector({ scene, camera, W, env }) {
     const k1 = easeInOut(clamp(lt / 2.6)), k2 = easeInOut(clamp((lt - 2.4) / 3.6));
     const camX = lerp(p.x - 2.6, 39.5, k1) + k2 * 7.0;
     cam([camX, lerp(1.2, 2.1, k1) + k2 * 0.4, lerp(-0.6, 0, k1)], [camX + 30, lerp(1.3, 1.9, k1), 0], lerp(52, 46, k2), { t, shake: 0.008 });
+    focusOn(C.dave, lerp(3, 12, k1), lerp(0.7, 0.2, k1));
   });
 
   const duration = 56.6;

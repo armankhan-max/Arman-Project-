@@ -40,6 +40,9 @@ const rtNormal = new THREE.WebGLRenderTarget(W, H, { type: rtType });
 const bw = Math.round(W / 4), bh = Math.round(H / 4);
 const rtB1 = new THREE.WebGLRenderTarget(bw, bh, { type: rtType });
 const rtB2 = new THREE.WebGLRenderTarget(bw, bh, { type: rtType });
+const dw = Math.round(W / 2), dh = Math.round(H / 2);
+const rtD1 = new THREE.WebGLRenderTarget(dw, dh, { type: rtType });
+const rtD2 = new THREE.WebGLRenderTarget(dw, dh, { type: rtType });
 
 const normalMat = new THREE.ShaderMaterial({
   vertexShader: `#include <common>
@@ -72,8 +75,19 @@ const blur = pass(`uniform sampler2D t; uniform vec2 dir; varying vec2 vUv;
     c += (texture2D(t, vUv+dir*1.38).rgb + texture2D(t, vUv-dir*1.38).rgb)*0.316;
     c += (texture2D(t, vUv+dir*3.23).rgb + texture2D(t, vUv-dir*3.23).rgb)*0.07;
     gl_FragColor = vec4(c,1.0); }`, { t: { value: null }, dir: { value: new THREE.Vector2() } });
+const dofPrep = pass(`uniform sampler2D tColor, tNormal; uniform float focusD, focusR, dofAmt; varying vec2 vUv;
+  void main(){ float d = texture2D(tNormal, vUv).a * 1000.0; float coc = clamp(abs(d - focusD)/focusR - 0.12, 0.0, 1.0) * dofAmt;
+    vec3 c = texture2D(tColor, vUv).rgb; gl_FragColor = vec4(c * coc, coc); }`,
+  { tColor: { value: null }, tNormal: { value: null }, focusD: { value: 2 }, focusR: { value: 2 }, dofAmt: { value: 1 } });
+const blur4 = pass(`uniform sampler2D t; uniform vec2 dir; varying vec2 vUv;
+  void main(){ vec4 c = texture2D(t, vUv)*0.2;
+    c += (texture2D(t, vUv+dir*1.0) + texture2D(t, vUv-dir*1.0))*0.17;
+    c += (texture2D(t, vUv+dir*2.2) + texture2D(t, vUv-dir*2.2))*0.12;
+    c += (texture2D(t, vUv+dir*3.6) + texture2D(t, vUv-dir*3.6))*0.08;
+    c += (texture2D(t, vUv+dir*5.2) + texture2D(t, vUv-dir*5.2))*0.03;
+    gl_FragColor = c / 0.8; }`, { t: { value: null }, dir: { value: new THREE.Vector2() } });
 const comp = pass(`
-  uniform sampler2D tColor, tNormal, tBloom; uniform vec2 res; uniform float time, exposure, sat, contrast, vignette, grain, lineW, lineS, fade, bloom;
+  uniform sampler2D tColor, tNormal, tBloom, tDof; uniform vec2 res; uniform float time, exposure, sat, contrast, vignette, grain, lineW, lineS, fade, bloom;
   uniform vec3 fadeColor, tintS, tintH; uniform vec2 whip; uniform float dofOn, focusD, focusR, dofAmt;
   varying vec2 vUv;
   vec3 l2s(vec3 c){ c = max(c, 0.0); return mix(c*12.92, 1.055*pow(c, vec3(1.0/2.4))-0.055, step(0.0031308, c)); }
@@ -103,21 +117,12 @@ const comp = pass(`
     float wl = length(whip);
     if (wl > 0.0005) { col = vec3(0.0); for (int i=0;i<14;i++){ float k = float(i)/13.0 - 0.5; col += texture2D(tColor, uv + whip*k).rgb; } col /= 14.0; }
     else if (dofOn > 0.5) {
-      float d = texture2D(tNormal, uv).a*1000.0;
-      float coc = clamp(abs(d - focusD)/focusR - 0.15, 0.0, 1.0) * dofAmt;
       col = inked(uv);
-      if (coc > 0.02) {
-        vec3 acc = col; float wsum = 1.0;
-        for (int i=0;i<16;i++){
-          float a = float(i)*2.399; float r = sqrt(float(i)+0.5)/4.0;
-          vec2 off = vec2(cos(a), sin(a)) * r * coc * 0.022 * vec2(res.y/res.x, 1.0);
-          float dd = texture2D(tNormal, uv+off).a*1000.0;
-          float cc = clamp(abs(dd - focusD)/focusR - 0.15, 0.0, 1.0);
-          float w = smoothstep(0.02, 0.3, cc) * (dd > d - 0.2 ? 1.0 : 0.6);
-          acc += texture2D(tColor, uv+off).rgb * w; wsum += w;
-        }
-        col = mix(col, acc/wsum, smoothstep(0.02, 0.25, coc));
-      }
+      float d = texture2D(tNormal, uv).a*1000.0;
+      float coc = clamp(abs(d - focusD)/focusR - 0.12, 0.0, 1.0) * dofAmt;
+      vec4 b = texture2D(tDof, uv);
+      vec3 bg = b.a > 0.002 ? b.rgb / b.a : col;
+      col = mix(col, bg, smoothstep(0.06, 0.45, coc));
     } else col = inked(uv);
     col += texture2D(tBloom, uv).rgb * bloom;
     col *= exposure;
@@ -135,7 +140,7 @@ const comp = pass(`
     s = mix(s, fadeColor, fade);
     gl_FragColor = vec4(clamp(s, 0.0, 1.0), 1.0);
   }`, {
-  tColor: { value: rtColor.texture }, tNormal: { value: rtNormal.texture }, tBloom: { value: rtB1.texture }, res: { value: new THREE.Vector2(W, H) },
+  tColor: { value: rtColor.texture }, tNormal: { value: rtNormal.texture }, tBloom: { value: rtB1.texture }, tDof: { value: rtD1.texture }, res: { value: new THREE.Vector2(W, H) },
   time: { value: 0 }, exposure: { value: 1 }, sat: { value: 1.1 }, contrast: { value: 1.05 }, vignette: { value: 0.35 }, grain: { value: 0.035 },
   lineW: { value: 1.4 * SCALE }, lineS: { value: 1 }, fade: { value: 0 }, bloom: { value: 0.35 }, fadeColor: { value: new THREE.Color(0, 0, 0) },
   tintS: { value: new THREE.Vector3(0.86, 0.9, 1.12) }, tintH: { value: new THREE.Vector3(1.04, 1.0, 0.94) }, whip: { value: new THREE.Vector2() },
@@ -144,10 +149,10 @@ const comp = pass(`
 
 // --------------------------------------------------------------- environment control
 const ENV0 = { sunI: 2.7, hemiI: 1.45, keyI: 0.85, keyFrom: [0.7, 0.6, 0.6], focus: [0, 0, 0], shadow: 16, exposure: 0.97, sat: 1.25, contrast: 1.1,
-  vignette: 0.35, tintS: [0.86, 0.9, 1.12], tintH: [1.04, 1.0, 0.94], bloom: 0.3, fade: 0, fadeColor: [0, 0, 0], whip: [0, 0], lineW: 2.0, lineS: 1,
-  fog: [180, 1100], fogColor: '#cfe6f7', spot: null, dof: null, hemiSky: '#c4dcff', hemiGround: '#d8c29c', sunColor: '#fff0d2', grain: 0.035 };
+  vignette: 0.45, tintS: [0.84, 0.9, 1.16], tintH: [1.04, 1.0, 0.94], bloom: 0.3, fade: 0, fadeColor: [0, 0, 0], whip: [0, 0], lineW: 2.0, lineS: 1,
+  fog: [180, 1100], fogColor: '#cfe6f7', spot: null, dof: null, hemiSky: '#a9c4ff', hemiGround: '#dcc49c', sunColor: '#fff0d2', grain: 0.035 };
 let ENV = { ...ENV0 };
-const env = { set(o) { ENV = { ...ENV0, ...o }; } };
+const env = { set(o) { ENV = { ...ENV0, ...o }; }, patch(o) { ENV = { ...ENV, ...o }; } };
 
 function applyEnv() {
   const e = ENV;
@@ -223,6 +228,15 @@ function renderAt(t) {
   for (let i = 0; i < 2; i++) {
     blur.u.t.value = rtB1.texture; blur.u.dir.value.set(1 / bw, 0); renderer.setRenderTarget(rtB2); renderer.render(blur.s, quadCam);
     blur.u.t.value = rtB2.texture; blur.u.dir.value.set(0, 1 / bh); renderer.setRenderTarget(rtB1); renderer.render(blur.s, quadCam);
+  }
+  if (comp.u.dofOn.value > 0.5) {
+    dofPrep.u.tColor.value = rtColor.texture; dofPrep.u.tNormal.value = rtNormal.texture;
+    dofPrep.u.focusD.value = comp.u.focusD.value; dofPrep.u.focusR.value = comp.u.focusR.value; dofPrep.u.dofAmt.value = comp.u.dofAmt.value;
+    renderer.setRenderTarget(rtD1); renderer.render(dofPrep.s, quadCam);
+    for (const sp of [1.0, 2.2]) {
+      blur4.u.t.value = rtD1.texture; blur4.u.dir.value.set(sp / dw, 0); renderer.setRenderTarget(rtD2); renderer.render(blur4.s, quadCam);
+      blur4.u.t.value = rtD2.texture; blur4.u.dir.value.set(0, sp / dh); renderer.setRenderTarget(rtD1); renderer.render(blur4.s, quadCam);
+    }
   }
   comp.u.time.value = t;
   renderer.setRenderTarget(null); renderer.render(comp.s, quadCam);

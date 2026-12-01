@@ -7,9 +7,9 @@ export const INK = new THREE.Color('#14111b');
 export const INK_HEX = '#14111b';
 
 // ---------------------------------------------------------------- materials
-const gradData = new Uint8Array([120, 120, 120, 255, 190, 190, 190, 255, 255, 255, 255, 255]);
-export const GRAD = new THREE.DataTexture(gradData, 3, 1, THREE.RGBAFormat);
-GRAD.minFilter = GRAD.magFilter = THREE.NearestFilter;
+const gradData = new Uint8Array([95, 95, 95, 255, 140, 140, 140, 255, 205, 205, 205, 255, 245, 245, 245, 255, 255, 255, 255, 255]);
+export const GRAD = new THREE.DataTexture(gradData, 5, 1, THREE.RGBAFormat);
+GRAD.minFilter = GRAD.magFilter = THREE.LinearFilter;
 GRAD.generateMipmaps = false;
 GRAD.needsUpdate = true;
 
@@ -474,7 +474,7 @@ export class Char {
 }
 
 // ---------------------------------------------------------------- props
-export function suitcase(color, { w = 0.46, h = 0.62, d = 0.26, stripe = '#ffffff', handle = true } = {}) {
+export function suitcase(color, { w = 0.46, h = 0.62, d = 0.26, stripe = '#ffffff', handle = true, pull = false } = {}) {
   const g = new THREE.Group();
   const b = outline(rbox(w, h, d, 0.06, color));
   b.position.y = h / 2 + 0.05; g.add(b);
@@ -484,6 +484,13 @@ export function suitcase(color, { w = 0.46, h = 0.62, d = 0.26, stripe = '#fffff
     hd.position.set(0, h + 0.05, 0); g.add(hd);
   }
   for (const s of [-1, 1]) { const wl = cyl(0.035, 0.035, 0.03, '#222', 12); wl.rotation.z = Math.PI / 2; wl.position.set(s * (w / 2 - 0.07), 0.035, d / 2 - 0.05); g.add(wl); }
+  if (pull) {
+    for (const s of [-1, 1]) { const r = cyl(0.012, 0.012, 0.38, '#8d97a8', 8); r.position.set(s * 0.09, h + 0.05 + 0.19, d / 2 - 0.05); g.add(r); }
+    const gr = outline(rbox(0.24, 0.045, 0.05, 0.02, '#2a2733')); gr.position.set(0, h + 0.05 + 0.39, d / 2 - 0.05); g.add(gr);
+  }
+  for (const c of g.children) { c.castShadow = true; }
+  // tiny contact shadow
+
   g.userData.h = h + 0.05;
   return g;
 }

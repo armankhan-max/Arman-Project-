@@ -1,6 +1,7 @@
 // The airport world, all built in code: gate, endless corridor, baggage hall with 3 carousels,
 // backstage baggage room, manager's office and the apron outside with planes.
 import * as THREE from 'three';
+import { texMat } from './tex.js';
 import { toon, box, rbox, cyl, sph, mesh, canvasTex, sign, outline, suitcase, paper, inkMat, INK_HEX, roundRect, V3 } from './lib.js';
 
 export const CORR = { x0: -6, x1: 150, z0: -4, z1: 4, h: 4.5 };
@@ -118,7 +119,7 @@ function carousel(cx, cz) {
     geo.rotateX(-Math.PI / 2);
     const m = mesh(geo, toon(color)); m.position.y = y; g.add(m); return m;
   };
-  ext(stadium(R + 0.55), 0.42, '#8d97a8', 0);
+  ext(stadium(R + 0.55), 0.42, '#8d97a8', 0).material = texMat('metal', { base: '#9aa4b6' }, [0.6, 0.6]);
   ext(stadium(R - 0.55), 0.62, '#3a4f7a', 0);
   const lip = stadium(R + 0.62); const lipHole = new THREE.Path(); { const r = R + 0.5; lipHole.moveTo(-L / 2, -r); lipHole.lineTo(L / 2, -r); lipHole.absarc(L / 2, 0, r, -Math.PI / 2, Math.PI / 2, false); lipHole.lineTo(-L / 2, r); lipHole.absarc(-L / 2, 0, r, Math.PI / 2, Math.PI * 1.5, false); }
   ext(lip, 0.1, '#c9d0db', 0.42, lipHole);
@@ -173,7 +174,7 @@ export function buildWorld(scene) {
     g.fillStyle = 'rgba(255,255,255,0.04)'; for (let i = 0; i < 60; i++) g.fillRect((i * 97) % w, (i * 53) % h, 40, 3);
     g.strokeStyle = '#2f3542'; g.lineWidth = 3; g.strokeRect(0, 0, w, h);
   }, { repeat: [40, 12] });
-  const apron = mesh(new THREE.PlaneGeometry(500, 150, 100, 30), toon('#ffffff', { map: apronTex }), { cast: false }); apron.rotation.x = -Math.PI / 2; apron.position.set(80, -0.02, -79); add(apron);
+  const apron = mesh(new THREE.PlaneGeometry(500, 150, 100, 30), texMat('concrete', { base: '#737a88', seed: 4 }, [50, 15]), { cast: false }); apron.rotation.x = -Math.PI / 2; apron.position.set(80, -0.02, -79); add(apron);
   // taxi lines
   for (let k = 0; k < 8; k++) { const x = -4 + k * 22; const l = box(0.25, 0.02, 40, '#ffd23f', { cast: false }); l.position.set(x, 0.0, -26); add(l); }
   const tl = box(400, 0.02, 0.3, '#ffd23f', { cast: false }); tl.position.set(80, 0, -44); add(tl);
@@ -205,21 +206,21 @@ export function buildWorld(scene) {
   // ---------------------------------------------------------------- corridor
   const C = CORR, CL = C.x1 - C.x0, cx = (C.x0 + C.x1) / 2;
   const ftex = tileTex('#efe9de', '#e6dfd2', '#cfc6b6', 2); ftex.repeat.set(CL / 2, 4);
-  const floor = mesh(new THREE.PlaneGeometry(CL, 8, 78, 4), toon('#ffffff', { map: ftex }), { cast: false }); floor.rotation.x = -Math.PI / 2; floor.position.set(cx, 0.001, 0); add(floor);
+  const floor = mesh(new THREE.PlaneGeometry(CL, 8, 78, 4), texMat('terrazzo', { base: '#cdbfab', seed: 3 }, [CL / 2, 4]), { cast: false }); floor.rotation.x = -Math.PI / 2; floor.position.set(cx, 0.001, 0); add(floor);
   for (const z of [-2.6, 2.6]) { const s = box(CL, 0.012, 0.35, '#3b6fc4', { cast: false }); s.position.set(cx, 0.006, z); add(s); }
   W.ceilings = [];
-  const ceil = box(CL + 0.6, 0.25, 8.6, '#f4f2ee'); ceil.position.set(cx, C.h + 0.12, 0); add(ceil); W.ceilings.push(ceil);
+  const ceil = box(CL + 0.6, 0.25, 8.6, '#f4f2ee', { mat: texMat('ceiling', {}, [CL / 2.4, 8.6 / 2.4]) }); ceil.position.set(cx, C.h + 0.12, 0); add(ceil); W.ceilings.push(ceil);
   for (let x = C.x0 + 2; x < C.x1; x += 4) { const lp = box(2.2, 0.04, 0.9, '#fffbe8', { cast: false, mat: new THREE.MeshBasicMaterial({ color: '#fffbea' }) }); lp.position.set(x, C.h - 0.03, 0); add(lp); W.ceilings.push(lp); }
   // north (window) wall
-  const nlow = box(CL, 0.75, 0.3, '#3d5a8f'); nlow.position.set(cx, 0.375, C.z0); add(nlow);
-  const ntop = box(CL, 1.1, 0.3, '#e9e4da'); ntop.position.set(cx, C.h - 0.55 + 0.05, C.z0); add(ntop);
+  const nlow = box(CL, 0.75, 0.3, '#3d5a8f', { mat: texMat('metal', { base: '#35558c' }, [CL / 1.5, 1]) }); nlow.position.set(cx, 0.375, C.z0); add(nlow);
+  const ntop = box(CL, 1.1, 0.3, '#e9e4da', { mat: texMat('wallpanel', { base: '#e8dcc4', ao: false, topAo: true }, [CL / 2.5, 1]) }); ntop.position.set(cx, C.h - 0.55 + 0.05, C.z0); add(ntop);
   const mull = box(CL, 0.07, 0.1, '#8a96aa'); mull.position.set(cx, 2.15, C.z0); add(mull);
-  for (let x = C.x0; x <= C.x1; x += 4) { const p = box(0.42, C.h, 0.5, '#e9e4da'); p.position.set(x, C.h / 2, C.z0); add(p); }
+  for (let x = C.x0; x <= C.x1; x += 4) { const p = box(0.42, C.h, 0.5, '#e9e4da', { mat: texMat('wallpanel', { base: '#e6dac2' }, [1, 1]) }); p.position.set(x, C.h / 2, C.z0); add(p); }
   const glassMat = new THREE.MeshBasicMaterial({ color: '#bfe3ff', transparent: true, opacity: 0.16, depthWrite: false });
   const glass = new THREE.Mesh(new THREE.PlaneGeometry(CL, 2.7), glassMat); glass.position.set(cx, 2.1, C.z0 + 0.02); glass.layers.set(1); add(glass);
   // south wall
-  const swall = box(CL, C.h, 0.3, '#f3ead9'); swall.position.set(cx, C.h / 2, C.z1); add(swall);
-  const wain = box(CL, 1.0, 0.06, '#3b6fc4'); wain.position.set(cx, 0.5, C.z1 - 0.17); add(wain);
+  const swall = box(CL, C.h, 0.3, '#f3ead9', { mat: texMat('wallpanel', { base: '#ecd09c', topAo: true }, [CL / 2.5, 1]) }); swall.position.set(cx, C.h / 2, C.z1); add(swall);
+  const wain = box(CL, 1.0, 0.06, '#3b6fc4', { mat: texMat('wallpanel', { base: '#2d64a6', ao: false }, [CL / 1.2, 1]) }); wain.position.set(cx, 0.5, C.z1 - 0.17); add(wain);
   const rail = box(CL, 0.08, 0.1, '#2a4d8c'); rail.position.set(cx, 1.02, C.z1 - 0.2); add(rail);
   const posters = [['TEXAS', 'big skies', '#ff8a3d', '#c2185b'], ['FLY', 'anywhere', '#2bb3a3', '#1f4fa8'], ['BBQ', 'gate B12', '#e2463c', '#6d2a1a'], ['SPACE', 'city tours', '#3b2a7a', '#0d1030'], ['BEACH', 'galveston', '#21b7e0', '#f2c14e']];
   for (let i = 0, x = C.x0 + 9; x < C.x1 - 4; x += 12, i++) {
@@ -227,6 +228,36 @@ export function buildWorld(scene) {
     const pm = mesh(new THREE.PlaneGeometry(1.5, 2.1), toon('#ffffff', { map: poster(a, b, c1, c2, i) }), { cast: false });
     pm.position.set(x, 2.3, C.z1 - 0.16); pm.rotation.y = Math.PI; add(pm);
     const fr = box(1.62, 2.22, 0.04, '#2a2733'); fr.position.set(x, 2.3, C.z1 - 0.14); add(fr);
+  }
+  // wall props: departure screens, vending machines, extinguishers, bins
+  const fidsTex = canvasTex(512, 320, (g, w, h) => {
+    g.fillStyle = '#0d1530'; g.fillRect(0, 0, w, h);
+    g.fillStyle = '#ffd23f'; g.font = '900 34px Montserrat'; g.fillText('DEPARTURES', 18, 42);
+    const rows = [['DAL', '10:15', 'ON TIME', '#3ee07a'], ['MIA', '10:40', 'BOARDING', '#ffd23f'], ['NYC', '11:05', 'DELAYED', '#ff5a4f'], ['LAX', '11:30', 'ON TIME', '#3ee07a'], ['DEN', '11:55', 'ON TIME', '#3ee07a'], ['CHI', '12:20', 'GATE 7', '#9fd2ff']];
+    rows.forEach((r, i) => { const y = 88 + i * 38; g.fillStyle = i % 2 ? '#16224a' : '#111b3c'; g.fillRect(10, y - 26, w - 20, 34); g.fillStyle = '#fff'; g.font = '800 24px Montserrat'; g.fillText(r[0], 22, y); g.fillText(r[1], 140, y); g.fillStyle = r[3]; g.fillText(r[2], 300, y); });
+  });
+  const vendTex = canvasTex(256, 512, (g, w, h) => {
+    g.fillStyle = '#d23b3b'; g.fillRect(0, 0, w, h);
+    g.fillStyle = '#1b2440'; g.fillRect(16, 30, 160, 330);
+    const cols = ['#ffd23f', '#2bb3a3', '#ff7eb6', '#3b6fc4', '#3ee07a', '#ff7a1a'];
+    for (let r = 0; r < 6; r++) for (let c = 0; c < 4; c++) { g.fillStyle = cols[(r + c) % 6]; g.fillRect(26 + c * 37, 44 + r * 52, 26, 38); g.fillStyle = 'rgba(255,255,255,0.35)'; g.fillRect(30 + c * 37, 48 + r * 52, 6, 30); }
+    g.fillStyle = 'rgba(255,255,255,0.12)'; g.beginPath(); g.moveTo(16, 30); g.lineTo(90, 30); g.lineTo(16, 200); g.fill();
+    g.fillStyle = '#2a2733'; g.fillRect(190, 60, 50, 120); g.fillStyle = '#9fd2ff'; g.fillRect(196, 66, 38, 24);
+    g.fillStyle = '#111'; g.fillRect(30, 390, 150, 70);
+    g.fillStyle = '#fff'; g.font = '900 38px Montserrat'; g.fillText('SNACKS', 30, 500);
+  });
+  for (let x = C.x0 + 27, k = 0; x < C.x1 - 8; x += 21, k++) {
+    if (k % 3 === 0) {
+      const scr = mesh(new THREE.BoxGeometry(1.7, 1.05, 0.12), [toon('#20242e'), toon('#20242e'), toon('#20242e'), toon('#20242e'), new THREE.MeshBasicMaterial({ map: fidsTex }), toon('#20242e')], { cast: true });
+      scr.position.set(x, 2.55, C.z1 - 0.22); scr.rotation.y = Math.PI; add(scr);
+    } else if (k % 3 === 1) {
+      const vm = mesh(new THREE.BoxGeometry(1.0, 1.95, 0.75), [toon('#b02f2f'), toon('#b02f2f'), toon('#b02f2f'), toon('#b02f2f'), toon('#ffffff', { map: vendTex }), toon('#b02f2f')]);
+      vm.position.set(x, 0.975, C.z1 - 0.55); vm.rotation.y = Math.PI; add(vm);
+    } else {
+      const ex = cyl(0.11, 0.11, 0.55, '#e2463c', 16); ex.position.set(x, 1.0, C.z1 - 0.3); add(ex);
+      const nz = cyl(0.03, 0.05, 0.12, '#222', 8); nz.position.set(x, 1.33, C.z1 - 0.3); add(nz);
+      const lab = sign('FIRE', { w: 0.5, h: 0.2, bg: '#e2463c', fg: '#fff', depth: 0.02 }); lab.position.set(x, 1.6, C.z1 - 0.17); lab.rotation.y = Math.PI; add(lab);
+    }
   }
   for (let x = C.x0 + 15; x < C.x1 - 6; x += 16) { const s = seatRow(5, '#2f6fd1'); s.position.set(x, 0, C.z1 - 0.75); s.rotation.y = Math.PI; add(s); }
   for (let x = C.x0 + 21; x < C.x1 - 6; x += 32) add(plant(x, C.z1 - 0.6));
@@ -240,6 +271,7 @@ export function buildWorld(scene) {
     W.corrSigns.push(s);
   }
   // gate area at the west end
+  const carpet = mesh(new THREE.PlaneGeometry(20, 7.4, 10, 4), texMat('carpet', { base: '#3a4f8a' }, [5, 2]), { cast: false }); carpet.rotation.x = -Math.PI / 2; carpet.position.set(4, 0.004, 0); add(carpet);
   const gw = box(0.3, C.h, 8.6, '#e9e4da'); gw.position.set(C.x0 - 0.15, C.h / 2, 0); add(gw);
   const gsign = sign('GATE 7', { w: 3, h: 1.0, bg: '#1d2b53', fg: '#ffd23f' }); gsign.position.set(C.x0 + 0.05, 3.1, 0); gsign.rotation.y = Math.PI / 2; add(gsign);
   for (const z of [-0.6, 1.6]) { const s = seatRow(6, '#e2463c'); s.position.set(3, 0, z); add(s); }
@@ -262,31 +294,32 @@ export function buildWorld(scene) {
   // ---------------------------------------------------------------- baggage hall
   const Hh = HALL, hx = (Hh.x0 + Hh.x1) / 2, hz = (Hh.z0 + Hh.z1) / 2, HW = Hh.x1 - Hh.x0, HD = Hh.z1 - Hh.z0;
   const htex = tileTex('#e9e4f2', '#dcd6ea', '#c5bdd8', 2); htex.repeat.set(HW / 2, HD / 2);
-  const hfloor = mesh(new THREE.PlaneGeometry(HW, HD, 19, 18), toon('#ffffff', { map: htex }), { cast: false }); hfloor.rotation.x = -Math.PI / 2; hfloor.position.set(hx, 0.002, hz); add(hfloor);
-  const hceil = box(HW + 0.6, 0.3, HD + 0.6, '#f4f2ee'); hceil.position.set(hx, Hh.h + 0.15, hz); add(hceil); W.ceilings.push(hceil);
+  const hfloor = mesh(new THREE.PlaneGeometry(HW, HD, 19, 18), texMat('terrazzo', { base: '#c8c0b6', seed: 8, chips: ['#7b6f8f', '#b2a8c2', '#5e6d8a', '#f2eee8', '#9d8c7a'] }, [HW / 2, HD / 2]), { cast: false }); hfloor.rotation.x = -Math.PI / 2; hfloor.position.set(hx, 0.002, hz); add(hfloor);
+  const hceil = box(HW + 0.6, 0.3, HD + 0.6, '#f4f2ee', { mat: texMat('ceiling', {}, [HW / 2.4, HD / 2.4]) }); hceil.position.set(hx, Hh.h + 0.15, hz); add(hceil); W.ceilings.push(hceil);
   for (let x = Hh.x0 + 3; x < Hh.x1; x += 5) for (let z = Hh.z0 + 3; z < Hh.z1; z += 6) { const lp = box(2.6, 0.04, 1.2, '#fff', { cast: false, mat: new THREE.MeshBasicMaterial({ color: '#fffbea' }) }); lp.position.set(x, Hh.h - 0.03, z); add(lp); W.ceilings.push(lp); }
   // north windows
-  const hn1 = box(HW, 0.8, 0.3, '#3d5a8f'); hn1.position.set(hx, 0.4, Hh.z0); add(hn1);
-  const hn2 = box(HW, 1.2, 0.3, '#e9e4da'); hn2.position.set(hx, Hh.h - 0.6, Hh.z0); add(hn2);
+  const hn1 = box(HW, 0.8, 0.3, '#3d5a8f', { mat: texMat('metal', { base: '#35558c' }, [HW / 1.5, 1]) }); hn1.position.set(hx, 0.4, Hh.z0); add(hn1);
+  const hn2 = box(HW, 1.2, 0.3, '#e9e4da', { mat: texMat('wallpanel', { base: '#e8dcc4', ao: false, topAo: true }, [HW / 2.5, 1]) }); hn2.position.set(hx, Hh.h - 0.6, Hh.z0); add(hn2);
   const hmull = box(HW, 0.08, 0.1, '#8a96aa'); hmull.position.set(hx, 3.4, Hh.z0); add(hmull);
   for (let x = Hh.x0; x <= Hh.x1; x += 3.8) { const p = box(0.45, Hh.h, 0.5, '#e9e4da'); p.position.set(x, Hh.h / 2, Hh.z0); add(p); }
   const hglass = new THREE.Mesh(new THREE.PlaneGeometry(HW, Hh.h - 2), glassMat); hglass.position.set(hx, 0.8 + (Hh.h - 2) / 2, Hh.z0 + 0.02); hglass.layers.set(1); add(hglass);
   // south wall
-  const hs = box(HW, Hh.h, 0.3, '#f3ead9'); hs.position.set(hx, Hh.h / 2, Hh.z1); add(hs);
+  const hs = box(HW, Hh.h, 0.3, '#f3ead9', { mat: texMat('wallpanel', { base: '#e9cf9f', topAo: true }, [HW / 2.5, 1]) }); hs.position.set(hx, Hh.h / 2, Hh.z1); add(hs);
   const hsw = box(HW, 1.2, 0.06, '#7b3fb5'); hsw.position.set(hx, 0.6, Hh.z1 - 0.17); add(hsw);
   // west wall with corridor opening z in [-4,4]
-  const ww1 = box(0.3, Hh.h, Hh.z1 - 4, '#f3ead9'); ww1.position.set(Hh.x0, Hh.h / 2, (4 + Hh.z1) / 2); add(ww1);
-  const ww2 = box(0.3, Hh.h, 2, '#f3ead9'); ww2.position.set(Hh.x0, Hh.h / 2, Hh.z0 + 1); add(ww2);
-  const ww3 = box(0.3, Hh.h - C.h, 8, '#f3ead9'); ww3.position.set(Hh.x0, C.h + (Hh.h - C.h) / 2, 0); add(ww3);
+  const ww1 = box(0.3, Hh.h, Hh.z1 - 4, '#f3ead9', { mat: texMat('wallpanel', { base: '#e9cf9f' }, [6, 1]) }); ww1.position.set(Hh.x0, Hh.h / 2, (4 + Hh.z1) / 2); add(ww1);
+  const ww2 = box(0.3, Hh.h, 2, '#f3ead9', { mat: texMat('wallpanel', { base: '#e9cf9f' }, [6, 1]) }); ww2.position.set(Hh.x0, Hh.h / 2, Hh.z0 + 1); add(ww2);
+  const ww3 = box(0.3, Hh.h - C.h, 8, '#f3ead9', { mat: texMat('wallpanel', { base: '#e9cf9f' }, [6, 1]) }); ww3.position.set(Hh.x0, C.h + (Hh.h - C.h) / 2, 0); add(ww3);
   const bcs = sign('BAGGAGE CLAIM', { w: 5, h: 0.9, bg: '#1d2b53', fg: '#ffd23f' }); bcs.position.set(Hh.x0 + 0.2, C.h + 0.7, 0); bcs.rotation.y = -Math.PI / 2; add(bcs);
   // east wall with three flap openings
   const ex = Hh.x1, oW = 1.7, oY0 = 0.42, oY1 = 1.62;
-  const eLow = box(0.4, oY0, HD, '#c9cfdb'); eLow.position.set(ex, oY0 / 2, hz); add(eLow);
-  const eTop = box(0.4, Hh.h - oY1, HD, '#c9cfdb'); eTop.position.set(ex, oY1 + (Hh.h - oY1) / 2, hz); add(eTop);
+  const wallMetal = texMat('metal', { base: '#a9b3c4' }, [HD / 1.5, 1]);
+  const eLow = box(0.4, oY0, HD, '#c9cfdb', { mat: wallMetal }); eLow.position.set(ex, oY0 / 2, hz); add(eLow);
+  const eTop = box(0.4, Hh.h - oY1, HD, '#c9cfdb', { mat: texMat('wallpanel', { base: '#cfd5e0', ao: false }, [HD / 2.5, 1]) }); eTop.position.set(ex, oY1 + (Hh.h - oY1) / 2, hz); add(eTop);
   let zPrev = Hh.z0;
   for (const c of [...CAROUSELS, { z: Hh.z1 + oW / 2 }]) {
     const za = zPrev, zb = c.z - oW / 2;
-    if (zb > za) { const seg = box(0.4, oY1 - oY0, zb - za, '#c9cfdb'); seg.position.set(ex, (oY0 + oY1) / 2, (za + zb) / 2); add(seg); }
+    if (zb > za) { const seg = box(0.4, oY1 - oY0, zb - za, '#c9cfdb', { mat: wallMetal }); seg.position.set(ex, (oY0 + oY1) / 2, (za + zb) / 2); add(seg); }
     zPrev = c.z + oW / 2;
   }
   const band = box(0.1, 1.0, HD, '#7b3fb5'); band.position.set(ex - 0.25, 4.6, hz); add(band);
@@ -353,13 +386,13 @@ export function buildWorld(scene) {
   // ---------------------------------------------------------------- backstage
   const B = BACK, bx = (B.x0 + B.x1) / 2, bz = (B.z0 + B.z1) / 2, BW = B.x1 - B.x0, BD = B.z1 - B.z0;
   const btex = tileTex('#9aa1ad', '#949ba8', '#7f8796', 1); btex.repeat.set(BW / 3, BD / 3);
-  const bfloor = mesh(new THREE.PlaneGeometry(BW, BD, 8, 18), toon('#ffffff', { map: btex }), { cast: false }); bfloor.rotation.x = -Math.PI / 2; bfloor.position.set(bx, 0.003, bz); add(bfloor);
+  const bfloor = mesh(new THREE.PlaneGeometry(BW, BD, 8, 18), texMat('concrete', { base: '#8e949f' }, [BW / 4, BD / 4]), { cast: false }); bfloor.rotation.x = -Math.PI / 2; bfloor.position.set(bx, 0.003, bz); add(bfloor);
   for (const x of [200.4, 203.0]) { const l = box(0.15, 0.012, BD, '#ffd23f', { cast: false }); l.position.set(x, 0.008, bz); add(l); }
   const bceil = box(BW + 0.6, 0.3, BD + 0.6, '#c3c9d4'); bceil.position.set(bx, B.h + 0.15, bz); add(bceil); W.ceilings.push(bceil);
   for (let z = B.z0 + 3; z < B.z1; z += 5) { const lp = box(1.8, 0.06, 0.5, '#fff', { cast: false, mat: new THREE.MeshBasicMaterial({ color: '#fff6d8' }) }); lp.position.set(bx, B.h - 0.05, z); add(lp); W.ceilings.push(lp); }
-  const be = box(0.3, B.h, BD, '#6f7d95'); be.position.set(B.x1, B.h / 2, bz); add(be);
-  const bn = box(BW, B.h, 0.3, '#6f7d95'); bn.position.set(bx, B.h / 2, B.z0); add(bn);
-  const bs = box(BW, B.h, 0.3, '#6f7d95'); bs.position.set(bx, B.h / 2, B.z1); add(bs);
+  const be = box(0.3, B.h, BD, '#6f7d95', { mat: texMat('blocks', { base: '#7b88a2' }, [6, 2]) }); be.position.set(B.x1, B.h / 2, bz); add(be);
+  const bn = box(BW, B.h, 0.3, '#6f7d95', { mat: texMat('blocks', { base: '#7b88a2' }, [6, 2]) }); bn.position.set(bx, B.h / 2, B.z0); add(bn);
+  const bs = box(BW, B.h, 0.3, '#6f7d95', { mat: texMat('blocks', { base: '#7b88a2' }, [6, 2]) }); bs.position.set(bx, B.h / 2, B.z1); add(bs);
   const bstripe = box(0.06, 0.4, BD, '#ffd23f'); bstripe.position.set(B.x1 - 0.17, 1.2, bz); add(bstripe);
   const authTex = sign('STAFF ONLY', { w: 3, h: 0.6, bg: '#d23b3b', fg: '#ffffff' }); authTex.position.set(B.x1 - 0.2, 3.2, 7); authTex.rotation.y = -Math.PI / 2; add(authTex);
   W.feeds = [];
@@ -393,22 +426,22 @@ export function buildWorld(scene) {
   // ---------------------------------------------------------------- office
   const O = OFFICE, ox = (O.x0 + O.x1) / 2, oz = (O.z0 + O.z1) / 2;
   const otex = tileTex('#b98552', '#a8743f', '#8c5d2e', 4); otex.repeat.set(5, 5);
-  const ofl = mesh(new THREE.PlaneGeometry(10, 10, 5, 5), toon('#ffffff', { map: otex }), { cast: false }); ofl.rotation.x = -Math.PI / 2; ofl.position.set(ox, 0.003, oz); add(ofl);
+  const ofl = mesh(new THREE.PlaneGeometry(10, 10, 5, 5), texMat('wood', { base: '#a96f3c', planks: 6 }, [3, 6]), { cast: false }); ofl.rotation.x = -Math.PI / 2; ofl.position.set(ox, 0.003, oz); add(ofl);
   const oceil = box(10.6, 0.25, 10.6, '#f4f2ee'); oceil.position.set(ox, O.h + 0.12, oz); add(oceil); W.ceilings.push(oceil);
   // north wall with window (x -77..-73, y 0.9..2.7)
   const wx0 = -77.5, wx1 = -72.5, wy0 = 0.9, wy1 = 2.75;
-  const onA = box(wx0 - O.x0, O.h, 0.25, '#f1e4c8'); onA.position.set((O.x0 + wx0) / 2, O.h / 2, O.z0); add(onA);
-  const onB = box(O.x1 - wx1, O.h, 0.25, '#f1e4c8'); onB.position.set((wx1 + O.x1) / 2, O.h / 2, O.z0); add(onB);
-  const onC = box(wx1 - wx0, wy0, 0.25, '#f1e4c8'); onC.position.set(ox, wy0 / 2, O.z0); add(onC);
-  const onD = box(wx1 - wx0, O.h - wy1, 0.25, '#f1e4c8'); onD.position.set(ox, wy1 + (O.h - wy1) / 2, O.z0); add(onD);
+  const onA = box(wx0 - O.x0, O.h, 0.25, '#f1e4c8', { mat: texMat('wallpaper', { base: '#e6cf9c' }, [4, 1]) }); onA.position.set((O.x0 + wx0) / 2, O.h / 2, O.z0); add(onA);
+  const onB = box(O.x1 - wx1, O.h, 0.25, '#f1e4c8', { mat: texMat('wallpaper', { base: '#e6cf9c' }, [4, 1]) }); onB.position.set((wx1 + O.x1) / 2, O.h / 2, O.z0); add(onB);
+  const onC = box(wx1 - wx0, wy0, 0.25, '#f1e4c8', { mat: texMat('wallpaper', { base: '#e6cf9c' }, [4, 1]) }); onC.position.set(ox, wy0 / 2, O.z0); add(onC);
+  const onD = box(wx1 - wx0, O.h - wy1, 0.25, '#f1e4c8', { mat: texMat('wallpaper', { base: '#e6cf9c' }, [4, 1]) }); onD.position.set(ox, wy1 + (O.h - wy1) / 2, O.z0); add(onD);
   const wf = box(wx1 - wx0 + 0.2, 0.12, 0.4, '#ffffff'); wf.position.set(ox, wy0, O.z0 + 0.1); add(wf);
   W.blinds = [];
   for (let y = wy0 + 0.12; y < wy1; y += 0.14) { const sl = box(wx1 - wx0, 0.02, 0.11, '#f7f3e6'); sl.position.set(ox, y, O.z0 + 0.08); sl.rotation.x = 0.55; add(sl); W.blinds.push(sl); }
-  const ow = box(0.25, O.h, 10, '#f1e4c8'); ow.position.set(O.x0, O.h / 2, oz); add(ow);
-  const oe = box(0.25, O.h, 10, '#f1e4c8'); oe.position.set(O.x1, O.h / 2, oz); add(oe);
-  const os = box(10, O.h, 0.25, '#f1e4c8'); os.position.set(ox, O.h / 2, O.z1); add(os);
+  const ow = box(0.25, O.h, 10, '#f1e4c8', { mat: texMat('wallpaper', { base: '#e6cf9c' }, [4, 1]) }); ow.position.set(O.x0, O.h / 2, oz); add(ow);
+  const oe = box(0.25, O.h, 10, '#f1e4c8', { mat: texMat('wallpaper', { base: '#e6cf9c' }, [4, 1]) }); oe.position.set(O.x1, O.h / 2, oz); add(oe);
+  const os = box(10, O.h, 0.25, '#f1e4c8', { mat: texMat('wallpaper', { base: '#e6cf9c' }, [4, 1]) }); os.position.set(ox, O.h / 2, O.z1); add(os);
   for (const [w, x, z, ry] of [[10, ox, O.z0 + 0.14, 0], [10, O.x0 + 0.14, oz, Math.PI / 2], [10, O.x1 - 0.14, oz, -Math.PI / 2]]) {
-    const pan = box(w, 1.0, 0.05, '#7a4b2a'); pan.position.set(x, 0.5, z); pan.rotation.y = ry; add(pan);
+    const pan = box(w, 1.0, 0.05, '#7a4b2a', { mat: texMat('wood', { base: '#7a4b2a', planks: 1, seed: 9 }, [6, 1]) }); pan.position.set(x, 0.5, z); pan.rotation.y = ry; add(pan);
   }
   // outside the office window: a little apron view
   const oview = new THREE.Mesh(new THREE.PlaneGeometry(20, 10), new THREE.MeshBasicMaterial({ map: canvasTex(512, 256, (g, w, h) => {
