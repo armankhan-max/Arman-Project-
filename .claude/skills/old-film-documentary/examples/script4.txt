@@ -1,0 +1,64 @@
+diary_page | The first entry has no date. It says only this. The rope is gone. I cannot find the house. I cannot find the oxen. I cannot feel my hands.
+diary_page | The second entry is a little steadier. The ground opened under me. I fell a long way, into the dark. I think I am under the snow. I think I am dying. It is not as cold here.
+diary_page | Then, in larger letters. Something is here with me. It lifted me. It is very large. It does not speak. I am not afraid. I do not know why I am not afraid.
+diary_page | The third entry is the longest. Greta's voice broke twice while she was reading it, Ellie wrote, and once she had to stop and put her apron to her face.
+diary_page | He holds me against him, the way I hold my little Erik when he has the fever. He is warm. His heart beats very slowly, like a big clock. I have told him about Brita and the boy and the farm. I think he listens.
+diary_page | I am going to sleep now. I am not cold any more. Brita, do not grieve. Tell Erik his father did not leave him. Tell him I went to find the oxen.
+diary_page | And the last entry, on the last page, is only one line. Five words in Swedish, so faint that Walter Kemp had to hold the page up to the lamp to read them.
+diary_page | Leave us together. He waited.
+black |
+kitchen | Nobody at that kitchen table spoke for a long time. Walter Kemp wrote in his notebook that the only sound was the clock on the wall and the corn moving in the wind outside.
+kitchen | Then Anders Holm stood up, put on his hat, and walked out to the pit. Greta said he stood there in the dark until almost midnight.
+night_farm | When he came back in he said one thing, to his wife, in Swedish. Han väntade. He waited.
+ellie_writing | Ellie did not understand it until she was much older. She wrote in her diary that night, I do not know what Papa means. I think it means the giant was waiting for Great Grandfather. Or that Great Grandfather was waiting for us.
+black |
+sheriff_desk | The next morning, Anders drove into Arden and told Sheriff Brandt that the giant was not for sale. Not to the museum in the East, not to the university, not to anyone, at any price.
+sheriff_desk | He told the sheriff that his grandfather had asked, in his own hand, not to be separated from the one who had kept him. And that he intended to bury them both, together, exactly where they had been found.
+sheriff | Ole Brandt wrote in his daybook that afternoon. Holm will not sell. I told him there will be trouble. He said there has been trouble on that land before. I believe him.
+eastern_men | There was trouble. Mr. Prescott's lawyers went to the county court in Arden and asked a judge to order the bones handed over as a matter of national scientific interest.
+board | Their argument was simple. The giant was ancient. It was not a family member. It was not a grave in any legal sense the state of Nebraska recognized. It belonged to science.
+sheriff | The county judge was a man named Hollis Reed, seventy years old, who had come to Nebraska as a boy in a covered wagon. He had lived through the Easter blizzard of 1873 himself. He had lost a brother in it.
+sheriff | He listened to the museum's lawyers for a whole morning. Then he asked Sheriff Brandt to read aloud, in open court, the last page of Nils Holm's notebook, in Walter Kemp's English translation.
+sheriff_desk | Brandt wrote that there was not a sound in the courtroom when he finished. Then the judge said that it was the plain and lawful wish of a dead man about his own burial, written in his own hand, and that the court saw no reason to set it aside.
+board | He ruled that both sets of remains were a family burial on private land, and that no person, museum or government had any right to disturb them without the family's consent. | tag:Ruling/Family burial
+eastern_men | Mr. Prescott and his lawyers took the evening train back East. As far as anyone knows, they never came back to Nebraska.
+black |
+professor | Professor Stoddard was not happy. He wrote three angry letters to the university about the loss to science. He said it was the greatest find of his life and he would not be allowed to keep a single bone.
+professor | But he did not fight the family. Walter Kemp wrote that on the last evening, the old professor went down into the pit alone and stood beside the giant for a long time with his hat in his hands.
+field_notebook | Kemp was allowed to finish his measurements and his drawings. He made a full set of sketches of the giant, of the chamber, and of the two figures lying together. Those drawings were never published.
+black |
+funeral | They buried Nils Holm and the giant on the morning of the fourteenth of September, 1927.
+church | The pastor of the Swedish Lutheran church in Arden came out to the farm. His name was Johannes Lindahl. He was sixty eight, and he had baptized Ellie and confirmed Carl and buried both of Anders's parents.
+pastor | He had told Anders, privately, that he did not know what the giant was, and he did not know whether the church had any words for burying one. Then he said that God would know, and that would have to be enough.
+funeral | Nobody moved the bones. They left them exactly as they had been found. The giant on his side, curled around the man in the wool coat, his great hand over the smaller man's heart.
+watch | Anders put the silver watch back in his grandfather's pocket. Greta laid Brita's knitted scarf where it had been. Ellie added one thing of her own. A sprig of corn from the field above them.
+funeral | Pastor Lindahl read the burial service in Swedish, the way it would have been read in 1873. The whole Holm family stood at the edge of the pit, and Sheriff Brandt, and Walter Kemp, and about thirty neighbors with their hats in their hands.
+slab | Then Anders and Carl lowered the three limestone slabs back into place, in the same order, fitted as tightly as before.
+pit_wide | And over the next two weeks, with the neighbors helping, they filled the pit with the same yellow clay that had come out of it, layer by layer, and packed it down, until the ground was level again.
+black |
+marker | Anders set a stone on top. A rough block of pink granite from a quarry in the next county, about three feet high. He did not put a name on it. Only a year, cut into the face of the stone. 1873. | tag:Marker/1873
+plowing | And every spring for the rest of his life, when he plowed that field, Anders Holm guided his team around the stone in a wide careful circle, and the corn grew right up to it on every side.
+welldig | He dug his new well two hundred yards to the east. He hit good water at sixty one feet. That well was still in use in 1970. | depth:61
+black |
+old_ellie | So what became of the four records, and the people who kept them.
+sheriff_desk | Ole Brandt served as sheriff of Hollis County until 1939. His daybooks went to the county courthouse when he retired, and they are still there, in a basement storeroom, in a row of identical ledgers. The one for 1927 has a small piece of paper tucked into the page for the thirtieth of July. On it, in Brandt's hand, are two words. Not ours.
+field_notebook | Walter Kemp became a professor himself. He taught geology in Colorado for forty years. He never published anything about the Nebraska Giant. When colleagues asked him about the old newspaper stories, he said only that it had been a long time ago and the bones were where they belonged.
+field_notebook | His field notebook was found among his papers after his death in 1981. On the last page, the hundred and twelfth, under the final measurement, he had written one sentence. I measured everything in that room except the one thing that mattered, and that was the only thing I could not measure.
+diary_page | Nils Holm's notebook was buried with him. But Walter Kemp's careful copy of it survived, and so did Ellie's.
+old_ellie | And Ellie Holm kept her diary every night for the rest of her life. She married Lyle, the boy who sat behind her in church. She raised four children on that same farm. She lived to be ninety four years old.
+old_ellie | Her diaries filled eleven cardboard boxes. When she died, in 2007, her granddaughter found the diary for 1927 on the top of the first box, wrapped in a piece of old wool scarf.
+black |
+board | Lay the four records side by side and look at what they say together.
+sheriff_desk | The sheriff's daybook says that a careful lawman who had seen everything once met a thing he could not explain, and wrote down, honestly, that he could not explain it.
+field_notebook | The young scientist's notebook says that the most important discovery of his life was not the size of the bones. It was the way they were lying.
+ellie_writing | The girl's diary says that while the whole country came to stare at a giant, one fourteen year old noticed that nobody was asking about the man in his arms.
+diary_page | And the last record, the one written in pencil in the dark, says that a lost man was not alone at the end. That something very old and very large had found him in the cold, and lifted him, and kept him warm.
+two_skeletons | Nobody knows what the giant was. Nobody knows how long he had been lying in that stone room, or who built it, or how a frozen farmer fell fifty two feet through undisturbed clay into his arms.
+two_skeletons | But Nils Holm wrote that the giant waited. And Anders Holm, standing in the dark by that pit, understood something about those words that took the rest of us a long time to understand.
+marker | Maybe the giant had been waiting for someone to keep him company. Or maybe Nils Holm, all those years, had been waiting to be found, so that his family would finally know he had not left them.
+cornfield | Either way, they are still there together. Under a pink granite stone in a cornfield in Nebraska, with the corn growing right up to it on every side.
+black |
+kitchen_lamp | If this story stayed with you, please subscribe, because there are more diaries and daybooks and old notebooks out there, waiting for someone to read them side by side.
+kitchen_lamp | And tell me in the comments. Was Anders Holm right to keep them together, or should the giant have gone to a museum? I read every comment, and I would truly like to know what you think.
+kitchen_lamp | Tell me where you are watching from, and what you are having with your coffee tonight.
+cornfield_dawn | Thank you for spending this time with me. See you in the next one.
