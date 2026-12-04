@@ -1,0 +1,5592 @@
+[
+{
+"start": 0.0,
+"end": 4.389375,
+"pool": "cornfield_dawn",
+"row": 0,
+"src": {
+"img": "ai/cornfield_0.png"
+},
+"cut": true,
+"fade_in": 20
+},
+{
+"start": 4.389375,
+"end": 8.77875,
+"pool": "cornfield_dawn",
+"row": 0,
+"src": {
+"img": "stock/fsa_c/corn_21.jpg"
+}
+},
+{
+"start": 8.77875,
+"end": 13.168124999999998,
+"pool": "cornfield_dawn",
+"row": 0,
+"src": {
+"vid": "stock/films/plow.mp4",
+"t": 216.17,
+"t1": 226
+}
+},
+{
+"start": 13.168125,
+"end": 19.17010416666667,
+"pool": "wellbottom",
+"row": 1,
+"src": {
+"img": "ai/wellshaft_0.png"
+}
+},
+{
+"start": 19.17010416666667,
+"end": 25.172083333333333,
+"pool": "wellbottom",
+"row": 1,
+"src": {
+"img": "ai/wellshaft_1.png"
+}
+},
+{
+"start": 25.172083333333333,
+"end": 29.96635416666667,
+"pool": "depth_chart",
+"row": 2,
+"ovs": [
+{
+"kind": "depth",
+"n": 52,
+"a": "Depth",
+"t0": 25.672083333333333,
+"t1": 31.672083333333333
+}
+],
+"src": {
+"img": "ai/cornfield_dawn_1.png"
+}
+},
+{
+"start": 29.96635416666667,
+"end": 34.760625000000005,
+"pool": "depth_chart",
+"row": 2,
+"src": {
+"img": "ai/welldig_2.png"
+}
+},
+{
+"start": 34.760625000000005,
+"end": 40.22527083333334,
+"pool": "chamber",
+"row": 3,
+"ovs": [
+{
+"kind": "tag",
+"a": "Skeleton",
+"b": "11 ft 4 in",
+"t0": 35.260625000000005,
+"t1": 41.260625000000005
+}
+],
+"src": {
+"img": "ai/chamber_1.png"
+}
+},
+{
+"start": 40.22527083333334,
+"end": 45.689916666666676,
+"pool": "chamber",
+"row": 3,
+"src": {
+"img": "ai/chamber_0.png"
+}
+},
+{
+"start": 45.689916666666676,
+"end": 50.23604166666668,
+"pool": "giant_skel",
+"row": 4,
+"src": {
+"img": "ai/thumb_1.png"
+}
+},
+{
+"start": 50.23604166666668,
+"end": 54.78216666666668,
+"pool": "giant_skel",
+"row": 4,
+"src": {
+"img": "ai/giant_skel_0.png"
+}
+},
+{
+"start": 54.78216666666668,
+"end": 59.292375000000014,
+"pool": "two_skeletons",
+"row": 5,
+"src": {
+"img": "ai/giant_hand_0.png"
+}
+},
+{
+"start": 59.292375000000014,
+"end": 63.80258333333335,
+"pool": "two_skeletons",
+"row": 5,
+"src": {
+"img": "ai/giant_hand_2.png"
+}
+},
+{
+"start": 63.80258333333335,
+"end": 68.31279166666668,
+"pool": "two_skeletons",
+"row": 5,
+"src": {
+"img": "ai/two_skeletons_0.png"
+}
+},
+{
+"start": 68.31279166666668,
+"end": 74.42806250000001,
+"pool": "watch",
+"row": 6,
+"ovs": [
+{
+"kind": "tag",
+"a": "Pocket watch",
+"b": "N.H. 1869",
+"t0": 68.81279166666668,
+"t1": 74.81279166666668
+}
+],
+"src": {
+"img": "ai/watch_2.png"
+}
+},
+{
+"start": 74.42806250000001,
+"end": 80.54333333333335,
+"pool": "watch",
+"row": 6,
+"src": {
+"img": "ai/watch_0.png"
+}
+},
+{
+"start": 80.54333333333335,
+"end": 86.99300000000002,
+"pool": "anders",
+"row": 7,
+"src": {
+"vid": "stock/films/plow.mp4",
+"t": 450.76,
+"t1": 462
+}
+},
+{
+"start": 86.99300000000002,
+"end": 93.44266666666668,
+"pool": "anders",
+"row": 7,
+"src": {
+"img": "ai/anders_2.png"
+}
+},
+{
+"start": 93.44266666666668,
+"end": 98.10769444444446,
+"pool": "dark",
+"row": 8,
+"ovs": [
+{
+"kind": "board",
+"img": "comp/board_1.png",
+"t0": 93.44266666666668,
+"t1": 107.43775000000002,
+"fx": 0.3,
+"fy": 0.4
+}
+],
+"src": {
+"color": 0.04
+}
+},
+{
+"start": 98.10769444444446,
+"end": 102.77272222222224,
+"pool": "dark",
+"row": 8,
+"ovs": [
+{
+"kind": "board",
+"img": "comp/board_1.png",
+"t0": 93.44266666666668,
+"t1": 107.43775000000002,
+"fx": 0.3,
+"fy": 0.4
+}
+],
+"src": {
+"color": 0.04
+}
+},
+{
+"start": 102.77272222222224,
+"end": 107.43775000000002,
+"pool": "dark",
+"row": 8,
+"ovs": [
+{
+"kind": "board",
+"img": "comp/board_1.png",
+"t0": 93.44266666666668,
+"t1": 107.43775000000002,
+"fx": 0.3,
+"fy": 0.4
+}
+],
+"src": {
+"color": 0.04
+}
+},
+{
+"start": 107.43775000000002,
+"end": 112.01500000000001,
+"pool": "pocket_diary",
+"row": 9,
+"src": {
+"img": "ai/pocket_diary_1.png"
+}
+},
+{
+"start": 112.01500000000001,
+"end": 116.59225000000002,
+"pool": "pocket_diary",
+"row": 9,
+"src": {
+"img": "ai/diary_page_2.png"
+}
+},
+{
+"start": 116.59225000000002,
+"end": 121.1724027777778,
+"pool": "kitchen_lamp",
+"row": 10,
+"src": {
+"img": "/home/user/Arman-Project-/mailtrain/stock/fsa_c/farmwife_07.jpg"
+}
+},
+{
+"start": 121.1724027777778,
+"end": 125.75255555555557,
+"pool": "kitchen_lamp",
+"row": 10,
+"src": {
+"img": "/home/user/Arman-Project-/mailtrain/stock/fsa_c/farmwife_20.jpg"
+}
+},
+{
+"start": 125.75255555555557,
+"end": 130.33270833333336,
+"pool": "kitchen_lamp",
+"row": 10,
+"src": {
+"img": "ai/kitchen_lamp_2.png"
+}
+},
+{
+"start": 130.33270833333336,
+"end": 135.40902083333336,
+"pool": "kitchen_lamp",
+"row": 11,
+"src": {
+"img": "ai/kitchen_lamp_0.png"
+}
+},
+{
+"start": 135.40902083333336,
+"end": 140.48533333333336,
+"pool": "kitchen_lamp",
+"row": 11,
+"src": {
+"img": "ai/kitchen_lamp_1.png"
+},
+"fade_out": 12
+},
+{
+"start": 140.48533333333336,
+"end": 141.78533333333337,
+"pool": "black",
+"cut": true,
+"src": {
+"color": 0.0
+}
+},
+{
+"start": 141.78533333333337,
+"end": 147.7107916666667,
+"pool": "cornfield",
+"row": 13,
+"ovs": [
+{
+"kind": "title",
+"a": "Hollis County, Nebraska",
+"b": "Summer 1927",
+"t0": 142.28533333333337,
+"t1": 148.28533333333337
+}
+],
+"src": {
+"img": "ai/cornfield_dawn_2.png"
+},
+"cut": true,
+"fade_in": 15
+},
+{
+"start": 147.7107916666667,
+"end": 153.63625000000002,
+"pool": "cornfield",
+"row": 13,
+"src": {
+"img": "stock/fsa_c/corn_04.jpg"
+}
+},
+{
+"start": 153.63625000000002,
+"end": 158.77981944444446,
+"pool": "farmhouse",
+"row": 14,
+"src": {
+"img": "stock/fsa_c/nebraska_01.jpg"
+}
+},
+{
+"start": 158.77981944444446,
+"end": 163.9233888888889,
+"pool": "farmhouse",
+"row": 14,
+"src": {
+"img": "ai/farmhouse_2.png"
+}
+},
+{
+"start": 163.9233888888889,
+"end": 169.06695833333333,
+"pool": "farmhouse",
+"row": 14,
+"src": {
+"img": "stock/fsa_c/nebfamily_08.jpg"
+}
+},
+{
+"start": 169.06695833333333,
+"end": 173.84758333333332,
+"pool": "anders",
+"row": 15,
+"src": {
+"img": "/home/user/Arman-Project-/mailtrain/stock/fsa_c/farmer_01.jpg"
+}
+},
+{
+"start": 173.84758333333332,
+"end": 178.62820833333333,
+"pool": "anders",
+"row": 15,
+"src": {
+"img": "stock/fsa_c/nebfarmer_00.jpg"
+}
+},
+{
+"start": 178.62820833333333,
+"end": 183.40883333333332,
+"pool": "anders",
+"row": 15,
+"src": {
+"img": "stock/fsa_c/husking_14.jpg"
+}
+},
+{
+"start": 183.40883333333332,
+"end": 188.2090972222222,
+"pool": "greta",
+"row": 16,
+"src": {
+"img": "/home/user/Arman-Project-/mailtrain/stock/fsa_c/farmwife_16.jpg"
+}
+},
+{
+"start": 188.2090972222222,
+"end": 193.0093611111111,
+"pool": "greta",
+"row": 16,
+"src": {
+"img": "ai/greta_0.png"
+}
+},
+{
+"start": 193.0093611111111,
+"end": 197.80962499999998,
+"pool": "greta",
+"row": 16,
+"src": {
+"img": "/home/user/Arman-Project-/mailtrain/stock/fsa_c/farmwife_09.jpg"
+}
+},
+{
+"start": 197.80962499999998,
+"end": 201.91652083333332,
+"pool": "carl",
+"row": 17,
+"src": {
+"img": "stock/fsa_c/boyfarm_26.jpg"
+}
+},
+{
+"start": 201.91652083333332,
+"end": 206.02341666666663,
+"pool": "carl",
+"row": 17,
+"src": {
+"img": "ai/carl_1.png"
+}
+},
+{
+"start": 206.02341666666663,
+"end": 211.5826041666666,
+"pool": "ellie",
+"row": 18,
+"src": {
+"img": "stock/fsa_c/nebraska_00.jpg"
+}
+},
+{
+"start": 211.5826041666666,
+"end": 217.14179166666662,
+"pool": "ellie",
+"row": 18,
+"src": {
+"img": "ai/ellie_2.png"
+}
+},
+{
+"start": 217.14179166666662,
+"end": 223.23314583333328,
+"pool": "ellie_writing",
+"row": 19,
+"src": {
+"img": "stock/fsa_c/diary_05.jpg"
+}
+},
+{
+"start": 223.23314583333328,
+"end": 229.32449999999994,
+"pool": "ellie_writing",
+"row": 19,
+"src": {
+"img": "stock/fsa_c/girl_11.jpg"
+}
+},
+{
+"start": 229.32449999999994,
+"end": 233.74649999999994,
+"pool": "diary_page",
+"row": 20,
+"src": {
+"img": "ai/pocket_diary_1.png"
+}
+},
+{
+"start": 233.74649999999994,
+"end": 238.16849999999994,
+"pool": "diary_page",
+"row": 20,
+"src": {
+"img": "ai/diary_page_1.png"
+}
+},
+{
+"start": 238.16849999999994,
+"end": 242.59049999999993,
+"pool": "diary_page",
+"row": 20,
+"src": {
+"img": "ai/pocket_diary_0.png"
+}
+},
+{
+"start": 242.59049999999993,
+"end": 248.2566527777777,
+"pool": "diary_page",
+"row": 21,
+"src": {
+"img": "ai/diary_page_0.png"
+}
+},
+{
+"start": 248.2566527777777,
+"end": 253.9228055555555,
+"pool": "diary_page",
+"row": 21,
+"src": {
+"img": "ai/pocket_diary_2.png"
+}
+},
+{
+"start": 253.9228055555555,
+"end": 259.58895833333327,
+"pool": "diary_page",
+"row": 21,
+"src": {
+"img": "ai/diary_page_2.png"
+}
+},
+{
+"start": 259.58895833333327,
+"end": 263.51458333333323,
+"pool": "diary_page",
+"row": 22,
+"src": {
+"img": "ai/pocket_diary_1.png"
+},
+"fade_out": 12
+},
+{
+"start": 263.51458333333323,
+"end": 264.81458333333325,
+"pool": "black",
+"cut": true,
+"src": {
+"color": 0.0
+}
+},
+{
+"start": 264.81458333333325,
+"end": 271.2342499999999,
+"pool": "cornfield",
+"row": 24,
+"src": {
+"img": "stock/fsa_c/corn_21.jpg"
+},
+"cut": true,
+"fade_in": 15
+},
+{
+"start": 271.2342499999999,
+"end": 277.6539166666666,
+"pool": "cornfield",
+"row": 24,
+"src": {
+"img": "stock/fsa_c/cornharvest_06.jpg"
+}
+},
+{
+"start": 277.6539166666666,
+"end": 283.8508124999999,
+"pool": "windmill",
+"row": 25,
+"src": {
+"img": "stock/fsa_c/nebraska_22.jpg"
+}
+},
+{
+"start": 283.8508124999999,
+"end": 290.0477083333332,
+"pool": "windmill",
+"row": 25,
+"src": {
+"img": "/home/user/Arman-Project-/mailtrain/stock/fsa_c/windmill_11.jpg"
+}
+},
+{
+"start": 290.0477083333332,
+"end": 296.0094583333332,
+"pool": "windmill",
+"row": 26,
+"src": {
+"img": "stock/fsa_c/nebfarmer_12.jpg"
+}
+},
+{
+"start": 296.0094583333332,
+"end": 301.9712083333332,
+"pool": "windmill",
+"row": 26,
+"src": {
+"img": "stock/fsa_c/nebfarmer_11.jpg"
+}
+},
+{
+"start": 301.9712083333332,
+"end": 308.4161666666665,
+"pool": "cornfield",
+"row": 27,
+"src": {
+"img": "stock/fsa_c/cornharvest_05.jpg"
+},
+"cut": true
+},
+{
+"start": 308.4161666666665,
+"end": 314.86112499999984,
+"pool": "cornfield",
+"row": 27,
+"src": {
+"img": "ai/cornfield_0.png"
+}
+},
+{
+"start": 314.86112499999984,
+"end": 319.208486111111,
+"pool": "anders",
+"row": 28,
+"src": {
+"img": "stock/fsa_c/nebfarmer_16.jpg"
+}
+},
+{
+"start": 319.208486111111,
+"end": 323.55584722222204,
+"pool": "anders",
+"row": 28,
+"src": {
+"img": "/home/user/Arman-Project-/mailtrain/stock/fsa_c/farmer2_09.jpg"
+}
+},
+{
+"start": 323.55584722222204,
+"end": 327.90320833333317,
+"pool": "anders",
+"row": 28,
+"src": {
+"img": "stock/fsa_c/husking_03.jpg"
+}
+},
+{
+"start": 327.90320833333317,
+"end": 332.14677083333316,
+"pool": "welldig",
+"row": 29,
+"src": {
+"img": "ai/welldig_2.png"
+}
+},
+{
+"start": 332.14677083333316,
+"end": 336.39033333333316,
+"pool": "welldig",
+"row": 29,
+"src": {
+"img": "ai/windlass_1.png"
+}
+},
+{
+"start": 336.39033333333316,
+"end": 341.00183333333314,
+"pool": "welldig",
+"row": 30,
+"src": {
+"img": "ai/windlass_0.png"
+}
+},
+{
+"start": 341.00183333333314,
+"end": 345.6133333333332,
+"pool": "welldig",
+"row": 30,
+"src": {
+"img": "ai/windlass_2.png"
+}
+},
+{
+"start": 345.6133333333332,
+"end": 350.22483333333315,
+"pool": "welldig",
+"row": 30,
+"src": {
+"img": "stock/fsa_c/windlass_03.jpg"
+}
+},
+{
+"start": 350.22483333333315,
+"end": 355.84670833333314,
+"pool": "windlass",
+"row": 31,
+"src": {
+"img": "stock/fsa_c/windlass_05.jpg"
+}
+},
+{
+"start": 355.84670833333314,
+"end": 361.46858333333313,
+"pool": "windlass",
+"row": 31,
+"src": {
+"img": "ai/welldig_0.png"
+}
+},
+{
+"start": 361.46858333333313,
+"end": 365.9794999999998,
+"pool": "wellshaft",
+"row": 32,
+"src": {
+"img": "ai/wellshaft_1.png"
+}
+},
+{
+"start": 365.9794999999998,
+"end": 370.4904166666664,
+"pool": "wellshaft",
+"row": 32,
+"src": {
+"img": "ai/wellbottom_2.png"
+}
+},
+{
+"start": 370.4904166666664,
+"end": 375.0013333333331,
+"pool": "wellshaft",
+"row": 32,
+"src": {
+"img": "ai/wellbottom_0.png"
+}
+},
+{
+"start": 375.0013333333331,
+"end": 379.96140277777755,
+"pool": "wellshaft",
+"row": 33,
+"src": {
+"img": "ai/wellshaft_2.png"
+}
+},
+{
+"start": 379.96140277777755,
+"end": 384.92147222222195,
+"pool": "wellshaft",
+"row": 33,
+"src": {
+"img": "ai/wellshaft_0.png"
+}
+},
+{
+"start": 384.92147222222195,
+"end": 389.8815416666664,
+"pool": "wellshaft",
+"row": 33,
+"src": {
+"img": "ai/wellbottom_1.png"
+}
+},
+{
+"start": 389.8815416666664,
+"end": 396.15095833333305,
+"pool": "anders",
+"row": 34,
+"src": {
+"img": "ai/anders_0.png"
+}
+},
+{
+"start": 396.15095833333305,
+"end": 402.42037499999975,
+"pool": "anders",
+"row": 34,
+"src": {
+"img": "ai/anders_1.png"
+}
+},
+{
+"start": 402.42037499999975,
+"end": 407.4651041666664,
+"pool": "ellie_writing",
+"row": 35,
+"src": {
+"img": "stock/fsa_c/girl_14.jpg"
+}
+},
+{
+"start": 407.4651041666664,
+"end": 412.50983333333306,
+"pool": "ellie_writing",
+"row": 35,
+"src": {
+"img": "ai/ellie_writing_0.png"
+},
+"fade_out": 12
+},
+{
+"start": 412.50983333333306,
+"end": 413.8098333333331,
+"pool": "black",
+"cut": true,
+"src": {
+"color": 0.0
+}
+},
+{
+"start": 413.8098333333331,
+"end": 419.59070833333305,
+"pool": "welldig",
+"row": 37,
+"src": {
+"img": "stock/fsa_c/windlass_04.jpg"
+},
+"cut": true,
+"fade_in": 15
+},
+{
+"start": 419.59070833333305,
+"end": 425.37158333333304,
+"pool": "welldig",
+"row": 37,
+"src": {
+"img": "stock/fsa_c/welldig_01.jpg"
+}
+},
+{
+"start": 425.37158333333304,
+"end": 432.695958333333,
+"pool": "depth_chart",
+"row": 38,
+"ovs": [
+{
+"kind": "depth",
+"n": 8,
+"a": "Depth",
+"t0": 425.87158333333304,
+"t1": 431.87158333333304
+}
+],
+"src": {
+"img": "ai/windlass_2.png"
+}
+},
+{
+"start": 432.695958333333,
+"end": 437.14263888888854,
+"pool": "soil_layers",
+"row": 39,
+"src": {
+"img": "ai/soil_layers_2.png"
+}
+},
+{
+"start": 437.14263888888854,
+"end": 441.58931944444413,
+"pool": "soil_layers",
+"row": 39,
+"src": {
+"img": "/home/user/Arman-Project-/mailtrain/stock/fsa_c/excavation_02.jpg"
+}
+},
+{
+"start": 441.58931944444413,
+"end": 446.03599999999966,
+"pool": "soil_layers",
+"row": 39,
+"src": {
+"img": "/home/user/Arman-Project-/mailtrain/stock/fsa_c/excavation_04.jpg"
+}
+},
+{
+"start": 446.03599999999966,
+"end": 449.827208333333,
+"pool": "depth_chart",
+"row": 40,
+"ovs": [
+{
+"kind": "depth",
+"n": 22,
+"a": "Depth",
+"t0": 446.53599999999966,
+"t1": 452.53599999999966
+}
+],
+"src": {
+"img": "ai/cornfield_1.png"
+}
+},
+{
+"start": 449.827208333333,
+"end": 454.6178888888885,
+"pool": "ellie_writing",
+"row": 41,
+"src": {
+"img": "stock/fsa_c/diary_02.jpg"
+}
+},
+{
+"start": 454.6178888888885,
+"end": 459.4085694444441,
+"pool": "ellie_writing",
+"row": 41,
+"src": {
+"img": "stock/fsa_c/girl_26.jpg"
+}
+},
+{
+"start": 459.4085694444441,
+"end": 464.1992499999996,
+"pool": "ellie_writing",
+"row": 41,
+"src": {
+"img": "ai/ellie_writing_1.png"
+}
+},
+{
+"start": 464.1992499999996,
+"end": 469.60126388888847,
+"pool": "windlass",
+"row": 42,
+"src": {
+"img": "stock/fsa_c/windlass_00.jpg"
+}
+},
+{
+"start": 469.60126388888847,
+"end": 475.0032777777774,
+"pool": "windlass",
+"row": 42,
+"src": {
+"img": "stock/fsa_c/windlass_03.jpg"
+}
+},
+{
+"start": 475.0032777777774,
+"end": 480.40529166666624,
+"pool": "windlass",
+"row": 42,
+"src": {
+"img": "ai/windlass_0.png"
+}
+},
+{
+"start": 480.40529166666624,
+"end": 485.48704166666624,
+"pool": "depth_chart",
+"row": 43,
+"ovs": [
+{
+"kind": "depth",
+"n": 40,
+"a": "Depth",
+"t0": 480.90529166666624,
+"t1": 486.90529166666624
+}
+],
+"src": {
+"img": "ai/cornfield_2.png"
+}
+},
+{
+"start": 485.48704166666624,
+"end": 490.7227083333329,
+"pool": "wellbottom",
+"row": 44,
+"src": {
+"img": "ai/wellbottom_2.png"
+}
+},
+{
+"start": 490.7227083333329,
+"end": 495.9583749999996,
+"pool": "wellbottom",
+"row": 44,
+"src": {
+"img": "ai/wellshaft_2.png"
+}
+},
+{
+"start": 495.9583749999996,
+"end": 500.20172916666627,
+"pool": "depth_chart",
+"row": 45,
+"ovs": [
+{
+"kind": "depth",
+"n": 48,
+"a": "Depth",
+"t0": 496.4583749999996,
+"t1": 502.4583749999996
+}
+],
+"src": {
+"img": "ai/cornfield_0.png"
+}
+},
+{
+"start": 500.20172916666627,
+"end": 504.4450833333329,
+"pool": "depth_chart",
+"row": 45,
+"src": {
+"img": "ai/windlass_1.png"
+}
+},
+{
+"start": 504.4450833333329,
+"end": 510.6423958333329,
+"pool": "ellie_writing",
+"row": 46,
+"src": {
+"img": "ai/ellie_writing_2.png"
+}
+},
+{
+"start": 510.6423958333329,
+"end": 516.839708333333,
+"pool": "ellie_writing",
+"row": 46,
+"src": {
+"img": "stock/fsa_c/diary_05.jpg"
+}
+},
+{
+"start": 516.839708333333,
+"end": 524.2257499999997,
+"pool": "wellbottom",
+"row": 47,
+"src": {
+"img": "ai/wellbottom_1.png"
+}
+},
+{
+"start": 524.2257499999997,
+"end": 529.9434791666664,
+"pool": "depth_chart",
+"row": 48,
+"ovs": [
+{
+"kind": "depth",
+"n": 52,
+"a": "Depth",
+"t0": 524.7257499999997,
+"t1": 530.7257499999997
+}
+],
+"src": {
+"img": "ai/cornfield_dawn_2.png"
+}
+},
+{
+"start": 529.9434791666664,
+"end": 535.6612083333331,
+"pool": "depth_chart",
+"row": 48,
+"src": {
+"img": "ai/welldig_1.png"
+},
+"fade_out": 12
+},
+{
+"start": 535.6612083333331,
+"end": 536.961208333333,
+"pool": "black",
+"cut": true,
+"src": {
+"color": 0.0
+}
+},
+{
+"start": 536.961208333333,
+"end": 541.9529583333331,
+"pool": "wellbottom",
+"row": 50,
+"src": {
+"img": "ai/wellbottom_0.png"
+},
+"cut": true,
+"fade_in": 15
+},
+{
+"start": 541.9529583333331,
+"end": 546.9447083333331,
+"pool": "wellbottom",
+"row": 50,
+"src": {
+"img": "ai/wellshaft_0.png"
+}
+},
+{
+"start": 546.9447083333331,
+"end": 552.063270833333,
+"pool": "slab",
+"row": 51,
+"src": {
+"img": "ai/slab_0.png"
+}
+},
+{
+"start": 552.063270833333,
+"end": 557.1818333333331,
+"pool": "slab",
+"row": 51,
+"src": {
+"img": "ai/slab_2.png"
+}
+},
+{
+"start": 557.1818333333331,
+"end": 561.9465833333331,
+"pool": "slab",
+"row": 52,
+"src": {
+"img": "ai/slab_1.png"
+}
+},
+{
+"start": 561.9465833333331,
+"end": 566.7113333333331,
+"pool": "slab",
+"row": 52,
+"src": {
+"img": "ai/slab_0.png"
+}
+},
+{
+"start": 566.7113333333331,
+"end": 571.4760833333331,
+"pool": "slab",
+"row": 52,
+"src": {
+"img": "ai/slab_2.png"
+}
+},
+{
+"start": 571.4760833333331,
+"end": 577.7206666666665,
+"pool": "wellbottom",
+"row": 53,
+"src": {
+"img": "ai/wellshaft_1.png"
+}
+},
+{
+"start": 577.7206666666665,
+"end": 583.9652499999999,
+"pool": "wellbottom",
+"row": 53,
+"src": {
+"img": "ai/wellbottom_2.png"
+}
+},
+{
+"start": 583.9652499999999,
+"end": 590.7491666666666,
+"pool": "anders",
+"row": 54,
+"src": {
+"img": "/home/user/Arman-Project-/mailtrain/stock/fsa_c/farmer2_19.jpg"
+}
+},
+{
+"start": 590.7491666666666,
+"end": 595.2004027777778,
+"pool": "ellie_writing",
+"row": 55,
+"src": {
+"img": "stock/fsa_c/girl_11.jpg"
+}
+},
+{
+"start": 595.2004027777778,
+"end": 599.6516388888889,
+"pool": "ellie_writing",
+"row": 55,
+"src": {
+"img": "stock/fsa_c/girl_14.jpg"
+}
+},
+{
+"start": 599.6516388888889,
+"end": 604.102875,
+"pool": "ellie_writing",
+"row": 55,
+"src": {
+"img": "ai/ellie_writing_0.png"
+},
+"fade_out": 12
+},
+{
+"start": 604.102875,
+"end": 605.402875,
+"pool": "black",
+"cut": true,
+"src": {
+"color": 0.0
+}
+},
+{
+"start": 605.402875,
+"end": 609.9075972222222,
+"pool": "anders",
+"row": 57,
+"src": {
+"vid": "stock/films/plow.mp4",
+"t": 450.4,
+"t1": 462
+},
+"cut": true,
+"fade_in": 15
+},
+{
+"start": 609.9075972222222,
+"end": 614.4123194444445,
+"pool": "anders",
+"row": 57,
+"src": {
+"img": "ai/anders_2.png"
+}
+},
+{
+"start": 614.4123194444445,
+"end": 618.9170416666667,
+"pool": "anders",
+"row": 57,
+"src": {
+"img": "/home/user/Arman-Project-/mailtrain/stock/fsa_c/farmer_01.jpg"
+}
+},
+{
+"start": 618.9170416666667,
+"end": 624.4339583333334,
+"pool": "soil_layers",
+"row": 58,
+"src": {
+"img": "/home/user/Arman-Project-/mailtrain/stock/fsa_c/excavation_00.jpg"
+}
+},
+{
+"start": 624.4339583333334,
+"end": 629.950875,
+"pool": "soil_layers",
+"row": 58,
+"src": {
+"img": "ai/soil_layers_1.png"
+}
+},
+{
+"start": 629.950875,
+"end": 635.4677916666667,
+"pool": "soil_layers",
+"row": 58,
+"src": {
+"img": "ai/soil_layers_0.png"
+}
+},
+{
+"start": 635.4677916666667,
+"end": 642.1805,
+"pool": "anders",
+"row": 59,
+"src": {
+"img": "stock/fsa_c/nebfarmer_00.jpg"
+}
+},
+{
+"start": 642.1805,
+"end": 648.4318125000001,
+"pool": "night_farm",
+"row": 60,
+"src": {
+"img": "stock/fsa_c/nebfarmer_10.jpg"
+}
+},
+{
+"start": 648.4318125000001,
+"end": 654.6831250000001,
+"pool": "night_farm",
+"row": 60,
+"src": {
+"img": "ai/night_farm_2.png"
+}
+},
+{
+"start": 654.6831250000001,
+"end": 660.8040000000001,
+"pool": "ellie_writing",
+"row": 61,
+"src": {
+"img": "stock/fsa_c/diary_02.jpg"
+},
+"cut": true
+},
+{
+"start": 660.8040000000001,
+"end": 666.9248750000002,
+"pool": "ellie_writing",
+"row": 61,
+"src": {
+"img": "stock/fsa_c/girl_26.jpg"
+},
+"fade_out": 12
+},
+{
+"start": 666.9248750000002,
+"end": 668.2248750000001,
+"pool": "black",
+"cut": true,
+"src": {
+"color": 0.0
+}
+},
+{
+"start": 668.2248750000001,
+"end": 672.5832916666668,
+"pool": "wellbottom",
+"row": 63,
+"src": {
+"img": "ai/wellshaft_2.png"
+},
+"cut": true,
+"fade_in": 15
+},
+{
+"start": 672.5832916666668,
+"end": 676.9417083333335,
+"pool": "wellbottom",
+"row": 63,
+"src": {
+"img": "ai/wellbottom_1.png"
+}
+},
+{
+"start": 676.9417083333335,
+"end": 681.3001250000002,
+"pool": "wellbottom",
+"row": 63,
+"src": {
+"img": "ai/wellbottom_0.png"
+}
+},
+{
+"start": 681.3001250000002,
+"end": 686.2882500000002,
+"pool": "slab",
+"row": 64,
+"src": {
+"img": "ai/slab_1.png"
+}
+},
+{
+"start": 686.2882500000002,
+"end": 691.2763750000003,
+"pool": "slab",
+"row": 64,
+"src": {
+"img": "ai/slab_0.png"
+}
+},
+{
+"start": 691.2763750000003,
+"end": 696.2645000000002,
+"pool": "slab",
+"row": 64,
+"src": {
+"img": "ai/slab_2.png"
+}
+},
+{
+"start": 696.2645000000002,
+"end": 700.7633611111114,
+"pool": "windlass",
+"row": 65,
+"src": {
+"img": "ai/welldig_1.png"
+}
+},
+{
+"start": 700.7633611111114,
+"end": 705.2622222222225,
+"pool": "windlass",
+"row": 65,
+"src": {
+"img": "ai/welldig_2.png"
+}
+},
+{
+"start": 705.2622222222225,
+"end": 709.7610833333337,
+"pool": "windlass",
+"row": 65,
+"src": {
+"img": "ai/windlass_1.png"
+}
+},
+{
+"start": 709.7610833333337,
+"end": 715.3142708333337,
+"pool": "chamber",
+"row": 66,
+"src": {
+"img": "ai/chamber_2.png"
+}
+},
+{
+"start": 715.3142708333337,
+"end": 720.8674583333337,
+"pool": "chamber",
+"row": 66,
+"src": {
+"img": "ai/chamber_1.png"
+}
+},
+{
+"start": 720.8674583333337,
+"end": 725.4687638888893,
+"pool": "chamber",
+"row": 67,
+"src": {
+"img": "ai/chamber_0.png"
+}
+},
+{
+"start": 725.4687638888893,
+"end": 730.0700694444449,
+"pool": "chamber",
+"row": 67,
+"src": {
+"img": "ai/chamber_2.png"
+}
+},
+{
+"start": 730.0700694444449,
+"end": 734.6713750000005,
+"pool": "chamber",
+"row": 67,
+"src": {
+"img": "ai/chamber_1.png"
+}
+},
+{
+"start": 734.6713750000005,
+"end": 739.2817708333339,
+"pool": "giant_skel",
+"row": 68,
+"src": {
+"img": "ai/thumb_2.png"
+}
+},
+{
+"start": 739.2817708333339,
+"end": 743.8921666666672,
+"pool": "giant_skel",
+"row": 68,
+"src": {
+"img": "ai/giant_skel_1.png"
+}
+},
+{
+"start": 743.8921666666672,
+"end": 745.6955416666673,
+"pool": "giant_skel",
+"row": 69,
+"src": {
+"img": "ai/thumb_0.png"
+}
+},
+{
+"start": 745.6955416666673,
+"end": 750.0667638888896,
+"pool": "measuring",
+"row": 70,
+"ovs": [
+{
+"kind": "tag",
+"a": "Thigh bone",
+"b": "31 inches",
+"t0": 746.1955416666673,
+"t1": 752.1955416666673
+}
+],
+"src": {
+"img": "ai/measuring_0.png"
+}
+},
+{
+"start": 750.0667638888896,
+"end": 754.4379861111117,
+"pool": "measuring",
+"row": 70,
+"src": {
+"img": "ai/measuring_2.png"
+}
+},
+{
+"start": 754.4379861111117,
+"end": 758.809208333334,
+"pool": "measuring",
+"row": 70,
+"src": {
+"img": "ai/measuring_1.png"
+}
+},
+{
+"start": 758.809208333334,
+"end": 764.6636041666674,
+"pool": "giant_skull",
+"row": 71,
+"src": {
+"img": "ai/giant_skull_1.png"
+}
+},
+{
+"start": 764.6636041666674,
+"end": 770.5180000000007,
+"pool": "giant_skull",
+"row": 71,
+"src": {
+"img": "ai/giant_skull_2.png"
+}
+},
+{
+"start": 770.5180000000007,
+"end": 776.9439791666674,
+"pool": "ellie_writing",
+"row": 72,
+"src": {
+"img": "ai/ellie_writing_1.png"
+}
+},
+{
+"start": 776.9439791666674,
+"end": 783.3699583333341,
+"pool": "ellie_writing",
+"row": 72,
+"src": {
+"img": "ai/ellie_writing_2.png"
+}
+},
+{
+"start": 783.3699583333341,
+"end": 785.2484583333342,
+"pool": "diary_page",
+"row": 73,
+"src": {
+"img": "ai/diary_page_1.png"
+},
+"fade_out": 12
+},
+{
+"start": 785.2484583333342,
+"end": 786.5484583333341,
+"pool": "black",
+"cut": true,
+"src": {
+"color": 0.0
+}
+},
+{
+"start": 786.5484583333341,
+"end": 792.7288958333341,
+"pool": "two_skeletons",
+"row": 75,
+"src": {
+"img": "ai/two_skeletons_1.png"
+},
+"cut": true,
+"fade_in": 15
+},
+{
+"start": 792.7288958333341,
+"end": 798.9093333333342,
+"pool": "two_skeletons",
+"row": 75,
+"src": {
+"img": "ai/two_skeletons_2.png"
+}
+},
+{
+"start": 798.9093333333342,
+"end": 803.7548888888898,
+"pool": "two_skeletons",
+"row": 76,
+"src": {
+"img": "ai/giant_hand_1.png"
+}
+},
+{
+"start": 803.7548888888898,
+"end": 808.6004444444453,
+"pool": "two_skeletons",
+"row": 76,
+"src": {
+"img": "ai/giant_hand_0.png"
+}
+},
+{
+"start": 808.6004444444453,
+"end": 813.4460000000009,
+"pool": "two_skeletons",
+"row": 76,
+"src": {
+"img": "ai/giant_hand_2.png"
+}
+},
+{
+"start": 813.4460000000009,
+"end": 818.4117361111121,
+"pool": "giant_hand",
+"row": 77,
+"src": {
+"img": "ai/two_skeletons_0.png"
+}
+},
+{
+"start": 818.4117361111121,
+"end": 823.3774722222232,
+"pool": "giant_hand",
+"row": 77,
+"src": {
+"img": "ai/two_skeletons_2.png"
+}
+},
+{
+"start": 823.3774722222232,
+"end": 828.3432083333344,
+"pool": "giant_hand",
+"row": 77,
+"src": {
+"img": "ai/giant_hand_1.png"
+}
+},
+{
+"start": 828.3432083333344,
+"end": 832.304062500001,
+"pool": "giant_hand",
+"row": 78,
+"src": {
+"img": "ai/two_skeletons_1.png"
+}
+},
+{
+"start": 832.304062500001,
+"end": 836.2649166666678,
+"pool": "giant_hand",
+"row": 78,
+"src": {
+"img": "ai/giant_hand_2.png"
+}
+},
+{
+"start": 836.2649166666678,
+"end": 840.9252708333345,
+"pool": "anders",
+"row": 79,
+"src": {
+"img": "stock/fsa_c/husking_14.jpg"
+}
+},
+{
+"start": 840.9252708333345,
+"end": 845.5856250000012,
+"pool": "anders",
+"row": 79,
+"src": {
+"img": "stock/fsa_c/nebfarmer_16.jpg"
+}
+},
+{
+"start": 845.5856250000012,
+"end": 850.3365000000013,
+"pool": "pocket_diary",
+"row": 80,
+"src": {
+"img": "ai/pocket_diary_0.png"
+}
+},
+{
+"start": 850.3365000000013,
+"end": 854.929416666668,
+"pool": "watch",
+"row": 81,
+"src": {
+"img": "ai/watch_1.png"
+}
+},
+{
+"start": 854.929416666668,
+"end": 859.5223333333346,
+"pool": "watch",
+"row": 81,
+"src": {
+"img": "ai/watch_2.png"
+}
+},
+{
+"start": 859.5223333333346,
+"end": 864.1152500000013,
+"pool": "watch",
+"row": 81,
+"src": {
+"img": "ai/watch_0.png"
+}
+},
+{
+"start": 864.1152500000013,
+"end": 867.8701666666681,
+"pool": "watch",
+"row": 82,
+"ovs": [
+{
+"kind": "tag",
+"a": "N. H.",
+"b": "1869",
+"t0": 864.6152500000013,
+"t1": 870.6152500000013
+}
+],
+"src": {
+"img": "ai/watch_1.png"
+}
+},
+{
+"start": 867.8701666666681,
+"end": 872.4819375000014,
+"pool": "anders",
+"row": 83,
+"src": {
+"img": "/home/user/Arman-Project-/mailtrain/stock/fsa_c/farmer2_09.jpg"
+}
+},
+{
+"start": 872.4819375000014,
+"end": 877.0937083333348,
+"pool": "anders",
+"row": 83,
+"src": {
+"img": "stock/fsa_c/husking_03.jpg"
+}
+},
+{
+"start": 877.0937083333348,
+"end": 881.5102500000015,
+"pool": "anders",
+"row": 84,
+"src": {
+"img": "ai/anders_0.png"
+},
+"fade_out": 12
+},
+{
+"start": 881.5102500000015,
+"end": 882.8102500000015,
+"pool": "black",
+"cut": true,
+"src": {
+"color": 0.0
+}
+},
+{
+"start": 882.8102500000015,
+"end": 888.4000833333348,
+"pool": "homesteader",
+"row": 86,
+"src": {
+"img": "ai/homesteader_2.png"
+},
+"cut": true,
+"fade_in": 15
+},
+{
+"start": 888.4000833333348,
+"end": 893.9899166666681,
+"pool": "homesteader",
+"row": 86,
+"src": {
+"img": "ai/homesteader_1.png"
+}
+},
+{
+"start": 893.9899166666681,
+"end": 898.7354166666681,
+"pool": "sodhouse",
+"row": 87,
+"src": {
+"img": "stock/fsa_c/sodhouse_00.jpg"
+}
+},
+{
+"start": 898.7354166666681,
+"end": 903.4809166666682,
+"pool": "sodhouse",
+"row": 87,
+"src": {
+"img": "stock/fsa_c/sodhouse_06.jpg"
+}
+},
+{
+"start": 903.4809166666682,
+"end": 908.2264166666682,
+"pool": "sodhouse",
+"row": 87,
+"src": {
+"img": "stock/fsa_c/sodhouse_14.jpg"
+}
+},
+{
+"start": 908.2264166666682,
+"end": 913.5836250000016,
+"pool": "map",
+"row": 88,
+"ovs": [
+{
+"kind": "tag",
+"a": "Homestead Act",
+"b": "160 acres",
+"t0": 908.7264166666682,
+"t1": 914.7264166666682
+}
+],
+"src": {
+"img": "ai/map_2.png"
+}
+},
+{
+"start": 913.5836250000016,
+"end": 918.9408333333349,
+"pool": "map",
+"row": 88,
+"src": {
+"img": "ai/map_1.png"
+}
+},
+{
+"start": 918.9408333333349,
+"end": 924.2980416666683,
+"pool": "map",
+"row": 88,
+"src": {
+"img": "ai/map_0.png"
+}
+},
+{
+"start": 924.2980416666683,
+"end": 928.8918750000016,
+"pool": "prairie",
+"row": 89,
+"src": {
+"vid": "stock/films/plow.mp4",
+"t": 218.68,
+"t1": 250
+}
+},
+{
+"start": 928.8918750000016,
+"end": 933.485708333335,
+"pool": "prairie",
+"row": 89,
+"src": {
+"img": "/home/user/Arman-Project-/mailtrain/stock/fsa_c/plains_00.jpg"
+}
+},
+{
+"start": 933.485708333335,
+"end": 938.0795416666683,
+"pool": "prairie",
+"row": 89,
+"src": {
+"img": "/home/user/Arman-Project-/mailtrain/stock/fsa_c/plains_03.jpg"
+}
+},
+{
+"start": 938.0795416666683,
+"end": 944.114708333335,
+"pool": "sodhouse",
+"row": 90,
+"src": {
+"img": "stock/fsa_c/sodhouse_05.jpg"
+}
+},
+{
+"start": 944.114708333335,
+"end": 950.1498750000017,
+"pool": "sodhouse",
+"row": 90,
+"src": {
+"img": "stock/fsa_c/sodhouse_13.jpg"
+}
+},
+{
+"start": 950.1498750000017,
+"end": 956.3884375000016,
+"pool": "sodhouse",
+"row": 91,
+"src": {
+"img": "stock/fsa_c/sodhouse_19.jpg"
+}
+},
+{
+"start": 956.3884375000016,
+"end": 962.6270000000017,
+"pool": "sodhouse",
+"row": 91,
+"src": {
+"img": "stock/fsa_c/sodhouse_04.jpg"
+}
+},
+{
+"start": 962.6270000000017,
+"end": 968.2899166666683,
+"pool": "homesteader",
+"row": 92,
+"src": {
+"img": "stock/fsa_c/sodhouse_03.jpg"
+}
+},
+{
+"start": 968.2899166666683,
+"end": 973.9528333333351,
+"pool": "homesteader",
+"row": 92,
+"src": {
+"img": "ai/homesteader_0.png"
+}
+},
+{
+"start": 973.9528333333351,
+"end": 979.6157500000018,
+"pool": "homesteader",
+"row": 92,
+"src": {
+"img": "stock/fsa_c/sodhouse_12.jpg"
+}
+},
+{
+"start": 979.6157500000018,
+"end": 984.1225416666684,
+"pool": "oxen",
+"row": 93,
+"src": {
+"img": "stock/fsa_c/oxen_13.jpg"
+}
+},
+{
+"start": 984.1225416666684,
+"end": 988.6293333333351,
+"pool": "oxen",
+"row": 93,
+"src": {
+"img": "stock/fsa_c/oxen_09.jpg"
+}
+},
+{
+"start": 988.6293333333351,
+"end": 993.1361250000018,
+"pool": "oxen",
+"row": 93,
+"src": {
+"img": "stock/fsa_c/oxen_03.jpg"
+},
+"fade_out": 12,
+"cut": true
+},
+{
+"start": 993.1361250000018,
+"end": 994.4361250000018,
+"pool": "black",
+"cut": true,
+"src": {
+"color": 0.0
+}
+},
+{
+"start": 994.4361250000018,
+"end": 998.7889583333351,
+"pool": "blizzard",
+"row": 95,
+"src": {
+"img": "ai/blizzard2_1.png"
+},
+"cut": true,
+"fade_in": 15
+},
+{
+"start": 998.7889583333351,
+"end": 1003.5996527777796,
+"pool": "blizzard",
+"row": 96,
+"ovs": [
+{
+"kind": "title",
+"a": "The Easter Blizzard",
+"b": "April 13, 1873",
+"t0": 999.2889583333351,
+"t1": 1005.2889583333351
+}
+],
+"src": {
+"img": "ai/blizzard_0.png"
+}
+},
+{
+"start": 1003.5996527777796,
+"end": 1008.410347222224,
+"pool": "blizzard",
+"row": 96,
+"src": {
+"img": "stock/fsa_c/blizzard_00.jpg"
+}
+},
+{
+"start": 1008.410347222224,
+"end": 1013.2210416666685,
+"pool": "blizzard",
+"row": 96,
+"src": {
+"img": "stock/fsa_c/nebraska_07.jpg"
+}
+},
+{
+"start": 1013.2210416666685,
+"end": 1019.6752916666685,
+"pool": "blizzard2",
+"row": 97,
+"src": {
+"img": "ai/blizzard2_2.png"
+}
+},
+{
+"start": 1019.6752916666685,
+"end": 1026.1295416666685,
+"pool": "blizzard2",
+"row": 97,
+"src": {
+"img": "ai/blizzard_1.png"
+}
+},
+{
+"start": 1026.1295416666685,
+"end": 1031.3330833333353,
+"pool": "blizzard2",
+"row": 98,
+"src": {
+"img": "ai/blizzard2_0.png"
+}
+},
+{
+"start": 1031.3330833333353,
+"end": 1036.5366250000018,
+"pool": "blizzard2",
+"row": 98,
+"src": {
+"img": "stock/fsa_c/blizzard_22.jpg"
+}
+},
+{
+"start": 1036.5366250000018,
+"end": 1041.7401666666685,
+"pool": "blizzard2",
+"row": 98,
+"src": {
+"img": "stock/fsa_c/oxen_28.jpg"
+}
+},
+{
+"start": 1041.7401666666685,
+"end": 1049.149000000002,
+"pool": "oxen",
+"row": 99,
+"src": {
+"img": "stock/fsa_c/oxen_21.jpg"
+}
+},
+{
+"start": 1049.149000000002,
+"end": 1055.3317916666688,
+"pool": "homesteader",
+"row": 100,
+"src": {
+"img": "ai/homesteader_2.png"
+}
+},
+{
+"start": 1055.3317916666688,
+"end": 1061.5145833333354,
+"pool": "homesteader",
+"row": 100,
+"src": {
+"img": "ai/homesteader_1.png"
+}
+},
+{
+"start": 1061.5145833333354,
+"end": 1067.8708333333354,
+"pool": "sodhouse",
+"row": 101,
+"src": {
+"img": "ai/sodhouse_1.png"
+}
+},
+{
+"start": 1067.8708333333354,
+"end": 1074.2270833333355,
+"pool": "sodhouse",
+"row": 101,
+"src": {
+"img": "stock/fsa_c/sodhouse_02.jpg"
+}
+},
+{
+"start": 1074.2270833333355,
+"end": 1078.3503750000023,
+"pool": "blizzard",
+"row": 102,
+"src": {
+"img": "ai/blizzard_2.png"
+}
+},
+{
+"start": 1078.3503750000023,
+"end": 1082.4736666666688,
+"pool": "blizzard",
+"row": 102,
+"src": {
+"img": "stock/fsa_c/blizzard_15.jpg"
+}
+},
+{
+"start": 1082.4736666666688,
+"end": 1084.8152916666688,
+"pool": "blizzard2",
+"row": 103,
+"src": {
+"img": "stock/fsa_c/nebraska_29.jpg"
+}
+},
+{
+"start": 1084.8152916666688,
+"end": 1090.1963611111132,
+"pool": "search_party",
+"row": 104,
+"src": {
+"img": "stock/fsa_c/snow_12.jpg"
+}
+},
+{
+"start": 1090.1963611111132,
+"end": 1095.5774305555578,
+"pool": "search_party",
+"row": 104,
+"src": {
+"img": "ai/search_party_1.png"
+}
+},
+{
+"start": 1095.5774305555578,
+"end": 1100.9585000000022,
+"pool": "search_party",
+"row": 104,
+"src": {
+"img": "stock/fsa_c/snow_13.jpg"
+}
+},
+{
+"start": 1100.9585000000022,
+"end": 1105.7968333333356,
+"pool": "search_party",
+"row": 105,
+"src": {
+"img": "ai/search_party_0.png"
+}
+},
+{
+"start": 1105.7968333333356,
+"end": 1110.635166666669,
+"pool": "search_party",
+"row": 105,
+"src": {
+"img": "ai/search_party_2.png"
+}
+},
+{
+"start": 1110.635166666669,
+"end": 1116.3603958333356,
+"pool": "sodhouse",
+"row": 106,
+"src": {
+"img": "stock/fsa_c/sodhouse_17.jpg"
+}
+},
+{
+"start": 1116.3603958333356,
+"end": 1122.0856250000024,
+"pool": "sodhouse",
+"row": 106,
+"src": {
+"img": "ai/sodhouse_0.png"
+}
+},
+{
+"start": 1122.0856250000024,
+"end": 1126.6389722222248,
+"pool": "church",
+"row": 107,
+"src": {
+"img": "/home/user/Arman-Project-/mailtrain/stock/fsa_c/church_01.jpg"
+}
+},
+{
+"start": 1126.6389722222248,
+"end": 1131.1923194444469,
+"pool": "church",
+"row": 107,
+"src": {
+"img": "stock/fsa_c/pastor_10.jpg"
+}
+},
+{
+"start": 1131.1923194444469,
+"end": 1135.7456666666692,
+"pool": "church",
+"row": 107,
+"src": {
+"img": "stock/fsa_c/pastor2_07.jpg"
+}
+},
+{
+"start": 1135.7456666666692,
+"end": 1139.9402500000026,
+"pool": "anders",
+"row": 108,
+"src": {
+"img": "ai/anders_1.png"
+}
+},
+{
+"start": 1139.9402500000026,
+"end": 1144.134833333336,
+"pool": "anders",
+"row": 108,
+"src": {
+"img": "/home/user/Arman-Project-/mailtrain/stock/fsa_c/farmer2_19.jpg"
+}
+},
+{
+"start": 1144.134833333336,
+"end": 1149.195458333336,
+"pool": "two_skeletons",
+"row": 109,
+"src": {
+"img": "ai/two_skeletons_0.png"
+}
+},
+{
+"start": 1149.195458333336,
+"end": 1154.256083333336,
+"pool": "two_skeletons",
+"row": 109,
+"src": {
+"img": "ai/two_skeletons_1.png"
+}
+},
+{
+"start": 1154.256083333336,
+"end": 1159.316708333336,
+"pool": "two_skeletons",
+"row": 109,
+"src": {
+"img": "ai/two_skeletons_2.png"
+},
+"fade_out": 12
+},
+{
+"start": 1159.316708333336,
+"end": 1160.616708333336,
+"pool": "black",
+"cut": true,
+"src": {
+"color": 0.0
+}
+},
+{
+"start": 1160.616708333336,
+"end": 1166.1320833333361,
+"pool": "anders",
+"row": 111,
+"src": {
+"vid": "stock/films/plow.mp4",
+"t": 452.21,
+"t1": 462
+},
+"cut": true,
+"fade_in": 15
+},
+{
+"start": 1166.1320833333361,
+"end": 1171.647458333336,
+"pool": "anders",
+"row": 111,
+"src": {
+"img": "ai/anders_2.png"
+}
+},
+{
+"start": 1171.647458333336,
+"end": 1176.188847222225,
+"pool": "greta",
+"row": 112,
+"src": {
+"vid": "stock/films/back_to_the_farm.mp4",
+"t": 107.91,
+"t1": 116
+}
+},
+{
+"start": 1176.188847222225,
+"end": 1180.730236111114,
+"pool": "greta",
+"row": 112,
+"src": {
+"img": "stock/fsa_c/nebfarmer_02.jpg"
+}
+},
+{
+"start": 1180.730236111114,
+"end": 1185.2716250000028,
+"pool": "greta",
+"row": 112,
+"src": {
+"img": "ai/greta_1.png"
+}
+},
+{
+"start": 1185.2716250000028,
+"end": 1189.7616875000028,
+"pool": "sheriff",
+"row": 113,
+"src": {
+"img": "/home/user/Arman-Project-/mailtrain/stock/fsa_c/sheriff_07.jpg"
+}
+},
+{
+"start": 1189.7616875000028,
+"end": 1194.2517500000029,
+"pool": "sheriff",
+"row": 113,
+"src": {
+"img": "ai/sheriff_desk_1.png"
+}
+},
+{
+"start": 1194.2517500000029,
+"end": 1199.1455625000028,
+"pool": "sheriff",
+"row": 114,
+"src": {
+"img": "ai/sheriff_desk_0.png"
+}
+},
+{
+"start": 1199.1455625000028,
+"end": 1204.039375000003,
+"pool": "sheriff",
+"row": 114,
+"src": {
+"img": "ai/sheriff_1.png"
+}
+},
+{
+"start": 1204.039375000003,
+"end": 1208.933187500003,
+"pool": "sheriff",
+"row": 114,
+"src": {
+"img": "/home/user/Arman-Project-/mailtrain/stock/fsa_c/sheriff_01.jpg"
+}
+},
+{
+"start": 1208.933187500003,
+"end": 1213.827000000003,
+"pool": "sheriff",
+"row": 114,
+"src": {
+"img": "ai/sheriff_desk_2.png"
+}
+},
+{
+"start": 1213.827000000003,
+"end": 1218.7430972222253,
+"pool": "sheriff_desk",
+"row": 115,
+"src": {
+"img": "/home/user/Arman-Project-/mailtrain/stock/fsa_c/sheriff_14.jpg"
+}
+},
+{
+"start": 1218.7430972222253,
+"end": 1223.6591944444474,
+"pool": "sheriff_desk",
+"row": 115,
+"src": {
+"img": "/home/user/Arman-Project-/mailtrain/stock/fsa_c/sheriff_21.jpg"
+}
+},
+{
+"start": 1223.6591944444474,
+"end": 1228.5752916666697,
+"pool": "sheriff_desk",
+"row": 115,
+"src": {
+"img": "/home/user/Arman-Project-/mailtrain/stock/fsa_c/sheriff_15.jpg"
+}
+},
+{
+"start": 1228.5752916666697,
+"end": 1233.6110729166699,
+"pool": "sheriff_desk",
+"row": 116,
+"src": {
+"img": "/home/user/Arman-Project-/mailtrain/stock/fsa_c/sheriff_22.jpg"
+}
+},
+{
+"start": 1233.6110729166699,
+"end": 1238.6468541666698,
+"pool": "sheriff_desk",
+"row": 116,
+"src": {
+"img": "/home/user/Arman-Project-/mailtrain/stock/fsa_c/sheriff_14.jpg"
+}
+},
+{
+"start": 1238.6468541666698,
+"end": 1243.6826354166697,
+"pool": "sheriff_desk",
+"row": 116,
+"src": {
+"img": "/home/user/Arman-Project-/mailtrain/stock/fsa_c/sheriff_21.jpg"
+}
+},
+{
+"start": 1243.6826354166697,
+"end": 1248.7184166666698,
+"pool": "sheriff_desk",
+"row": 116,
+"src": {
+"img": "/home/user/Arman-Project-/mailtrain/stock/fsa_c/sheriff_15.jpg"
+}
+},
+{
+"start": 1248.7184166666698,
+"end": 1255.0193333333364,
+"pool": "sheriff",
+"row": 117,
+"src": {
+"img": "/home/user/Arman-Project-/mailtrain/stock/fsa_c/sheriff_03.jpg"
+}
+},
+{
+"start": 1255.0193333333364,
+"end": 1261.3202500000032,
+"pool": "sheriff",
+"row": 117,
+"src": {
+"img": "ai/sheriff_0.png"
+}
+},
+{
+"start": 1261.3202500000032,
+"end": 1266.006250000003,
+"pool": "sheriff_desk",
+"row": 118,
+"src": {
+"img": "ai/sheriff_desk_2.png"
+}
+},
+{
+"start": 1266.006250000003,
+"end": 1270.6922500000032,
+"pool": "sheriff_desk",
+"row": 118,
+"src": {
+"img": "ai/sheriff_desk_1.png"
+}
+},
+{
+"start": 1270.6922500000032,
+"end": 1275.3782500000034,
+"pool": "sheriff_desk",
+"row": 118,
+"src": {
+"img": "ai/sheriff_desk_0.png"
+}
+},
+{
+"start": 1275.3782500000034,
+"end": 1280.0642500000033,
+"pool": "sheriff_desk",
+"row": 118,
+"src": {
+"img": "ai/sheriff_desk_1.png"
+},
+"fade_out": 12
+},
+{
+"start": 1280.0642500000033,
+"end": 1281.3642500000033,
+"pool": "black",
+"cut": true,
+"src": {
+"color": 0.0
+}
+},
+{
+"start": 1281.3642500000033,
+"end": 1285.6953125000032,
+"pool": "dark",
+"row": 120,
+"ovs": [
+{
+"kind": "board",
+"img": "comp/board_2.png",
+"t0": 1281.3642500000033,
+"t1": 1290.0263750000033,
+"fx": 0.7,
+"fy": 0.6
+}
+],
+"src": {
+"color": 0.04
+},
+"cut": true,
+"fade_in": 15
+},
+{
+"start": 1285.6953125000032,
+"end": 1290.0263750000033,
+"pool": "dark",
+"row": 120,
+"ovs": [
+{
+"kind": "board",
+"img": "comp/board_2.png",
+"t0": 1281.3642500000033,
+"t1": 1290.0263750000033,
+"fx": 0.7,
+"fy": 0.6
+}
+],
+"src": {
+"color": 0.04
+}
+},
+{
+"start": 1290.0263750000033,
+"end": 1295.3049583333366,
+"pool": "watch",
+"row": 121,
+"src": {
+"img": "ai/watch_2.png"
+}
+},
+{
+"start": 1295.3049583333366,
+"end": 1300.58354166667,
+"pool": "watch",
+"row": 121,
+"src": {
+"img": "ai/watch_0.png"
+}
+},
+{
+"start": 1300.58354166667,
+"end": 1305.8621250000033,
+"pool": "watch",
+"row": 121,
+"src": {
+"img": "ai/watch_1.png"
+}
+},
+{
+"start": 1305.8621250000033,
+"end": 1310.67316666667,
+"pool": "giant_skel",
+"row": 122,
+"src": {
+"img": "ai/giant_skel_2.png"
+}
+},
+{
+"start": 1310.67316666667,
+"end": 1315.4842083333367,
+"pool": "giant_skel",
+"row": 122,
+"src": {
+"img": "ai/thumb_1.png"
+}
+},
+{
+"start": 1315.4842083333367,
+"end": 1320.5849861111144,
+"pool": "soil_layers",
+"row": 123,
+"src": {
+"img": "ai/soil_layers_2.png"
+}
+},
+{
+"start": 1320.5849861111144,
+"end": 1325.6857638888923,
+"pool": "soil_layers",
+"row": 123,
+"src": {
+"img": "/home/user/Arman-Project-/mailtrain/stock/fsa_c/excavation_02.jpg"
+}
+},
+{
+"start": 1325.6857638888923,
+"end": 1330.78654166667,
+"pool": "soil_layers",
+"row": 123,
+"src": {
+"img": "/home/user/Arman-Project-/mailtrain/stock/fsa_c/excavation_04.jpg"
+}
+},
+{
+"start": 1330.78654166667,
+"end": 1335.7804062500034,
+"pool": "dark",
+"row": 124,
+"ovs": [
+{
+"kind": "tag",
+"a": "The question",
+"b": "How did he get there?",
+"t0": 1331.28654166667,
+"t1": 1337.28654166667
+}
+],
+"src": {
+"color": 0.04
+},
+"cut": true
+},
+{
+"start": 1335.7804062500034,
+"end": 1340.7742708333367,
+"pool": "dark",
+"row": 124,
+"ovs": [
+{
+"kind": "board",
+"img": "comp/board_3.png",
+"t0": 1330.78654166667,
+"t1": 1350.7620000000034,
+"fx": 0.5,
+"fy": 0.3
+}
+],
+"src": {
+"color": 0.04
+}
+},
+{
+"start": 1340.7742708333367,
+"end": 1345.76813541667,
+"pool": "dark",
+"row": 124,
+"ovs": [
+{
+"kind": "board",
+"img": "comp/board_3.png",
+"t0": 1330.78654166667,
+"t1": 1350.7620000000034,
+"fx": 0.5,
+"fy": 0.3
+}
+],
+"src": {
+"color": 0.04
+}
+},
+{
+"start": 1345.76813541667,
+"end": 1350.7620000000034,
+"pool": "dark",
+"row": 124,
+"ovs": [
+{
+"kind": "board",
+"img": "comp/board_3.png",
+"t0": 1330.78654166667,
+"t1": 1350.7620000000034,
+"fx": 0.5,
+"fy": 0.3
+}
+],
+"src": {
+"color": 0.04
+}
+},
+{
+"start": 1350.7620000000034,
+"end": 1357.01616666667,
+"pool": "sheriff",
+"row": 125,
+"src": {
+"img": "ai/sheriff_2.png"
+}
+},
+{
+"start": 1357.01616666667,
+"end": 1363.2703333333368,
+"pool": "sheriff",
+"row": 125,
+"src": {
+"img": "/home/user/Arman-Project-/mailtrain/stock/fsa_c/sheriff_12.jpg"
+},
+"fade_out": 12
+},
+{
+"start": 1363.2703333333368,
+"end": 1364.5703333333367,
+"pool": "black",
+"cut": true,
+"src": {
+"color": 0.0
+}
+},
+{
+"start": 1364.5703333333367,
+"end": 1371.2728750000035,
+"pool": "professor",
+"row": 127,
+"src": {
+"img": "ai/professor_0.png"
+},
+"cut": true,
+"fade_in": 15
+},
+{
+"start": 1371.2728750000035,
+"end": 1377.7026250000035,
+"pool": "train_station",
+"row": 128,
+"src": {
+"img": "ai/train_station_1.png"
+}
+},
+{
+"start": 1377.7026250000035,
+"end": 1384.1323750000035,
+"pool": "train_station",
+"row": 128,
+"src": {
+"img": "/home/user/Arman-Project-/mailtrain/stock/fsa_c/depot_16.jpg"
+}
+},
+{
+"start": 1384.1323750000035,
+"end": 1390.0616388888925,
+"pool": "professor",
+"row": 129,
+"src": {
+"img": "stock/fsa_c/professor_02.jpg"
+}
+},
+{
+"start": 1390.0616388888925,
+"end": 1395.9909027777812,
+"pool": "professor",
+"row": 129,
+"src": {
+"img": "stock/fsa_c/professor_17.jpg"
+}
+},
+{
+"start": 1395.9909027777812,
+"end": 1401.9201666666702,
+"pool": "professor",
+"row": 129,
+"src": {
+"img": "ai/professor_2.png"
+}
+},
+{
+"start": 1401.9201666666702,
+"end": 1406.4629027777812,
+"pool": "assistant",
+"row": 130,
+"src": {
+"img": "ai/assistant_2.png"
+}
+},
+{
+"start": 1406.4629027777812,
+"end": 1411.0056388888925,
+"pool": "assistant",
+"row": 130,
+"src": {
+"img": "stock/fsa_c/reporters_02.jpg"
+}
+},
+{
+"start": 1411.0056388888925,
+"end": 1415.5483750000035,
+"pool": "assistant",
+"row": 130,
+"src": {
+"img": "stock/fsa_c/professor_09.jpg"
+}
+},
+{
+"start": 1415.5483750000035,
+"end": 1420.5824027777812,
+"pool": "field_notebook",
+"row": 131,
+"src": {
+"img": "ai/field_notebook_1.png"
+}
+},
+{
+"start": 1420.5824027777812,
+"end": 1425.6164305555592,
+"pool": "field_notebook",
+"row": 131,
+"src": {
+"img": "ai/field_notebook_2.png"
+}
+},
+{
+"start": 1425.6164305555592,
+"end": 1430.650458333337,
+"pool": "field_notebook",
+"row": 131,
+"src": {
+"img": "ai/field_notebook_0.png"
+}
+},
+{
+"start": 1430.650458333337,
+"end": 1436.5824722222258,
+"pool": "field_notebook",
+"row": 132,
+"src": {
+"img": "stock/fsa_c/university_23.jpg"
+}
+},
+{
+"start": 1436.5824722222258,
+"end": 1442.5144861111148,
+"pool": "field_notebook",
+"row": 132,
+"src": {
+"img": "ai/field_notebook_1.png"
+}
+},
+{
+"start": 1442.5144861111148,
+"end": 1448.4465000000037,
+"pool": "field_notebook",
+"row": 132,
+"src": {
+"img": "ai/field_notebook_2.png"
+},
+"fade_out": 12
+},
+{
+"start": 1448.4465000000037,
+"end": 1449.7465000000036,
+"pool": "black",
+"cut": true,
+"src": {
+"color": 0.0
+}
+},
+{
+"start": 1449.7465000000036,
+"end": 1454.5935416666703,
+"pool": "pit_wide",
+"row": 134,
+"src": {
+"img": "/home/user/Arman-Project-/mailtrain/stock/fsa_c/excavation_03.jpg"
+},
+"cut": true,
+"fade_in": 15
+},
+{
+"start": 1454.5935416666703,
+"end": 1459.440583333337,
+"pool": "pit_wide",
+"row": 134,
+"src": {
+"img": "/home/user/Arman-Project-/mailtrain/stock/fsa_c/excavation_00.jpg"
+}
+},
+{
+"start": 1459.440583333337,
+"end": 1464.2876250000036,
+"pool": "pit_wide",
+"row": 134,
+"src": {
+"img": "/home/user/Arman-Project-/mailtrain/stock/fsa_c/excavation_05.jpg"
+}
+},
+{
+"start": 1464.2876250000036,
+"end": 1469.8910416666702,
+"pool": "pit_wide",
+"row": 135,
+"src": {
+"img": "ai/thumb_0.png"
+}
+},
+{
+"start": 1469.8910416666702,
+"end": 1475.494458333337,
+"pool": "pit_wide",
+"row": 135,
+"src": {
+"img": "ai/thumb_1.png"
+}
+},
+{
+"start": 1475.494458333337,
+"end": 1481.0978750000036,
+"pool": "pit_wide",
+"row": 135,
+"src": {
+"img": "ai/thumb_2.png"
+}
+},
+{
+"start": 1481.0978750000036,
+"end": 1486.216583333337,
+"pool": "measuring",
+"row": 136,
+"ovs": [
+{
+"kind": "tag",
+"a": "Stone chamber",
+"b": "14 ft x 9 ft",
+"t0": 1481.5978750000036,
+"t1": 1487.5978750000036
+}
+],
+"src": {
+"img": "ai/measuring_0.png"
+}
+},
+{
+"start": 1486.216583333337,
+"end": 1491.3352916666702,
+"pool": "measuring",
+"row": 136,
+"src": {
+"img": "ai/measuring_2.png"
+}
+},
+{
+"start": 1491.3352916666702,
+"end": 1496.4540000000036,
+"pool": "measuring",
+"row": 136,
+"src": {
+"img": "ai/measuring_1.png"
+}
+},
+{
+"start": 1496.4540000000036,
+"end": 1500.8188472222257,
+"pool": "soil_layers",
+"row": 137,
+"src": {
+"img": "ai/soil_layers_1.png"
+}
+},
+{
+"start": 1500.8188472222257,
+"end": 1505.183694444448,
+"pool": "soil_layers",
+"row": 137,
+"src": {
+"img": "ai/soil_layers_0.png"
+}
+},
+{
+"start": 1505.183694444448,
+"end": 1509.5485416666702,
+"pool": "soil_layers",
+"row": 137,
+"src": {
+"img": "ai/soil_layers_2.png"
+}
+},
+{
+"start": 1509.5485416666702,
+"end": 1513.6567708333369,
+"pool": "giant_skel2",
+"row": 138,
+"src": {
+"img": "ai/giant_skel_1.png"
+}
+},
+{
+"start": 1513.6567708333369,
+"end": 1517.7650000000035,
+"pool": "giant_skel2",
+"row": 138,
+"src": {
+"img": "ai/giant_skel_0.png"
+}
+},
+{
+"start": 1517.7650000000035,
+"end": 1522.9593472222257,
+"pool": "field_notebook",
+"row": 139,
+"ovs": [
+{
+"kind": "tag",
+"a": "Hand",
+"b": "14 inches",
+"t0": 1518.2650000000035,
+"t1": 1524.2650000000035
+}
+],
+"src": {
+"img": "stock/fsa_c/professor_17.jpg"
+}
+},
+{
+"start": 1522.9593472222257,
+"end": 1528.153694444448,
+"pool": "field_notebook",
+"row": 139,
+"src": {
+"img": "ai/field_notebook_0.png"
+}
+},
+{
+"start": 1528.153694444448,
+"end": 1533.3480416666703,
+"pool": "field_notebook",
+"row": 139,
+"src": {
+"img": "stock/fsa_c/university_23.jpg"
+}
+},
+{
+"start": 1533.3480416666703,
+"end": 1538.4004861111148,
+"pool": "giant_skull",
+"row": 140,
+"src": {
+"img": "ai/giant_skull_0.png"
+}
+},
+{
+"start": 1538.4004861111148,
+"end": 1543.452930555559,
+"pool": "giant_skull",
+"row": 140,
+"src": {
+"img": "ai/giant_skull_1.png"
+}
+},
+{
+"start": 1543.452930555559,
+"end": 1548.5053750000036,
+"pool": "giant_skull",
+"row": 140,
+"src": {
+"img": "ai/giant_skull_2.png"
+},
+"fade_out": 12
+},
+{
+"start": 1548.5053750000036,
+"end": 1549.8053750000036,
+"pool": "black",
+"cut": true,
+"src": {
+"color": 0.0
+}
+},
+{
+"start": 1549.8053750000036,
+"end": 1554.480833333337,
+"pool": "pit_crowd",
+"row": 142,
+"src": {
+"img": "stock/fsa_c/husking_18.jpg"
+},
+"cut": true,
+"fade_in": 15
+},
+{
+"start": 1554.480833333337,
+"end": 1559.418305555559,
+"pool": "newspaper",
+"row": 143,
+"src": {
+"img": "ai/newspaper_1.png"
+}
+},
+{
+"start": 1559.418305555559,
+"end": 1564.3557777777814,
+"pool": "newspaper",
+"row": 143,
+"src": {
+"img": "ai/newspaper_0.png"
+}
+},
+{
+"start": 1564.3557777777814,
+"end": 1569.2932500000036,
+"pool": "newspaper",
+"row": 143,
+"src": {
+"img": "ai/newspaper_2.png"
+}
+},
+{
+"start": 1569.2932500000036,
+"end": 1574.7344375000037,
+"pool": "reporters",
+"row": 144,
+"src": {
+"img": "ai/reporters_2.png"
+}
+},
+{
+"start": 1574.7344375000037,
+"end": 1580.1756250000037,
+"pool": "reporters",
+"row": 144,
+"src": {
+"img": "ai/reporters_0.png"
+}
+},
+{
+"start": 1580.1756250000037,
+"end": 1584.7551388888926,
+"pool": "pit_crowd",
+"row": 145,
+"src": {
+"img": "stock/fsa_c/nebraska_09.jpg"
+}
+},
+{
+"start": 1584.7551388888926,
+"end": 1589.3346527777815,
+"pool": "pit_crowd",
+"row": 145,
+"src": {
+"img": "stock/fsa_c/nebraska_26.jpg"
+}
+},
+{
+"start": 1589.3346527777815,
+"end": 1593.9141666666703,
+"pool": "pit_crowd",
+"row": 145,
+"src": {
+"img": "/home/user/Arman-Project-/mailtrain/stock/fsa_c/crowd_09.jpg"
+}
+},
+{
+"start": 1593.9141666666703,
+"end": 1599.0018888888926,
+"pool": "lantern_pit",
+"row": 146,
+"src": {
+"img": "ai/lantern_pit_0.png"
+}
+},
+{
+"start": 1599.0018888888926,
+"end": 1604.0896111111147,
+"pool": "lantern_pit",
+"row": 146,
+"src": {
+"img": "ai/lantern_pit_2.png"
+}
+},
+{
+"start": 1604.0896111111147,
+"end": 1609.177333333337,
+"pool": "lantern_pit",
+"row": 146,
+"src": {
+"img": "ai/lantern_pit_1.png"
+}
+},
+{
+"start": 1609.177333333337,
+"end": 1614.4759305555592,
+"pool": "ellie_writing",
+"row": 147,
+"src": {
+"img": "stock/fsa_c/diary_05.jpg"
+}
+},
+{
+"start": 1614.4759305555592,
+"end": 1619.7745277777815,
+"pool": "ellie_writing",
+"row": 147,
+"src": {
+"img": "stock/fsa_c/girl_11.jpg"
+}
+},
+{
+"start": 1619.7745277777815,
+"end": 1625.0731250000038,
+"pool": "ellie_writing",
+"row": 147,
+"src": {
+"img": "stock/fsa_c/girl_14.jpg"
+}
+},
+{
+"start": 1625.0731250000038,
+"end": 1630.8106458333373,
+"pool": "ellie_writing",
+"row": 148,
+"src": {
+"img": "ai/ellie_writing_0.png"
+}
+},
+{
+"start": 1630.8106458333373,
+"end": 1636.5481666666706,
+"pool": "ellie_writing",
+"row": 148,
+"src": {
+"img": "stock/fsa_c/diary_02.jpg"
+},
+"fade_out": 12
+},
+{
+"start": 1636.5481666666706,
+"end": 1637.8481666666705,
+"pool": "black",
+"cut": true,
+"src": {
+"color": 0.0
+}
+},
+{
+"start": 1637.8481666666705,
+"end": 1642.419750000004,
+"pool": "eastern_men",
+"row": 150,
+"src": {
+"img": "stock/fsa_c/train_03.jpg"
+},
+"cut": true,
+"fade_in": 15
+},
+{
+"start": 1642.419750000004,
+"end": 1648.1467083333373,
+"pool": "eastern_men",
+"row": 151,
+"src": {
+"img": "stock/fsa_c/reporters_23.jpg"
+}
+},
+{
+"start": 1648.1467083333373,
+"end": 1653.8736666666705,
+"pool": "eastern_men",
+"row": 151,
+"src": {
+"img": "stock/fsa_c/reporters_11.jpg"
+}
+},
+{
+"start": 1653.8736666666705,
+"end": 1658.5079687500038,
+"pool": "eastern_men",
+"row": 152,
+"src": {
+"img": "ai/eastern_men_1.png"
+}
+},
+{
+"start": 1658.5079687500038,
+"end": 1663.142270833337,
+"pool": "eastern_men",
+"row": 152,
+"src": {
+"img": "ai/eastern_men_0.png"
+}
+},
+{
+"start": 1663.142270833337,
+"end": 1667.7765729166706,
+"pool": "eastern_men",
+"row": 152,
+"src": {
+"img": "ai/eastern_men_2.png"
+}
+},
+{
+"start": 1667.7765729166706,
+"end": 1672.410875000004,
+"pool": "eastern_men",
+"row": 152,
+"src": {
+"img": "stock/fsa_c/train_03.jpg"
+}
+},
+{
+"start": 1672.410875000004,
+"end": 1678.1310555555594,
+"pool": "eastern_men",
+"row": 153,
+"src": {
+"img": "stock/fsa_c/reporters_23.jpg"
+}
+},
+{
+"start": 1678.1310555555594,
+"end": 1683.851236111115,
+"pool": "eastern_men",
+"row": 153,
+"src": {
+"img": "stock/fsa_c/reporters_11.jpg"
+},
+"cut": true
+},
+{
+"start": 1683.851236111115,
+"end": 1689.5714166666705,
+"pool": "eastern_men",
+"row": 153,
+"src": {
+"img": "ai/eastern_men_1.png"
+}
+},
+{
+"start": 1689.5714166666705,
+"end": 1694.3544166666707,
+"pool": "kitchen",
+"row": 154,
+"src": {
+"vid": "stock/films/wheatfarmer.mp4",
+"t": 403.2,
+"t1": 410
+}
+},
+{
+"start": 1694.3544166666707,
+"end": 1699.7793750000042,
+"pool": "eastern_men",
+"row": 155,
+"src": {
+"img": "ai/eastern_men_0.png"
+}
+},
+{
+"start": 1699.7793750000042,
+"end": 1705.2043333333374,
+"pool": "eastern_men",
+"row": 155,
+"src": {
+"img": "ai/eastern_men_2.png"
+}
+},
+{
+"start": 1705.2043333333374,
+"end": 1708.0015000000042,
+"pool": "kitchen",
+"row": 156,
+"src": {
+"img": "stock/fsa_c/nebfamily_11.jpg"
+}
+},
+{
+"start": 1708.0015000000042,
+"end": 1714.3476666666709,
+"pool": "eastern_men",
+"row": 157,
+"src": {
+"img": "stock/fsa_c/train_03.jpg"
+}
+},
+{
+"start": 1714.3476666666709,
+"end": 1720.6938333333376,
+"pool": "eastern_men",
+"row": 157,
+"src": {
+"img": "stock/fsa_c/reporters_23.jpg"
+}
+},
+{
+"start": 1720.6938333333376,
+"end": 1725.7422083333377,
+"pool": "kitchen",
+"row": 158,
+"src": {
+"img": "ai/kitchen_lamp_2.png"
+},
+"fade_out": 12
+},
+{
+"start": 1725.7422083333377,
+"end": 1727.0422083333376,
+"pool": "black",
+"cut": true,
+"src": {
+"color": 0.0
+}
+},
+{
+"start": 1727.0422083333376,
+"end": 1731.2131250000043,
+"pool": "lantern_pit",
+"row": 160,
+"src": {
+"img": "ai/lantern_pit_0.png"
+},
+"cut": true,
+"fade_in": 15
+},
+{
+"start": 1731.2131250000043,
+"end": 1736.3657222222266,
+"pool": "lantern_pit",
+"row": 161,
+"src": {
+"img": "ai/lantern_pit_2.png"
+}
+},
+{
+"start": 1736.3657222222266,
+"end": 1741.5183194444487,
+"pool": "lantern_pit",
+"row": 161,
+"src": {
+"img": "ai/lantern_pit_1.png"
+}
+},
+{
+"start": 1741.5183194444487,
+"end": 1746.670916666671,
+"pool": "lantern_pit",
+"row": 161,
+"src": {
+"img": "ai/lantern_pit_0.png"
+}
+},
+{
+"start": 1746.670916666671,
+"end": 1751.3666250000044,
+"pool": "night_farm",
+"row": 162,
+"src": {
+"img": "ai/night_farm_1.png"
+}
+},
+{
+"start": 1751.3666250000044,
+"end": 1756.0623333333376,
+"pool": "night_farm",
+"row": 162,
+"src": {
+"img": "stock/fsa_c/nebraska_20.jpg"
+}
+},
+{
+"start": 1756.0623333333376,
+"end": 1760.758041666671,
+"pool": "night_farm",
+"row": 162,
+"src": {
+"img": "ai/night_farm_0.png"
+}
+},
+{
+"start": 1760.758041666671,
+"end": 1765.9077083333377,
+"pool": "sheriff_desk",
+"row": 163,
+"src": {
+"img": "/home/user/Arman-Project-/mailtrain/stock/fsa_c/sheriff_22.jpg"
+}
+},
+{
+"start": 1765.9077083333377,
+"end": 1771.0573750000044,
+"pool": "sheriff_desk",
+"row": 163,
+"src": {
+"img": "/home/user/Arman-Project-/mailtrain/stock/fsa_c/sheriff_14.jpg"
+}
+},
+{
+"start": 1771.0573750000044,
+"end": 1776.207041666671,
+"pool": "sheriff_desk",
+"row": 163,
+"src": {
+"img": "/home/user/Arman-Project-/mailtrain/stock/fsa_c/sheriff_21.jpg"
+}
+},
+{
+"start": 1776.207041666671,
+"end": 1781.3567083333378,
+"pool": "sheriff_desk",
+"row": 163,
+"src": {
+"img": "/home/user/Arman-Project-/mailtrain/stock/fsa_c/sheriff_15.jpg"
+}
+},
+{
+"start": 1781.3567083333378,
+"end": 1785.7859583333377,
+"pool": "sheriff",
+"row": 164,
+"src": {
+"img": "/home/user/Arman-Project-/mailtrain/stock/fsa_c/sheriff_04.jpg"
+}
+},
+{
+"start": 1785.7859583333377,
+"end": 1790.2152083333378,
+"pool": "sheriff",
+"row": 164,
+"src": {
+"img": "/home/user/Arman-Project-/mailtrain/stock/fsa_c/sheriff_07.jpg"
+}
+},
+{
+"start": 1790.2152083333378,
+"end": 1794.6444583333378,
+"pool": "sheriff",
+"row": 164,
+"src": {
+"img": "ai/sheriff_desk_1.png"
+},
+"fade_out": 12
+},
+{
+"start": 1794.6444583333378,
+"end": 1795.9444583333377,
+"pool": "black",
+"cut": true,
+"src": {
+"color": 0.0
+}
+},
+{
+"start": 1795.9444583333377,
+"end": 1803.3095000000044,
+"pool": "professor",
+"row": 166,
+"src": {
+"img": "stock/fsa_c/professor_15.jpg"
+},
+"cut": true,
+"fade_in": 15
+},
+{
+"start": 1803.3095000000044,
+"end": 1809.1935833333378,
+"pool": "professor",
+"row": 167,
+"src": {
+"img": "ai/professor_1.png"
+}
+},
+{
+"start": 1809.1935833333378,
+"end": 1815.0776666666711,
+"pool": "professor",
+"row": 167,
+"src": {
+"img": "stock/fsa_c/professor_05.jpg"
+}
+},
+{
+"start": 1815.0776666666711,
+"end": 1820.6962291666712,
+"pool": "measuring",
+"row": 168,
+"src": {
+"img": "ai/measuring_0.png"
+}
+},
+{
+"start": 1820.6962291666712,
+"end": 1826.3147916666712,
+"pool": "measuring",
+"row": 168,
+"src": {
+"img": "ai/measuring_2.png"
+}
+},
+{
+"start": 1826.3147916666712,
+"end": 1831.933354166671,
+"pool": "measuring",
+"row": 168,
+"src": {
+"img": "ai/measuring_1.png"
+}
+},
+{
+"start": 1831.933354166671,
+"end": 1837.551916666671,
+"pool": "measuring",
+"row": 168,
+"src": {
+"img": "ai/measuring_0.png"
+}
+},
+{
+"start": 1837.551916666671,
+"end": 1842.8904062500044,
+"pool": "museum",
+"row": 169,
+"src": {
+"img": "ai/museum_0.png"
+}
+},
+{
+"start": 1842.8904062500044,
+"end": 1848.228895833338,
+"pool": "museum",
+"row": 169,
+"src": {
+"img": "stock/fsa_c/skeleton_04.jpg"
+}
+},
+{
+"start": 1848.228895833338,
+"end": 1853.5673854166712,
+"pool": "museum",
+"row": 169,
+"src": {
+"img": "ai/museum_2.png"
+}
+},
+{
+"start": 1853.5673854166712,
+"end": 1858.9058750000045,
+"pool": "museum",
+"row": 169,
+"src": {
+"img": "ai/thumb2_1.png"
+}
+},
+{
+"start": 1858.9058750000045,
+"end": 1864.94768055556,
+"pool": "chamber",
+"row": 170,
+"src": {
+"img": "ai/chamber_0.png"
+}
+},
+{
+"start": 1864.94768055556,
+"end": 1870.9894861111156,
+"pool": "chamber",
+"row": 170,
+"src": {
+"img": "ai/chamber_2.png"
+}
+},
+{
+"start": 1870.9894861111156,
+"end": 1877.0312916666712,
+"pool": "chamber",
+"row": 170,
+"src": {
+"img": "ai/chamber_1.png"
+}
+},
+{
+"start": 1877.0312916666712,
+"end": 1881.3830277777824,
+"pool": "field_notebook",
+"row": 171,
+"src": {
+"img": "ai/field_notebook_1.png"
+}
+},
+{
+"start": 1881.3830277777824,
+"end": 1885.7347638888934,
+"pool": "field_notebook",
+"row": 171,
+"src": {
+"img": "ai/field_notebook_2.png"
+}
+},
+{
+"start": 1885.7347638888934,
+"end": 1890.0865000000047,
+"pool": "field_notebook",
+"row": 171,
+"src": {
+"img": "stock/fsa_c/professor_17.jpg"
+},
+"fade_out": 12
+},
+{
+"start": 1890.0865000000047,
+"end": 1891.3865000000046,
+"pool": "black",
+"cut": true,
+"src": {
+"color": 0.0
+}
+},
+{
+"start": 1891.3865000000046,
+"end": 1893.6561666666714,
+"pool": "church",
+"row": 173,
+"src": {
+"img": "/home/user/Arman-Project-/mailtrain/stock/fsa_c/church_00.jpg"
+},
+"cut": true,
+"fade_in": 15
+},
+{
+"start": 1893.6561666666714,
+"end": 1899.107111111116,
+"pool": "pastor",
+"row": 174,
+"src": {
+"img": "stock/fsa_c/pastor2_16.jpg"
+}
+},
+{
+"start": 1899.107111111116,
+"end": 1904.5580555555603,
+"pool": "pastor",
+"row": 174,
+"src": {
+"img": "ai/pastor_1.png"
+}
+},
+{
+"start": 1904.5580555555603,
+"end": 1910.0090000000048,
+"pool": "pastor",
+"row": 174,
+"src": {
+"img": "ai/pastor_0.png"
+}
+},
+{
+"start": 1910.0090000000048,
+"end": 1915.9000000000049,
+"pool": "pastor",
+"row": 175,
+"src": {
+"img": "stock/fsa_c/pastor2_04.jpg"
+}
+},
+{
+"start": 1915.9000000000049,
+"end": 1921.791000000005,
+"pool": "pastor",
+"row": 175,
+"src": {
+"img": "ai/pastor_2.png"
+}
+},
+{
+"start": 1921.791000000005,
+"end": 1927.141361111116,
+"pool": "church",
+"row": 176,
+"src": {
+"img": "stock/fsa_c/pastor_05.jpg"
+}
+},
+{
+"start": 1927.141361111116,
+"end": 1932.491722222227,
+"pool": "church",
+"row": 176,
+"src": {
+"img": "stock/fsa_c/pastor_06.jpg"
+}
+},
+{
+"start": 1932.491722222227,
+"end": 1937.8420833333382,
+"pool": "church",
+"row": 176,
+"src": {
+"img": "stock/fsa_c/pastor2_28.jpg"
+}
+},
+{
+"start": 1937.8420833333382,
+"end": 1942.778750000005,
+"pool": "pastor",
+"row": 177,
+"src": {
+"img": "stock/fsa_c/pastor_21.jpg"
+}
+},
+{
+"start": 1942.778750000005,
+"end": 1947.7154166666714,
+"pool": "pastor",
+"row": 177,
+"src": {
+"img": "stock/fsa_c/pastor_22.jpg"
+}
+},
+{
+"start": 1947.7154166666714,
+"end": 1952.6520833333382,
+"pool": "pastor",
+"row": 177,
+"src": {
+"img": "stock/fsa_c/pastor2_16.jpg"
+}
+},
+{
+"start": 1952.6520833333382,
+"end": 1957.7299444444493,
+"pool": "ellie_writing",
+"row": 178,
+"src": {
+"img": "stock/fsa_c/girl_26.jpg"
+}
+},
+{
+"start": 1957.7299444444493,
+"end": 1962.8078055555604,
+"pool": "ellie_writing",
+"row": 178,
+"src": {
+"img": "ai/ellie_writing_1.png"
+}
+},
+{
+"start": 1962.8078055555604,
+"end": 1967.8856666666716,
+"pool": "ellie_writing",
+"row": 178,
+"src": {
+"img": "ai/ellie_writing_2.png"
+},
+"fade_out": 12
+},
+{
+"start": 1967.8856666666716,
+"end": 1969.1856666666715,
+"pool": "black",
+"cut": true,
+"src": {
+"color": 0.0
+}
+},
+{
+"start": 1969.1856666666715,
+"end": 1972.5886250000049,
+"pool": "smalltown",
+"row": 180,
+"src": {
+"img": "/home/user/Arman-Project-/mailtrain/stock/fsa_c/smalltown_09.jpg"
+},
+"cut": true,
+"fade_in": 15
+},
+{
+"start": 1972.5886250000049,
+"end": 1977.857236111116,
+"pool": "smalltown",
+"row": 181,
+"src": {
+"img": "/home/user/Arman-Project-/mailtrain/stock/fsa_c/grainelevator_06.jpg"
+}
+},
+{
+"start": 1977.857236111116,
+"end": 1983.125847222227,
+"pool": "smalltown",
+"row": 181,
+"src": {
+"img": "/home/user/Arman-Project-/mailtrain/stock/fsa_c/smalltown_00.jpg"
+}
+},
+{
+"start": 1983.125847222227,
+"end": 1988.3944583333382,
+"pool": "smalltown",
+"row": 181,
+"src": {
+"img": "/home/user/Arman-Project-/mailtrain/stock/fsa_c/smalltown_24.jpg"
+}
+},
+{
+"start": 1988.3944583333382,
+"end": 1993.4616527777828,
+"pool": "newspaper",
+"row": 182,
+"src": {
+"img": "/home/user/Arman-Project-/mailtrain/stock/fsa_c/newspaper_24.jpg"
+}
+},
+{
+"start": 1993.4616527777828,
+"end": 1998.5288472222271,
+"pool": "newspaper",
+"row": 182,
+"src": {
+"img": "/home/user/Arman-Project-/mailtrain/stock/fsa_c/newspaper_22.jpg"
+}
+},
+{
+"start": 1998.5288472222271,
+"end": 2003.5960416666717,
+"pool": "newspaper",
+"row": 182,
+"src": {
+"img": "/home/user/Arman-Project-/mailtrain/stock/fsa_c/newspaper_12.jpg"
+}
+},
+{
+"start": 2003.5960416666717,
+"end": 2008.9929722222273,
+"pool": "crowd",
+"row": 183,
+"src": {
+"img": "/home/user/Arman-Project-/mailtrain/stock/fsa_c/crowd_13.jpg"
+}
+},
+{
+"start": 2008.9929722222273,
+"end": 2014.3899027777827,
+"pool": "crowd",
+"row": 183,
+"src": {
+"img": "ai/pit_crowd_1.png"
+}
+},
+{
+"start": 2014.3899027777827,
+"end": 2019.7868333333383,
+"pool": "crowd",
+"row": 183,
+"src": {
+"img": "stock/fsa_c/nebraska_27.jpg"
+}
+},
+{
+"start": 2019.7868333333383,
+"end": 2025.891625000005,
+"pool": "greta",
+"row": 184,
+"src": {
+"img": "/home/user/Arman-Project-/mailtrain/stock/fsa_c/farmwife_02.jpg"
+}
+},
+{
+"start": 2025.891625000005,
+"end": 2031.719250000005,
+"pool": "ellie_writing",
+"row": 185,
+"src": {
+"img": "stock/fsa_c/diary_05.jpg"
+},
+"cut": true
+},
+{
+"start": 2031.719250000005,
+"end": 2037.546875000005,
+"pool": "ellie_writing",
+"row": 185,
+"src": {
+"img": "stock/fsa_c/girl_11.jpg"
+}
+},
+{
+"start": 2037.546875000005,
+"end": 2043.3745000000051,
+"pool": "ellie_writing",
+"row": 185,
+"src": {
+"img": "stock/fsa_c/girl_14.jpg"
+},
+"fade_out": 12
+},
+{
+"start": 2043.3745000000051,
+"end": 2044.674500000005,
+"pool": "black",
+"cut": true,
+"src": {
+"color": 0.0
+}
+},
+{
+"start": 2044.674500000005,
+"end": 2050.065708333338,
+"pool": "field_notebook",
+"row": 187,
+"src": {
+"img": "ai/field_notebook_0.png"
+},
+"cut": true,
+"fade_in": 15
+},
+{
+"start": 2050.065708333338,
+"end": 2054.795569444449,
+"pool": "pocket_diary",
+"row": 188,
+"src": {
+"img": "ai/diary_page_1.png"
+}
+},
+{
+"start": 2054.795569444449,
+"end": 2059.5254305555604,
+"pool": "pocket_diary",
+"row": 188,
+"src": {
+"img": "ai/pocket_diary_2.png"
+}
+},
+{
+"start": 2059.5254305555604,
+"end": 2064.2552916666714,
+"pool": "pocket_diary",
+"row": 188,
+"src": {
+"img": "ai/diary_page_0.png"
+}
+},
+{
+"start": 2064.2552916666714,
+"end": 2069.7820277777823,
+"pool": "assistant",
+"row": 189,
+"src": {
+"img": "ai/assistant_0.png"
+}
+},
+{
+"start": 2069.7820277777823,
+"end": 2075.3087638888937,
+"pool": "assistant",
+"row": 189,
+"src": {
+"img": "ai/assistant_1.png"
+}
+},
+{
+"start": 2075.3087638888937,
+"end": 2080.8355000000047,
+"pool": "assistant",
+"row": 189,
+"src": {
+"img": "stock/fsa_c/reporters_24.jpg"
+}
+},
+{
+"start": 2080.8355000000047,
+"end": 2085.7386527777826,
+"pool": "ellie_writing",
+"row": 190,
+"src": {
+"img": "ai/ellie_writing_0.png"
+}
+},
+{
+"start": 2085.7386527777826,
+"end": 2090.64180555556,
+"pool": "ellie_writing",
+"row": 190,
+"src": {
+"img": "stock/fsa_c/diary_02.jpg"
+}
+},
+{
+"start": 2090.64180555556,
+"end": 2095.544958333338,
+"pool": "ellie_writing",
+"row": 190,
+"src": {
+"img": "stock/fsa_c/girl_26.jpg"
+}
+},
+{
+"start": 2095.544958333338,
+"end": 2100.8072083333377,
+"pool": "pocket_diary",
+"row": 191,
+"src": {
+"img": "ai/pocket_diary_1.png"
+}
+},
+{
+"start": 2100.8072083333377,
+"end": 2106.069458333338,
+"pool": "pocket_diary",
+"row": 191,
+"src": {
+"img": "ai/diary_page_2.png"
+}
+},
+{
+"start": 2106.069458333338,
+"end": 2111.3317083333377,
+"pool": "pocket_diary",
+"row": 191,
+"src": {
+"img": "ai/pocket_diary_0.png"
+}
+},
+{
+"start": 2111.3317083333377,
+"end": 2117.5633333333376,
+"pool": "diary_page",
+"row": 192,
+"src": {
+"img": "ai/pocket_diary_0.png"
+}
+},
+{
+"start": 2117.5633333333376,
+"end": 2123.7949583333375,
+"pool": "diary_page",
+"row": 192,
+"src": {
+"img": "ai/diary_page_0.png"
+}
+},
+{
+"start": 2123.7949583333375,
+"end": 2128.6039444444486,
+"pool": "greta",
+"row": 193,
+"src": {
+"img": "ai/greta_2.png"
+}
+},
+{
+"start": 2128.6039444444486,
+"end": 2133.4129305555593,
+"pool": "greta",
+"row": 193,
+"src": {
+"img": "stock/fsa_c/nebfamily_03.jpg"
+}
+},
+{
+"start": 2133.4129305555593,
+"end": 2138.2219166666705,
+"pool": "greta",
+"row": 193,
+"src": {
+"img": "/home/user/Arman-Project-/mailtrain/stock/fsa_c/farmwife_16.jpg"
+},
+"fade_out": 12
+},
+{
+"start": 2138.2219166666705,
+"end": 2139.5219166666707,
+"pool": "black",
+"cut": true,
+"src": {
+"color": 0.0
+}
+},
+{
+"start": 2139.5219166666707,
+"end": 2144.927687500004,
+"pool": "diary_page",
+"row": 195,
+"src": {
+"img": "ai/pocket_diary_2.png"
+},
+"cut": true,
+"fade_in": 15
+},
+{
+"start": 2144.927687500004,
+"end": 2150.333458333337,
+"pool": "diary_page",
+"row": 195,
+"src": {
+"img": "ai/diary_page_1.png"
+}
+},
+{
+"start": 2150.333458333337,
+"end": 2156.794395833337,
+"pool": "diary_page",
+"row": 196,
+"src": {
+"img": "ai/pocket_diary_0.png"
+}
+},
+{
+"start": 2156.794395833337,
+"end": 2163.255333333337,
+"pool": "diary_page",
+"row": 196,
+"src": {
+"img": "ai/diary_page_0.png"
+}
+},
+{
+"start": 2163.255333333337,
+"end": 2169.0116041666706,
+"pool": "diary_page",
+"row": 197,
+"src": {
+"img": "ai/pocket_diary_2.png"
+}
+},
+{
+"start": 2169.0116041666706,
+"end": 2174.7678750000036,
+"pool": "diary_page",
+"row": 197,
+"src": {
+"img": "ai/diary_page_2.png"
+}
+},
+{
+"start": 2174.7678750000036,
+"end": 2180.0429375000035,
+"pool": "diary_page",
+"row": 198,
+"src": {
+"img": "ai/pocket_diary_1.png"
+}
+},
+{
+"start": 2180.0429375000035,
+"end": 2185.3180000000034,
+"pool": "diary_page",
+"row": 198,
+"src": {
+"img": "ai/diary_page_1.png"
+}
+},
+{
+"start": 2185.3180000000034,
+"end": 2190.3271805555587,
+"pool": "diary_page",
+"row": 199,
+"src": {
+"img": "ai/pocket_diary_0.png"
+}
+},
+{
+"start": 2190.3271805555587,
+"end": 2195.3363611111145,
+"pool": "diary_page",
+"row": 199,
+"src": {
+"img": "ai/diary_page_0.png"
+}
+},
+{
+"start": 2195.3363611111145,
+"end": 2200.3455416666698,
+"pool": "diary_page",
+"row": 199,
+"src": {
+"img": "ai/pocket_diary_2.png"
+}
+},
+{
+"start": 2200.3455416666698,
+"end": 2205.661083333336,
+"pool": "diary_page",
+"row": 200,
+"src": {
+"img": "ai/diary_page_2.png"
+}
+},
+{
+"start": 2205.661083333336,
+"end": 2210.976625000003,
+"pool": "diary_page",
+"row": 200,
+"src": {
+"img": "ai/pocket_diary_1.png"
+}
+},
+{
+"start": 2210.976625000003,
+"end": 2216.8809166666697,
+"pool": "diary_page",
+"row": 201,
+"src": {
+"img": "ai/diary_page_1.png"
+}
+},
+{
+"start": 2216.8809166666697,
+"end": 2222.785208333336,
+"pool": "diary_page",
+"row": 201,
+"src": {
+"img": "ai/pocket_diary_0.png"
+}
+},
+{
+"start": 2222.785208333336,
+"end": 2224.880041666669,
+"pool": "diary_page",
+"row": 202,
+"src": {
+"img": "ai/diary_page_0.png"
+},
+"fade_out": 12
+},
+{
+"start": 2224.880041666669,
+"end": 2226.1800416666692,
+"pool": "black",
+"cut": true,
+"src": {
+"color": 0.0
+}
+},
+{
+"start": 2226.1800416666692,
+"end": 2232.2087291666694,
+"pool": "kitchen",
+"row": 204,
+"src": {
+"img": "ai/kitchen_2.png"
+},
+"cut": true,
+"fade_in": 15
+},
+{
+"start": 2232.2087291666694,
+"end": 2238.237416666669,
+"pool": "kitchen",
+"row": 204,
+"src": {
+"img": "ai/kitchen_1.png"
+}
+},
+{
+"start": 2238.237416666669,
+"end": 2242.8338125000023,
+"pool": "kitchen",
+"row": 205,
+"src": {
+"img": "ai/kitchen_0.png"
+}
+},
+{
+"start": 2242.8338125000023,
+"end": 2247.4302083333355,
+"pool": "kitchen",
+"row": 205,
+"src": {
+"img": "stock/fsa_c/nebfamily_10.jpg"
+}
+},
+{
+"start": 2247.4302083333355,
+"end": 2253.867250000002,
+"pool": "night_farm",
+"row": 206,
+"src": {
+"img": "stock/fsa_c/nebfarmer_10.jpg"
+}
+},
+{
+"start": 2253.867250000002,
+"end": 2259.07377777778,
+"pool": "ellie_writing",
+"row": 207,
+"src": {
+"img": "ai/ellie_writing_1.png"
+}
+},
+{
+"start": 2259.07377777778,
+"end": 2264.2803055555573,
+"pool": "ellie_writing",
+"row": 207,
+"src": {
+"img": "ai/ellie_writing_2.png"
+}
+},
+{
+"start": 2264.2803055555573,
+"end": 2269.486833333335,
+"pool": "ellie_writing",
+"row": 207,
+"src": {
+"img": "stock/fsa_c/diary_05.jpg"
+},
+"fade_out": 12
+},
+{
+"start": 2269.486833333335,
+"end": 2270.7868333333354,
+"pool": "black",
+"cut": true,
+"src": {
+"color": 0.0
+}
+},
+{
+"start": 2270.7868333333354,
+"end": 2275.3429305555574,
+"pool": "sheriff_desk",
+"row": 209,
+"src": {
+"img": "ai/sheriff_desk_2.png"
+},
+"cut": true,
+"fade_in": 15
+},
+{
+"start": 2275.3429305555574,
+"end": 2279.89902777778,
+"pool": "sheriff_desk",
+"row": 209,
+"src": {
+"img": "ai/sheriff_desk_0.png"
+}
+},
+{
+"start": 2279.89902777778,
+"end": 2284.4551250000018,
+"pool": "sheriff_desk",
+"row": 209,
+"src": {
+"img": "ai/sheriff_desk_1.png"
+}
+},
+{
+"start": 2284.4551250000018,
+"end": 2288.8962777777797,
+"pool": "sheriff_desk",
+"row": 210,
+"src": {
+"img": "/home/user/Arman-Project-/mailtrain/stock/fsa_c/sheriff_22.jpg"
+}
+},
+{
+"start": 2288.8962777777797,
+"end": 2293.337430555557,
+"pool": "sheriff_desk",
+"row": 210,
+"src": {
+"img": "/home/user/Arman-Project-/mailtrain/stock/fsa_c/sheriff_14.jpg"
+}
+},
+{
+"start": 2293.337430555557,
+"end": 2297.778583333335,
+"pool": "sheriff_desk",
+"row": 210,
+"src": {
+"img": "/home/user/Arman-Project-/mailtrain/stock/fsa_c/sheriff_21.jpg"
+}
+},
+{
+"start": 2297.778583333335,
+"end": 2303.6443750000017,
+"pool": "sheriff",
+"row": 211,
+"src": {
+"img": "ai/sheriff_1.png"
+}
+},
+{
+"start": 2303.6443750000017,
+"end": 2309.5101666666683,
+"pool": "sheriff",
+"row": 211,
+"src": {
+"img": "/home/user/Arman-Project-/mailtrain/stock/fsa_c/sheriff_01.jpg"
+}
+},
+{
+"start": 2309.5101666666683,
+"end": 2315.798770833335,
+"pool": "eastern_men",
+"row": 212,
+"src": {
+"img": "stock/fsa_c/reporters_11.jpg"
+}
+},
+{
+"start": 2315.798770833335,
+"end": 2322.0873750000014,
+"pool": "eastern_men",
+"row": 212,
+"src": {
+"img": "ai/eastern_men_1.png"
+}
+},
+{
+"start": 2322.0873750000014,
+"end": 2326.539180555557,
+"pool": "dark",
+"row": 213,
+"ovs": [
+{
+"kind": "board",
+"img": "comp/board_4.png",
+"t0": 2322.0873750000014,
+"t1": 2335.4427916666677,
+"fx": 0.2,
+"fy": 0.7
+}
+],
+"src": {
+"color": 0.04
+}
+},
+{
+"start": 2326.539180555557,
+"end": 2330.9909861111123,
+"pool": "dark",
+"row": 213,
+"ovs": [
+{
+"kind": "board",
+"img": "comp/board_4.png",
+"t0": 2322.0873750000014,
+"t1": 2335.4427916666677,
+"fx": 0.2,
+"fy": 0.7
+}
+],
+"src": {
+"color": 0.04
+}
+},
+{
+"start": 2330.9909861111123,
+"end": 2335.4427916666677,
+"pool": "dark",
+"row": 213,
+"ovs": [
+{
+"kind": "board",
+"img": "comp/board_4.png",
+"t0": 2322.0873750000014,
+"t1": 2335.4427916666677,
+"fx": 0.2,
+"fy": 0.7
+}
+],
+"src": {
+"color": 0.04
+}
+},
+{
+"start": 2335.4427916666677,
+"end": 2341.061847222223,
+"pool": "sheriff",
+"row": 214,
+"src": {
+"img": "/home/user/Arman-Project-/mailtrain/stock/fsa_c/sheriff_03.jpg"
+}
+},
+{
+"start": 2341.061847222223,
+"end": 2346.680902777779,
+"pool": "sheriff",
+"row": 214,
+"src": {
+"img": "ai/sheriff_0.png"
+}
+},
+{
+"start": 2346.680902777779,
+"end": 2352.2999583333344,
+"pool": "sheriff",
+"row": 214,
+"src": {
+"img": "ai/sheriff_2.png"
+}
+},
+{
+"start": 2352.2999583333344,
+"end": 2356.868027777779,
+"pool": "sheriff",
+"row": 215,
+"src": {
+"img": "/home/user/Arman-Project-/mailtrain/stock/fsa_c/sheriff_12.jpg"
+}
+},
+{
+"start": 2356.868027777779,
+"end": 2361.436097222223,
+"pool": "sheriff",
+"row": 215,
+"src": {
+"img": "/home/user/Arman-Project-/mailtrain/stock/fsa_c/sheriff_04.jpg"
+}
+},
+{
+"start": 2361.436097222223,
+"end": 2366.0041666666675,
+"pool": "sheriff",
+"row": 215,
+"src": {
+"img": "/home/user/Arman-Project-/mailtrain/stock/fsa_c/sheriff_07.jpg"
+}
+},
+{
+"start": 2366.0041666666675,
+"end": 2371.421736111112,
+"pool": "sheriff_desk",
+"row": 216,
+"src": {
+"img": "/home/user/Arman-Project-/mailtrain/stock/fsa_c/sheriff_15.jpg"
+}
+},
+{
+"start": 2371.421736111112,
+"end": 2376.839305555556,
+"pool": "sheriff_desk",
+"row": 216,
+"src": {
+"img": "ai/sheriff_desk_2.png"
+}
+},
+{
+"start": 2376.839305555556,
+"end": 2382.2568750000005,
+"pool": "sheriff_desk",
+"row": 216,
+"src": {
+"img": "ai/sheriff_desk_0.png"
+},
+"cut": true
+},
+{
+"start": 2382.2568750000005,
+"end": 2388.3935833333335,
+"pool": "dark",
+"row": 217,
+"ovs": [
+{
+"kind": "tag",
+"a": "Ruling",
+"b": "Family burial",
+"t0": 2382.7568750000005,
+"t1": 2388.7568750000005
+}
+],
+"src": {
+"color": 0.04
+}
+},
+{
+"start": 2388.3935833333335,
+"end": 2394.530291666667,
+"pool": "dark",
+"row": 217,
+"ovs": [
+{
+"kind": "board",
+"img": "comp/board_5.png",
+"t0": 2382.2568750000005,
+"t1": 2394.530291666667,
+"fx": 0.8,
+"fy": 0.5
+}
+],
+"src": {
+"color": 0.04
+}
+},
+{
+"start": 2394.530291666667,
+"end": 2399.0318125000003,
+"pool": "eastern_men",
+"row": 218,
+"src": {
+"img": "ai/eastern_men_0.png"
+}
+},
+{
+"start": 2399.0318125000003,
+"end": 2403.5333333333333,
+"pool": "eastern_men",
+"row": 218,
+"src": {
+"img": "ai/eastern_men_2.png"
+},
+"fade_out": 12
+},
+{
+"start": 2403.5333333333333,
+"end": 2404.8333333333335,
+"pool": "black",
+"cut": true,
+"src": {
+"color": 0.0
+}
+},
+{
+"start": 2404.8333333333335,
+"end": 2409.425416666667,
+"pool": "professor",
+"row": 220,
+"src": {
+"img": "ai/professor_0.png"
+},
+"cut": true,
+"fade_in": 15
+},
+{
+"start": 2409.425416666667,
+"end": 2414.0175,
+"pool": "professor",
+"row": 220,
+"src": {
+"img": "stock/fsa_c/professor_02.jpg"
+}
+},
+{
+"start": 2414.0175,
+"end": 2418.6095833333334,
+"pool": "professor",
+"row": 220,
+"src": {
+"img": "stock/fsa_c/professor_17.jpg"
+}
+},
+{
+"start": 2418.6095833333334,
+"end": 2422.9865416666667,
+"pool": "professor",
+"row": 221,
+"src": {
+"img": "ai/professor_2.png"
+}
+},
+{
+"start": 2422.9865416666667,
+"end": 2427.3635,
+"pool": "professor",
+"row": 221,
+"src": {
+"img": "stock/fsa_c/professor_15.jpg"
+}
+},
+{
+"start": 2427.3635,
+"end": 2431.740458333333,
+"pool": "professor",
+"row": 221,
+"src": {
+"img": "ai/professor_1.png"
+}
+},
+{
+"start": 2431.740458333333,
+"end": 2436.083097222222,
+"pool": "field_notebook",
+"row": 222,
+"src": {
+"img": "stock/fsa_c/university_23.jpg"
+}
+},
+{
+"start": 2436.083097222222,
+"end": 2440.425736111111,
+"pool": "field_notebook",
+"row": 222,
+"src": {
+"img": "ai/field_notebook_1.png"
+}
+},
+{
+"start": 2440.425736111111,
+"end": 2444.7683749999997,
+"pool": "field_notebook",
+"row": 222,
+"src": {
+"img": "ai/field_notebook_2.png"
+},
+"fade_out": 12
+},
+{
+"start": 2444.7683749999997,
+"end": 2446.068375,
+"pool": "black",
+"cut": true,
+"src": {
+"color": 0.0
+}
+},
+{
+"start": 2446.068375,
+"end": 2453.7621666666664,
+"pool": "funeral",
+"row": 224,
+"src": {
+"img": "ai/funeral_1.png"
+},
+"cut": true,
+"fade_in": 15
+},
+{
+"start": 2453.7621666666664,
+"end": 2458.7791249999996,
+"pool": "church",
+"row": 225,
+"src": {
+"img": "ai/church_0.png"
+}
+},
+{
+"start": 2458.7791249999996,
+"end": 2463.796083333333,
+"pool": "church",
+"row": 225,
+"src": {
+"img": "stock/fsa_c/pastor2_14.jpg"
+}
+},
+{
+"start": 2463.796083333333,
+"end": 2468.8130416666663,
+"pool": "church",
+"row": 225,
+"src": {
+"img": "stock/fsa_c/pastor2_23.jpg"
+}
+},
+{
+"start": 2468.8130416666663,
+"end": 2473.4190138888885,
+"pool": "pastor",
+"row": 226,
+"src": {
+"img": "ai/pastor_1.png"
+}
+},
+{
+"start": 2473.4190138888885,
+"end": 2478.0249861111106,
+"pool": "pastor",
+"row": 226,
+"src": {
+"img": "ai/pastor_0.png"
+}
+},
+{
+"start": 2478.0249861111106,
+"end": 2482.6309583333327,
+"pool": "pastor",
+"row": 226,
+"src": {
+"img": "stock/fsa_c/pastor2_04.jpg"
+}
+},
+{
+"start": 2482.6309583333327,
+"end": 2489.0507083333328,
+"pool": "funeral",
+"row": 227,
+"src": {
+"img": "ai/funeral_2.png"
+}
+},
+{
+"start": 2489.0507083333328,
+"end": 2495.4704583333328,
+"pool": "funeral",
+"row": 227,
+"src": {
+"img": "stock/fsa_c/funeral2_00.jpg"
+}
+},
+{
+"start": 2495.4704583333328,
+"end": 2499.8826527777774,
+"pool": "watch",
+"row": 228,
+"src": {
+"img": "ai/watch_2.png"
+}
+},
+{
+"start": 2499.8826527777774,
+"end": 2504.2948472222215,
+"pool": "watch",
+"row": 228,
+"src": {
+"img": "ai/watch_0.png"
+}
+},
+{
+"start": 2504.2948472222215,
+"end": 2508.707041666666,
+"pool": "watch",
+"row": 228,
+"src": {
+"img": "ai/watch_1.png"
+}
+},
+{
+"start": 2508.707041666666,
+"end": 2514.5939999999996,
+"pool": "funeral",
+"row": 229,
+"src": {
+"img": "stock/fsa_c/grave_14.jpg"
+}
+},
+{
+"start": 2514.5939999999996,
+"end": 2520.4809583333326,
+"pool": "funeral",
+"row": 229,
+"src": {
+"img": "ai/funeral_0.png"
+}
+},
+{
+"start": 2520.4809583333326,
+"end": 2526.367916666666,
+"pool": "funeral",
+"row": 229,
+"src": {
+"img": "stock/fsa_c/grave_13.jpg"
+}
+},
+{
+"start": 2526.367916666666,
+"end": 2530.8323124999993,
+"pool": "slab",
+"row": 230,
+"src": {
+"img": "ai/slab_1.png"
+}
+},
+{
+"start": 2530.8323124999993,
+"end": 2535.2967083333324,
+"pool": "slab",
+"row": 230,
+"src": {
+"img": "ai/slab_0.png"
+}
+},
+{
+"start": 2535.2967083333324,
+"end": 2541.647562499999,
+"pool": "pit_wide",
+"row": 231,
+"src": {
+"img": "/home/user/Arman-Project-/mailtrain/stock/fsa_c/excavation_06.jpg"
+}
+},
+{
+"start": 2541.647562499999,
+"end": 2547.9984166666654,
+"pool": "pit_wide",
+"row": 231,
+"src": {
+"img": "ai/pit_wide_0.png"
+},
+"fade_out": 12
+},
+{
+"start": 2547.9984166666654,
+"end": 2549.2984166666656,
+"pool": "black",
+"cut": true,
+"src": {
+"color": 0.0
+}
+},
+{
+"start": 2549.2984166666656,
+"end": 2554.8414166666657,
+"pool": "marker",
+"row": 233,
+"ovs": [
+{
+"kind": "tag",
+"a": "Marker",
+"b": "1873",
+"t0": 2549.7984166666656,
+"t1": 2555.7984166666656
+}
+],
+"src": {
+"img": "ai/marker_2.png"
+},
+"cut": true,
+"fade_in": 15
+},
+{
+"start": 2554.8414166666657,
+"end": 2560.3844166666654,
+"pool": "marker",
+"row": 233,
+"src": {
+"img": "ai/marker_1.png"
+}
+},
+{
+"start": 2560.3844166666654,
+"end": 2565.9274166666655,
+"pool": "marker",
+"row": 233,
+"src": {
+"img": "ai/marker_0.png"
+}
+},
+{
+"start": 2565.9274166666655,
+"end": 2572.403145833332,
+"pool": "plowing",
+"row": 234,
+"src": {
+"img": "stock/fsa_c/nebfarmer_01.jpg"
+}
+},
+{
+"start": 2572.403145833332,
+"end": 2578.8788749999985,
+"pool": "plowing",
+"row": 234,
+"src": {
+"vid": "stock/films/plow.mp4",
+"t": 459.05,
+"t1": 470
+}
+},
+{
+"start": 2578.8788749999985,
+"end": 2584.057854166665,
+"pool": "welldig",
+"row": 235,
+"ovs": [
+{
+"kind": "depth",
+"n": 61,
+"a": "Depth",
+"t0": 2579.3788749999985,
+"t1": 2585.3788749999985
+}
+],
+"src": {
+"img": "stock/fsa_c/windlass_01.jpg"
+}
+},
+{
+"start": 2584.057854166665,
+"end": 2589.2368333333316,
+"pool": "welldig",
+"row": 235,
+"src": {
+"img": "ai/welldig_1.png"
+},
+"fade_out": 12
+},
+{
+"start": 2589.2368333333316,
+"end": 2590.5368333333317,
+"pool": "black",
+"cut": true,
+"src": {
+"color": 0.0
+}
+},
+{
+"start": 2590.5368333333317,
+"end": 2594.9276249999984,
+"pool": "old_ellie",
+"row": 237,
+"src": {
+"img": "ai/old_ellie_0.png"
+},
+"cut": true,
+"fade_in": 15
+},
+{
+"start": 2594.9276249999984,
+"end": 2600.1704999999984,
+"pool": "sheriff_desk",
+"row": 238,
+"src": {
+"img": "ai/sheriff_desk_1.png"
+}
+},
+{
+"start": 2600.1704999999984,
+"end": 2605.4133749999983,
+"pool": "sheriff_desk",
+"row": 238,
+"src": {
+"img": "/home/user/Arman-Project-/mailtrain/stock/fsa_c/sheriff_22.jpg"
+}
+},
+{
+"start": 2605.4133749999983,
+"end": 2610.6562499999986,
+"pool": "sheriff_desk",
+"row": 238,
+"src": {
+"img": "/home/user/Arman-Project-/mailtrain/stock/fsa_c/sheriff_14.jpg"
+}
+},
+{
+"start": 2610.6562499999986,
+"end": 2615.8991249999985,
+"pool": "sheriff_desk",
+"row": 238,
+"src": {
+"img": "/home/user/Arman-Project-/mailtrain/stock/fsa_c/sheriff_21.jpg"
+}
+},
+{
+"start": 2615.8991249999985,
+"end": 2621.1419999999985,
+"pool": "sheriff_desk",
+"row": 238,
+"src": {
+"img": "/home/user/Arman-Project-/mailtrain/stock/fsa_c/sheriff_15.jpg"
+}
+},
+{
+"start": 2621.1419999999985,
+"end": 2626.1078124999985,
+"pool": "field_notebook",
+"row": 239,
+"src": {
+"img": "stock/fsa_c/professor_17.jpg"
+}
+},
+{
+"start": 2626.1078124999985,
+"end": 2631.073624999998,
+"pool": "field_notebook",
+"row": 239,
+"src": {
+"img": "ai/field_notebook_0.png"
+}
+},
+{
+"start": 2631.073624999998,
+"end": 2636.0394374999983,
+"pool": "field_notebook",
+"row": 239,
+"src": {
+"img": "stock/fsa_c/university_23.jpg"
+}
+},
+{
+"start": 2636.0394374999983,
+"end": 2641.0052499999983,
+"pool": "field_notebook",
+"row": 239,
+"src": {
+"img": "ai/field_notebook_1.png"
+}
+},
+{
+"start": 2641.0052499999983,
+"end": 2646.0986770833315,
+"pool": "field_notebook",
+"row": 240,
+"src": {
+"img": "ai/field_notebook_2.png"
+}
+},
+{
+"start": 2646.0986770833315,
+"end": 2651.1921041666646,
+"pool": "field_notebook",
+"row": 240,
+"src": {
+"img": "stock/fsa_c/professor_17.jpg"
+}
+},
+{
+"start": 2651.1921041666646,
+"end": 2656.2855312499983,
+"pool": "field_notebook",
+"row": 240,
+"src": {
+"img": "ai/field_notebook_0.png"
+}
+},
+{
+"start": 2656.2855312499983,
+"end": 2661.3789583333314,
+"pool": "field_notebook",
+"row": 240,
+"src": {
+"img": "stock/fsa_c/university_23.jpg"
+}
+},
+{
+"start": 2661.3789583333314,
+"end": 2665.3954583333316,
+"pool": "diary_page",
+"row": 241,
+"src": {
+"img": "ai/pocket_diary_2.png"
+}
+},
+{
+"start": 2665.3954583333316,
+"end": 2669.4119583333313,
+"pool": "diary_page",
+"row": 241,
+"src": {
+"img": "ai/diary_page_2.png"
+}
+},
+{
+"start": 2669.4119583333313,
+"end": 2674.4393333333314,
+"pool": "old_ellie",
+"row": 242,
+"src": {
+"img": "ai/old_ellie_1.png"
+}
+},
+{
+"start": 2674.4393333333314,
+"end": 2679.466708333331,
+"pool": "old_ellie",
+"row": 242,
+"src": {
+"img": "ai/old_ellie_2.png"
+}
+},
+{
+"start": 2679.466708333331,
+"end": 2684.494083333331,
+"pool": "old_ellie",
+"row": 242,
+"src": {
+"img": "stock/fsa_c/grandfather_00.jpg"
+}
+},
+{
+"start": 2684.494083333331,
+"end": 2689.537777777776,
+"pool": "old_ellie",
+"row": 243,
+"src": {
+"img": "ai/old_ellie_0.png"
+}
+},
+{
+"start": 2689.537777777776,
+"end": 2694.58147222222,
+"pool": "old_ellie",
+"row": 243,
+"src": {
+"img": "ai/old_ellie_1.png"
+}
+},
+{
+"start": 2694.58147222222,
+"end": 2699.6251666666644,
+"pool": "old_ellie",
+"row": 243,
+"src": {
+"img": "ai/old_ellie_2.png"
+},
+"fade_out": 12
+},
+{
+"start": 2699.6251666666644,
+"end": 2700.9251666666646,
+"pool": "black",
+"cut": true,
+"src": {
+"color": 0.0
+}
+},
+{
+"start": 2700.9251666666646,
+"end": 2705.8793749999977,
+"pool": "dark",
+"row": 245,
+"ovs": [
+{
+"kind": "board",
+"img": "comp/board_6.png",
+"t0": 2700.9251666666646,
+"t1": 2705.8793749999977,
+"fx": 0.3,
+"fy": 0.4
+}
+],
+"src": {
+"color": 0.04
+},
+"cut": true,
+"fade_in": 15
+},
+{
+"start": 2705.8793749999977,
+"end": 2711.347229166664,
+"pool": "sheriff_desk",
+"row": 246,
+"src": {
+"img": "ai/sheriff_desk_2.png"
+}
+},
+{
+"start": 2711.347229166664,
+"end": 2716.8150833333307,
+"pool": "sheriff_desk",
+"row": 246,
+"src": {
+"img": "ai/sheriff_desk_0.png"
+}
+},
+{
+"start": 2716.8150833333307,
+"end": 2721.8253541666636,
+"pool": "field_notebook",
+"row": 247,
+"src": {
+"img": "ai/field_notebook_1.png"
+},
+"cut": true
+},
+{
+"start": 2721.8253541666636,
+"end": 2726.835624999997,
+"pool": "field_notebook",
+"row": 247,
+"src": {
+"img": "ai/field_notebook_2.png"
+}
+},
+{
+"start": 2726.835624999997,
+"end": 2732.404812499997,
+"pool": "ellie_writing",
+"row": 248,
+"src": {
+"img": "stock/fsa_c/girl_11.jpg"
+}
+},
+{
+"start": 2732.404812499997,
+"end": 2737.973999999997,
+"pool": "ellie_writing",
+"row": 248,
+"src": {
+"img": "stock/fsa_c/girl_14.jpg"
+}
+},
+{
+"start": 2737.973999999997,
+"end": 2742.8916527777747,
+"pool": "diary_page",
+"row": 249,
+"src": {
+"img": "ai/pocket_diary_1.png"
+}
+},
+{
+"start": 2742.8916527777747,
+"end": 2747.8093055555523,
+"pool": "diary_page",
+"row": 249,
+"src": {
+"img": "ai/diary_page_1.png"
+}
+},
+{
+"start": 2747.8093055555523,
+"end": 2752.72695833333,
+"pool": "diary_page",
+"row": 249,
+"src": {
+"img": "ai/pocket_diary_0.png"
+}
+},
+{
+"start": 2752.72695833333,
+"end": 2757.522055555552,
+"pool": "two_skeletons",
+"row": 250,
+"src": {
+"img": "ai/giant_hand_1.png"
+}
+},
+{
+"start": 2757.522055555552,
+"end": 2762.3171527777745,
+"pool": "two_skeletons",
+"row": 250,
+"src": {
+"img": "ai/giant_hand_0.png"
+}
+},
+{
+"start": 2762.3171527777745,
+"end": 2767.1122499999965,
+"pool": "two_skeletons",
+"row": 250,
+"src": {
+"img": "ai/giant_hand_2.png"
+}
+},
+{
+"start": 2767.1122499999965,
+"end": 2771.4594861111077,
+"pool": "two_skeletons",
+"row": 251,
+"src": {
+"img": "ai/two_skeletons_0.png"
+}
+},
+{
+"start": 2771.4594861111077,
+"end": 2775.8067222222185,
+"pool": "two_skeletons",
+"row": 251,
+"src": {
+"img": "ai/two_skeletons_1.png"
+}
+},
+{
+"start": 2775.8067222222185,
+"end": 2780.1539583333297,
+"pool": "two_skeletons",
+"row": 251,
+"src": {
+"img": "ai/two_skeletons_2.png"
+}
+},
+{
+"start": 2780.1539583333297,
+"end": 2784.5260972222186,
+"pool": "marker",
+"row": 252,
+"src": {
+"img": "ai/marker_2.png"
+}
+},
+{
+"start": 2784.5260972222186,
+"end": 2788.898236111107,
+"pool": "marker",
+"row": 252,
+"src": {
+"img": "ai/marker_1.png"
+}
+},
+{
+"start": 2788.898236111107,
+"end": 2793.270374999996,
+"pool": "marker",
+"row": 252,
+"src": {
+"img": "ai/marker_0.png"
+}
+},
+{
+"start": 2793.270374999996,
+"end": 2798.203499999996,
+"pool": "cornfield",
+"row": 253,
+"src": {
+"img": "ai/cornfield_dawn_0.png"
+}
+},
+{
+"start": 2798.203499999996,
+"end": 2803.136624999996,
+"pool": "cornfield",
+"row": 253,
+"src": {
+"img": "stock/fsa_c/corn_13.jpg"
+},
+"fade_out": 12
+},
+{
+"start": 2803.136624999996,
+"end": 2804.436624999996,
+"pool": "black",
+"cut": true,
+"src": {
+"color": 0.0
+}
+},
+{
+"start": 2804.436624999996,
+"end": 2810.183166666663,
+"pool": "kitchen_lamp",
+"row": 255,
+"src": {
+"img": "/home/user/Arman-Project-/mailtrain/stock/fsa_c/farmwife_07.jpg"
+},
+"cut": true,
+"fade_in": 15
+},
+{
+"start": 2810.183166666663,
+"end": 2815.9297083333295,
+"pool": "kitchen_lamp",
+"row": 255,
+"src": {
+"img": "/home/user/Arman-Project-/mailtrain/stock/fsa_c/farmwife_20.jpg"
+}
+},
+{
+"start": 2815.9297083333295,
+"end": 2822.3077916666625,
+"pool": "kitchen_lamp",
+"row": 256,
+"src": {
+"img": "ai/kitchen_lamp_2.png"
+}
+},
+{
+"start": 2822.3077916666625,
+"end": 2828.685874999996,
+"pool": "kitchen_lamp",
+"row": 256,
+"src": {
+"img": "ai/kitchen_lamp_0.png"
+}
+},
+{
+"start": 2828.685874999996,
+"end": 2833.8374583333293,
+"pool": "kitchen_lamp",
+"row": 257,
+"src": {
+"img": "ai/kitchen_lamp_1.png"
+}
+},
+{
+"start": 2833.8374583333293,
+"end": 2840.116624999996,
+"pool": "cornfield_dawn",
+"row": 258,
+"src": {
+"img": "ai/cornfield_dawn_1.png"
+},
+"fade_out": 40
+}
+]

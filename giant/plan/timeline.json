@@ -1,0 +1,1815 @@
+[
+{
+"pool": "cornfield_dawn",
+"text": "In the summer of 1927, on a corn farm in eastern Nebraska, a father and his son were digging a well by hand, the old way, with a shovel, a bucket and a rope.",
+"ov": "",
+"start": 0.0,
+"end": 12.718125
+},
+{
+"pool": "wellbottom",
+"text": "Fifty two feet down, the son's shovel struck something flat and hard and cold. It was not a boulder. It was a slab of limestone, cut square, and laid there by hands.",
+"ov": "",
+"start": 13.168125,
+"end": 24.722083333333334
+},
+{
+"pool": "depth_chart",
+"text": "Fifty two feet. Below the topsoil, below the yellow clay, below anything a plow or a grave digger had ever touched in that county.",
+"ov": "depth:52",
+"start": 25.172083333333333,
+"end": 34.310625
+},
+{
+"pool": "chamber",
+"text": "When they lifted that slab, they found a room made of stone. And in that room, lying on its side, was a human skeleton eleven feet, four inches long.",
+"ov": "tag:Skeleton/11 ft 4 in",
+"start": 34.760625000000005,
+"end": 45.23991666666667
+},
+{
+"pool": "giant_skel",
+"text": "That alone would have filled the newspapers for a year. But that is not the part of this story that the family kept quiet for fifty years.",
+"ov": "",
+"start": 45.689916666666676,
+"end": 54.33216666666668
+},
+{
+"pool": "two_skeletons",
+"text": "Because the giant was not alone down there. Curled inside his arms, the way you would hold a sleeping child, was a second skeleton. An ordinary man. Wearing the rags of a wool coat.",
+"ov": "",
+"start": 54.78216666666668,
+"end": 67.86279166666668
+},
+{
+"pool": "watch",
+"text": "And in the pocket of that coat was a silver watch. On its lid, scratched with the point of a knife, were two letters and a year. N. H. 1869.",
+"ov": "tag:Pocket watch/N.H. 1869",
+"start": 68.31279166666668,
+"end": 80.09333333333335
+},
+{
+"pool": "anders",
+"text": "The farmer standing at the top of that well knew those letters. They belonged to his grandfather. A man who had walked out into a blizzard fifty four years before, and was never seen again.",
+"ov": "",
+"start": 80.54333333333335,
+"end": 92.99266666666668
+},
+{
+"pool": "board",
+"text": "Four people kept records of what happened on that farm in the summer of 1927. A fourteen year old girl. A county sheriff. A young man from the university with a field notebook.",
+"ov": "",
+"start": 93.44266666666668,
+"end": 106.98775000000002
+},
+{
+"pool": "pocket_diary",
+"text": "And the fourth record was written by the man in the wool coat himself. In pencil. In the dark. Fifty two feet under the ground.",
+"ov": "",
+"start": 107.43775000000002,
+"end": 116.14225000000002
+},
+{
+"pool": "kitchen_lamp",
+"text": "If you enjoy stories pieced together from old diaries, daybooks and notebooks that were never meant to be read side by side, please subscribe, and tell me in the comments where you are watching from tonight.",
+"ov": "",
+"start": 116.59225000000002,
+"end": 129.88270833333337
+},
+{
+"pool": "kitchen_lamp",
+"text": "Pour yourself a cup of something warm, settle in, and let's go back to a quiet farm in Nebraska, in the summer of 1927.",
+"ov": "",
+"start": 130.33270833333336,
+"end": 140.28533333333337
+},
+{
+"pool": "black",
+"text": "",
+"ov": "",
+"start": 140.48533333333336,
+"end": 141.78533333333337
+},
+{
+"pool": "cornfield",
+"text": "Hollis County, Nebraska, lies in the rolling country west of the Missouri River, where the ground is deep and dark and the corn grows taller than a man on horseback.",
+"ov": "title:Hollis County, Nebraska/Summer 1927",
+"start": 141.78533333333337,
+"end": 153.18625000000003
+},
+{
+"pool": "farmhouse",
+"text": "In 1927 the Holm farm sat four miles north of a little town I will call Arden. A white frame house with a deep front porch, a red barn, a windmill, and a hundred and sixty acres of corn.",
+"ov": "",
+"start": 153.63625000000002,
+"end": 168.61695833333334
+},
+{
+"pool": "anders",
+"text": "The farm belonged to Anders Holm. He was forty five that summer, a tall, quiet, careful man with a grey moustache and hands like split oak. His people had come over from Sweden before he was born.",
+"ov": "",
+"start": 169.06695833333333,
+"end": 182.95883333333333
+},
+{
+"pool": "greta",
+"text": "His wife, Greta, was forty three. She ran the house, the hens, the garden and the money, and the neighbors said that if you wanted to know how a thing would go on the Holm place, you did not ask Anders. You asked Greta.",
+"ov": "",
+"start": 183.40883333333332,
+"end": 197.359625
+},
+{
+"pool": "carl",
+"text": "They had a son, Carl, who was nineteen and strong as a mule and wanted, more than anything in the world, a motorcar.",
+"ov": "",
+"start": 197.80962499999998,
+"end": 205.57341666666665
+},
+{
+"pool": "ellie",
+"text": "And they had a daughter, Ellie. She was fourteen. She had two long braids, a sharp tongue, and a habit that would turn out to matter more than anything else in this story.",
+"ov": "",
+"start": 206.02341666666663,
+"end": 216.69179166666663
+},
+{
+"pool": "ellie_writing",
+"text": "Ellie kept a diary. She had kept one since she was nine years old. Every night after supper she sat at the kitchen table under the kerosene lamp and wrote down what had happened that day.",
+"ov": "",
+"start": 217.14179166666662,
+"end": 228.87449999999995
+},
+{
+"pool": "diary_page",
+"text": "Her mother thought it was a waste of good pencil. Her father thought it was the finest thing a child could do. And so the diaries piled up in a cardboard box under her bed, year after year.",
+"ov": "",
+"start": 229.32449999999994,
+"end": 242.14049999999995
+},
+{
+"pool": "diary_page",
+"text": "The diary for 1927 is a small brown book with a cloth cover, bought at the general store in Arden for fifteen cents. Most of it is about weather, hens, school, and a boy named Lyle who sat behind her in church.",
+"ov": "",
+"start": 242.59049999999993,
+"end": 259.1389583333333
+},
+{
+"pool": "diary_page",
+"text": "And then, starting on the eighth of July, it is about the well.",
+"ov": "",
+"start": 259.58895833333327,
+"end": 263.31458333333325
+},
+{
+"pool": "black",
+"text": "",
+"ov": "",
+"start": 263.51458333333323,
+"end": 264.81458333333325
+},
+{
+"pool": "cornfield",
+"text": "The summer of 1927 was dry in that part of Nebraska. Not a disaster. Not the terrible dust years that would come later. But dry enough to worry a farmer.",
+"ov": "",
+"start": 264.81458333333325,
+"end": 277.2039166666666
+},
+{
+"pool": "windmill",
+"text": "The old well behind the Holm house had been dug by Anders's father in the 1890s. It was forty feet deep, and for thirty years it had never failed them.",
+"ov": "",
+"start": 277.6539166666666,
+"end": 289.59770833333323
+},
+{
+"pool": "windmill",
+"text": "In June of 1927 it started bringing up sand. By the first week of July, the windmill was turning and turning and bringing up almost nothing at all.",
+"ov": "",
+"start": 290.0477083333332,
+"end": 301.5212083333332
+},
+{
+"pool": "cornfield",
+"text": "A farm without water is not a farm for long. The stock needed water. The house needed water. And the corn, standing knee high in the fields, needed rain that was not coming.",
+"ov": "",
+"start": 301.9712083333332,
+"end": 314.41112499999986
+},
+{
+"pool": "anders",
+"text": "Anders Holm could have hired a well driller with a machine. There was a man in the next county who had one. But that cost money, and money was something the Holm family had always been careful with.",
+"ov": "",
+"start": 314.86112499999984,
+"end": 327.4532083333332
+},
+{
+"pool": "welldig",
+"text": "So he did what his father had done, and what his grandfather had done before that. He decided to dig a new well by hand.",
+"ov": "",
+"start": 327.90320833333317,
+"end": 335.9403333333332
+},
+{
+"pool": "welldig",
+"text": "People today do not always understand what that meant. A hand dug well was exactly what it sounds like. A round hole in the ground about four feet across, dug one shovelful at a time.",
+"ov": "",
+"start": 336.39033333333316,
+"end": 349.77483333333316
+},
+{
+"pool": "windlass",
+"text": "One man worked at the bottom with a short handled shovel. The other stood at the top and turned the crank of a wooden windlass, hauling the dirt up in a bucket on a rope.",
+"ov": "",
+"start": 350.22483333333315,
+"end": 361.01858333333314
+},
+{
+"pool": "wellshaft",
+"text": "As the hole got deeper, they lined the walls with stones or bricks to keep them from caving in. The man at the bottom worked by the light of a lantern, breathing the cool damp air of the deep ground.",
+"ov": "",
+"start": 361.46858333333313,
+"end": 374.5513333333331
+},
+{
+"pool": "wellshaft",
+"text": "It was slow work and it was dangerous work. Wells caved in. Men were buried in them. Bad air gathered at the bottom and put men to sleep who never woke up. Every farm family knew someone who had been hurt that way.",
+"ov": "",
+"start": 375.0013333333331,
+"end": 389.4315416666664
+},
+{
+"pool": "anders",
+"text": "Anders chose a spot about a hundred yards west of the house, on a gentle rise where the corn had always grown a little greener than anywhere else on the farm, even in a dry year.",
+"ov": "",
+"start": 389.8815416666664,
+"end": 401.97037499999976
+},
+{
+"pool": "ellie_writing",
+"text": "Ellie wrote it down that night. Papa says the corn knows where the water is. He says the corn has been telling us for forty years and we never listened.",
+"ov": "",
+"start": 402.42037499999975,
+"end": 412.3098333333331
+},
+{
+"pool": "black",
+"text": "",
+"ov": "",
+"start": 412.50983333333306,
+"end": 413.8098333333331
+},
+{
+"pool": "welldig",
+"text": "They broke ground on the morning of the eighth of July. Carl went down. Anders turned the windlass. Greta brought out coffee and bread at ten o'clock and again at three.",
+"ov": "",
+"start": 413.8098333333331,
+"end": 424.92158333333305
+},
+{
+"pool": "depth_chart",
+"text": "The first eight feet were black topsoil, rich and crumbly, the soil that made Nebraska corn country.",
+"ov": "depth:8",
+"start": 425.37158333333304,
+"end": 432.245958333333
+},
+{
+"pool": "soil_layers",
+"text": "Then came the yellow clay. Hard, dry, and fine as flour when it broke. The old timers called it loess, and it went down and down, deeper than any well in the county had ever gone.",
+"ov": "",
+"start": 432.695958333333,
+"end": 445.5859999999997
+},
+{
+"pool": "depth_chart",
+"text": "By the end of the first week they were at twenty two feet.",
+"ov": "depth:22",
+"start": 446.03599999999966,
+"end": 449.377208333333
+},
+{
+"pool": "ellie_writing",
+"text": "Ellie's diary that week is full of small things. Carl is brown as an Indian penny. Papa's back is bad again. Mama says if we do not find water by August she will dig the well herself.",
+"ov": "",
+"start": 449.827208333333,
+"end": 463.7492499999996
+},
+{
+"pool": "windlass",
+"text": "Every evening, when the light went, Anders measured the hole with a knotted rope and wrote the depth on the inside of the barn door with a stub of carpenter's pencil. Those marks were still there when the barn came down in 1961.",
+"ov": "",
+"start": 464.1992499999996,
+"end": 479.95529166666626
+},
+{
+"pool": "depth_chart",
+"text": "Thirty feet. Thirty six. Forty. Still the yellow clay, still dry.",
+"ov": "depth:40",
+"start": 480.40529166666624,
+"end": 485.03704166666625
+},
+{
+"pool": "wellbottom",
+"text": "At forty four feet, Carl noticed the clay was cool and damp against his hands. Anders smiled for the first time in a week. Water was close.",
+"ov": "",
+"start": 485.48704166666624,
+"end": 495.5083749999996
+},
+{
+"pool": "depth_chart",
+"text": "At forty eight feet the clay gave way to a layer of fine grey sand, and water began to seep into the bottom of the hole.",
+"ov": "depth:48",
+"start": 495.9583749999996,
+"end": 503.9950833333329
+},
+{
+"pool": "ellie_writing",
+"text": "Ellie wrote on the twenty third of July. Water today. Only a little, about to Carl's ankles. Papa says four more feet and we will have a well that lasts a hundred years.",
+"ov": "",
+"start": 504.4450833333329,
+"end": 516.3897083333329
+},
+{
+"pool": "wellbottom",
+"text": "They went on. Bailing water and digging sand, bailing and digging. Forty nine. Fifty. Fifty one.",
+"ov": "",
+"start": 516.839708333333,
+"end": 523.7757499999997
+},
+{
+"pool": "depth_chart",
+"text": "And at a little after four o'clock in the afternoon on the twenty sixth of July, 1927, at fifty two feet, Carl Holm's shovel hit stone.",
+"ov": "depth:52",
+"start": 524.2257499999997,
+"end": 535.461208333333
+},
+{
+"pool": "black",
+"text": "",
+"ov": "",
+"start": 535.6612083333331,
+"end": 536.961208333333
+},
+{
+"pool": "wellbottom",
+"text": "At first Carl thought it was a boulder. The glaciers had left plenty of those scattered through the Nebraska clay, and well diggers hit them all the time.",
+"ov": "",
+"start": 536.961208333333,
+"end": 546.494708333333
+},
+{
+"pool": "slab",
+"text": "But when he scraped the sand away with his hands, by the light of the lantern, he found that the stone was flat. Perfectly flat. And it had a straight edge.",
+"ov": "",
+"start": 546.9447083333331,
+"end": 556.731833333333
+},
+{
+"pool": "slab",
+"text": "He dug along the edge. It ran straight for three feet, then turned a sharp corner, then ran straight again. It was a slab of grey limestone, about four inches thick, and somebody had cut it square.",
+"ov": "",
+"start": 557.1818333333331,
+"end": 571.0260833333331
+},
+{
+"pool": "wellbottom",
+"text": "Carl shouted up the shaft. Anders tied the rope around his own waist, and Carl's mother turned the windlass, and the farmer went down fifty two feet into the ground to see it for himself.",
+"ov": "",
+"start": 571.4760833333331,
+"end": 583.5152499999998
+},
+{
+"pool": "anders",
+"text": "He stayed down there a long time. When he came up, Ellie wrote, his face was the color of the clay.",
+"ov": "",
+"start": 583.9652499999999,
+"end": 590.2991666666666
+},
+{
+"pool": "ellie_writing",
+"text": "Her diary entry for that night is short. Carl hit a stone floor in the well. Papa says it is not a stone floor. Papa says nobody is to talk about it. Papa did not eat his supper.",
+"ov": "",
+"start": 590.7491666666666,
+"end": 603.902875
+},
+{
+"pool": "black",
+"text": "",
+"ov": "",
+"start": 604.102875,
+"end": 605.402875
+},
+{
+"pool": "anders",
+"text": "Anders Holm was not an educated man. He had been to school until he was twelve. But he had lived his whole life on that ground, and he knew what fifty two feet of undisturbed clay meant.",
+"ov": "",
+"start": 605.402875,
+"end": 618.4670416666667
+},
+{
+"pool": "soil_layers",
+"text": "It meant that nobody had dug down there. Not in his lifetime. Not in his father's. Not in anyone's, as far as he could imagine. The clay above that stone lay in smooth even layers, the way wind and time had laid it down.",
+"ov": "",
+"start": 618.9170416666667,
+"end": 635.0177916666667
+},
+{
+"pool": "anders",
+"text": "And yet somebody had cut that stone square and laid it flat, fifty two feet below his cornfield.",
+"ov": "",
+"start": 635.4677916666667,
+"end": 641.7305
+},
+{
+"pool": "night_farm",
+"text": "He did not sleep that night. Neither did Greta. They sat on the porch until two in the morning and talked in Swedish, which they only did when they did not want the children to understand.",
+"ov": "",
+"start": 642.1805,
+"end": 654.2331250000001
+},
+{
+"pool": "ellie_writing",
+"text": "Ellie understood anyway. She wrote it down the next day. Papa says it could be a grave. Mama says then we must leave it alone and dig somewhere else. Papa says he has to know.",
+"ov": "",
+"start": 654.6831250000001,
+"end": 666.7248750000001
+},
+{
+"pool": "black",
+"text": "",
+"ov": "",
+"start": 666.9248750000002,
+"end": 668.2248750000001
+},
+{
+"pool": "wellbottom",
+"text": "On the twenty eighth of July, Anders and Carl widened the bottom of the well so that two men could stand side by side. They dug around the edges of the slab until they could see all of it.",
+"ov": "",
+"start": 668.2248750000001,
+"end": 680.8501250000002
+},
+{
+"pool": "slab",
+"text": "It was about seven feet long and four feet wide. And it was not one slab. There were three of them, laid side by side, fitted together so tightly that Carl could not push the blade of his pocketknife between them.",
+"ov": "",
+"start": 681.3001250000002,
+"end": 695.8145000000002
+},
+{
+"pool": "windlass",
+"text": "They brought down a long iron bar and a block and tackle borrowed from a neighbor. And at noon on the twenty ninth of July, with Anders at the bar and Carl at the rope, they lifted the first stone.",
+"ov": "",
+"start": 696.2645000000002,
+"end": 709.3110833333336
+},
+{
+"pool": "chamber",
+"text": "Underneath was a space. Dry, dark, and cold. A breath of air came up out of it, Carl said later, that smelled like the inside of an old church.",
+"ov": "",
+"start": 709.7610833333337,
+"end": 720.4174583333337
+},
+{
+"pool": "chamber",
+"text": "Anders held the lantern down into the opening. The light fell on walls of fitted limestone blocks, and on a floor of clean pale sand, and on something long and pale lying on the sand.",
+"ov": "",
+"start": 720.8674583333337,
+"end": 734.2213750000004
+},
+{
+"pool": "giant_skel",
+"text": "It was a skeleton. A human skeleton, lying on its side, with its knees drawn up a little, the way a man sleeps on a cold night.",
+"ov": "",
+"start": 734.6713750000005,
+"end": 743.4421666666672
+},
+{
+"pool": "giant_skel",
+"text": "And it was enormous.",
+"ov": "",
+"start": 743.8921666666672,
+"end": 745.2455416666672
+},
+{
+"pool": "measuring",
+"text": "Anders measured it later with a carpenter's rule. From the top of the skull to the heel bone it was eleven feet, four inches long. The thigh bone alone was longer than Ellie's whole leg.",
+"ov": "tag:Thigh bone/31 inches",
+"start": 745.6955416666673,
+"end": 758.359208333334
+},
+{
+"pool": "giant_skull",
+"text": "The skull was the size of a washtub. Carl said afterward that when he looked into the eye holes in the lantern light, he felt the hair stand up on the back of his arms.",
+"ov": "",
+"start": 758.809208333334,
+"end": 770.0680000000007
+},
+{
+"pool": "ellie_writing",
+"text": "Ellie was not allowed down the well. But she lay on her stomach at the top and looked down at the lantern light far below, and that night she wrote one line in her diary in big careful letters.",
+"ov": "",
+"start": 770.5180000000007,
+"end": 782.9199583333341
+},
+{
+"pool": "diary_page",
+"text": "There is a giant in our well.",
+"ov": "",
+"start": 783.3699583333341,
+"end": 785.0484583333341
+},
+{
+"pool": "black",
+"text": "",
+"ov": "",
+"start": 785.2484583333342,
+"end": 786.5484583333341
+},
+{
+"pool": "two_skeletons",
+"text": "It took them a while to see the second one. The giant's skeleton was lying on its side, facing the wall, and its great arm bones were curled around something in front of its chest.",
+"ov": "",
+"start": 786.5484583333341,
+"end": 798.4593333333341
+},
+{
+"pool": "two_skeletons",
+"text": "When Anders moved the lantern closer, he saw that it was another skeleton. A small one. An ordinary man, no taller than Anders himself, lying curled up inside the giant's arms like a child.",
+"ov": "",
+"start": 798.9093333333342,
+"end": 812.9960000000009
+},
+{
+"pool": "giant_hand",
+"text": "And this man was not ancient. He was wearing clothes. The rotted remains of a heavy wool coat, buttoned to the throat. Leather boots, cracked and curled. A knitted scarf, still wound twice around the neck bones.",
+"ov": "",
+"start": 813.4460000000009,
+"end": 827.8932083333343
+},
+{
+"pool": "giant_hand",
+"text": "The giant's enormous hand was resting over the man's chest. As if, Carl said, it was keeping him warm.",
+"ov": "",
+"start": 828.3432083333344,
+"end": 835.8149166666677
+},
+{
+"pool": "anders",
+"text": "Anders Holm knelt down in the sand and very gently opened the front of that wool coat. In the inside pocket he found two things.",
+"ov": "",
+"start": 836.2649166666678,
+"end": 845.1356250000011
+},
+{
+"pool": "pocket_diary",
+"text": "A small leather notebook, swollen and stiff, the pages stuck together.",
+"ov": "",
+"start": 845.5856250000012,
+"end": 849.8865000000012
+},
+{
+"pool": "watch",
+"text": "And a silver pocket watch. The crystal was gone. The hands had stopped at twenty minutes past three. And scratched on the lid, in rough letters made with the point of a knife, were two initials and a year.",
+"ov": "",
+"start": 850.3365000000013,
+"end": 863.6652500000013
+},
+{
+"pool": "watch",
+"text": "N. H. 1869.",
+"ov": "tag:N. H./1869",
+"start": 864.1152500000013,
+"end": 867.420166666668
+},
+{
+"pool": "anders",
+"text": "Anders sat back on his heels at the bottom of that well with the watch in his hand, and for a long time he did not say anything at all.",
+"ov": "",
+"start": 867.8701666666681,
+"end": 876.6437083333348
+},
+{
+"pool": "anders",
+"text": "Then he said, in Swedish, very quietly. Farfar. Grandfather.",
+"ov": "",
+"start": 877.0937083333348,
+"end": 881.3102500000015
+},
+{
+"pool": "black",
+"text": "",
+"ov": "",
+"start": 881.5102500000015,
+"end": 882.8102500000015
+},
+{
+"pool": "homesteader",
+"text": "To understand what Anders Holm was holding in his hand, we have to go back to 1869, when the first Holm came to Hollis County.",
+"ov": "",
+"start": 882.8102500000015,
+"end": 893.5399166666681
+},
+{
+"pool": "sodhouse",
+"text": "His name was Nils Holm. He was a farmer from the south of Sweden, twenty eight years old, with a wife named Brita and a baby son. He came to Nebraska because the government was giving away land.",
+"ov": "",
+"start": 893.9899166666681,
+"end": 907.7764166666682
+},
+{
+"pool": "map",
+"text": "Under the Homestead Act, any family that would live on a quarter section of prairie for five years and farm it could own it, free. A hundred and sixty acres. More land than Nils's family had owned in six hundred years in Sweden.",
+"ov": "tag:Homestead Act/160 acres",
+"start": 908.2264166666682,
+"end": 923.8480416666682
+},
+{
+"pool": "prairie",
+"text": "In 1869 there were no trees on that land, no roads, no town. Just grass, as high as a man's chest, rolling away under the wind in every direction.",
+"ov": "",
+"start": 924.2980416666683,
+"end": 937.6295416666683
+},
+{
+"pool": "sodhouse",
+"text": "Nils built his family a house out of the ground itself. He cut long strips of prairie sod with a plow, stacked them like bricks, and roofed them over with poles and more sod.",
+"ov": "",
+"start": 938.0795416666683,
+"end": 949.6998750000016
+},
+{
+"pool": "sodhouse",
+"text": "A sod house was dark and damp and full of mice, and when it rained hard the ceiling dripped mud onto the table. But it was warm in winter and cool in summer, and it was theirs.",
+"ov": "",
+"start": 950.1498750000017,
+"end": 962.1770000000016
+},
+{
+"pool": "homesteader",
+"text": "Nils scratched his initials and the year onto his silver watch the week they arrived. N. H. 1869. It was the only valuable thing he owned. His father had given it to him on the dock at Gothenburg.",
+"ov": "",
+"start": 962.6270000000017,
+"end": 979.1657500000017
+},
+{
+"pool": "oxen",
+"text": "He broke the prairie with a team of two oxen named Store and Lille. Big and Little. He planted corn. And for four years, against all the odds of that hard country, the Holm family did well.",
+"ov": "",
+"start": 979.6157500000018,
+"end": 992.9361250000018
+},
+{
+"pool": "black",
+"text": "",
+"ov": "",
+"start": 993.1361250000018,
+"end": 994.4361250000018
+},
+{
+"pool": "blizzard",
+"text": "Then came Easter of 1873.",
+"ov": "",
+"start": 994.4361250000018,
+"end": 998.3389583333351
+},
+{
+"pool": "blizzard",
+"text": "Older people in Nebraska talked about the Easter blizzard for the rest of their lives. It came out of the northwest on the afternoon of Easter Sunday, the thirteenth of April, after a week of warm spring weather.",
+"ov": "title:The Easter Blizzard/April 13, 1873",
+"start": 998.7889583333351,
+"end": 1012.7710416666685
+},
+{
+"pool": "blizzard2",
+"text": "It snowed and blew for three days without stopping. The wind was so strong that men could not stand up in it. The snow was so thick that you could not see your own hand in front of your face.",
+"ov": "",
+"start": 1013.2210416666685,
+"end": 1025.6795416666685
+},
+{
+"pool": "blizzard2",
+"text": "Cattle froze standing up in the fields. Families burned their furniture to keep warm. Men who went out to the barn to feed the stock got lost between the house and the barn, a hundred feet away, and were found dead in the spring.",
+"ov": "",
+"start": 1026.1295416666685,
+"end": 1041.2901666666685
+},
+{
+"pool": "oxen",
+"text": "On the second morning of the storm, Nils Holm's oxen broke out of their shelter and wandered off into the snow.",
+"ov": "",
+"start": 1041.7401666666685,
+"end": 1048.699000000002
+},
+{
+"pool": "homesteader",
+"text": "Without those oxen there could be no plowing that spring. Without plowing there would be no crop. And without a crop, the family would lose everything they had worked four years to build.",
+"ov": "",
+"start": 1049.149000000002,
+"end": 1061.0645833333353
+},
+{
+"pool": "sodhouse",
+"text": "Brita begged him not to go. Their son, little Erik, who was four years old, held on to his leg. Nils tied a rope around his waist, took a lantern, and went out into the white.",
+"ov": "",
+"start": 1061.5145833333354,
+"end": 1073.7770833333354
+},
+{
+"pool": "blizzard",
+"text": "The rope was found the next morning, still tied to the door post of the sod house, its far end frayed and broken.",
+"ov": "",
+"start": 1074.2270833333355,
+"end": 1082.0236666666688
+},
+{
+"pool": "blizzard2",
+"text": "Nils Holm was never found.",
+"ov": "",
+"start": 1082.4736666666688,
+"end": 1084.3652916666688
+},
+{
+"pool": "search_party",
+"text": "When the storm ended, the neighbors searched for him for nine days. They walked the prairie in long lines, poking into every snowdrift with poles. They found one of the oxen, frozen, two miles to the south. They never found the other.",
+"ov": "",
+"start": 1084.8152916666688,
+"end": 1100.5085000000022
+},
+{
+"pool": "search_party",
+"text": "And they never found Nils. Not in the spring, when the snow melted and they found the other lost men of that storm. Not that summer. Not ever.",
+"ov": "",
+"start": 1100.9585000000022,
+"end": 1110.185166666669
+},
+{
+"pool": "sodhouse",
+"text": "Brita Holm stayed on the homestead. She proved up the claim alone, with her neighbors' help and her little son, and she raised little Erik, Anders's father, on that land.",
+"ov": "",
+"start": 1110.635166666669,
+"end": 1121.6356250000024
+},
+{
+"pool": "church",
+"text": "She never remarried. And every Easter until she died, in 1906, she put a lantern in the window of the farmhouse, in case Nils was still out there trying to find his way home.",
+"ov": "",
+"start": 1122.0856250000024,
+"end": 1135.2956666666691
+},
+{
+"pool": "anders",
+"text": "Anders Holm had grown up with that story. The lantern in his grandmother's window had been one of his earliest memories.",
+"ov": "",
+"start": 1135.7456666666692,
+"end": 1143.684833333336
+},
+{
+"pool": "two_skeletons",
+"text": "And now, fifty four years after the Easter blizzard, he had found his grandfather. Fifty two feet under the ground, on a gentle rise a hundred yards from where the sod house had stood. In the arms of a giant.",
+"ov": "",
+"start": 1144.134833333336,
+"end": 1159.116708333336
+},
+{
+"pool": "black",
+"text": "",
+"ov": "",
+"start": 1159.316708333336,
+"end": 1160.616708333336
+},
+{
+"pool": "anders",
+"text": "Anders Holm's first instinct, Greta told her daughter many years later, was to put the stones back, fill in the well, and never say a word about it to anyone.",
+"ov": "",
+"start": 1160.616708333336,
+"end": 1171.197458333336
+},
+{
+"pool": "greta",
+"text": "It was Greta who said no. A man had been found. A man who had been lost for fifty four years and grieved for every day of them. He deserved a Christian burial. And the law had to be told.",
+"ov": "",
+"start": 1171.647458333336,
+"end": 1184.8216250000028
+},
+{
+"pool": "sheriff",
+"text": "So on the morning of the thirtieth of July, Anders drove his Ford into Arden and walked into the office of the county sheriff.",
+"ov": "",
+"start": 1185.2716250000028,
+"end": 1193.8017500000028
+},
+{
+"pool": "sheriff",
+"text": "The sheriff of Hollis County in 1927 was a man named Ole Brandt. He was fifty, a big slow spoken Norwegian with a walrus moustache, who had kept the peace in that county for eleven years without ever firing his revolver at a living soul.",
+"ov": "",
+"start": 1194.2517500000029,
+"end": 1213.377000000003
+},
+{
+"pool": "sheriff_desk",
+"text": "And Ole Brandt kept a daybook. A ruled ledger in which, every evening, he wrote down what he had done that day. Who he had arrested. What had been stolen. Who had died. That daybook is the second of our four records.",
+"ov": "",
+"start": 1213.827000000003,
+"end": 1228.1252916666697
+},
+{
+"pool": "sheriff_desk",
+"text": "His entry for the thirtieth of July 1927 begins the way most of his entries began. Fair and hot. Then, in the same flat hand. Anders Holm came in at nine. Says he has found his grandfather in his new well. Says his grandfather has company.",
+"ov": "",
+"start": 1228.5752916666697,
+"end": 1248.2684166666697
+},
+{
+"pool": "sheriff",
+"text": "Brandt drove out to the Holm farm that afternoon with the county coroner, a country doctor named Paul Wessel. Both of them went down the well. Both of them came up very pale.",
+"ov": "",
+"start": 1248.7184166666698,
+"end": 1260.8702500000031
+},
+{
+"pool": "sheriff_desk",
+"text": "Brandt wrote that night. Two dead. One is Nils Holm, lost in the Easter storm of seventy three, I have no doubt of it. The other I cannot put a name to. The other is no man I have ever seen. Coroner says he is not a man at all. Coroner says he is something else.",
+"ov": "",
+"start": 1261.3202500000032,
+"end": 1279.8642500000033
+},
+{
+"pool": "black",
+"text": "",
+"ov": "",
+"start": 1280.0642500000033,
+"end": 1281.3642500000033
+},
+{
+"pool": "board",
+"text": "Here is what the sheriff and the coroner and the family knew by the end of that first week. Lay it out the way a detective would.",
+"ov": "",
+"start": 1281.3642500000033,
+"end": 1289.5763750000033
+},
+{
+"pool": "watch",
+"text": "One. The ordinary skeleton was Nils Holm. The watch, the boots, the scarf his wife had knitted, the size of him, all of it matched. Brita Holm's old Swedish Bible, still in the farmhouse, held a lock of his hair.",
+"ov": "",
+"start": 1290.0263750000033,
+"end": 1305.4121250000032
+},
+{
+"pool": "giant_skel",
+"text": "Two. The large skeleton was human. Doctor Wessel was sure of it. Every bone was a human bone. There were simply too many inches of it.",
+"ov": "",
+"start": 1305.8621250000033,
+"end": 1315.0342083333367
+},
+{
+"pool": "soil_layers",
+"text": "Three. The clay above the stone chamber had not been disturbed. There was no shaft, no tunnel, no old hole filled in. Fifty two feet of smooth, unbroken layers, the kind that take thousands of years to settle.",
+"ov": "",
+"start": 1315.4842083333367,
+"end": 1330.33654166667
+},
+{
+"pool": "board",
+"text": "And four. Nils Holm had walked out of his sod house in April of 1873, on the surface of the prairie, in a blizzard. And somehow he had ended up fifty two feet below it. Inside a stone room that had been sealed since long before there was a Nebraska.",
+"ov": "tag:The question/How did he get there?",
+"start": 1330.78654166667,
+"end": 1350.3120000000033
+},
+{
+"pool": "sheriff",
+"text": "Ole Brandt wrote in his daybook. I have been sheriff eleven years and I have seen men do every kind of foolish and wicked thing. I have never seen a thing I could not explain. Until now.",
+"ov": "",
+"start": 1350.7620000000034,
+"end": 1363.0703333333367
+},
+{
+"pool": "black",
+"text": "",
+"ov": "",
+"start": 1363.2703333333368,
+"end": 1364.5703333333367
+},
+{
+"pool": "professor",
+"text": "The sheriff did the only sensible thing he could think of. He wired the university in Lincoln.",
+"ov": "",
+"start": 1364.5703333333367,
+"end": 1370.8228750000035
+},
+{
+"pool": "train_station",
+"text": "Four days later, on the evening train, two men from the university arrived in Arden. They came with a steamer trunk full of measuring rods, calipers, brushes and notebooks.",
+"ov": "",
+"start": 1371.2728750000035,
+"end": 1383.6823750000035
+},
+{
+"pool": "professor",
+"text": "The older one was Professor Harlan Stoddard, sixty one, who taught geology and had spent thirty years digging fossils out of the bluffs and riverbanks of Nebraska. He was famous in the state for finding the bones of mammoths and ancient camels.",
+"ov": "",
+"start": 1384.1323750000035,
+"end": 1401.4701666666701
+},
+{
+"pool": "assistant",
+"text": "The younger one was his assistant, a graduate student named Walter Kemp. He was twenty four, thin, serious, with round wire spectacles, and he had never been west of Lincoln in his life.",
+"ov": "",
+"start": 1401.9201666666702,
+"end": 1415.0983750000034
+},
+{
+"pool": "field_notebook",
+"text": "Walter Kemp kept the field notebook. That was his job. Every measurement, every sketch, every layer of soil, every bone, went into that notebook in his small careful hand. It is the third of our four records.",
+"ov": "",
+"start": 1415.5483750000035,
+"end": 1430.2004583333369
+},
+{
+"pool": "field_notebook",
+"text": "It is a brown canvas notebook, about the size of a man's hand, with University of Nebraska stamped on the cover. It has one hundred and twelve pages. And on the last of those pages is a sentence that I will come back to at the end of this story.",
+"ov": "",
+"start": 1430.650458333337,
+"end": 1448.2465000000036
+},
+{
+"pool": "black",
+"text": "",
+"ov": "",
+"start": 1448.4465000000037,
+"end": 1449.7465000000036
+},
+{
+"pool": "pit_wide",
+"text": "Professor Stoddard took one look down the well and decided that a four foot hole was no way to study anything. With Anders's permission, and with the help of half a dozen neighbors, they opened the well into a wide pit.",
+"ov": "",
+"start": 1449.7465000000036,
+"end": 1463.8376250000035
+},
+{
+"pool": "pit_wide",
+"text": "It took three weeks. They dug a square excavation twenty feet on a side, stepping down in terraces, shoring the walls with timbers, hauling the clay out in wagons. By the third week of August, the stone chamber lay open to the sky.",
+"ov": "",
+"start": 1464.2876250000036,
+"end": 1480.6478750000035
+},
+{
+"pool": "measuring",
+"text": "Walter Kemp measured everything. The chamber was nine feet wide and fourteen feet long, built of limestone blocks without any mortar, fitted so tightly that the walls had stood for thousands of years without a crack.",
+"ov": "tag:Stone chamber/14 ft x 9 ft",
+"start": 1481.0978750000036,
+"end": 1496.0040000000035
+},
+{
+"pool": "soil_layers",
+"text": "Professor Stoddard studied the walls of the pit, layer by layer. He wrote in his own letters that the clay above the chamber was at least four thousand years old, and probably a great deal older.",
+"ov": "",
+"start": 1496.4540000000036,
+"end": 1509.0985416666701
+},
+{
+"pool": "giant_skel2",
+"text": "And the giant skeleton was measured, bone by bone, by a young man who had never in his life seen anything like it.",
+"ov": "",
+"start": 1509.5485416666702,
+"end": 1517.3150000000035
+},
+{
+"pool": "field_notebook",
+"text": "Kemp's notebook records every number. Total length eleven feet four inches. Skull twenty nine inches around. Thigh bone thirty one inches. Hand, from wrist to the tip of the longest finger, fourteen inches.",
+"ov": "tag:Hand/14 inches",
+"start": 1517.7650000000035,
+"end": 1532.8980416666702
+},
+{
+"pool": "giant_skull",
+"text": "He also noted what was not there. No weapons. No tools. No pots, no beads, no ornaments of any kind. The giant had been laid in that room with nothing at all. Nothing except the man in his arms.",
+"ov": "",
+"start": 1533.3480416666703,
+"end": 1548.3053750000036
+},
+{
+"pool": "black",
+"text": "",
+"ov": "",
+"start": 1548.5053750000036,
+"end": 1549.8053750000036
+},
+{
+"pool": "pit_crowd",
+"text": "Of course, a thing like that cannot be kept quiet in a small town.",
+"ov": "",
+"start": 1549.8053750000036,
+"end": 1554.030833333337
+},
+{
+"pool": "newspaper",
+"text": "The Arden Weekly Sentinel printed the story on the eleventh of August. The Omaha paper picked it up three days later. By the end of the month there were reporters from Chicago and Kansas City sleeping in the Arden hotel.",
+"ov": "",
+"start": 1554.480833333337,
+"end": 1568.8432500000035
+},
+{
+"pool": "reporters",
+"text": "They called it the Nebraska Giant. They printed photographs of Professor Stoddard standing in the pit beside the bones, and the photographs went all over the country.",
+"ov": "",
+"start": 1569.2932500000036,
+"end": 1579.7256250000037
+},
+{
+"pool": "pit_crowd",
+"text": "And the people came. On Sundays there were two hundred cars parked along the section road. Families drove out from three counties away with picnic baskets to stand at the edge of the pit and stare down.",
+"ov": "",
+"start": 1580.1756250000037,
+"end": 1593.4641666666703
+},
+{
+"pool": "lantern_pit",
+"text": "Some came at night, with shovels and sacks, to try and take a bone home as a souvenir. After the first time, Anders and Carl took turns sitting by the pit all night with a lantern and a shotgun across their knees.",
+"ov": "",
+"start": 1593.9141666666703,
+"end": 1608.727333333337
+},
+{
+"pool": "ellie_writing",
+"text": "Ellie's diary for August is full of strangers. A man from Chicago offered Papa five hundred dollars for the skull. Papa told him to get off our land. A lady fainted at the edge of the pit and Mama gave her water.",
+"ov": "",
+"start": 1609.177333333337,
+"end": 1624.6231250000037
+},
+{
+"pool": "ellie_writing",
+"text": "And on the twentieth of August, a line that stands out on the page because she underlined it twice. Nobody talks about Great Grandfather. They only want the giant.",
+"ov": "",
+"start": 1625.0731250000038,
+"end": 1636.3481666666705
+},
+{
+"pool": "black",
+"text": "",
+"ov": "",
+"start": 1636.5481666666706,
+"end": 1637.8481666666705
+},
+{
+"pool": "eastern_men",
+"text": "At the end of August three men arrived in a black car from the East.",
+"ov": "",
+"start": 1637.8481666666705,
+"end": 1641.9697500000038
+},
+{
+"pool": "eastern_men",
+"text": "They were from a large museum in an eastern city. One of them was a curator, a polished man in a grey suit named Mr. Prescott. The other two were lawyers.",
+"ov": "",
+"start": 1642.419750000004,
+"end": 1653.4236666666704
+},
+{
+"pool": "eastern_men",
+"text": "They had come to buy the giant. They offered Anders Holm three thousand dollars, which in 1927 was more than the whole farm was worth. They would take the bones East, study them properly, and put them in a glass case where the whole nation could see them.",
+"ov": "",
+"start": 1653.8736666666705,
+"end": 1671.9608750000039
+},
+{
+"pool": "eastern_men",
+"text": "And they made it clear, politely, that if Anders did not sell, they would find other ways. Lawyers. Courts. Questions about whether a farmer had any right to keep a scientific discovery of national importance in a hole in his cornfield.",
+"ov": "",
+"start": 1672.410875000004,
+"end": 1689.1214166666705
+},
+{
+"pool": "kitchen",
+"text": "Anders asked them one question. What would happen to his grandfather.",
+"ov": "",
+"start": 1689.5714166666705,
+"end": 1693.9044166666706
+},
+{
+"pool": "eastern_men",
+"text": "Mr. Prescott told him that the remains of Nils Holm were of no scientific interest. The family could have them back, of course, to bury however they wished.",
+"ov": "",
+"start": 1694.3544166666707,
+"end": 1704.7543333333374
+},
+{
+"pool": "kitchen",
+"text": "Anders said, so you would separate them.",
+"ov": "",
+"start": 1705.2043333333374,
+"end": 1707.5515000000041
+},
+{
+"pool": "eastern_men",
+"text": "Mr. Prescott said, Mr. Holm, one of them is a man who died fifty four years ago. The other is perhaps the most important discovery in the history of American science.",
+"ov": "",
+"start": 1708.0015000000042,
+"end": 1720.2438333333375
+},
+{
+"pool": "kitchen",
+"text": "Anders Holm said he would think about it. And he showed the three men to the door.",
+"ov": "",
+"start": 1720.6938333333376,
+"end": 1725.5422083333376
+},
+{
+"pool": "black",
+"text": "",
+"ov": "",
+"start": 1725.7422083333377,
+"end": 1727.0422083333376
+},
+{
+"pool": "lantern_pit",
+"text": "In the last week of August, someone tried to take the skull.",
+"ov": "",
+"start": 1727.0422083333376,
+"end": 1730.7631250000043
+},
+{
+"pool": "lantern_pit",
+"text": "It was a little after two in the morning on the twenty ninth of August, a night with no moon. Carl was sitting by the pit with the lantern. He had dozed off in his chair. He woke to the sound of a ladder scraping against the timbers.",
+"ov": "",
+"start": 1731.2131250000043,
+"end": 1746.220916666671
+},
+{
+"pool": "night_farm",
+"text": "There were two men down in the pit, with a sack and a crowbar. Carl fired the shotgun into the air. One of the men dropped the sack and ran off through the corn. The other fell off the ladder and broke his ankle.",
+"ov": "",
+"start": 1746.670916666671,
+"end": 1760.308041666671
+},
+{
+"pool": "sheriff_desk",
+"text": "Sheriff Brandt's daybook for the next morning records it in four lines. Arrested one Frank Dittmer of Omaha at the Holm place, trespass and attempted theft. Says a man in a hotel in Omaha offered him two hundred dollars for the big skull. Will not say who. Ankle broken. Coroner set it.",
+"ov": "",
+"start": 1760.758041666671,
+"end": 1780.9067083333377
+},
+{
+"pool": "sheriff",
+"text": "Brandt never found out who the man in the hotel was. But after that night, he sent a deputy out to the Holm farm every evening, and the deputy sat with Carl by the pit until the sun came up.",
+"ov": "",
+"start": 1781.3567083333378,
+"end": 1794.4444583333377
+},
+{
+"pool": "black",
+"text": "",
+"ov": "",
+"start": 1794.6444583333378,
+"end": 1795.9444583333377
+},
+{
+"pool": "professor",
+"text": "Meanwhile, Professor Stoddard was trying to answer the question everybody was asking. What was the giant?",
+"ov": "",
+"start": 1795.9444583333377,
+"end": 1802.8595000000043
+},
+{
+"pool": "professor",
+"text": "He was a careful scientist, and he was honest in his letters about what he did not know. He considered every explanation he could think of, and he wrote them down one by one.",
+"ov": "",
+"start": 1803.3095000000044,
+"end": 1814.627666666671
+},
+{
+"pool": "measuring",
+"text": "Could it be some kind of disease? There are rare illnesses that make a person grow far taller than normal. But the tallest people ever reliably measured have been under nine feet. This skeleton was eleven feet, four inches. And its bones showed none of the signs of that kind of illness. They were thick, strong and perfectly formed.",
+"ov": "",
+"start": 1815.0776666666711,
+"end": 1837.101916666671
+},
+{
+"pool": "museum",
+"text": "Could it be an animal? A giant bear, a giant ape, something from the ice age? Stoddard had dug up mammoths and giant sloths and ancient camels. He knew animal bones better than almost anyone alive. He wrote that every bone in the chamber was human, and that he would stake his reputation on it.",
+"ov": "",
+"start": 1837.551916666671,
+"end": 1858.4558750000044
+},
+{
+"pool": "chamber",
+"text": "And who had built the stone room? The people who lived on the plains thousands of years ago were hunters. They did not quarry limestone, or cut it square, or fit blocks together without mortar. There was no limestone of that kind within forty miles of the Holm farm.",
+"ov": "",
+"start": 1858.9058750000045,
+"end": 1876.5812916666712
+},
+{
+"pool": "field_notebook",
+"text": "Walter Kemp wrote in the margin of his notebook, on the twenty sixth of August. The professor says every answer he has is wrong. He says that is how science begins. I think he is frightened.",
+"ov": "",
+"start": 1877.0312916666712,
+"end": 1889.8865000000046
+},
+{
+"pool": "black",
+"text": "",
+"ov": "",
+"start": 1890.0865000000047,
+"end": 1891.3865000000046
+},
+{
+"pool": "church",
+"text": "The church had its own answer.",
+"ov": "",
+"start": 1891.3865000000046,
+"end": 1893.2061666666714
+},
+{
+"pool": "pastor",
+"text": "On the first Sunday in September, Pastor Johannes Lindahl of the Swedish Lutheran church in Arden stood up in his pulpit in front of a congregation that included the whole Holm family, and read from the sixth chapter of the book of Genesis.",
+"ov": "",
+"start": 1893.6561666666714,
+"end": 1909.5590000000047
+},
+{
+"pool": "pastor",
+"text": "There were giants in the earth in those days. He read it slowly, in Swedish and then again in English, and then he closed the book and looked down at his people for a long time.",
+"ov": "",
+"start": 1910.0090000000048,
+"end": 1921.341000000005
+},
+{
+"pool": "church",
+"text": "He did not tell them what to think. That was not his way. He said only that the Bible spoke of giants, and that the ground in Hollis County was very old, and that there was much about God's world that men did not understand.",
+"ov": "",
+"start": 1921.791000000005,
+"end": 1937.3920833333382
+},
+{
+"pool": "pastor",
+"text": "And then he said something that several people in that church remembered for the rest of their lives. He said, whatever it was, it did not let a lost man die alone in the cold. That is more than many men would have done.",
+"ov": "",
+"start": 1937.8420833333382,
+"end": 1952.2020833333381
+},
+{
+"pool": "ellie_writing",
+"text": "Ellie wrote that night. Pastor Lindahl says the giant did a Christian thing. Mama cried in church. Papa held her hand. Carl says if the giant was so Christian he should have climbed out and brought Great Grandfather home.",
+"ov": "",
+"start": 1952.6520833333382,
+"end": 1967.6856666666715
+},
+{
+"pool": "black",
+"text": "",
+"ov": "",
+"start": 1967.8856666666716,
+"end": 1969.1856666666715
+},
+{
+"pool": "smalltown",
+"text": "Not everyone in Arden was so kind about it.",
+"ov": "",
+"start": 1969.1856666666715,
+"end": 1972.1386250000048
+},
+{
+"pool": "smalltown",
+"text": "Some people said the whole thing was a hoax. That Anders Holm had dug up some old Indian bones and some cattle bones and arranged them in a hole to make money from the tourists. That the watch could have been bought in any pawn shop.",
+"ov": "",
+"start": 1972.5886250000049,
+"end": 1987.9444583333382
+},
+{
+"pool": "newspaper",
+"text": "A newspaper in Kansas City printed a cartoon of a farmer in overalls selling tickets at the edge of a pit with a sign that said, See the Giant, Ten Cents. Anders cut it out and burned it in the kitchen stove.",
+"ov": "",
+"start": 1988.3944583333382,
+"end": 2003.1460416666716
+},
+{
+"pool": "crowd",
+"text": "Other people said the giant was bad luck. That something buried that deep had been buried for a reason, and should have been left alone. An old woman from the next farm came to the Holm house and told Greta she should pour salt around the pit.",
+"ov": "",
+"start": 2003.5960416666717,
+"end": 2019.3368333333383
+},
+{
+"pool": "greta",
+"text": "Greta Holm thanked her politely, gave her a cup of coffee, and did not pour any salt.",
+"ov": "",
+"start": 2019.7868333333383,
+"end": 2025.441625000005
+},
+{
+"pool": "ellie_writing",
+"text": "And a few people, the older ones mostly, the ones who remembered the Easter storm and the lantern in old Brita Holm's window, simply came out to the farm, stood at the edge of the pit for a while with their hats off, and went home again without saying anything.",
+"ov": "",
+"start": 2025.891625000005,
+"end": 2043.174500000005
+},
+{
+"pool": "black",
+"text": "",
+"ov": "",
+"start": 2043.3745000000051,
+"end": 2044.674500000005
+},
+{
+"pool": "field_notebook",
+"text": "What changed everything was the little leather notebook from Nils Holm's coat pocket.",
+"ov": "",
+"start": 2044.674500000005,
+"end": 2049.6157083333383
+},
+{
+"pool": "pocket_diary",
+"text": "It had been soaked and dried and soaked again by fifty four years in the ground, and its pages were stuck together into a solid block. Anders had been afraid to open it, in case it fell apart in his hands.",
+"ov": "",
+"start": 2050.065708333338,
+"end": 2063.8052916666716
+},
+{
+"pool": "assistant",
+"text": "It was Walter Kemp who saved it. He had learned at the university how to separate wet paper with steam and a thin bone knife. For six nights, at the Holm kitchen table under the kerosene lamp, he worked on it, one page at a time.",
+"ov": "",
+"start": 2064.2552916666714,
+"end": 2080.385500000005
+},
+{
+"pool": "ellie_writing",
+"text": "Ellie sat beside him and watched. She wrote that he worked like a watchmaker, and that he did not say a single word for hours at a time, and that once, when a page came free whole, he smiled at her like a boy.",
+"ov": "",
+"start": 2080.8355000000047,
+"end": 2095.094958333338
+},
+{
+"pool": "pocket_diary",
+"text": "Most of the notebook was ordinary. Accounts. Seed bought, corn sold, a debt to a neighbor. A list of names for a new baby that was never born. Nils Holm had written in Swedish, in pencil, in a neat farmer's hand.",
+"ov": "",
+"start": 2095.544958333338,
+"end": 2110.881708333338
+},
+{
+"pool": "diary_page",
+"text": "But the last four pages were different. The writing was large and slow and slanted downhill across the lines, the way a man writes in the dark, or when he is very cold.",
+"ov": "",
+"start": 2111.3317083333377,
+"end": 2123.3449583333377
+},
+{
+"pool": "greta",
+"text": "Greta Holm translated them out loud, at the kitchen table, on the night of the sixth of September. Ellie wrote down every word in her diary, in English. Walter Kemp copied them into his field notebook.",
+"ov": "",
+"start": 2123.7949583333375,
+"end": 2138.0219166666707
+},
+{
+"pool": "black",
+"text": "",
+"ov": "",
+"start": 2138.2219166666705,
+"end": 2139.5219166666707
+},
+{
+"pool": "diary_page",
+"text": "The first entry has no date. It says only this. The rope is gone. I cannot find the house. I cannot find the oxen. I cannot feel my hands.",
+"ov": "",
+"start": 2139.5219166666707,
+"end": 2149.8834583333373
+},
+{
+"pool": "diary_page",
+"text": "The second entry is a little steadier. The ground opened under me. I fell a long way, into the dark. I think I am under the snow. I think I am dying. It is not as cold here.",
+"ov": "",
+"start": 2150.333458333337,
+"end": 2162.8053333333373
+},
+{
+"pool": "diary_page",
+"text": "Then, in larger letters. Something is here with me. It lifted me. It is very large. It does not speak. I am not afraid. I do not know why I am not afraid.",
+"ov": "",
+"start": 2163.255333333337,
+"end": 2174.317875000004
+},
+{
+"pool": "diary_page",
+"text": "The third entry is the longest. Greta's voice broke twice while she was reading it, Ellie wrote, and once she had to stop and put her apron to her face.",
+"ov": "",
+"start": 2174.7678750000036,
+"end": 2184.8680000000036
+},
+{
+"pool": "diary_page",
+"text": "He holds me against him, the way I hold my little Erik when he has the fever. He is warm. His heart beats very slowly, like a big clock. I have told him about Brita and the boy and the farm. I think he listens.",
+"ov": "",
+"start": 2185.3180000000034,
+"end": 2199.89554166667
+},
+{
+"pool": "diary_page",
+"text": "I am going to sleep now. I am not cold any more. Brita, do not grieve. Tell Erik his father did not leave him. Tell him I went to find the oxen.",
+"ov": "",
+"start": 2200.3455416666698,
+"end": 2210.526625000003
+},
+{
+"pool": "diary_page",
+"text": "And the last entry, on the last page, is only one line. Five words in Swedish, so faint that Walter Kemp had to hold the page up to the lamp to read them.",
+"ov": "",
+"start": 2210.976625000003,
+"end": 2222.335208333336
+},
+{
+"pool": "diary_page",
+"text": "Leave us together. He waited.",
+"ov": "",
+"start": 2222.785208333336,
+"end": 2224.6800416666692
+},
+{
+"pool": "black",
+"text": "",
+"ov": "",
+"start": 2224.880041666669,
+"end": 2226.1800416666692
+},
+{
+"pool": "kitchen",
+"text": "Nobody at that kitchen table spoke for a long time. Walter Kemp wrote in his notebook that the only sound was the clock on the wall and the corn moving in the wind outside.",
+"ov": "",
+"start": 2226.1800416666692,
+"end": 2237.7874166666693
+},
+{
+"pool": "kitchen",
+"text": "Then Anders Holm stood up, put on his hat, and walked out to the pit. Greta said he stood there in the dark until almost midnight.",
+"ov": "",
+"start": 2238.237416666669,
+"end": 2246.9802083333357
+},
+{
+"pool": "night_farm",
+"text": "When he came back in he said one thing, to his wife, in Swedish. Han v\u00e4ntade. He waited.",
+"ov": "",
+"start": 2247.4302083333355,
+"end": 2253.4172500000022
+},
+{
+"pool": "ellie_writing",
+"text": "Ellie did not understand it until she was much older. She wrote in her diary that night, I do not know what Papa means. I think it means the giant was waiting for Great Grandfather. Or that Great Grandfather was waiting for us.",
+"ov": "",
+"start": 2253.867250000002,
+"end": 2269.2868333333354
+},
+{
+"pool": "black",
+"text": "",
+"ov": "",
+"start": 2269.486833333335,
+"end": 2270.7868333333354
+},
+{
+"pool": "sheriff_desk",
+"text": "The next morning, Anders drove into Arden and told Sheriff Brandt that the giant was not for sale. Not to the museum in the East, not to the university, not to anyone, at any price.",
+"ov": "",
+"start": 2270.7868333333354,
+"end": 2284.005125000002
+},
+{
+"pool": "sheriff_desk",
+"text": "He told the sheriff that his grandfather had asked, in his own hand, not to be separated from the one who had kept him. And that he intended to bury them both, together, exactly where they had been found.",
+"ov": "",
+"start": 2284.4551250000018,
+"end": 2297.3285833333352
+},
+{
+"pool": "sheriff",
+"text": "Ole Brandt wrote in his daybook that afternoon. Holm will not sell. I told him there will be trouble. He said there has been trouble on that land before. I believe him.",
+"ov": "",
+"start": 2297.778583333335,
+"end": 2309.0601666666685
+},
+{
+"pool": "eastern_men",
+"text": "There was trouble. Mr. Prescott's lawyers went to the county court in Arden and asked a judge to order the bones handed over as a matter of national scientific interest.",
+"ov": "",
+"start": 2309.5101666666683,
+"end": 2321.6373750000016
+},
+{
+"pool": "board",
+"text": "Their argument was simple. The giant was ancient. It was not a family member. It was not a grave in any legal sense the state of Nebraska recognized. It belonged to science.",
+"ov": "",
+"start": 2322.0873750000014,
+"end": 2334.992791666668
+},
+{
+"pool": "sheriff",
+"text": "The county judge was a man named Hollis Reed, seventy years old, who had come to Nebraska as a boy in a covered wagon. He had lived through the Easter blizzard of 1873 himself. He had lost a brother in it.",
+"ov": "",
+"start": 2335.4427916666677,
+"end": 2351.8499583333346
+},
+{
+"pool": "sheriff",
+"text": "He listened to the museum's lawyers for a whole morning. Then he asked Sheriff Brandt to read aloud, in open court, the last page of Nils Holm's notebook, in Walter Kemp's English translation.",
+"ov": "",
+"start": 2352.2999583333344,
+"end": 2365.5541666666677
+},
+{
+"pool": "sheriff_desk",
+"text": "Brandt wrote that there was not a sound in the courtroom when he finished. Then the judge said that it was the plain and lawful wish of a dead man about his own burial, written in his own hand, and that the court saw no reason to set it aside.",
+"ov": "",
+"start": 2366.0041666666675,
+"end": 2381.8068750000007
+},
+{
+"pool": "board",
+"text": "He ruled that both sets of remains were a family burial on private land, and that no person, museum or government had any right to disturb them without the family's consent.",
+"ov": "tag:Ruling/Family burial",
+"start": 2382.2568750000005,
+"end": 2394.080291666667
+},
+{
+"pool": "eastern_men",
+"text": "Mr. Prescott and his lawyers took the evening train back East. As far as anyone knows, they never came back to Nebraska.",
+"ov": "",
+"start": 2394.530291666667,
+"end": 2403.3333333333335
+},
+{
+"pool": "black",
+"text": "",
+"ov": "",
+"start": 2403.5333333333333,
+"end": 2404.8333333333335
+},
+{
+"pool": "professor",
+"text": "Professor Stoddard was not happy. He wrote three angry letters to the university about the loss to science. He said it was the greatest find of his life and he would not be allowed to keep a single bone.",
+"ov": "",
+"start": 2404.8333333333335,
+"end": 2418.1595833333336
+},
+{
+"pool": "professor",
+"text": "But he did not fight the family. Walter Kemp wrote that on the last evening, the old professor went down into the pit alone and stood beside the giant for a long time with his hat in his hands.",
+"ov": "",
+"start": 2418.6095833333334,
+"end": 2431.2904583333334
+},
+{
+"pool": "field_notebook",
+"text": "Kemp was allowed to finish his measurements and his drawings. He made a full set of sketches of the giant, of the chamber, and of the two figures lying together. Those drawings were never published.",
+"ov": "",
+"start": 2431.740458333333,
+"end": 2444.568375
+},
+{
+"pool": "black",
+"text": "",
+"ov": "",
+"start": 2444.7683749999997,
+"end": 2446.068375
+},
+{
+"pool": "funeral",
+"text": "They buried Nils Holm and the giant on the morning of the fourteenth of September, 1927.",
+"ov": "",
+"start": 2446.068375,
+"end": 2453.3121666666666
+},
+{
+"pool": "church",
+"text": "The pastor of the Swedish Lutheran church in Arden came out to the farm. His name was Johannes Lindahl. He was sixty eight, and he had baptized Ellie and confirmed Carl and buried both of Anders's parents.",
+"ov": "",
+"start": 2453.7621666666664,
+"end": 2468.3630416666665
+},
+{
+"pool": "pastor",
+"text": "He had told Anders, privately, that he did not know what the giant was, and he did not know whether the church had any words for burying one. Then he said that God would know, and that would have to be enough.",
+"ov": "",
+"start": 2468.8130416666663,
+"end": 2482.180958333333
+},
+{
+"pool": "funeral",
+"text": "Nobody moved the bones. They left them exactly as they had been found. The giant on his side, curled around the man in the wool coat, his great hand over the smaller man's heart.",
+"ov": "",
+"start": 2482.6309583333327,
+"end": 2495.020458333333
+},
+{
+"pool": "watch",
+"text": "Anders put the silver watch back in his grandfather's pocket. Greta laid Brita's knitted scarf where it had been. Ellie added one thing of her own. A sprig of corn from the field above them.",
+"ov": "",
+"start": 2495.4704583333328,
+"end": 2508.2570416666663
+},
+{
+"pool": "funeral",
+"text": "Pastor Lindahl read the burial service in Swedish, the way it would have been read in 1873. The whole Holm family stood at the edge of the pit, and Sheriff Brandt, and Walter Kemp, and about thirty neighbors with their hats in their hands.",
+"ov": "",
+"start": 2508.707041666666,
+"end": 2525.9179166666663
+},
+{
+"pool": "slab",
+"text": "Then Anders and Carl lowered the three limestone slabs back into place, in the same order, fitted as tightly as before.",
+"ov": "",
+"start": 2526.367916666666,
+"end": 2534.8467083333326
+},
+{
+"pool": "pit_wide",
+"text": "And over the next two weeks, with the neighbors helping, they filled the pit with the same yellow clay that had come out of it, layer by layer, and packed it down, until the ground was level again.",
+"ov": "",
+"start": 2535.2967083333324,
+"end": 2547.7984166666656
+},
+{
+"pool": "black",
+"text": "",
+"ov": "",
+"start": 2547.9984166666654,
+"end": 2549.2984166666656
+},
+{
+"pool": "marker",
+"text": "Anders set a stone on top. A rough block of pink granite from a quarry in the next county, about three feet high. He did not put a name on it. Only a year, cut into the face of the stone. 1873.",
+"ov": "tag:Marker/1873",
+"start": 2549.2984166666656,
+"end": 2565.4774166666657
+},
+{
+"pool": "plowing",
+"text": "And every spring for the rest of his life, when he plowed that field, Anders Holm guided his team around the stone in a wide careful circle, and the corn grew right up to it on every side.",
+"ov": "",
+"start": 2565.9274166666655,
+"end": 2578.4288749999987
+},
+{
+"pool": "welldig",
+"text": "He dug his new well two hundred yards to the east. He hit good water at sixty one feet. That well was still in use in 1970.",
+"ov": "depth:61",
+"start": 2578.8788749999985,
+"end": 2589.0368333333317
+},
+{
+"pool": "black",
+"text": "",
+"ov": "",
+"start": 2589.2368333333316,
+"end": 2590.5368333333317
+},
+{
+"pool": "old_ellie",
+"text": "So what became of the four records, and the people who kept them.",
+"ov": "",
+"start": 2590.5368333333317,
+"end": 2594.4776249999986
+},
+{
+"pool": "sheriff_desk",
+"text": "Ole Brandt served as sheriff of Hollis County until 1939. His daybooks went to the county courthouse when he retired, and they are still there, in a basement storeroom, in a row of identical ledgers. The one for 1927 has a small piece of paper tucked into the page for the thirtieth of July. On it, in Brandt's hand, are two words. Not ours.",
+"ov": "",
+"start": 2594.9276249999984,
+"end": 2620.6919999999986
+},
+{
+"pool": "field_notebook",
+"text": "Walter Kemp became a professor himself. He taught geology in Colorado for forty years. He never published anything about the Nebraska Giant. When colleagues asked him about the old newspaper stories, he said only that it had been a long time ago and the bones were where they belonged.",
+"ov": "",
+"start": 2621.1419999999985,
+"end": 2640.5552499999985
+},
+{
+"pool": "field_notebook",
+"text": "His field notebook was found among his papers after his death in 1981. On the last page, the hundred and twelfth, under the final measurement, he had written one sentence. I measured everything in that room except the one thing that mattered, and that was the only thing I could not measure.",
+"ov": "",
+"start": 2641.0052499999983,
+"end": 2660.9289583333316
+},
+{
+"pool": "diary_page",
+"text": "Nils Holm's notebook was buried with him. But Walter Kemp's careful copy of it survived, and so did Ellie's.",
+"ov": "",
+"start": 2661.3789583333314,
+"end": 2668.9619583333315
+},
+{
+"pool": "old_ellie",
+"text": "And Ellie Holm kept her diary every night for the rest of her life. She married Lyle, the boy who sat behind her in church. She raised four children on that same farm. She lived to be ninety four years old.",
+"ov": "",
+"start": 2669.4119583333313,
+"end": 2684.0440833333314
+},
+{
+"pool": "old_ellie",
+"text": "Her diaries filled eleven cardboard boxes. When she died, in 2007, her granddaughter found the diary for 1927 on the top of the first box, wrapped in a piece of old wool scarf.",
+"ov": "",
+"start": 2684.494083333331,
+"end": 2699.4251666666646
+},
+{
+"pool": "black",
+"text": "",
+"ov": "",
+"start": 2699.6251666666644,
+"end": 2700.9251666666646
+},
+{
+"pool": "board",
+"text": "Lay the four records side by side and look at what they say together.",
+"ov": "",
+"start": 2700.9251666666646,
+"end": 2705.429374999998
+},
+{
+"pool": "sheriff_desk",
+"text": "The sheriff's daybook says that a careful lawman who had seen everything once met a thing he could not explain, and wrote down, honestly, that he could not explain it.",
+"ov": "",
+"start": 2705.8793749999977,
+"end": 2716.365083333331
+},
+{
+"pool": "field_notebook",
+"text": "The young scientist's notebook says that the most important discovery of his life was not the size of the bones. It was the way they were lying.",
+"ov": "",
+"start": 2716.8150833333307,
+"end": 2726.385624999997
+},
+{
+"pool": "ellie_writing",
+"text": "The girl's diary says that while the whole country came to stare at a giant, one fourteen year old noticed that nobody was asking about the man in his arms.",
+"ov": "",
+"start": 2726.835624999997,
+"end": 2737.523999999997
+},
+{
+"pool": "diary_page",
+"text": "And the last record, the one written in pencil in the dark, says that a lost man was not alone at the end. That something very old and very large had found him in the cold, and lifted him, and kept him warm.",
+"ov": "",
+"start": 2737.973999999997,
+"end": 2752.27695833333
+},
+{
+"pool": "two_skeletons",
+"text": "Nobody knows what the giant was. Nobody knows how long he had been lying in that stone room, or who built it, or how a frozen farmer fell fifty two feet through undisturbed clay into his arms.",
+"ov": "",
+"start": 2752.72695833333,
+"end": 2766.6622499999967
+},
+{
+"pool": "two_skeletons",
+"text": "But Nils Holm wrote that the giant waited. And Anders Holm, standing in the dark by that pit, understood something about those words that took the rest of us a long time to understand.",
+"ov": "",
+"start": 2767.1122499999965,
+"end": 2779.70395833333
+},
+{
+"pool": "marker",
+"text": "Maybe the giant had been waiting for someone to keep him company. Or maybe Nils Holm, all those years, had been waiting to be found, so that his family would finally know he had not left them.",
+"ov": "",
+"start": 2780.1539583333297,
+"end": 2792.820374999996
+},
+{
+"pool": "cornfield",
+"text": "Either way, they are still there together. Under a pink granite stone in a cornfield in Nebraska, with the corn growing right up to it on every side.",
+"ov": "",
+"start": 2793.270374999996,
+"end": 2802.936624999996
+},
+{
+"pool": "black",
+"text": "",
+"ov": "",
+"start": 2803.136624999996,
+"end": 2804.436624999996
+},
+{
+"pool": "kitchen_lamp",
+"text": "If this story stayed with you, please subscribe, because there are more diaries and daybooks and old notebooks out there, waiting for someone to read them side by side.",
+"ov": "",
+"start": 2804.436624999996,
+"end": 2815.4797083333297
+},
+{
+"pool": "kitchen_lamp",
+"text": "And tell me in the comments. Was Anders Holm right to keep them together, or should the giant have gone to a museum? I read every comment, and I would truly like to know what you think.",
+"ov": "",
+"start": 2815.9297083333295,
+"end": 2828.235874999996
+},
+{
+"pool": "kitchen_lamp",
+"text": "Tell me where you are watching from, and what you are having with your coffee tonight.",
+"ov": "",
+"start": 2828.685874999996,
+"end": 2833.3874583333295
+},
+{
+"pool": "cornfield_dawn",
+"text": "Thank you for spending this time with me. See you in the next one.",
+"ov": "",
+"start": 2833.8374583333293,
+"end": 2837.616624999996
+}
+]

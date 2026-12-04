@@ -1,0 +1,51 @@
+# pool | narration | overlay (tag:A/B, depth:N, title:A/B)
+cornfield_dawn | In the summer of 1927, on a corn farm in eastern Nebraska, a father and his son were digging a well by hand, the old way, with a shovel, a bucket and a rope.
+wellbottom | Fifty two feet down, the son's shovel struck something flat and hard and cold. It was not a boulder. It was a slab of limestone, cut square, and laid there by hands.
+depth_chart | Fifty two feet. Below the topsoil, below the yellow clay, below anything a plow or a grave digger had ever touched in that county. | depth:52
+chamber | When they lifted that slab, they found a room made of stone. And in that room, lying on its side, was a human skeleton eleven feet, four inches long. | tag:Skeleton/11 ft 4 in
+giant_skel | That alone would have filled the newspapers for a year. But that is not the part of this story that the family kept quiet for fifty years.
+two_skeletons | Because the giant was not alone down there. Curled inside his arms, the way you would hold a sleeping child, was a second skeleton. An ordinary man. Wearing the rags of a wool coat.
+watch | And in the pocket of that coat was a silver watch. On its lid, scratched with the point of a knife, were two letters and a year. N. H. 1869. | tag:Pocket watch/N.H. 1869
+anders | The farmer standing at the top of that well knew those letters. They belonged to his grandfather. A man who had walked out into a blizzard fifty four years before, and was never seen again.
+board | Four people kept records of what happened on that farm in the summer of 1927. A fourteen year old girl. A county sheriff. A young man from the university with a field notebook.
+pocket_diary | And the fourth record was written by the man in the wool coat himself. In pencil. In the dark. Fifty two feet under the ground.
+kitchen_lamp | If you enjoy stories pieced together from old diaries, daybooks and notebooks that were never meant to be read side by side, please subscribe, and tell me in the comments where you are watching from tonight.
+kitchen_lamp | Pour yourself a cup of something warm, settle in, and let's go back to a quiet farm in Nebraska, in the summer of 1927.
+black |
+cornfield | Hollis County, Nebraska, lies in the rolling country west of the Missouri River, where the ground is deep and dark and the corn grows taller than a man on horseback. | title:Hollis County, Nebraska/Summer 1927
+farmhouse | In 1927 the Holm farm sat four miles north of a little town I will call Arden. A white frame house with a deep front porch, a red barn, a windmill, and a hundred and sixty acres of corn.
+anders | The farm belonged to Anders Holm. He was forty five that summer, a tall, quiet, careful man with a grey moustache and hands like split oak. His people had come over from Sweden before he was born.
+greta | His wife, Greta, was forty three. She ran the house, the hens, the garden and the money, and the neighbors said that if you wanted to know how a thing would go on the Holm place, you did not ask Anders. You asked Greta.
+carl | They had a son, Carl, who was nineteen and strong as a mule and wanted, more than anything in the world, a motorcar.
+ellie | And they had a daughter, Ellie. She was fourteen. She had two long braids, a sharp tongue, and a habit that would turn out to matter more than anything else in this story.
+ellie_writing | Ellie kept a diary. She had kept one since she was nine years old. Every night after supper she sat at the kitchen table under the kerosene lamp and wrote down what had happened that day.
+diary_page | Her mother thought it was a waste of good pencil. Her father thought it was the finest thing a child could do. And so the diaries piled up in a cardboard box under her bed, year after year.
+diary_page | The diary for 1927 is a small brown book with a cloth cover, bought at the general store in Arden for fifteen cents. Most of it is about weather, hens, school, and a boy named Lyle who sat behind her in church.
+diary_page | And then, starting on the eighth of July, it is about the well.
+black |
+cornfield | The summer of 1927 was dry in that part of Nebraska. Not a disaster. Not the terrible dust years that would come later. But dry enough to worry a farmer.
+windmill | The old well behind the Holm house had been dug by Anders's father in the 1890s. It was forty feet deep, and for thirty years it had never failed them.
+windmill | In June of 1927 it started bringing up sand. By the first week of July, the windmill was turning and turning and bringing up almost nothing at all.
+cornfield | A farm without water is not a farm for long. The stock needed water. The house needed water. And the corn, standing knee high in the fields, needed rain that was not coming.
+anders | Anders Holm could have hired a well driller with a machine. There was a man in the next county who had one. But that cost money, and money was something the Holm family had always been careful with.
+welldig | So he did what his father had done, and what his grandfather had done before that. He decided to dig a new well by hand.
+welldig | People today do not always understand what that meant. A hand dug well was exactly what it sounds like. A round hole in the ground about four feet across, dug one shovelful at a time.
+windlass | One man worked at the bottom with a short handled shovel. The other stood at the top and turned the crank of a wooden windlass, hauling the dirt up in a bucket on a rope.
+wellshaft | As the hole got deeper, they lined the walls with stones or bricks to keep them from caving in. The man at the bottom worked by the light of a lantern, breathing the cool damp air of the deep ground.
+wellshaft | It was slow work and it was dangerous work. Wells caved in. Men were buried in them. Bad air gathered at the bottom and put men to sleep who never woke up. Every farm family knew someone who had been hurt that way.
+anders | Anders chose a spot about a hundred yards west of the house, on a gentle rise where the corn had always grown a little greener than anywhere else on the farm, even in a dry year.
+ellie_writing | Ellie wrote it down that night. Papa says the corn knows where the water is. He says the corn has been telling us for forty years and we never listened.
+black |
+welldig | They broke ground on the morning of the eighth of July. Carl went down. Anders turned the windlass. Greta brought out coffee and bread at ten o'clock and again at three.
+depth_chart | The first eight feet were black topsoil, rich and crumbly, the soil that made Nebraska corn country. | depth:8
+soil_layers | Then came the yellow clay. Hard, dry, and fine as flour when it broke. The old timers called it loess, and it went down and down, deeper than any well in the county had ever gone.
+depth_chart | By the end of the first week they were at twenty two feet. | depth:22
+ellie_writing | Ellie's diary that week is full of small things. Carl is brown as an Indian penny. Papa's back is bad again. Mama says if we do not find water by August she will dig the well herself.
+windlass | Every evening, when the light went, Anders measured the hole with a knotted rope and wrote the depth on the inside of the barn door with a stub of carpenter's pencil. Those marks were still there when the barn came down in 1961.
+depth_chart | Thirty feet. Thirty six. Forty. Still the yellow clay, still dry. | depth:40
+wellbottom | At forty four feet, Carl noticed the clay was cool and damp against his hands. Anders smiled for the first time in a week. Water was close.
+depth_chart | At forty eight feet the clay gave way to a layer of fine grey sand, and water began to seep into the bottom of the hole. | depth:48
+ellie_writing | Ellie wrote on the twenty third of July. Water today. Only a little, about to Carl's ankles. Papa says four more feet and we will have a well that lasts a hundred years.
+wellbottom | They went on. Bailing water and digging sand, bailing and digging. Forty nine. Fifty. Fifty one.
+depth_chart | And at a little after four o'clock in the afternoon on the twenty sixth of July, 1927, at fifty two feet, Carl Holm's shovel hit stone. | depth:52
+black |

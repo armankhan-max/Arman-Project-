@@ -1,0 +1,35 @@
+corn|corn field
+corn2|cornfield Nebraska
+husking|husking corn
+cornharvest|corn harvest
+nebraska|Nebraska farm
+nebfarmer|Nebraska farmer
+nebfamily|Nebraska farm family
+sodhouse|sod house
+snow|snow farm winter
+blizzard|blizzard
+oxen|oxen
+welldig|digging well
+windlass|well bucket
+pastor|Lutheran church
+pastor2|pastor
+museum|museum
+university|university
+professor|professor
+skeleton|skeleton
+fossil|fossil
+archaeology|excavation archaeology
+reporters|photographers
+camera|press camera
+train|passenger train station
+girl|farm girl
+diary|girl writing
+boyfarm|farm boy
+grandfather|old man portrait
+funeral2|burial
+grave|grave
+plow|plowing
+lamp|kerosene lamp table
+night|farmhouse night
+road|dirt road Nebraska
+town|Nebraska town
