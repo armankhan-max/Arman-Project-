@@ -1,47 +1,63 @@
 [
  {
-  "t": "An airport in Houston got so many complaints about slow luggage, it fixed them by making everyone walk six times farther.",
+  "t": "This airport got so many complaints about slow bags, it fixed them by making everyone walk six times farther.",
   "gap": 0.35
  },
  {
-  "t": "Every day, people would land, march straight to baggage claim, and then just... stand there.",
+  "t": "Every day, people land, march straight to baggage claim, and then just stand there.",
+  "gap": 0.22
+ },
+ {
+  "t": "Where are our bags?",
+  "gap": 0.3,
+  "v": "am_fenrir",
+  "speed": 1.05
+ },
+ {
+  "t": "So the boss does the obvious thing. He hires more baggage handlers. A lot more.",
+  "gap": 0.25
+ },
+ {
+  "t": "And it works. Bags now hit the belt in eight minutes, which is fast for an airport.",
+  "gap": 0.25
+ },
+ {
+  "t": "But the complaints don't stop. They get worse.",
   "gap": 0.3
  },
  {
-  "t": "So the airport does the obvious thing. It hires more baggage handlers.",
-  "gap": 0.25
+  "t": "So he grabs a stopwatch and follows the passengers himself.",
+  "gap": 0.22
  },
  {
-  "t": "Now the bags hit the belt in eight minutes, which is actually fast for an airport.",
-  "gap": 0.25
- },
- {
-  "t": "But the complaints don't stop.",
+  "t": "Off the plane, it's one minute of walking. Then seven whole minutes of staring at an empty belt.",
   "gap": 0.3
  },
  {
-  "t": "So the bosses grab a stopwatch and follow the passengers themselves.",
+  "t": "That's when he gets a crazy idea.",
   "gap": 0.25
  },
  {
-  "t": "Off the plane, it's one minute of walking. Then seven whole minutes of standing at an empty belt, staring at a rubber flap.",
-  "gap": 0.35
- },
- {
-  "t": "So they try something crazy.",
+  "t": "He moves the arrival gates to the far end of the terminal, and sends every bag to the farthest carousel.",
   "gap": 0.25
  },
  {
-  "t": "They move the arrival gates to the far end of the terminal, and send every single bag to the farthest carousel.",
-  "gap": 0.3
+  "t": "His team thinks he's lost it.",
+  "gap": 0.15
+ },
+ {
+  "t": "You want them to walk more?",
+  "gap": 0.3,
+  "v": "am_michael",
+  "speed": 1.08
  },
  {
   "t": "Now people walk for six whole minutes, and by the time they get there, their bags are already rolling out.",
   "gap": 0.3
  },
  {
-  "t": "Complaints drop to almost zero.",
-  "gap": 0.45
+  "t": "Complaints drop to almost zero. And luckily, nobody ever figured out why.",
+  "gap": 0.4
  },
  {
   "t": "You see, the bags never got any faster. People don't hate waiting. They hate standing still.",
@@ -49,6 +65,6 @@
  },
  {
   "t": "So the airport never fixed the wait. It just hid it inside a very long hallway.",
-  "gap": 0.9
+  "gap": 0.7
  }
 ]

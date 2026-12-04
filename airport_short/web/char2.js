@@ -152,6 +152,10 @@ export function drawFace(g, f) {
     const sx = cx + 0.52 * R, sy = cy - 0.3 * R;
     g.beginPath(); g.moveTo(sx, sy - 0.13 * R); g.quadraticCurveTo(sx + 0.09 * R, sy, sx, sy + 0.07 * R); g.quadraticCurveTo(sx - 0.09 * R, sy, sx, sy - 0.13 * R); g.fill(); g.stroke();
   }
+  if (f.tears) {
+    g.fillStyle = 'rgba(110,190,255,0.85)'; g.strokeStyle = ink; g.lineWidth = 4;
+    both((x) => { g.beginPath(); g.moveTo(x - 0.05 * R, ey + 0.1 * R); g.quadraticCurveTo(x - 0.09 * R, ey + 0.35 * R, x - 0.03 * R, ey + 0.5 * R); g.lineTo(x + 0.04 * R, ey + 0.5 * R); g.quadraticCurveTo(x + 0.02 * R, ey + 0.3 * R, x + 0.05 * R, ey + 0.1 * R); g.closePath(); g.fill(); g.stroke(); });
+  }
   if (f.blush) { g.fillStyle = 'rgba(255,120,140,0.4)'; both((x, s) => { g.beginPath(); g.ellipse(x + s * 0.05 * R, ey + 0.2 * R, 0.09 * R, 0.045 * R, 0, 0, 7); g.fill(); }); }
 }
 
@@ -478,7 +482,7 @@ export class Char {
     // face
     const blink = ((t + this.seed * 3.1) % 3.6) < 0.11 && !p.noBlink;
     const f = { expr: p.expr || 'neutral', blink, talk: p.talk ? Math.round(p.talk * 3) / 3 : 0, glasses: o.glasses, mustache: o.mustache,
-      sweat: p.sweat, blush: p.blush, lookX: p.eyeX || 0, lookY: p.eyeY || 0, skin: o.skin };
+      sweat: p.sweat, blush: p.blush, tears: p.tears, lookX: p.eyeX || 0, lookY: p.eyeY || 0, skin: o.skin };
     const key = JSON.stringify(f);
     if (key !== this.faceKey) { this.faceKey = key; drawFace(this.faceTex.userData.ctx, f); this.faceTex.needsUpdate = true; }
   }

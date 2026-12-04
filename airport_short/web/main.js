@@ -1,7 +1,7 @@
 // Renderer: toon colour pass + normal/depth pass -> ink lines, bloom, grade, grain; captions on top.
 import * as THREE from 'three';
 import { buildWorld, animateWorld } from './world.js';
-import { makeDirector } from './shots.js';
+import { makeDirector } from './shots_v4.js';
 
 const q = new URLSearchParams(location.search);
 const SCALE = parseFloat(q.get('scale') || '1');
@@ -148,9 +148,9 @@ const comp = pass(`
 });
 
 // --------------------------------------------------------------- environment control
-const ENV0 = { sunI: 3.4, hemiI: 0.78, keyI: 0.85, keyFrom: [0.7, 0.6, 0.6], focus: [0, 0, 0], shadow: 16, exposure: 1.0, sat: 1.22, contrast: 1.2,
+const ENV0 = { sunI: 3.4, hemiI: 0.78, keyI: 0.85, keyFrom: [0.7, 0.6, 0.6], focus: [0, 0, 0], shadow: 16, exposure: 1.0, sat: 1.3, contrast: 1.2,
   vignette: 0.45, tintS: [0.72, 0.78, 1.08], tintH: [1.04, 1.0, 0.94], bloom: 0.3, fade: 0, fadeColor: [0, 0, 0], whip: [0, 0], lineW: 2.0, lineS: 1,
-  fog: [180, 1100], fogColor: '#cfe6f7', spot: null, dof: null, hemiSky: '#8fb0ff', hemiGround: '#d9bf95', sunColor: '#fff0d2', grain: 0.035 };
+  fog: [180, 1100], fogColor: '#cfe6f7', spot: null, dof: null, hemiSky: '#a49cff', hemiGround: '#d9bf95', sunColor: '#fff0d2', grain: 0.012 };
 let ENV = { ...ENV0 };
 const GLOBAL_EXPO = parseFloat(q.get("expo") || "0.97"), GLOBAL_HEMI = parseFloat(q.get('hemi') || '0.62');
 const env = { set(o) { ENV = { ...ENV0, ...o }; }, patch(o) { ENV = { ...ENV, ...o }; } };
@@ -181,18 +181,16 @@ let CAPS = [];
 function drawCaption(t) {
   const c = CAPS.find((w) => t >= w[0] && t < w[1]);
   if (!c) return;
-  const age = t - c[0];
-  const pop = age < 0.09 ? 1.14 - 0.14 * (age / 0.09) : 1;
-  const fs = 84 * SCALE * pop;
+  const fr = Math.floor((t - c[0]) * 30 + 1e-6);
+  const pop = [0.8, 1.08, 1.03][fr] ?? 1.0;
+  const fs = 88 * SCALE * pop;
   octx.save();
-  octx.translate(W / 2, H * 0.705);
-  octx.font = `900 ${fs}px Montserrat`;
+  octx.translate(W / 2, H * 0.706);
+  octx.font = `${fs}px NunitoBlack`;
   octx.textAlign = 'center'; octx.textBaseline = 'middle';
   octx.lineJoin = 'round'; octx.miterLimit = 2;
-  octx.shadowColor = 'rgba(0,0,0,0.55)'; octx.shadowOffsetY = 6 * SCALE; octx.shadowBlur = 8 * SCALE;
-  octx.strokeStyle = '#000'; octx.lineWidth = 15 * SCALE * pop;
+  octx.strokeStyle = '#000'; octx.lineWidth = 16 * SCALE * pop;
   octx.strokeText(c[2], 0, 0);
-  octx.shadowColor = 'transparent';
   octx.fillStyle = '#ffffff';
   octx.fillText(c[2], 0, 0);
   octx.restore();
@@ -202,15 +200,17 @@ function drawCaption(t) {
 let director, WORLD;
 async function boot() {
   await Promise.all(['900', '800', '700'].map((w) => document.fonts.load(`${w} 40px Montserrat`)));
+  const nf = new FontFace('NunitoBlack', 'url(./fonts/Nunito-Black.ttf)'); await nf.load(); document.fonts.add(nf);
   try { CAPS = await (await fetch('./captions.json')).json(); } catch (e) { CAPS = []; }
+  try { window.TALK = await (await fetch('./talk.json')).json(); } catch (e) { window.TALK = []; }
   WORLD = buildWorld(scene);
   director = makeDirector({ scene, camera, W: WORLD, env });
   window.DURATION = director.duration; window.DBG = { scene, camera, W: WORLD, THREE };
   window.ready = true;
 }
 
-function renderAt(t) {
-  director.update(t);
+function renderScene(t, idx) {
+  director.update(t, idx);
   animateWorld(WORLD, t);
   camera.updateMatrixWorld();
   applyEnv();
@@ -241,7 +241,15 @@ function renderAt(t) {
   }
   comp.u.time.value = t;
   renderer.setRenderTarget(null); renderer.render(comp.s, quadCam);
-  octx.drawImage(glc, 0, 0);
+}
+const DISSOLVE = 0.3;
+function renderAt(t) {
+  const i = director.index(t), sh = director.shots[i];
+  if (sh.dissolve && i > 0 && t - sh.t0 < DISSOLVE) {
+    renderScene(t, i - 1); octx.globalAlpha = 1; octx.drawImage(glc, 0, 0);
+    const k = (t - sh.t0) / DISSOLVE;
+    renderScene(t, i); octx.globalAlpha = k * k * (3 - 2 * k); octx.drawImage(glc, 0, 0); octx.globalAlpha = 1;
+  } else { renderScene(t, i); octx.drawImage(glc, 0, 0); }
   if (!q.has('nocap')) drawCaption(t);
 }
 

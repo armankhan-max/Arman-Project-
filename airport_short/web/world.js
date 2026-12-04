@@ -270,6 +270,10 @@ export function buildWorld(scene) {
     for (const z of [-1.4, 1.4]) { const r = cyl(0.025, 0.025, 0.8, '#555', 6); r.position.set(x, 4.1, z); add(r); }
     W.corrSigns.push(s);
   }
+  for (const bx of [90, 34]) {
+    const b = sign('WELCOME TO ARMAN AIRPORT', { w: 6.5, h: 0.9, bg: '#ffd23f', fg: '#1d2b53', px: 1536 }); b.position.set(bx, 3.85, 0); b.rotation.y = Math.PI / 2; add(b);
+    for (const z of [-2.8, 2.8]) { const r = cyl(0.025, 0.025, 0.4, '#555', 6); r.position.set(bx, 4.45, z); add(r); }
+  }
   // gate area at the west end
   const carpet = mesh(new THREE.PlaneGeometry(20, 7.4, 10, 4), texMat('carpet', { base: '#3a4f8a' }, [5, 2]), { cast: false }); carpet.rotation.x = -Math.PI / 2; carpet.position.set(4, 0.004, 0); add(carpet);
   const gw = box(0.3, C.h, 8.6, '#e9e4da'); gw.position.set(C.x0 - 0.15, C.h / 2, 0); add(gw);
@@ -323,6 +327,7 @@ export function buildWorld(scene) {
     zPrev = c.z + oW / 2;
   }
   const band = box(0.1, 1.0, HD, '#7b3fb5'); band.position.set(ex - 0.25, 4.6, hz); add(band);
+  const arm = sign('ARMAN INTERNATIONAL AIRPORT', { w: 16, h: 1.5, bg: '#1d2b53', fg: '#ffd23f', px: 2048, size: 0.6 }); arm.position.set(ex - 0.35, 5.9, 10); arm.rotation.y = -Math.PI / 2; add(arm);
   W.carousels = [];
   W.flaps = [];
   CAROUSELS.forEach((c, i) => {
@@ -347,7 +352,7 @@ export function buildWorld(scene) {
     const g = W.boardTex.userData.ctx, w = 1024, h = 512;
     g.fillStyle = '#101a33'; g.fillRect(0, 0, w, h);
     g.fillStyle = '#1d2b53'; g.fillRect(0, 0, w, 110);
-    g.fillStyle = '#ffd23f'; g.font = '900 64px Montserrat'; g.textAlign = 'left'; g.textBaseline = 'middle'; g.fillText('BAGGAGE', 40, 58);
+    g.fillStyle = '#ffd23f'; g.font = '900 64px Montserrat'; g.textAlign = 'left'; g.textBaseline = 'middle'; g.fillText('ARMAN AIR  ·  BAGGAGE', 40, 58);
     g.fillStyle = '#ffffff'; g.font = '800 46px Montserrat'; g.fillText('FLIGHT 714  ·  HOUSTON', 40, 190);
     g.fillStyle = '#9fb3d9'; g.font = '700 38px Montserrat'; g.fillText('WAIT TIME', 40, 300);
     g.fillStyle = mode === 'ok' ? '#3ee07a' : '#ff5a4f'; g.font = '900 150px Montserrat'; g.fillText(mins, 40, 410);
@@ -359,7 +364,7 @@ export function buildWorld(scene) {
   const board = new THREE.Group();
   { const scr = mesh(new THREE.BoxGeometry(4, 2, 0.25), [toon('#20242e'), toon('#20242e'), toon('#20242e'), toon('#20242e'), new THREE.MeshBasicMaterial({ map: W.boardTex }), toon('#20242e')]); board.add(scr);
     for (const s of [-1, 1]) { const r = cyl(0.04, 0.04, 2.2, '#555', 6); r.position.set(s * 1.4, 2.1, 0); board.add(r); } }
-  board.position.set(166, 4.6, 0.5); board.rotation.y = -Math.PI / 2; add(board); W.board = board;
+  board.position.set(171.5, 3.9, 1.0); board.rotation.y = Math.PI / 2; add(board); W.board = board;
   W.clockTex = canvasTex(256, 256, () => {});
   let clockKey = -1;
   W.setClock = (minutes) => {
@@ -476,6 +481,13 @@ export function buildWorld(scene) {
   const opost = mesh(new THREE.PlaneGeometry(1.2, 1.7), toon('#ffffff', { map: poster('FLY', 'since 1969', '#21b7e0', '#1f4fa8', 3) }), { cast: false }); opost.position.set(O.x1 - 0.14, 1.9, -1.5); opost.rotation.y = -Math.PI / 2; add(opost);
   const cert = mesh(new THREE.PlaneGeometry(0.9, 0.65), toon('#ffffff', { map: canvasTex(180, 130, (g, w, h) => { g.fillStyle = '#fff8e2'; g.fillRect(0, 0, w, h); g.strokeStyle = '#c99a2e'; g.lineWidth = 10; g.strokeRect(0, 0, w, h); g.fillStyle = '#2a2733'; g.font = '800 15px Montserrat'; g.textAlign = 'center'; g.fillText('BEST AIRPORT', w / 2, 50); g.fillText('MANAGER', w / 2, 72); g.fillStyle = '#d23b3b'; g.beginPath(); g.arc(w / 2, 100, 12, 0, 7); g.fill(); }) }), { cast: false });
   cert.position.set(O.x0 + 0.14, 1.9, -1.0); cert.rotation.y = Math.PI / 2; add(cert);
+  W.complaintBox = new THREE.Group();
+  { const bx = box(0.6, 0.7, 0.45, '#d23b3b'); bx.position.y = 0.75; W.complaintBox.add(bx);
+    const leg = cyl(0.05, 0.05, 0.4, '#555', 8); leg.position.y = 0.2; W.complaintBox.add(leg);
+    const base = cyl(0.25, 0.25, 0.04, '#555', 16); base.position.y = 0.02; W.complaintBox.add(base);
+    const slot = box(0.36, 0.03, 0.06, '#111'); slot.position.set(0, 1.1, 0); W.complaintBox.add(slot);
+    const lab = sign('COMPLAINTS', { w: 0.56, h: 0.16, bg: '#ffffff', fg: '#d23b3b', depth: 0.02 }); lab.position.set(0, 0.85, 0.235); W.complaintBox.add(lab); }
+  W.complaintBox.position.set(172.2, 0, 17.0); W.complaintBox.rotation.y = 0.6; W.complaintBox.visible = false; add(W.complaintBox);
   W.oclockTex = canvasTex(256, 256, () => {});
   for (const c of W.ceilings) c.castShadow = false;
   return W;
