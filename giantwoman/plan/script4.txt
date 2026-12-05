@@ -1,0 +1,60 @@
+search_ledger | It was Hannah who remembered the ledger.
+old_woman | On the tenth of August she told Thomas that their father had kept a book that winter, and that after their mother died, she had seen him put it in the old trunk in the attic and nail the trunk shut. She had never opened it. She had never wanted to.
+search_ledger | Thomas pried the trunk open that evening, with Mary and Hannah and Frank Mercer standing beside him in the hot attic under a single lantern. Wrapped in oilcloth, at the very bottom, under his mother's wedding dress, was the ledger.
+ledger_page | Hannah read it aloud at the kitchen table, from the first page to the last. Every day of that terrible winter. Every quarter section. Every draw and creek bed. Nothing. Nothing. Nothing.
+ledger_page | And then the last entry, dated the twenty fourth of March, 1886. Mary copied it into her letter to Ruth that Sunday, word for word. And Frank Mercer copied it into the back of his field book, on the last page.
+black |
+ledger_page | Snow going fast. Went up the knob today. Have not gone there before. Do not know why.
+ledger_page | On the north side, where the drift was deepest, found Lottie's hair ribbon caught on a bush. Blue. Her mother's.
+blizzard | In the melting snow below it, tracks. Not a man's. Not any animal I know. Long, like a bare foot, but longer than a wagon bed is wide. Two sets. One coming up the hill from the north. One going into the side of the hill and not coming out.
+blizzard_search | I dug there with my hands until dark. There is nothing there but frozen ground.
+ledger_page | And then the last lines, written slowly, in a hand that Hannah said she had never seen her father use, as if he had sat for a long time before writing them.
+ledger_page | I believe she was carried. I believe she is warm. I will not tell Sarah, because she will think I have lost my mind. I will not search any more. Whoever has her, God keep them both.
+black |
+kitchen | Nobody at the kitchen table said anything for a long time. Frank Mercer wrote that the only sound was the clock and the wheat moving in the wind outside the window.
+old_woman | Then Hannah closed the ledger. And she said. He knew. Papa knew, all those years. That is why he would never go up that hill. He did not want to disturb them.
+thomas | Thomas Wilde got up from the table and walked out into the dark. Mary wrote that he stood at the edge of the cut, by the lantern, until the sun came up.
+thomas | In the morning, he drove into Wheaton and told the two men from Chicago that the giant was not for sale. Not for five thousand dollars, not for fifty thousand. And that his sister was not going to be separated from the one who had held her for forty five years.
+black |
+engineer | That same morning, Frank Mercer drove one hundred miles to Topeka, without permission, and walked into the office of the chief engineer of the State Highway Commission with his field book under his arm.
+fieldbook | We know what he said, because he wrote it down afterward. He said that the cut could not be finished without removing what was in the hill. He said that he had a survey for a line around the east side of the knob, two curves, nine tenths of a mile, eighteen hundred dollars.
+fieldbook | And he said, I can move a road. I cannot move what is in that hill. I will resign before I do it.
+engineer | The chief engineer was an old man named Henry Lusk, who had built roads in Kansas since there were roads to build. He read Frank's field book. He read the copy of Jonas Wilde's ledger at the back. He was quiet for a while.
+fieldbook | Then he said, Mister Mercer, the Highway Commission has spent eighteen hundred dollars on worse things than this. Build your curve.
+newspaper | Sam Pruett heard about it before Frank was even home. He ran it on the front page of the Ledger under a headline he was proud of for the rest of his life. State Moves Road for Lost Wilde Girl. | tag:Wheaton Ledger/Aug 1931
+museum_men | The men from Chicago went to the county court and asked a judge to order the remains handed over for science. The judge, who had been a boy in Calder County in the blizzard of 1886, ruled in one afternoon that both were a family burial on private land, and that nobody had any right to disturb them.
+museum_men | The men from Chicago took the evening train home. As far as anyone knows, they never came back to Kansas.
+black |
+funeral | They closed the hill on the twenty ninth of August, 1931.
+preacher | Reverend Kell came out from Wheaton. The whole Wilde family stood at the edge of the cut. Hannah, in her black hat, with her cane. Thomas and Mary. Their three sons and their wives and their children. Sheriff Ransom. Doctor Hart. Sam Pruett with his hat in his hand and, for once, no notebook. And Frank Mercer.
+giant_arms | Nobody moved the bones. They left them exactly as they had been found. The giant woman on her side, curled around the little girl, her great hands folded over her.
+locket | Hannah went down the ladder one last time. She put the blue ribbon back on her sister's braid. She closed the locket and laid it back on Lottie's chest. And she tucked Mrs. Pickle, the rag doll, back into her sister's arms.
+old_woman | Then she put her hand flat on the giant woman's arm bone for a moment. Mary wrote that Hannah said, thank you, out loud, very quietly. And then she climbed back up the ladder.
+preacher | Reverend Kell read the burial service. As one whom his mother comforteth. Then the crew put the stones of the inner wall back, one by one, in the same order they had come out. Then the outer wall. Then the sand between.
+roadcut | And over the next three weeks, the same crew that had dug the cut filled it in again, with the same yellow clay and white caliche and black prairie soil, layer by layer, until the knob stood whole again, with the old cottonwood tree on top.
+black |
+road_curve | The new road opened in November of 1931. It runs straight as a ruler south from Wheaton for six miles. And then, for no reason that any traveler would ever guess, it bends in a long, gentle curve to the east, around a grassy hill with a single cottonwood tree on top, and then straightens out again.
+marker | At the foot of the hill, on the inside of the curve, Thomas Wilde set a small rough block of Kansas limestone. There is no name on it. Only a date, cut into the face of the stone. January 7, 1886. | tag:Marker/Jan. 7, 1886
+road_curve | That curve is still there. Truck drivers who use that road call it Wilde's Bend. Most of them do not know why it is there.
+black |
+board | So what became of the four records, and the people who kept them.
+fieldbook | Frank Mercer became chief engineer of the Kansas State Highway Commission in 1952. He built roads in Kansas for forty years. His field books went to the state archives when he retired. In the field book for 1931, under the last entry, he wrote one sentence. Best curve I ever laid.
+editor | Sam Pruett ran the Wheaton Ledger until he died in 1946. His typed notes on the Wilde case were found in a drawer in his office by the next owner of the paper, in a folder marked, in his handwriting, The Truest Story I Ever Printed.
+search_ledger | Jonas Wilde's ledger stayed in the farmhouse. Mary Wilde wrapped it back up in its oilcloth and put it back in the trunk, and nobody took it out again until her grandson found it in 1952.
+mary_writing | And Mary Wilde went on writing to her sister Ruth every Sunday until Ruth died in 1964. The letters from the summer of 1931 are the longest she ever wrote. In the last one of that summer, she wrote, I have lived on this farm twenty five years and I think I only understood it this month.
+old_woman | Hannah Wilde taught school in Wheaton until 1941. She died in 1949, at the age of seventy three. She asked to be buried not in the town cemetery, but at the foot of Cottonwood Knob, beside the little limestone marker. And she was.
+black |
+board | Lay the four records side by side and look at what they say together.
+fieldbook | The engineer's field book says that a young man who had been trained to go straight through things found one thing he would not go through, and moved a state highway around it.
+editor | The editor's notes say that a man who had printed every kind of bad news for twenty one years printed one story he was afraid nobody would believe, because it was true.
+mary_writing | The farm wife's letters say that a family carried a silence for forty five years, and set it down one summer, and found that what was underneath it was not a horror at all. It was kindness.
+ledger_page | And the father's ledger says that a man who searched every inch of the frozen prairie for his little girl finally found her ribbon, and the tracks, and understood. And stopped searching. Not because he had given up. Because he knew she was not alone.
+giant_arms | Nobody knows who the giant woman was. Nobody knows how long she had lain in that stone room, or who built it, or how a lost child came to be in her arms, forty eight feet inside a hill, in the middle of a blizzard.
+giant_arms | But for forty five years, through every winter, she held her. The way a mother holds a child who has had a bad dream. The way Sarah Wilde would have held her, if she could.
+old_woman | And at the foot of that hill, beside a curve in a Kansas highway, a woman who once let go of her little sister's hand in a snowstorm is buried as close to her as she could get.
+road_curve | They are all still there. The road still bends around them. And the cottonwood tree on the top of the knob is still the only one for three miles in any direction.
+black |
+kitchen_lamp | If this story stayed with you, please subscribe, because there are more field books and letters and ledgers out there, waiting for someone to read them side by side.
+kitchen_lamp | And tell me in the comments. Was Thomas Wilde right to turn down the money and close the hill? Or should the giant have gone to the museum? I read every comment, and I would truly love to know what you think.
+kitchen_lamp | Tell me where you are watching from, and what you are having with your coffee tonight.
+wheat_dawn | Thank you for spending this time with me. See you in the next one.

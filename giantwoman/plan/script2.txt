@@ -1,0 +1,60 @@
+engineer | Frank Mercer did not want to open that wall. He was an engineer, not an archaeologist, and he had a road to build on a deadline.
+fieldbook | But he had also seen the curve of the layers in the hill, and he wanted to know. He sent a boy on a horse to fetch the farmer, and he waited.
+thomas | Thomas Wilde came down into the cut and looked at the wall for a long time. Then he did something none of the crew expected. He took off his hat.
+mary_writing | Mary wrote to her sister that night. Thomas would not come in to supper. He said, Mary, I think they have found Lottie. I did not know what to say to him. I still do not.
+black |
+crew | They opened the wall on the morning of the fifteenth of July. Frank Mercer, Thomas Wilde, the steam shovel operator, and two of the crew, working with crowbars and their hands.
+stone_wall | They took the stones out one by one, carefully, and stacked them in order beside the cut. It took most of the morning. Behind the outer wall was a second wall, and between them a layer of fine dry sand.
+chamber | When the last stone of the inner wall came out, a breath of cool dry air came out of the hill. Frank Mercer wrote that it smelled like an old church, or the inside of a cedar chest.
+chamber | Thomas Wilde held a lantern through the opening. Inside was a round room, about twelve feet across, with a domed roof made of flat stones stepped in toward the center, like a beehive, or like an old stone well turned upside down.
+chamber | The floor was clean pale sand. There was nothing on the walls. No paintings, no carvings. Nothing at all, except what lay in the middle of the floor.
+black |
+giant_woman | It was a skeleton. A human skeleton, lying on her side, her knees drawn up a little, her head resting on one arm, the way a woman lies when she is very tired.
+giant_woman | And she was enormous.
+giant_woman2 | Frank Mercer measured her that evening with a steel surveyor's tape, very carefully, three times. From the top of the skull to the heel bone, she was ten feet, nine inches long. | tag:Length/10 ft 9 in
+skull | Her skull was twice the size of Thomas Wilde's head. Her thigh bones were as long as his arm. Her hands, Frank wrote, could have covered a dinner plate each.
+giant_woman2 | And he was certain she was a woman. He had taken a course in anatomy at the college. The shape of the hips, the shape of the skull, the fine bones of the face. He wrote it down twice, and underlined it.
+fieldbook | Female. Adult. Not deformed. Proportioned like an ordinary woman, only larger. Much larger.
+black |
+giant_arms | It took them a moment to see the second skeleton. The giant woman's arms were curled in front of her chest, and her great hands were folded around something small, and the lantern light did not reach into the shadow there.
+giant_arms | When Thomas brought the lantern closer, they saw it. A child. A little girl, no more than six years old, lying curled against the giant woman's chest, her small head tucked beneath the giant's chin.
+child_dress | The little girl was not ancient. She was wearing a calico dress, faded to the color of dust, with a lace collar. Small buttoned leather shoes. Wool stockings. A knitted shawl around her shoulders.
+child_dress | One of her braids still had a ribbon tied at the end of it. A faded blue ribbon.
+doll | And in her arms, held against her chest the way the giant held her, was a rag doll. A homemade doll with button eyes and a dress cut from the same calico as her own.
+locket | Around the little girl's neck was a thin silver chain. On the chain was a small silver locket in the shape of a heart.
+locket | Thomas Wilde knelt down in the sand and opened it with his thumbnail. Inside was a tiny tintype photograph of a young woman with her hair pinned up and a high lace collar.
+thomas | Frank Mercer wrote that the farmer looked at that photograph for a long time without saying anything. Then he said, very quietly. That is my mother.
+thomas | And then he said, that is Lottie.
+black |
+homestead | To understand what Thomas Wilde was looking at, we have to go back forty five years, to the winter of 1886, when the Wilde farm was a two room claim shack on the open prairie.
+jonas | Thomas's father was a man named Jonas Wilde. He had come to Kansas from Indiana in 1877 with his wife, Sarah, and taken up a homestead, and broken the prairie with a team of oxen and a walking plow.
+homestead | By the winter of 1886 they had three children. Hannah, who was ten. Lottie, who was six. And Thomas, the baby, who was three.
+lottie | There is one photograph of Lottie Wilde. A cabinet card, taken by a traveling photographer in Wheaton in the autumn of 1885. A small serious girl with two braids, in a calico dress with a lace collar, holding a rag doll. | tag:Lottie Wilde/Age 6, 1885
+lottie | Her mother had sewn the dress. And the doll. And for Christmas that year, Sarah Wilde had given Lottie the only piece of jewelry she owned. A small silver locket with her own photograph inside.
+black |
+blizzard | Then came the seventh of January, 1886.
+blizzard | Old people in Kansas talked about the blizzard of January 1886 for the rest of their lives. It came out of the northwest in the middle of a mild winter morning with almost no warning. | title:The Great Blizzard/January 7, 1886
+blizzard | Within an hour the temperature fell forty degrees. The wind came at sixty miles an hour. The snow was so thick and so fine that it filled a man's eyes and mouth and nose, and he could not see his own hand in front of his face.
+blizzard | It lasted three days. Hundreds of people died across Kansas. Cattle froze standing up in the fields. Men who went out to the barn were found dead in the spring, a hundred feet from their own doors.
+homestead | That morning, Hannah and Lottie Wilde had walked to the schoolhouse, a mile and a half across the prairie. When the storm hit, at about eleven o'clock, the teacher kept the older children inside, but some of the families came for their little ones.
+homestead | Nobody came for Hannah and Lottie. Their father was out on the north quarter with the stock. So at about noon, Hannah decided they would walk home. She was ten years old. She thought she knew the way.
+blizzard | She held Lottie's hand. And somewhere in that white wind, on the open prairie, about half a mile from home, Lottie's hand slipped out of hers.
+blizzard | Hannah turned around and Lottie was gone. She called and called. She could not hear her own voice. She could not see anything at all.
+homestead | Hannah Wilde was found the next morning by her father, crouched behind a haystack, half frozen, alive. She lost two toes to frostbite. She never stopped believing it was her fault.
+black |
+blizzard_search | Jonas Wilde searched for his daughter for the rest of that winter.
+search_ledger | And he kept a ledger. A plain account book, the kind a farmer used to record seed bought and grain sold. In the spring of 1886 it stopped being an account book and became something else.
+search_ledger | It is the last of our four records. It was found in 1952 in a trunk in the attic of the Wilde farmhouse, wrapped in a piece of oilcloth.
+ledger_page | Every day, from the tenth of January to the end of March, Jonas Wilde wrote down where he had searched. Which quarter sections. Which draws and creek beds and haystacks. Which neighbors had helped. He drew little maps in pencil.
+blizzard_search | The neighbors searched with him for two weeks. They walked the prairie in long lines, poking into every snowdrift with poles. They found three other people who had died in that storm. They did not find Lottie.
+blizzard_search | After two weeks, the neighbors stopped. Jonas did not. He went out alone, every day, with a pole and a lantern. And when the snow began to melt in March, he went out every day again.
+ledger_page | The entries grow shorter and shorter. North quarter. Nothing. Creek. Nothing. East draw. Nothing.
+ledger_page | And then, on the twenty fourth of March, 1886, there is an entry that is different. It is the last entry in the ledger. Jonas Wilde never searched again after he wrote it.
+ledger_page | But nobody in the family read that entry for sixty six years. And so I am going to leave it closed for now, the way they did, and come back to it at the end of this story.
+black |
+mary | Sarah Wilde died in 1890. Her family said she died of grief. She never spoke her daughter's name again after that spring.
+jonas | Jonas Wilde lived until 1919. He farmed his land and raised his son and his surviving daughter. And he never once, in thirty three years, walked up Cottonwood Knob. He would plow every acre of that farm except the hill.
+old_woman | Hannah Wilde never married. She became a schoolteacher in Wheaton, and taught there for thirty eight years. In 1931 she was fifty five years old. She still walked with a cane, because of the toes she lost in the blizzard.
+thomas | And Thomas, who had been three years old that winter, did not remember his sister at all. He only remembered that his father would not go up that hill. And that nobody would tell him why.
+giant_arms | Now, forty five years later, Thomas Wilde knelt in the sand at the bottom of a road cut, holding his mother's locket in his hand, looking at his sister. Asleep in the arms of a giant.
+black |

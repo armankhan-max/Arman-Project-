@@ -1,0 +1,58 @@
+# pool | narration | overlay
+wheat_dawn | In the summer of 1931, a state highway crew in central Kansas was cutting a new road straight through a low grassy hill in the middle of a wheat farm.
+steamshovel | Forty eight feet below the wheat that grew on top of that hill, the bucket of their steam shovel tore into a wall of stone. Flat stones, fitted together by hand, curving like the side of a beehive.
+depth_chart | Forty eight feet. Under the topsoil, under the clay, under the hard pan that no plow in that county had ever reached. | depth:48
+chamber | Behind that wall was a round stone room. And inside it, lying on her side on a floor of clean sand, was the skeleton of a woman ten feet, nine inches tall. | tag:Skeleton/10 ft 9 in
+giant_woman | The newspapers would call her the Kansas Giantess. But that is not why the family who owned that hill kept the story to themselves for almost fifty years.
+giant_arms | Because she was not alone down there. Curled inside her arms, the way a mother holds a sleeping child, was a second skeleton. Small. A little girl, no more than six years old.
+child_dress | The little girl was wearing a calico dress. Buttoned leather shoes. A faded blue ribbon still tied at the end of one braid.
+locket | And around her neck, on a thin silver chain, was a locket. Inside the locket was a tiny photograph of a woman. The farmer who owned that hill looked at that photograph and sat down in the dirt. It was his mother.
+board | Four people left records of what happened on that hill in the summer of 1931. A young engineer with a field book. A farm wife who wrote to her sister every Sunday. A small town newspaper editor.
+search_ledger | And the fourth record was written forty five years earlier, by a father who searched for his little girl through the worst winter Kansas has ever known, and who wrote down, in his very last entry, what he saw going into that hill.
+kitchen_lamp | If you enjoy stories pieced together from old field books, letters and ledgers that were never meant to be read side by side, please subscribe, and tell me in the comments where you are watching from tonight.
+kitchen_lamp | Pour yourself something warm, settle in, and let's go back to a wheat farm in Kansas, in the dry summer of 1931.
+black |
+wheat | Calder County, Kansas, lies in the middle of the state, in the rolling country where the flat plains begin to break into long low hills, and the wheat grows right up to the horizon in every direction. | title:Calder County, Kansas/Summer 1931
+hill | On the Wilde farm, six miles south of a little town I will call Wheaton, there was one hill that stood a little higher than the rest. A long grassy knob, maybe sixty feet high, with a single old cottonwood tree on top.
+hill | The neighbors called it Cottonwood Knob. The Wilde family had never called it anything at all. For forty five years, nobody in that family would talk about that hill.
+farmhouse | The farm belonged to Thomas Wilde. A white frame house, a red barn, a windmill, and three hundred and twenty acres of hard red winter wheat that his father had broken out of the prairie with oxen in the 1870s.
+thomas | Thomas was forty eight in 1931. Lean and weathered, a man of very few words, who went to church every Sunday and paid his debts on time and was, his neighbors agreed, about as steady as a fence post.
+mary | His wife, Mary, was forty five. She had come out from Ohio as a young schoolteacher in 1906, married Thomas the next spring, and never gone back. They had three grown sons, all married and farming nearby.
+mary_writing | And every Sunday afternoon for twenty five years, Mary Wilde sat at her kitchen table and wrote a long letter to her sister Ruth, back in Ohio. About the weather, the wheat, the boys, the church, the neighbors.
+mary_writing | Ruth kept every one of those letters. They were found in her attic in 1978, tied in bundles with string, eleven hundred of them. The letters from the summer of 1931 are the first of our four records.
+black |
+wheat | 1931 was a hard year in Kansas. Wheat had fallen to twenty five cents a bushel, the lowest price anyone could remember. It cost more to grow a bushel of wheat than you could sell it for.
+wheat | And it was dry. Not yet the terrible dust years that would come later, but dry enough that the wheat came up short and thin, and every farmer in Calder County was looking at the bank and the sky with the same worried face.
+map | So when the State Highway Commission announced that it was going to build a new paved road south from Wheaton, straight as a ruler, right across the Wilde farm, Thomas Wilde did not argue very hard.
+map | The state would pay him four hundred dollars for the right of way. In 1931 that was the difference between keeping the farm and losing it. | tag:Right of way/$400
+map | There was only one problem. The straight line on the engineer's map ran directly through Cottonwood Knob.
+black |
+engineer | The engineer was a young man named Frank Mercer. He was twenty six, two years out of the engineering school at Manhattan, thin and serious, with wire spectacles and a habit of whistling hymns under his breath while he worked.
+fieldbook | Frank Mercer kept a field book. Every road engineer did. A small, tough, cloth covered notebook in which he wrote down every measurement, every elevation, every soil type, every day's work.
+fieldbook | His field book for the summer of 1931 is the second of our four records. It is now in the archives of the Kansas Department of Transportation in Topeka, in a cardboard box with about two hundred others just like it.
+survey | Frank surveyed the line in April. He walked it with his transit and his rod man from Wheaton south, and when he came to Cottonwood Knob he stood at the bottom of it for a long time and made a note.
+fieldbook | Hill on Wilde place. Sixty two feet. Could go around, adds nine tenths of a mile and two curves. Recommend cut. Then, in smaller letters, a second note. Farmer does not like it. Would not say why.
+thomas | Thomas Wilde had signed the papers. He took the four hundred dollars. But Frank Mercer wrote that when he explained that the road would go straight through the hill, the farmer's face went grey, and he walked away into his wheat without a word.
+mary_writing | Mary Wilde wrote to her sister that Sunday. Thomas has sold the right of way for the new road. The engineer says they will cut through the old knob. Thomas has not said six words since. You know why, Ruth. I have told you about the knob.
+mary_writing | We do not have Ruth's replies. But we have the next letter, and in it Mary wrote one more line. I do not believe in such things. But I wish they would go around.
+black |
+steamshovel | The cut began on the second of June, 1931.
+steamshovel | The state brought in a steam shovel on a railroad flatcar to Wheaton and walked it six miles down the dirt road on its own tracks, at about two miles an hour, with half the children in the county running alongside.
+crew | There was a crew of eighteen men. Most of them were local farmers and farmers' sons, glad of the wages in a bad year. They worked with shovels and wheelbarrows and mule drawn dump wagons, carrying away what the big shovel tore loose.
+roadcut | A road cut is exactly what it sounds like. You slice a wide trench straight through the hill, down to the level of the road, and haul the earth away. The walls of the trench rise up on either side of you, steeper and higher as you go.
+depth_chart | The first few feet were black prairie topsoil, thick with the roots of the old grass. | depth:4
+roadcut | Then yellow clay. Then a layer of white caliche, hard as cement, that the steam shovel had to break with its teeth.
+fieldbook | Frank Mercer wrote it all down. Elevations, soil, depth, every evening. He noticed something odd almost at once, and wrote it in the margin with a question mark.
+fieldbook | The knob was not built the way the hills around it were built. The layers did not run flat. They curved, gently, up over the center of the hill, like the skin of an onion. As if, he wrote, the hill had grown around something.
+depth_chart | By the end of June they were at thirty feet. | depth:30
+crew | The men noticed other things. The cottonwood tree on top of the knob, they said, was the only tree that size for three miles in any direction. Birds would not nest in it. Dogs would not go up the hill.
+crew | Most of that was the kind of talk men make on a long hot job. But one of the crew, an old man named Ezra Platt, who had lived in that county since the 1870s, refused to work on the cut at all, and quit on the third day.
+crew | When Frank Mercer asked him why, the old man said only one thing. That is the hill where they lost the Wilde girl.
+black |
+depth_chart | On the morning of the fourteenth of July, the cut reached forty five feet. | depth:45
+steamshovel | At a little after two in the afternoon, at forty eight feet, the bucket of the steam shovel struck something that made the whole machine shudder, and stopped dead. | depth:48
+crew | The operator thought he had hit a boulder. He swung the bucket back and drove it in again. And when it came out, it brought with it a slab of flat grey stone, about two feet long, with a straight edge.
+stone_wall | The men climbed down into the cut and scraped away the clay with their hands. Behind the slab were more slabs. Dozens of them. Laid flat, one on top of another, each one stepped in a little from the one below, curving away into the hill.
+stone_wall | It was a wall. A curved stone wall, built without mortar, the stones fitted so tightly that a man could not slide a knife between them. Buried forty eight feet inside a hill in the middle of Kansas.
+fieldbook | Frank Mercer wrote one line in his field book that afternoon, under the date and the depth. Stopped work. Masonry. Not ours.
+black |

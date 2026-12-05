@@ -1,0 +1,14 @@
+road|road construction Kansas
+road2|highway construction
+grader|road grader
+roadcrew|road workers
+surveyor|surveyor transit
+engineer|highway engineer
+cut|road cut hill
+truck|dump truck 1930s
+hill|hills Kansas
+locket|locket
+doll|rag doll
+tintype|old photograph family
+letter|woman writing letter
+sister|two sisters

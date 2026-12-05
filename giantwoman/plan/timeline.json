@@ -1,0 +1,1724 @@
+[
+{
+"pool": "wheat_dawn",
+"text": "In the summer of 1931, a state highway crew in central Kansas was cutting a new road straight through a low grassy hill in the middle of a wheat farm.",
+"ov": "",
+"start": 0.0,
+"end": 11.246625
+},
+{
+"pool": "steamshovel",
+"text": "Forty eight feet below the wheat that grew on top of that hill, the bucket of their steam shovel tore into a wall of stone. Flat stones, fitted together by hand, curving like the side of a beehive.",
+"ov": "",
+"start": 11.696625,
+"end": 25.577958333333335
+},
+{
+"pool": "depth_chart",
+"text": "Forty eight feet. Under the topsoil, under the clay, under the hard pan that no plow in that county had ever reached.",
+"ov": "depth:48",
+"start": 26.027958333333334,
+"end": 33.86979166666667
+},
+{
+"pool": "chamber",
+"text": "Behind that wall was a round stone room. And inside it, lying on her side on a floor of clean sand, was the skeleton of a woman ten feet, nine inches tall.",
+"ov": "tag:Skeleton/10 ft 9 in",
+"start": 34.319791666666674,
+"end": 45.87216666666667
+},
+{
+"pool": "giant_woman",
+"text": "The newspapers would call her the Kansas Giantess. But that is not why the family who owned that hill kept the story to themselves for almost fifty years.",
+"ov": "",
+"start": 46.322166666666675,
+"end": 56.94229166666668
+},
+{
+"pool": "giant_arms",
+"text": "Because she was not alone down there. Curled inside her arms, the way a mother holds a sleeping child, was a second skeleton. Small. A little girl, no more than six years old.",
+"ov": "",
+"start": 57.39229166666668,
+"end": 69.66029166666668
+},
+{
+"pool": "child_dress",
+"text": "The little girl was wearing a calico dress. Buttoned leather shoes. A faded blue ribbon still tied at the end of one braid.",
+"ov": "",
+"start": 70.11029166666668,
+"end": 78.24237500000001
+},
+{
+"pool": "locket",
+"text": "And around her neck, on a thin silver chain, was a locket. Inside the locket was a tiny photograph of a woman. The farmer who owned that hill looked at that photograph and sat down in the dirt. It was his mother.",
+"ov": "",
+"start": 78.69237500000001,
+"end": 93.146375
+},
+{
+"pool": "board",
+"text": "Four people left records of what happened on that hill in the summer of 1931. A young engineer with a field book. A farm wife who wrote to her sister every Sunday. A small town newspaper editor.",
+"ov": "",
+"start": 93.59637500000001,
+"end": 108.583875
+},
+{
+"pool": "search_ledger",
+"text": "And the fourth record was written forty five years earlier, by a father who searched for his little girl through the worst winter Kansas has ever known, and who wrote down, in his very last entry, what he saw going into that hill.",
+"ov": "",
+"start": 109.03387500000001,
+"end": 123.69537500000001
+},
+{
+"pool": "kitchen_lamp",
+"text": "If you enjoy stories pieced together from old field books, letters and ledgers that were never meant to be read side by side, please subscribe, and tell me in the comments where you are watching from tonight.",
+"ov": "",
+"start": 124.14537500000002,
+"end": 137.731875
+},
+{
+"pool": "kitchen_lamp",
+"text": "Pour yourself something warm, settle in, and let's go back to a wheat farm in Kansas, in the dry summer of 1931.",
+"ov": "",
+"start": 138.181875,
+"end": 147.68224999999998
+},
+{
+"pool": "black",
+"text": "",
+"ov": "",
+"start": 147.88224999999997,
+"end": 149.18224999999998
+},
+{
+"pool": "wheat",
+"text": "Calder County, Kansas, lies in the middle of the state, in the rolling country where the flat plains begin to break into long low hills, and the wheat grows right up to the horizon in every direction.",
+"ov": "title:Calder County, Kansas/Summer 1931",
+"start": 149.18224999999998,
+"end": 162.80266666666665
+},
+{
+"pool": "hill",
+"text": "On the Wilde farm, six miles south of a little town I will call Wheaton, there was one hill that stood a little higher than the rest. A long grassy knob, maybe sixty feet high, with a single old cottonwood tree on top.",
+"ov": "",
+"start": 163.25266666666664,
+"end": 178.95216666666664
+},
+{
+"pool": "hill",
+"text": "The neighbors called it Cottonwood Knob. The Wilde family had never called it anything at all. For forty five years, nobody in that family would talk about that hill.",
+"ov": "",
+"start": 179.40216666666663,
+"end": 190.42416666666662
+},
+{
+"pool": "farmhouse",
+"text": "The farm belonged to Thomas Wilde. A white frame house, a red barn, a windmill, and three hundred and twenty acres of hard red winter wheat that his father had broken out of the prairie with oxen in the 1870s.",
+"ov": "",
+"start": 190.8741666666666,
+"end": 207.31624999999994
+},
+{
+"pool": "thomas",
+"text": "Thomas was forty eight in 1931. Lean and weathered, a man of very few words, who went to church every Sunday and paid his debts on time and was, his neighbors agreed, about as steady as a fence post.",
+"ov": "",
+"start": 207.76624999999993,
+"end": 223.1946666666666
+},
+{
+"pool": "mary",
+"text": "His wife, Mary, was forty five. She had come out from Ohio as a young schoolteacher in 1906, married Thomas the next spring, and never gone back. They had three grown sons, all married and farming nearby.",
+"ov": "",
+"start": 223.64466666666658,
+"end": 239.40679166666658
+},
+{
+"pool": "mary_writing",
+"text": "And every Sunday afternoon for twenty five years, Mary Wilde sat at her kitchen table and wrote a long letter to her sister Ruth, back in Ohio. About the weather, the wheat, the boys, the church, the neighbors.",
+"ov": "",
+"start": 239.85679166666657,
+"end": 254.23716666666655
+},
+{
+"pool": "mary_writing",
+"text": "Ruth kept every one of those letters. They were found in her attic in 1978, tied in bundles with string, eleven hundred of them. The letters from the summer of 1931 are the first of our four records.",
+"ov": "",
+"start": 254.68716666666654,
+"end": 270.7576666666665
+},
+{
+"pool": "black",
+"text": "",
+"ov": "",
+"start": 270.9576666666665,
+"end": 272.2576666666665
+},
+{
+"pool": "wheat",
+"text": "1931 was a hard year in Kansas. Wheat had fallen to twenty five cents a bushel, the lowest price anyone could remember. It cost more to grow a bushel of wheat than you could sell it for.",
+"ov": "",
+"start": 272.2576666666665,
+"end": 286.6069166666665
+},
+{
+"pool": "wheat",
+"text": "And it was dry. Not yet the terrible dust years that would come later, but dry enough that the wheat came up short and thin, and every farmer in Calder County was looking at the bank and the sky with the same worried face.",
+"ov": "",
+"start": 287.0569166666665,
+"end": 302.0097499999998
+},
+{
+"pool": "map",
+"text": "So when the State Highway Commission announced that it was going to build a new paved road south from Wheaton, straight as a ruler, right across the Wilde farm, Thomas Wilde did not argue very hard.",
+"ov": "",
+"start": 302.4597499999998,
+"end": 315.7851249999998
+},
+{
+"pool": "map",
+"text": "The state would pay him four hundred dollars for the right of way. In 1931 that was the difference between keeping the farm and losing it.",
+"ov": "tag:Right of way/$400",
+"start": 316.2351249999998,
+"end": 326.01883333333313
+},
+{
+"pool": "map",
+"text": "There was only one problem. The straight line on the engineer's map ran directly through Cottonwood Knob.",
+"ov": "",
+"start": 326.4688333333331,
+"end": 333.3973333333331
+},
+{
+"pool": "black",
+"text": "",
+"ov": "",
+"start": 333.5973333333331,
+"end": 334.8973333333331
+},
+{
+"pool": "engineer",
+"text": "The engineer was a young man named Frank Mercer. He was twenty six, two years out of the engineering school at Manhattan, thin and serious, with wire spectacles and a habit of whistling hymns under his breath while he worked.",
+"ov": "",
+"start": 334.8973333333331,
+"end": 350.4895833333331
+},
+{
+"pool": "fieldbook",
+"text": "Frank Mercer kept a field book. Every road engineer did. A small, tough, cloth covered notebook in which he wrote down every measurement, every elevation, every soil type, every day's work.",
+"ov": "",
+"start": 350.9395833333331,
+"end": 364.79612499999973
+},
+{
+"pool": "fieldbook",
+"text": "His field book for the summer of 1931 is the second of our four records. It is now in the archives of the Kansas Department of Transportation in Topeka, in a cardboard box with about two hundred others just like it.",
+"ov": "",
+"start": 365.2461249999997,
+"end": 381.4524583333331
+},
+{
+"pool": "survey",
+"text": "Frank surveyed the line in April. He walked it with his transit and his rod man from Wheaton south, and when he came to Cottonwood Knob he stood at the bottom of it for a long time and made a note.",
+"ov": "",
+"start": 381.9024583333331,
+"end": 394.74695833333305
+},
+{
+"pool": "fieldbook",
+"text": "Hill on Wilde place. Sixty two feet. Could go around, adds nine tenths of a mile and two curves. Recommend cut. Then, in smaller letters, a second note. Farmer does not like it. Would not say why.",
+"ov": "",
+"start": 395.19695833333304,
+"end": 409.91945833333307
+},
+{
+"pool": "thomas",
+"text": "Thomas Wilde had signed the papers. He took the four hundred dollars. But Frank Mercer wrote that when he explained that the road would go straight through the hill, the farmer's face went grey, and he walked away into his wheat without a word.",
+"ov": "",
+"start": 410.36945833333306,
+"end": 426.06462499999975
+},
+{
+"pool": "mary_writing",
+"text": "Mary Wilde wrote to her sister that Sunday. Thomas has sold the right of way for the new road. The engineer says they will cut through the old knob. Thomas has not said six words since. You know why, Ruth. I have told you about the knob.",
+"ov": "",
+"start": 426.51462499999974,
+"end": 443.05699999999973
+},
+{
+"pool": "mary_writing",
+"text": "We do not have Ruth's replies. But we have the next letter, and in it Mary wrote one more line. I do not believe in such things. But I wish they would go around.",
+"ov": "",
+"start": 443.5069999999997,
+"end": 454.38037499999973
+},
+{
+"pool": "black",
+"text": "",
+"ov": "",
+"start": 454.5803749999997,
+"end": 455.88037499999973
+},
+{
+"pool": "steamshovel",
+"text": "The cut began on the second of June, 1931.",
+"ov": "",
+"start": 455.88037499999973,
+"end": 460.11949999999973
+},
+{
+"pool": "steamshovel",
+"text": "The state brought in a steam shovel on a railroad flatcar to Wheaton and walked it six miles down the dirt road on its own tracks, at about two miles an hour, with half the children in the county running alongside.",
+"ov": "",
+"start": 460.5694999999997,
+"end": 474.70079166666636
+},
+{
+"pool": "crew",
+"text": "There was a crew of eighteen men. Most of them were local farmers and farmers' sons, glad of the wages in a bad year. They worked with shovels and wheelbarrows and mule drawn dump wagons, carrying away what the big shovel tore loose.",
+"ov": "",
+"start": 475.15079166666635,
+"end": 491.586083333333
+},
+{
+"pool": "roadcut",
+"text": "A road cut is exactly what it sounds like. You slice a wide trench straight through the hill, down to the level of the road, and haul the earth away. The walls of the trench rise up on either side of you, steeper and higher as you go.",
+"ov": "",
+"start": 492.036083333333,
+"end": 508.0938749999997
+},
+{
+"pool": "depth_chart",
+"text": "The first few feet were black prairie topsoil, thick with the roots of the old grass.",
+"ov": "depth:4",
+"start": 508.5438749999997,
+"end": 513.711458333333
+},
+{
+"pool": "roadcut",
+"text": "Then yellow clay. Then a layer of white caliche, hard as cement, that the steam shovel had to break with its teeth.",
+"ov": "",
+"start": 514.161458333333,
+"end": 522.1561666666663
+},
+{
+"pool": "fieldbook",
+"text": "Frank Mercer wrote it all down. Elevations, soil, depth, every evening. He noticed something odd almost at once, and wrote it in the margin with a question mark.",
+"ov": "",
+"start": 522.6061666666664,
+"end": 534.2656666666663
+},
+{
+"pool": "fieldbook",
+"text": "The knob was not built the way the hills around it were built. The layers did not run flat. They curved, gently, up over the center of the hill, like the skin of an onion. As if, he wrote, the hill had grown around something.",
+"ov": "",
+"start": 534.7156666666664,
+"end": 550.0101249999997
+},
+{
+"pool": "depth_chart",
+"text": "By the end of June they were at thirty feet.",
+"ov": "depth:30",
+"start": 550.4601249999997,
+"end": 552.9441249999998
+},
+{
+"pool": "crew",
+"text": "The men noticed other things. The cottonwood tree on top of the knob, they said, was the only tree that size for three miles in any direction. Birds would not nest in it. Dogs would not go up the hill.",
+"ov": "",
+"start": 553.3941249999998,
+"end": 567.6054166666664
+},
+{
+"pool": "crew",
+"text": "Most of that was the kind of talk men make on a long hot job. But one of the crew, an old man named Ezra Platt, who had lived in that county since the 1870s, refused to work on the cut at all, and quit on the third day.",
+"ov": "",
+"start": 568.0554166666665,
+"end": 585.1943333333331
+},
+{
+"pool": "crew",
+"text": "When Frank Mercer asked him why, the old man said only one thing. That is the hill where they lost the Wilde girl.",
+"ov": "",
+"start": 585.6443333333332,
+"end": 593.3179166666665
+},
+{
+"pool": "black",
+"text": "",
+"ov": "",
+"start": 593.5179166666666,
+"end": 594.8179166666665
+},
+{
+"pool": "depth_chart",
+"text": "On the morning of the fourteenth of July, the cut reached forty five feet.",
+"ov": "depth:45",
+"start": 594.8179166666665,
+"end": 599.4221666666665
+},
+{
+"pool": "steamshovel",
+"text": "At a little after two in the afternoon, at forty eight feet, the bucket of the steam shovel struck something that made the whole machine shudder, and stopped dead.",
+"ov": "depth:48",
+"start": 599.8721666666665,
+"end": 610.0852916666665
+},
+{
+"pool": "crew",
+"text": "The operator thought he had hit a boulder. He swung the bucket back and drove it in again. And when it came out, it brought with it a slab of flat grey stone, about two feet long, with a straight edge.",
+"ov": "",
+"start": 610.5352916666666,
+"end": 623.7581666666666
+},
+{
+"pool": "stone_wall",
+"text": "The men climbed down into the cut and scraped away the clay with their hands. Behind the slab were more slabs. Dozens of them. Laid flat, one on top of another, each one stepped in a little from the one below, curving away into the hill.",
+"ov": "",
+"start": 624.2081666666667,
+"end": 640.134375
+},
+{
+"pool": "stone_wall",
+"text": "It was a wall. A curved stone wall, built without mortar, the stones fitted so tightly that a man could not slide a knife between them. Buried forty eight feet inside a hill in the middle of Kansas.",
+"ov": "",
+"start": 640.584375,
+"end": 654.5235833333334
+},
+{
+"pool": "fieldbook",
+"text": "Frank Mercer wrote one line in his field book that afternoon, under the date and the depth. Stopped work. Masonry. Not ours.",
+"ov": "",
+"start": 654.9735833333334,
+"end": 663.7400833333334
+},
+{
+"pool": "black",
+"text": "",
+"ov": "",
+"start": 663.9400833333334,
+"end": 665.2400833333334
+},
+{
+"pool": "engineer",
+"text": "Frank Mercer did not want to open that wall. He was an engineer, not an archaeologist, and he had a road to build on a deadline.",
+"ov": "",
+"start": 665.2400833333334,
+"end": 674.1981666666667
+},
+{
+"pool": "fieldbook",
+"text": "But he had also seen the curve of the layers in the hill, and he wanted to know. He sent a boy on a horse to fetch the farmer, and he waited.",
+"ov": "",
+"start": 674.6481666666667,
+"end": 683.7225000000001
+},
+{
+"pool": "thomas",
+"text": "Thomas Wilde came down into the cut and looked at the wall for a long time. Then he did something none of the crew expected. He took off his hat.",
+"ov": "",
+"start": 684.1725000000001,
+"end": 693.2138750000001
+},
+{
+"pool": "mary_writing",
+"text": "Mary wrote to her sister that night. Thomas would not come in to supper. He said, Mary, I think they have found Lottie. I did not know what to say to him. I still do not.",
+"ov": "",
+"start": 693.6638750000002,
+"end": 704.6544166666669
+},
+{
+"pool": "black",
+"text": "",
+"ov": "",
+"start": 704.8544166666669,
+"end": 706.1544166666669
+},
+{
+"pool": "crew",
+"text": "They opened the wall on the morning of the fifteenth of July. Frank Mercer, Thomas Wilde, the steam shovel operator, and two of the crew, working with crowbars and their hands.",
+"ov": "",
+"start": 706.1544166666669,
+"end": 718.2263333333335
+},
+{
+"pool": "stone_wall",
+"text": "They took the stones out one by one, carefully, and stacked them in order beside the cut. It took most of the morning. Behind the outer wall was a second wall, and between them a layer of fine dry sand.",
+"ov": "",
+"start": 718.6763333333336,
+"end": 732.7303333333335
+},
+{
+"pool": "chamber",
+"text": "When the last stone of the inner wall came out, a breath of cool dry air came out of the hill. Frank Mercer wrote that it smelled like an old church, or the inside of a cedar chest.",
+"ov": "",
+"start": 733.1803333333336,
+"end": 746.0949166666669
+},
+{
+"pool": "chamber",
+"text": "Thomas Wilde held a lantern through the opening. Inside was a round room, about twelve feet across, with a domed roof made of flat stones stepped in toward the center, like a beehive, or like an old stone well turned upside down.",
+"ov": "",
+"start": 746.544916666667,
+"end": 763.5642500000002
+},
+{
+"pool": "chamber",
+"text": "The floor was clean pale sand. There was nothing on the walls. No paintings, no carvings. Nothing at all, except what lay in the middle of the floor.",
+"ov": "",
+"start": 764.0142500000003,
+"end": 774.6544583333337
+},
+{
+"pool": "black",
+"text": "",
+"ov": "",
+"start": 774.8544583333337,
+"end": 776.1544583333337
+},
+{
+"pool": "giant_woman",
+"text": "It was a skeleton. A human skeleton, lying on her side, her knees drawn up a little, her head resting on one arm, the way a woman lies when she is very tired.",
+"ov": "",
+"start": 776.1544583333337,
+"end": 787.5203750000003
+},
+{
+"pool": "giant_woman",
+"text": "And she was enormous.",
+"ov": "",
+"start": 787.9703750000003,
+"end": 789.345541666667
+},
+{
+"pool": "giant_woman2",
+"text": "Frank Mercer measured her that evening with a steel surveyor's tape, very carefully, three times. From the top of the skull to the heel bone, she was ten feet, nine inches long.",
+"ov": "tag:Length/10 ft 9 in",
+"start": 789.7955416666671,
+"end": 802.113916666667
+},
+{
+"pool": "skull",
+"text": "Her skull was twice the size of Thomas Wilde's head. Her thigh bones were as long as his arm. Her hands, Frank wrote, could have covered a dinner plate each.",
+"ov": "",
+"start": 802.5639166666671,
+"end": 813.3305000000004
+},
+{
+"pool": "giant_woman2",
+"text": "And he was certain she was a woman. He had taken a course in anatomy at the college. The shape of the hips, the shape of the skull, the fine bones of the face. He wrote it down twice, and underlined it.",
+"ov": "",
+"start": 813.7805000000004,
+"end": 826.8658750000004
+},
+{
+"pool": "fieldbook",
+"text": "Female. Adult. Not deformed. Proportioned like an ordinary woman, only larger. Much larger.",
+"ov": "",
+"start": 827.3158750000005,
+"end": 834.6808333333338
+},
+{
+"pool": "black",
+"text": "",
+"ov": "",
+"start": 834.8808333333338,
+"end": 836.1808333333338
+},
+{
+"pool": "giant_arms",
+"text": "It took them a moment to see the second skeleton. The giant woman's arms were curled in front of her chest, and her great hands were folded around something small, and the lantern light did not reach into the shadow there.",
+"ov": "",
+"start": 836.1808333333338,
+"end": 850.1411666666671
+},
+{
+"pool": "giant_arms",
+"text": "When Thomas brought the lantern closer, they saw it. A child. A little girl, no more than six years old, lying curled against the giant woman's chest, her small head tucked beneath the giant's chin.",
+"ov": "",
+"start": 850.5911666666672,
+"end": 864.3595416666672
+},
+{
+"pool": "child_dress",
+"text": "The little girl was not ancient. She was wearing a calico dress, faded to the color of dust, with a lace collar. Small buttoned leather shoes. Wool stockings. A knitted shawl around her shoulders.",
+"ov": "",
+"start": 864.8095416666672,
+"end": 878.4062500000006
+},
+{
+"pool": "child_dress",
+"text": "One of her braids still had a ribbon tied at the end of it. A faded blue ribbon.",
+"ov": "",
+"start": 878.8562500000006,
+"end": 883.5840000000006
+},
+{
+"pool": "doll",
+"text": "And in her arms, held against her chest the way the giant held her, was a rag doll. A homemade doll with button eyes and a dress cut from the same calico as her own.",
+"ov": "",
+"start": 884.0340000000007,
+"end": 895.652333333334
+},
+{
+"pool": "locket",
+"text": "Around the little girl's neck was a thin silver chain. On the chain was a small silver locket in the shape of a heart.",
+"ov": "",
+"start": 896.1023333333341,
+"end": 904.0105000000008
+},
+{
+"pool": "locket",
+"text": "Thomas Wilde knelt down in the sand and opened it with his thumbnail. Inside was a tiny tintype photograph of a young woman with her hair pinned up and a high lace collar.",
+"ov": "",
+"start": 904.4605000000008,
+"end": 916.4021666666675
+},
+{
+"pool": "thomas",
+"text": "Frank Mercer wrote that the farmer looked at that photograph for a long time without saying anything. Then he said, very quietly. That is my mother.",
+"ov": "",
+"start": 916.8521666666676,
+"end": 926.5394583333342
+},
+{
+"pool": "thomas",
+"text": "And then he said, that is Lottie.",
+"ov": "",
+"start": 926.9894583333343,
+"end": 928.8789166666676
+},
+{
+"pool": "black",
+"text": "",
+"ov": "",
+"start": 929.0789166666676,
+"end": 930.3789166666676
+},
+{
+"pool": "homestead",
+"text": "To understand what Thomas Wilde was looking at, we have to go back forty five years, to the winter of 1886, when the Wilde farm was a two room claim shack on the open prairie.",
+"ov": "",
+"start": 930.3789166666676,
+"end": 944.4449583333343
+},
+{
+"pool": "jonas",
+"text": "Thomas's father was a man named Jonas Wilde. He had come to Kansas from Indiana in 1877 with his wife, Sarah, and taken up a homestead, and broken the prairie with a team of oxen and a walking plow.",
+"ov": "",
+"start": 944.8949583333343,
+"end": 961.3227083333343
+},
+{
+"pool": "homestead",
+"text": "By the winter of 1886 they had three children. Hannah, who was ten. Lottie, who was six. And Thomas, the baby, who was three.",
+"ov": "",
+"start": 961.7727083333343,
+"end": 972.3659583333343
+},
+{
+"pool": "lottie",
+"text": "There is one photograph of Lottie Wilde. A cabinet card, taken by a traveling photographer in Wheaton in the autumn of 1885. A small serious girl with two braids, in a calico dress with a lace collar, holding a rag doll.",
+"ov": "tag:Lottie Wilde/Age 6, 1885",
+"start": 972.8159583333344,
+"end": 991.1427083333343
+},
+{
+"pool": "lottie",
+"text": "Her mother had sewn the dress. And the doll. And for Christmas that year, Sarah Wilde had given Lottie the only piece of jewelry she owned. A small silver locket with her own photograph inside.",
+"ov": "",
+"start": 991.5927083333344,
+"end": 1005.0879166666678
+},
+{
+"pool": "black",
+"text": "",
+"ov": "",
+"start": 1005.2879166666678,
+"end": 1006.5879166666678
+},
+{
+"pool": "blizzard",
+"text": "Then came the seventh of January, 1886.",
+"ov": "",
+"start": 1006.5879166666678,
+"end": 1011.4262916666678
+},
+{
+"pool": "blizzard",
+"text": "Old people in Kansas talked about the blizzard of January 1886 for the rest of their lives. It came out of the northwest in the middle of a mild winter morning with almost no warning.",
+"ov": "title:The Great Blizzard/January 7, 1886",
+"start": 1011.8762916666678,
+"end": 1026.0240000000013
+},
+{
+"pool": "blizzard",
+"text": "Within an hour the temperature fell forty degrees. The wind came at sixty miles an hour. The snow was so thick and so fine that it filled a man's eyes and mouth and nose, and he could not see his own hand in front of his face.",
+"ov": "",
+"start": 1026.4740000000013,
+"end": 1041.974166666668
+},
+{
+"pool": "blizzard",
+"text": "It lasted three days. Hundreds of people died across Kansas. Cattle froze standing up in the fields. Men who went out to the barn were found dead in the spring, a hundred feet from their own doors.",
+"ov": "",
+"start": 1042.424166666668,
+"end": 1056.120166666668
+},
+{
+"pool": "homestead",
+"text": "That morning, Hannah and Lottie Wilde had walked to the schoolhouse, a mile and a half across the prairie. When the storm hit, at about eleven o'clock, the teacher kept the older children inside, but some of the families came for their little ones.",
+"ov": "",
+"start": 1056.570166666668,
+"end": 1072.8507500000014
+},
+{
+"pool": "homestead",
+"text": "Nobody came for Hannah and Lottie. Their father was out on the north quarter with the stock. So at about noon, Hannah decided they would walk home. She was ten years old. She thought she knew the way.",
+"ov": "",
+"start": 1073.3007500000015,
+"end": 1086.4047083333348
+},
+{
+"pool": "blizzard",
+"text": "She held Lottie's hand. And somewhere in that white wind, on the open prairie, about half a mile from home, Lottie's hand slipped out of hers.",
+"ov": "",
+"start": 1086.8547083333349,
+"end": 1096.3242916666682
+},
+{
+"pool": "blizzard",
+"text": "Hannah turned around and Lottie was gone. She called and called. She could not hear her own voice. She could not see anything at all.",
+"ov": "",
+"start": 1096.7742916666682,
+"end": 1105.4222500000014
+},
+{
+"pool": "homestead",
+"text": "Hannah Wilde was found the next morning by her father, crouched behind a haystack, half frozen, alive. She lost two toes to frostbite. She never stopped believing it was her fault.",
+"ov": "",
+"start": 1105.8722500000015,
+"end": 1118.6537500000015
+},
+{
+"pool": "black",
+"text": "",
+"ov": "",
+"start": 1118.8537500000016,
+"end": 1120.1537500000015
+},
+{
+"pool": "blizzard_search",
+"text": "Jonas Wilde searched for his daughter for the rest of that winter.",
+"ov": "",
+"start": 1120.1537500000015,
+"end": 1123.978833333335
+},
+{
+"pool": "search_ledger",
+"text": "And he kept a ledger. A plain account book, the kind a farmer used to record seed bought and grain sold. In the spring of 1886 it stopped being an account book and became something else.",
+"ov": "",
+"start": 1124.428833333335,
+"end": 1139.1318750000016
+},
+{
+"pool": "search_ledger",
+"text": "It is the last of our four records. It was found in 1952 in a trunk in the attic of the Wilde farmhouse, wrapped in a piece of oilcloth.",
+"ov": "",
+"start": 1139.5818750000017,
+"end": 1150.273208333335
+},
+{
+"pool": "ledger_page",
+"text": "Every day, from the tenth of January to the end of March, Jonas Wilde wrote down where he had searched. Which quarter sections. Which draws and creek beds and haystacks. Which neighbors had helped. He drew little maps in pencil.",
+"ov": "",
+"start": 1150.7232083333352,
+"end": 1166.1652083333352
+},
+{
+"pool": "blizzard_search",
+"text": "The neighbors searched with him for two weeks. They walked the prairie in long lines, poking into every snowdrift with poles. They found three other people who had died in that storm. They did not find Lottie.",
+"ov": "",
+"start": 1166.6152083333352,
+"end": 1180.2732500000018
+},
+{
+"pool": "blizzard_search",
+"text": "After two weeks, the neighbors stopped. Jonas did not. He went out alone, every day, with a pole and a lantern. And when the snow began to melt in March, he went out every day again.",
+"ov": "",
+"start": 1180.7232500000018,
+"end": 1193.1966250000019
+},
+{
+"pool": "ledger_page",
+"text": "The entries grow shorter and shorter. North quarter. Nothing. Creek. Nothing. East draw. Nothing.",
+"ov": "",
+"start": 1193.646625000002,
+"end": 1200.1682916666687
+},
+{
+"pool": "ledger_page",
+"text": "And then, on the twenty fourth of March, 1886, there is an entry that is different. It is the last entry in the ledger. Jonas Wilde never searched again after he wrote it.",
+"ov": "",
+"start": 1200.6182916666687,
+"end": 1214.2724583333354
+},
+{
+"pool": "ledger_page",
+"text": "But nobody in the family read that entry for sixty six years. And so I am going to leave it closed for now, the way they did, and come back to it at the end of this story.",
+"ov": "",
+"start": 1214.7224583333355,
+"end": 1226.7421666666687
+},
+{
+"pool": "black",
+"text": "",
+"ov": "",
+"start": 1226.9421666666688,
+"end": 1228.2421666666687
+},
+{
+"pool": "mary",
+"text": "Sarah Wilde died in 1890. Her family said she died of grief. She never spoke her daughter's name again after that spring.",
+"ov": "",
+"start": 1228.2421666666687,
+"end": 1238.3923333333353
+},
+{
+"pool": "jonas",
+"text": "Jonas Wilde lived until 1919. He farmed his land and raised his son and his surviving daughter. And he never once, in thirty three years, walked up Cottonwood Knob. He would plow every acre of that farm except the hill.",
+"ov": "",
+"start": 1238.8423333333353,
+"end": 1255.8812083333353
+},
+{
+"pool": "old_woman",
+"text": "Hannah Wilde never married. She became a schoolteacher in Wheaton, and taught there for thirty eight years. In 1931 she was fifty five years old. She still walked with a cane, because of the toes she lost in the blizzard.",
+"ov": "",
+"start": 1256.3312083333353,
+"end": 1272.5663333333353
+},
+{
+"pool": "thomas",
+"text": "And Thomas, who had been three years old that winter, did not remember his sister at all. He only remembered that his father would not go up that hill. And that nobody would tell him why.",
+"ov": "",
+"start": 1273.0163333333353,
+"end": 1285.1189166666686
+},
+{
+"pool": "giant_arms",
+"text": "Now, forty five years later, Thomas Wilde knelt in the sand at the bottom of a road cut, holding his mother's locket in his hand, looking at his sister. Asleep in the arms of a giant.",
+"ov": "",
+"start": 1285.5689166666687,
+"end": 1298.5506666666686
+},
+{
+"pool": "black",
+"text": "",
+"ov": "",
+"start": 1298.7506666666686,
+"end": 1300.0506666666686
+},
+{
+"pool": "sheriff",
+"text": "Frank Mercer stopped all work on the road that afternoon and drove to Wheaton to find the county sheriff.",
+"ov": "",
+"start": 1300.0506666666686,
+"end": 1306.654375000002
+},
+{
+"pool": "sheriff",
+"text": "The sheriff of Calder County was a heavy, slow spoken man named Walt Ransom. He had been sheriff for nine years. He came out with the county coroner, an old country doctor named Ellis Hart, and both of them went down into the cut.",
+"ov": "",
+"start": 1307.104375000002,
+"end": 1323.4179166666686
+},
+{
+"pool": "sheriff",
+"text": "Doctor Hart examined the little girl first. He said that she had not been killed. There were no broken bones, no marks of any violence at all. He said that, as far as he could tell, she had simply gone to sleep.",
+"ov": "",
+"start": 1323.8679166666686,
+"end": 1338.0510416666687
+},
+{
+"pool": "giant_woman",
+"text": "Then he examined the giant. He was there for over an hour. When he came up out of the cut, Frank Mercer wrote, the old doctor sat down on the running board of the sheriff's car and asked for a drink of water, and did not speak for some time.",
+"ov": "",
+"start": 1338.5010416666687,
+"end": 1353.9398333333354
+},
+{
+"pool": "fieldbook",
+"text": "Then he said to the engineer. Mister Mercer, every bone in that woman is human. Every single one. I have been a doctor for forty years and I do not know what I have just seen.",
+"ov": "",
+"start": 1354.3898333333354,
+"end": 1366.1952083333354
+},
+{
+"pool": "black",
+"text": "",
+"ov": "",
+"start": 1366.3952083333354,
+"end": 1367.6952083333354
+},
+{
+"pool": "old_woman",
+"text": "They sent for Hannah Wilde the next morning.",
+"ov": "",
+"start": 1367.6952083333354,
+"end": 1370.186875000002
+},
+{
+"pool": "old_woman",
+"text": "Thomas drove into Wheaton himself to fetch her. Mary wrote to her sister that he sat in the car outside the schoolhouse for nearly half an hour before he could bring himself to go inside.",
+"ov": "",
+"start": 1370.636875000002,
+"end": 1382.4711666666685
+},
+{
+"pool": "old_woman",
+"text": "Hannah was fifty five. A small, straight backed woman with grey hair pinned under a black hat. She walked out to the cut with her cane, and the crew helped her climb down the ladder, one rung at a time.",
+"ov": "",
+"start": 1382.9211666666686,
+"end": 1396.3460416666685
+},
+{
+"pool": "doll",
+"text": "She did not look at the giant at all. She looked at the little girl. And then she knelt down in the sand, which was not easy for her, and she touched the rag doll with one finger.",
+"ov": "",
+"start": 1396.7960416666685,
+"end": 1407.6804583333353
+},
+{
+"pool": "mary_writing",
+"text": "Mary wrote that night. Hannah said, Mama made that doll from the scraps of the dress. I helped her stuff it with wool. Lottie named it Mrs. Pickle. Then Hannah put her face in her hands and cried, Ruth, the way I have never seen a grown woman cry.",
+"ov": "",
+"start": 1408.1304583333354,
+"end": 1425.2007083333353
+},
+{
+"pool": "mary_writing",
+"text": "And then Hannah said something that Mary wrote down word for word. I let go of her hand. Forty five years I have thought she was out there alone in the snow. She was not alone. Somebody kept her.",
+"ov": "",
+"start": 1425.6507083333354,
+"end": 1438.727375000002
+},
+{
+"pool": "black",
+"text": "",
+"ov": "",
+"start": 1438.927375000002,
+"end": 1440.227375000002
+},
+{
+"pool": "board",
+"text": "Here is what the sheriff and the doctor and the engineer knew by the end of that first week. Lay it out the way a detective would.",
+"ov": "",
+"start": 1440.227375000002,
+"end": 1448.2894583333352
+},
+{
+"pool": "locket",
+"text": "One. The child was Lottie Wilde. The dress, the doll, the ribbon, the locket with her mother's photograph. Her sister identified every one of them.",
+"ov": "",
+"start": 1448.7394583333353,
+"end": 1458.826875000002
+},
+{
+"pool": "giant_woman",
+"text": "Two. The giant was a woman, and she was human. Doctor Hart was certain of it. She was simply ten feet, nine inches tall.",
+"ov": "",
+"start": 1459.276875000002,
+"end": 1467.1822083333354
+},
+{
+"pool": "roadcut",
+"text": "Three. The hill above the stone room had never been dug into. Frank Mercer had watched every foot of it come out. The layers of clay curved up over the chamber unbroken. No shaft, no tunnel, no filled in hole.",
+"ov": "tag:Clay above/Undisturbed",
+"start": 1467.6322083333355,
+"end": 1482.6174166666688
+},
+{
+"pool": "board",
+"text": "And four. Lottie Wilde had been lost on the surface of the open prairie in a blizzard in January of 1886. And somehow she had ended up forty eight feet inside a hill, in a sealed stone room that was older than anyone could guess, in the arms of a giant.",
+"ov": "tag:The question/How did she get there?",
+"start": 1483.0674166666688,
+"end": 1503.2215833333355
+},
+{
+"pool": "sheriff",
+"text": "Sheriff Ransom said to the engineer, as they stood at the top of the cut that evening. Son, I do not know what to write in my report. Frank Mercer told him, write down what you saw. That is all any of us can do.",
+"ov": "",
+"start": 1503.6715833333355,
+"end": 1518.1278750000022
+},
+{
+"pool": "black",
+"text": "",
+"ov": "",
+"start": 1518.3278750000022,
+"end": 1519.6278750000022
+},
+{
+"pool": "newspaper",
+"text": "The Wheaton Weekly Ledger printed the story on the twenty third of July, under a headline that took up half the front page. Lost Wilde Child Found in Hill. Giant Woman Guarded Her.",
+"ov": "",
+"start": 1519.6278750000022,
+"end": 1532.2542500000022
+},
+{
+"pool": "editor",
+"text": "The editor of the Ledger was a sharp, kind, chain smoking little man named Sam Pruett. He had come to Wheaton as a printer's boy in 1890 and had owned the paper since 1910. He knew every family in the county.",
+"ov": "",
+"start": 1532.7042500000023,
+"end": 1550.1740833333356
+},
+{
+"pool": "editor",
+"text": "Sam Pruett kept a reporter's notebook, a narrow spiral bound pad that fit in his shirt pocket. He wrote everything down, in a crabbed shorthand only he could read, and then typed it up at night in his office. His typed notes are the third of our four records.",
+"ov": "",
+"start": 1550.6240833333356,
+"end": 1568.362541666669
+},
+{
+"pool": "editor",
+"text": "He wrote in his notes that week. I have printed the news of this county for twenty one years. Births, deaths, fires, floods, two murders, a bank robbery. I have never printed a story I was afraid nobody would believe. I am printing this one anyway, because it is true.",
+"ov": "",
+"start": 1568.812541666669,
+"end": 1587.4267500000024
+},
+{
+"pool": "reporters",
+"text": "Within a week the Associated Press had picked it up. Reporters came from Kansas City, from Wichita, from Chicago and Saint Louis. They slept in the Wheaton hotel and in their cars and in the Wilde barn.",
+"ov": "",
+"start": 1587.8767500000024,
+"end": 1601.4687916666692
+},
+{
+"pool": "crowd",
+"text": "And the people came. Every evening there were a hundred cars parked along the section road. Families drove out from all over the state to stand at the edge of the cut and stare down at the opening in the stone.",
+"ov": "",
+"start": 1601.9187916666692,
+"end": 1615.396583333336
+},
+{
+"pool": "lantern_cut",
+"text": "Some came at night with shovels. After the second night, Thomas Wilde and two of his sons took turns sitting at the edge of the cut with a lantern and a shotgun, from sundown to sunup, until it was over.",
+"ov": "",
+"start": 1615.846583333336,
+"end": 1629.3376666666693
+},
+{
+"pool": "black",
+"text": "",
+"ov": "",
+"start": 1629.5376666666693,
+"end": 1630.8376666666693
+},
+{
+"pool": "museum_men",
+"text": "At the beginning of August, two men arrived from a large museum in Chicago.",
+"ov": "",
+"start": 1630.8376666666693,
+"end": 1635.8880000000026
+},
+{
+"pool": "museum_men",
+"text": "They were polite, well dressed, and very determined. One was a curator of physical anthropology. The other was a lawyer. They had come to take the giant back to Chicago, where she could be properly studied, measured and preserved, and shown to the American people.",
+"ov": "",
+"start": 1636.3380000000027,
+"end": 1653.7979166666694
+},
+{
+"pool": "museum_men",
+"text": "They offered Thomas Wilde five thousand dollars. In 1931, that was more than his entire farm was worth, and more money than most people in Calder County would see in ten years.",
+"ov": "",
+"start": 1654.2479166666694,
+"end": 1668.183833333336
+},
+{
+"pool": "kitchen",
+"text": "Thomas asked them one question. What would happen to his sister.",
+"ov": "",
+"start": 1668.633833333336,
+"end": 1672.6399583333362
+},
+{
+"pool": "museum_men",
+"text": "The curator told him, kindly enough, that the child was of no scientific interest. The family could of course have her remains, to bury in the churchyard however they wished.",
+"ov": "",
+"start": 1673.0899583333362,
+"end": 1684.9245833333362
+},
+{
+"pool": "kitchen",
+"text": "Thomas said, so you would take them apart.",
+"ov": "",
+"start": 1685.3745833333362,
+"end": 1687.7745416666696
+},
+{
+"pool": "museum_men",
+"text": "The curator said, Mister Wilde, one of them is a little girl who died in a storm forty five years ago. The other may be the most important discovery in the history of this continent.",
+"ov": "",
+"start": 1688.2245416666697,
+"end": 1700.574000000003
+},
+{
+"pool": "kitchen",
+"text": "Thomas Wilde said he would think about it. And he showed them to the door.",
+"ov": "",
+"start": 1701.024000000003,
+"end": 1705.340625000003
+},
+{
+"pool": "mary_writing",
+"text": "Mary wrote to her sister that night. Five thousand dollars, Ruth. We could pay off the bank and the mortgage and the boys' notes and still have money left over. Thomas went out to the cut and sat there all night with the lantern. He did not say one word to me about it, and I did not ask.",
+"ov": "",
+"start": 1705.790625000003,
+"end": 1724.2628333333364
+},
+{
+"pool": "black",
+"text": "",
+"ov": "",
+"start": 1724.4628333333364,
+"end": 1725.7628333333364
+},
+{
+"pool": "engineer",
+"text": "Frank Mercer had his own trouble.",
+"ov": "",
+"start": 1725.7628333333364,
+"end": 1727.8996666666696
+},
+{
+"pool": "fieldbook",
+"text": "The State Highway Commission in Topeka wanted its road. The contract had a deadline. Every day the steam shovel sat idle cost the state money, and every day the newspapers made the Highway Commission look a little more foolish.",
+"ov": "",
+"start": 1728.3496666666697,
+"end": 1743.7754583333362
+},
+{
+"pool": "fieldbook",
+"text": "On the fifth of August, Frank received a telegram from his superior, the district engineer in Salina. Remove remains and resume work immediately. Road must be open by October.",
+"ov": "tag:Telegram/Resume work",
+"start": 1744.2254583333363,
+"end": 1757.3556666666695
+},
+{
+"pool": "engineer",
+"text": "Frank Mercer was twenty six years old, two years into his first real job, and he had been given a direct order.",
+"ov": "",
+"start": 1757.8056666666696,
+"end": 1765.5309166666696
+},
+{
+"pool": "fieldbook",
+"text": "He wrote in his field book that evening. I have been told to finish the cut. To finish the cut, we must take her out. To take her out, we must take them apart. I do not think I can do it.",
+"ov": "",
+"start": 1765.9809166666696,
+"end": 1777.9312083333364
+},
+{
+"pool": "fieldbook",
+"text": "And then a few lines below, a longer note, in a steadier hand, with figures beside it. Alternate line around east side of knob. Nine tenths of a mile. Two curves, radius twelve hundred feet. Additional cost estimated one thousand eight hundred dollars. Recommend.",
+"ov": "",
+"start": 1778.3812083333364,
+"end": 1797.3600416666698
+},
+{
+"pool": "black",
+"text": "",
+"ov": "",
+"start": 1797.5600416666698,
+"end": 1798.8600416666698
+},
+{
+"pool": "skull",
+"text": "In the middle of all this, a professor came out from the university at Lawrence. His name was Dr. Carl Ostrander, and he was the only man in Kansas who had ever written a book about ancient bones.",
+"ov": "",
+"start": 1798.8600416666698,
+"end": 1812.3062083333364
+},
+{
+"pool": "giant_woman2",
+"text": "He spent four days in the cut. He measured everything Frank Mercer had measured, and got the same numbers. He studied the stone room, the sand, the curve of the clay above it. He was a careful, honest man, and he wrote down what he did not know as carefully as what he did.",
+"ov": "",
+"start": 1812.7562083333364,
+"end": 1830.5691666666698
+},
+{
+"pool": "skull",
+"text": "Could she have had some kind of illness that made her grow too tall? There are rare conditions like that. But the tallest people ever measured have been under nine feet. She was ten feet, nine inches. And her bones were strong, straight, and perfectly formed. There was no sign of disease at all.",
+"ov": "",
+"start": 1831.01916666667,
+"end": 1850.1881250000033
+},
+{
+"pool": "chamber",
+"text": "Who built the room? The people who lived on the plains thousands of years ago did not build in stone like that. There was no stone of that kind within thirty miles of the Wilde farm. Someone had carried every one of those slabs a very long way.",
+"ov": "",
+"start": 1850.6381250000034,
+"end": 1867.5281666666701
+},
+{
+"pool": "roadcut",
+"text": "And how old was it? He studied the clay above the chamber, layer by layer, and wrote that it had taken at least three thousand years to settle there, and quite possibly a great deal longer.",
+"ov": "",
+"start": 1867.9781666666702,
+"end": 1880.2660000000035
+},
+{
+"pool": "fieldbook",
+"text": "Frank Mercer wrote in his field book. The professor says every explanation he has is wrong. He says he has never been so happy to be wrong in his life. He says, I came to measure a skeleton and I think I have been taught a lesson instead. I am not sure what the lesson is.",
+"ov": "",
+"start": 1880.7160000000035,
+"end": 1899.3191666666703
+},
+{
+"pool": "black",
+"text": "",
+"ov": "",
+"start": 1899.5191666666703,
+"end": 1900.8191666666703
+},
+{
+"pool": "old_woman",
+"text": "And every evening that August, Hannah Wilde came out to the cut.",
+"ov": "",
+"start": 1900.8191666666703,
+"end": 1904.9821666666703
+},
+{
+"pool": "old_woman",
+"text": "She did not go down the ladder again. She sat on a kitchen chair that Thomas carried out for her, at the edge of the cut, beside the lantern, with her cane across her knees. And she talked.",
+"ov": "",
+"start": 1905.4321666666704,
+"end": 1917.4742916666703
+},
+{
+"pool": "lantern_cut",
+"text": "Thomas's youngest son, who was keeping watch with the shotgun, told his own children about it many years later. He said she talked to Lottie the way you would talk to someone who was asleep in the next room.",
+"ov": "",
+"start": 1917.9242916666703,
+"end": 1930.907833333337
+},
+{
+"pool": "old_woman",
+"text": "She told her that Mama had died, and that Papa had died, and where they were buried. She told her that Thomas, the baby, had grown up and had three boys of his own. She told her about the new church, and the motorcars, and the radio.",
+"ov": "",
+"start": 1931.357833333337,
+"end": 1946.7299583333372
+},
+{
+"pool": "old_woman",
+"text": "She told her that she was sorry. Every night, at the end, she said the same thing. I am sorry I let go, Lottie. I am so sorry I let go.",
+"ov": "",
+"start": 1947.1799583333373,
+"end": 1956.7489166666705
+},
+{
+"pool": "lantern_cut",
+"text": "And then, the boy said, she would turn a little in her chair and say a few words toward the opening in the stone. Not to Lottie. To the other one. He was too far away to hear what she said. He only ever heard the last word, every night. Thank you.",
+"ov": "",
+"start": 1957.1989166666706,
+"end": 1973.3427916666706
+},
+{
+"pool": "black",
+"text": "",
+"ov": "",
+"start": 1973.5427916666706,
+"end": 1974.8427916666706
+},
+{
+"pool": "church",
+"text": "Not everyone in Wheaton was on the side of the Wilde family.",
+"ov": "",
+"start": 1974.8427916666706,
+"end": 1978.9161666666705
+},
+{
+"pool": "smalltown",
+"text": "Some people said it was a hoax. That Thomas Wilde had dug up some old Indian bones and some cattle bones and arranged them in the hill to sell tickets to the tourists. That the locket could have come from any pawn shop.",
+"ov": "",
+"start": 1979.3661666666706,
+"end": 1994.2482916666706
+},
+{
+"pool": "smalltown",
+"text": "A newspaper in Topeka printed a cartoon of a farmer in overalls and a straw hat selling peanuts at the edge of a hole, with a sign that said, See the Giant Lady, Ten Cents.",
+"ov": "",
+"start": 1994.6982916666707,
+"end": 2007.5910416666707
+},
+{
+"pool": "crowd",
+"text": "Other people said the hill should never have been opened at all. That something buried that deep had been buried for a reason. An old woman from the Mennonite settlement west of town came to the Wilde farm and told Mary she should burn sage at the mouth of the cut.",
+"ov": "",
+"start": 2008.0410416666707,
+"end": 2024.5493750000041
+},
+{
+"pool": "mary",
+"text": "Mary Wilde thanked her, gave her a cup of coffee and a slice of pie, and did not burn any sage.",
+"ov": "",
+"start": 2024.9993750000042,
+"end": 2031.7781250000041
+},
+{
+"pool": "preacher",
+"text": "And on the second Sunday of August, the Methodist preacher in Wheaton, an old man named Reverend Amos Kell, stood up in his pulpit and read from the book of Isaiah.",
+"ov": "",
+"start": 2032.2281250000042,
+"end": 2043.5801250000043
+},
+{
+"pool": "preacher",
+"text": "As one whom his mother comforteth, so will I comfort you. He read it twice. Then he closed the book and said that he did not know what lay in that hill, and that he would not pretend to.",
+"ov": "",
+"start": 2044.0301250000043,
+"end": 2056.1174583333377
+},
+{
+"pool": "preacher",
+"text": "But he said he knew what she had done. A little child had been lost in the cold and the dark, and someone had found her, and held her, and kept her from being alone. And he said, I do not know of anything more like God than that.",
+"ov": "",
+"start": 2056.5674583333375,
+"end": 2071.3446250000043
+},
+{
+"pool": "mary_writing",
+"text": "Mary wrote to Ruth that the whole church was quiet for a long time after he said it. And that Hannah, sitting in the front pew in her black hat, had held her hand.",
+"ov": "",
+"start": 2071.794625000004,
+"end": 2082.552291666671
+},
+{
+"pool": "black",
+"text": "",
+"ov": "",
+"start": 2082.7522916666708,
+"end": 2084.052291666671
+},
+{
+"pool": "search_ledger",
+"text": "It was Hannah who remembered the ledger.",
+"ov": "",
+"start": 2084.052291666671,
+"end": 2086.304416666671
+},
+{
+"pool": "old_woman",
+"text": "On the tenth of August she told Thomas that their father had kept a book that winter, and that after their mother died, she had seen him put it in the old trunk in the attic and nail the trunk shut. She had never opened it. She had never wanted to.",
+"ov": "",
+"start": 2086.7544166666707,
+"end": 2101.973416666671
+},
+{
+"pool": "search_ledger",
+"text": "Thomas pried the trunk open that evening, with Mary and Hannah and Frank Mercer standing beside him in the hot attic under a single lantern. Wrapped in oilcloth, at the very bottom, under his mother's wedding dress, was the ledger.",
+"ov": "",
+"start": 2102.4234166666706,
+"end": 2117.9611666666706
+},
+{
+"pool": "ledger_page",
+"text": "Hannah read it aloud at the kitchen table, from the first page to the last. Every day of that terrible winter. Every quarter section. Every draw and creek bed. Nothing. Nothing. Nothing.",
+"ov": "",
+"start": 2118.4111666666704,
+"end": 2131.4998750000036
+},
+{
+"pool": "ledger_page",
+"text": "And then the last entry, dated the twenty fourth of March, 1886. Mary copied it into her letter to Ruth that Sunday, word for word. And Frank Mercer copied it into the back of his field book, on the last page.",
+"ov": "",
+"start": 2131.9498750000034,
+"end": 2148.8449583333368
+},
+{
+"pool": "black",
+"text": "",
+"ov": "",
+"start": 2149.0449583333366,
+"end": 2150.3449583333368
+},
+{
+"pool": "ledger_page",
+"text": "Snow going fast. Went up the knob today. Have not gone there before. Do not know why.",
+"ov": "",
+"start": 2150.3449583333368,
+"end": 2156.19441666667
+},
+{
+"pool": "ledger_page",
+"text": "On the north side, where the drift was deepest, found Lottie's hair ribbon caught on a bush. Blue. Her mother's.",
+"ov": "",
+"start": 2156.6444166666697,
+"end": 2163.8097083333364
+},
+{
+"pool": "blizzard",
+"text": "In the melting snow below it, tracks. Not a man's. Not any animal I know. Long, like a bare foot, but longer than a wagon bed is wide. Two sets. One coming up the hill from the north. One going into the side of the hill and not coming out.",
+"ov": "",
+"start": 2164.259708333336,
+"end": 2181.3172916666695
+},
+{
+"pool": "blizzard_search",
+"text": "I dug there with my hands until dark. There is nothing there but frozen ground.",
+"ov": "",
+"start": 2181.7672916666693,
+"end": 2186.9830000000024
+},
+{
+"pool": "ledger_page",
+"text": "And then the last lines, written slowly, in a hand that Hannah said she had never seen her father use, as if he had sat for a long time before writing them.",
+"ov": "",
+"start": 2187.4330000000023,
+"end": 2197.7616250000024
+},
+{
+"pool": "ledger_page",
+"text": "I believe she was carried. I believe she is warm. I will not tell Sarah, because she will think I have lost my mind. I will not search any more. Whoever has her, God keep them both.",
+"ov": "",
+"start": 2198.211625000002,
+"end": 2210.7052083333356
+},
+{
+"pool": "black",
+"text": "",
+"ov": "",
+"start": 2210.9052083333354,
+"end": 2212.2052083333356
+},
+{
+"pool": "kitchen",
+"text": "Nobody at the kitchen table said anything for a long time. Frank Mercer wrote that the only sound was the clock and the wheat moving in the wind outside the window.",
+"ov": "",
+"start": 2212.2052083333356,
+"end": 2223.2433750000023
+},
+{
+"pool": "old_woman",
+"text": "Then Hannah closed the ledger. And she said. He knew. Papa knew, all those years. That is why he would never go up that hill. He did not want to disturb them.",
+"ov": "",
+"start": 2223.693375000002,
+"end": 2234.1777083333354
+},
+{
+"pool": "thomas",
+"text": "Thomas Wilde got up from the table and walked out into the dark. Mary wrote that he stood at the edge of the cut, by the lantern, until the sun came up.",
+"ov": "",
+"start": 2234.6277083333352,
+"end": 2244.363833333335
+},
+{
+"pool": "thomas",
+"text": "In the morning, he drove into Wheaton and told the two men from Chicago that the giant was not for sale. Not for five thousand dollars, not for fifty thousand. And that his sister was not going to be separated from the one who had held her for forty five years.",
+"ov": "",
+"start": 2244.813833333335,
+"end": 2262.6335000000017
+},
+{
+"pool": "black",
+"text": "",
+"ov": "",
+"start": 2262.8335000000015,
+"end": 2264.1335000000017
+},
+{
+"pool": "engineer",
+"text": "That same morning, Frank Mercer drove one hundred miles to Topeka, without permission, and walked into the office of the chief engineer of the State Highway Commission with his field book under his arm.",
+"ov": "",
+"start": 2264.1335000000017,
+"end": 2277.5845000000018
+},
+{
+"pool": "fieldbook",
+"text": "We know what he said, because he wrote it down afterward. He said that the cut could not be finished without removing what was in the hill. He said that he had a survey for a line around the east side of the knob, two curves, nine tenths of a mile, eighteen hundred dollars.",
+"ov": "",
+"start": 2278.0345000000016,
+"end": 2295.663166666668
+},
+{
+"pool": "fieldbook",
+"text": "And he said, I can move a road. I cannot move what is in that hill. I will resign before I do it.",
+"ov": "",
+"start": 2296.113166666668,
+"end": 2303.057041666668
+},
+{
+"pool": "engineer",
+"text": "The chief engineer was an old man named Henry Lusk, who had built roads in Kansas since there were roads to build. He read Frank's field book. He read the copy of Jonas Wilde's ledger at the back. He was quiet for a while.",
+"ov": "",
+"start": 2303.5070416666676,
+"end": 2319.5821666666675
+},
+{
+"pool": "fieldbook",
+"text": "Then he said, Mister Mercer, the Highway Commission has spent eighteen hundred dollars on worse things than this. Build your curve.",
+"ov": "",
+"start": 2320.0321666666673,
+"end": 2328.1717083333338
+},
+{
+"pool": "newspaper",
+"text": "Sam Pruett heard about it before Frank was even home. He ran it on the front page of the Ledger under a headline he was proud of for the rest of his life. State Moves Road for Lost Wilde Girl.",
+"ov": "tag:Wheaton Ledger/Aug 1931",
+"start": 2328.6217083333336,
+"end": 2342.2803333333336
+},
+{
+"pool": "museum_men",
+"text": "The men from Chicago went to the county court and asked a judge to order the remains handed over for science. The judge, who had been a boy in Calder County in the blizzard of 1886, ruled in one afternoon that both were a family burial on private land, and that nobody had any right to disturb them.",
+"ov": "",
+"start": 2342.7303333333334,
+"end": 2365.1994583333335
+},
+{
+"pool": "museum_men",
+"text": "The men from Chicago took the evening train home. As far as anyone knows, they never came back to Kansas.",
+"ov": "",
+"start": 2365.6494583333333,
+"end": 2373.18425
+},
+{
+"pool": "black",
+"text": "",
+"ov": "",
+"start": 2373.3842499999996,
+"end": 2374.68425
+},
+{
+"pool": "funeral",
+"text": "They closed the hill on the twenty ninth of August, 1931.",
+"ov": "",
+"start": 2374.68425,
+"end": 2379.4986249999997
+},
+{
+"pool": "preacher",
+"text": "Reverend Kell came out from Wheaton. The whole Wilde family stood at the edge of the cut. Hannah, in her black hat, with her cane. Thomas and Mary. Their three sons and their wives and their children. Sheriff Ransom. Doctor Hart. Sam Pruett with his hat in his hand and, for once, no notebook. And Frank Mercer.",
+"ov": "",
+"start": 2379.9486249999995,
+"end": 2401.1153333333327
+},
+{
+"pool": "giant_arms",
+"text": "Nobody moved the bones. They left them exactly as they had been found. The giant woman on her side, curled around the little girl, her great hands folded over her.",
+"ov": "",
+"start": 2401.5653333333325,
+"end": 2412.9124583333323
+},
+{
+"pool": "locket",
+"text": "Hannah went down the ladder one last time. She put the blue ribbon back on her sister's braid. She closed the locket and laid it back on Lottie's chest. And she tucked Mrs. Pickle, the rag doll, back into her sister's arms.",
+"ov": "",
+"start": 2413.362458333332,
+"end": 2428.593583333332
+},
+{
+"pool": "old_woman",
+"text": "Then she put her hand flat on the giant woman's arm bone for a moment. Mary wrote that Hannah said, thank you, out loud, very quietly. And then she climbed back up the ladder.",
+"ov": "",
+"start": 2429.0435833333318,
+"end": 2441.2247499999985
+},
+{
+"pool": "preacher",
+"text": "Reverend Kell read the burial service. As one whom his mother comforteth. Then the crew put the stones of the inner wall back, one by one, in the same order they had come out. Then the outer wall. Then the sand between.",
+"ov": "",
+"start": 2441.6747499999983,
+"end": 2457.1014583333317
+},
+{
+"pool": "roadcut",
+"text": "And over the next three weeks, the same crew that had dug the cut filled it in again, with the same yellow clay and white caliche and black prairie soil, layer by layer, until the knob stood whole again, with the old cottonwood tree on top.",
+"ov": "",
+"start": 2457.5514583333315,
+"end": 2473.8134999999984
+},
+{
+"pool": "black",
+"text": "",
+"ov": "",
+"start": 2474.013499999998,
+"end": 2475.3134999999984
+},
+{
+"pool": "road_curve",
+"text": "The new road opened in November of 1931. It runs straight as a ruler south from Wheaton for six miles. And then, for no reason that any traveler would ever guess, it bends in a long, gentle curve to the east, around a grassy hill with a single cottonwood tree on top, and then straightens out again.",
+"ov": "",
+"start": 2475.3134999999984,
+"end": 2497.602333333332
+},
+{
+"pool": "marker",
+"text": "At the foot of the hill, on the inside of the curve, Thomas Wilde set a small rough block of Kansas limestone. There is no name on it. Only a date, cut into the face of the stone. January 7, 1886.",
+"ov": "tag:Marker/Jan. 7, 1886",
+"start": 2498.0523333333317,
+"end": 2514.771708333332
+},
+{
+"pool": "road_curve",
+"text": "That curve is still there. Truck drivers who use that road call it Wilde's Bend. Most of them do not know why it is there.",
+"ov": "",
+"start": 2515.2217083333317,
+"end": 2523.6728333333317
+},
+{
+"pool": "black",
+"text": "",
+"ov": "",
+"start": 2523.8728333333315,
+"end": 2525.1728333333317
+},
+{
+"pool": "board",
+"text": "So what became of the four records, and the people who kept them.",
+"ov": "",
+"start": 2525.1728333333317,
+"end": 2529.1136249999986
+},
+{
+"pool": "fieldbook",
+"text": "Frank Mercer became chief engineer of the Kansas State Highway Commission in 1952. He built roads in Kansas for forty years. His field books went to the state archives when he retired. In the field book for 1931, under the last entry, he wrote one sentence. Best curve I ever laid.",
+"ov": "",
+"start": 2529.5636249999984,
+"end": 2551.735291666665
+},
+{
+"pool": "editor",
+"text": "Sam Pruett ran the Wheaton Ledger until he died in 1946. His typed notes on the Wilde case were found in a drawer in his office by the next owner of the paper, in a folder marked, in his handwriting, The Truest Story I Ever Printed.",
+"ov": "",
+"start": 2552.185291666665,
+"end": 2569.208749999998
+},
+{
+"pool": "search_ledger",
+"text": "Jonas Wilde's ledger stayed in the farmhouse. Mary Wilde wrapped it back up in its oilcloth and put it back in the trunk, and nobody took it out again until her grandson found it in 1952.",
+"ov": "",
+"start": 2569.658749999998,
+"end": 2583.579958333331
+},
+{
+"pool": "mary_writing",
+"text": "And Mary Wilde went on writing to her sister Ruth every Sunday until Ruth died in 1964. The letters from the summer of 1931 are the longest she ever wrote. In the last one of that summer, she wrote, I have lived on this farm twenty five years and I think I only understood it this month.",
+"ov": "",
+"start": 2584.029958333331,
+"end": 2605.894833333331
+},
+{
+"pool": "old_woman",
+"text": "Hannah Wilde taught school in Wheaton until 1941. She died in 1949, at the age of seventy three. She asked to be buried not in the town cemetery, but at the foot of Cottonwood Knob, beside the little limestone marker. And she was.",
+"ov": "",
+"start": 2606.344833333331,
+"end": 2625.0036249999976
+},
+{
+"pool": "black",
+"text": "",
+"ov": "",
+"start": 2625.2036249999974,
+"end": 2626.5036249999976
+},
+{
+"pool": "board",
+"text": "Lay the four records side by side and look at what they say together.",
+"ov": "",
+"start": 2626.5036249999976,
+"end": 2631.007833333331
+},
+{
+"pool": "fieldbook",
+"text": "The engineer's field book says that a young man who had been trained to go straight through things found one thing he would not go through, and moved a state highway around it.",
+"ov": "",
+"start": 2631.4578333333307,
+"end": 2641.907041666664
+},
+{
+"pool": "editor",
+"text": "The editor's notes say that a man who had printed every kind of bad news for twenty one years printed one story he was afraid nobody would believe, because it was true.",
+"ov": "",
+"start": 2642.357041666664,
+"end": 2653.3778333333307
+},
+{
+"pool": "mary_writing",
+"text": "The farm wife's letters say that a family carried a silence for forty five years, and set it down one summer, and found that what was underneath it was not a horror at all. It was kindness.",
+"ov": "",
+"start": 2653.8278333333305,
+"end": 2666.323666666664
+},
+{
+"pool": "ledger_page",
+"text": "And the father's ledger says that a man who searched every inch of the frozen prairie for his little girl finally found her ribbon, and the tracks, and understood. And stopped searching. Not because he had given up. Because he knew she was not alone.",
+"ov": "",
+"start": 2666.7736666666638,
+"end": 2682.7254999999973
+},
+{
+"pool": "giant_arms",
+"text": "Nobody knows who the giant woman was. Nobody knows how long she had lain in that stone room, or who built it, or how a lost child came to be in her arms, forty eight feet inside a hill, in the middle of a blizzard.",
+"ov": "",
+"start": 2683.175499999997,
+"end": 2698.3551249999973
+},
+{
+"pool": "giant_arms",
+"text": "But for forty five years, through every winter, she held her. The way a mother holds a child who has had a bad dream. The way Sarah Wilde would have held her, if she could.",
+"ov": "",
+"start": 2698.805124999997,
+"end": 2709.9472083333303
+},
+{
+"pool": "old_woman",
+"text": "And at the foot of that hill, beside a curve in a Kansas highway, a woman who once let go of her little sister's hand in a snowstorm is buried as close to her as she could get.",
+"ov": "",
+"start": 2710.39720833333,
+"end": 2721.9245416666636
+},
+{
+"pool": "road_curve",
+"text": "They are all still there. The road still bends around them. And the cottonwood tree on the top of the knob is still the only one for three miles in any direction.",
+"ov": "",
+"start": 2722.3745416666634,
+"end": 2732.7269999999967
+},
+{
+"pool": "black",
+"text": "",
+"ov": "",
+"start": 2732.9269999999965,
+"end": 2734.2269999999967
+},
+{
+"pool": "kitchen_lamp",
+"text": "If this story stayed with you, please subscribe, because there are more field books and letters and ledgers out there, waiting for someone to read them side by side.",
+"ov": "",
+"start": 2734.2269999999967,
+"end": 2744.82083333333
+},
+{
+"pool": "kitchen_lamp",
+"text": "And tell me in the comments. Was Thomas Wilde right to turn down the money and close the hill? Or should the giant have gone to the museum? I read every comment, and I would truly love to know what you think.",
+"ov": "",
+"start": 2745.27083333333,
+"end": 2758.9397083333297
+},
+{
+"pool": "kitchen_lamp",
+"text": "Tell me where you are watching from, and what you are having with your coffee tonight.",
+"ov": "",
+"start": 2759.3897083333295,
+"end": 2764.091291666663
+},
+{
+"pool": "wheat_dawn",
+"text": "Thank you for spending this time with me. See you in the next one.",
+"ov": "",
+"start": 2764.541291666663,
+"end": 2768.3204583333295
+}
+]

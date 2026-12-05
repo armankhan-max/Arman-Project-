@@ -1,0 +1,10 @@
+stock/
+ai/
+comp/
+sheets/
+tts
+fonts
+render_parts/
+*.wav
+*.log
+gw_FULL.mp4
