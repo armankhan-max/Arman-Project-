@@ -34,7 +34,25 @@ export function makeDirector({ scene, camera, W, env }) {
   const papers = []; for (let i = 0; i < 46; i++) { const p = paper(i); scene.add(p); p.visible = false; papers.push(p); }
   const sw = stopwatch(); scene.add(sw); sw.visible = false;
   const swBig = stopwatch(); swBig.scale.setScalar(1); scene.add(swBig); swBig.visible = false;
-  const PROPS = [...beltBags, ...rollBags, ...papers, sw, swBig];
+  const bubbleTex = (() => { const c = document.createElement('canvas'); c.width = 512; c.height = 512; const g = c.getContext('2d');
+    g.fillStyle = '#fff'; g.strokeStyle = '#14111b'; g.lineWidth = 14;
+    for (const [x, y, r] of [[256, 220, 170], [130, 250, 95], [380, 250, 95], [256, 330, 110]]) { g.beginPath(); g.arc(x, y, r, 0, 7); g.fill(); }
+    g.beginPath(); g.arc(256, 220, 170, 0, 7); g.stroke();
+    for (const [x, y, r] of [[120, 430, 34], [70, 488, 18]]) { g.beginPath(); g.arc(x, y, r, 0, 7); g.fill(); g.stroke(); }
+    g.fillStyle = '#ffd23f'; g.beginPath(); g.arc(256, 200, 82, 0, 7); g.fill(); g.lineWidth = 10; g.stroke();
+    g.fillStyle = '#9aa3b5'; g.fillRect(222, 282, 68, 52); g.strokeRect(222, 282, 68, 52);
+    g.strokeStyle = '#ffb400'; g.lineWidth = 12; for (let i = 0; i < 8; i++) { const a = i / 8 * Math.PI * 2; g.beginPath(); g.moveTo(256 + Math.cos(a) * 105, 200 + Math.sin(a) * 105); g.lineTo(256 + Math.cos(a) * 140, 200 + Math.sin(a) * 140); g.stroke(); }
+    const t = new THREE.CanvasTexture(c); t.colorSpace = THREE.SRGBColorSpace; return t; })();
+  const bubble = new THREE.Sprite(new THREE.SpriteMaterial({ map: bubbleTex, transparent: true, depthTest: false })); bubble.layers.set(1); bubble.renderOrder = 5; scene.add(bubble); bubble.visible = false;
+  const cntCanvas = document.createElement('canvas'); cntCanvas.width = 512; cntCanvas.height = 192; const cntTex = new THREE.CanvasTexture(cntCanvas); cntTex.colorSpace = THREE.SRGBColorSpace;
+  const counter = new THREE.Mesh(new THREE.PlaneGeometry(1.1, 0.41), new THREE.MeshBasicMaterial({ map: cntTex })); counter.position.set(0, 1.55, 0.05); W.complaintBox.add(counter);
+  const cntFrame = new THREE.Mesh(new THREE.BoxGeometry(1.2, 0.5, 0.06), new THREE.MeshBasicMaterial({ color: '#1b1b22' })); cntFrame.position.set(0, 1.55, 0.0); W.complaintBox.add(cntFrame);
+  let cntKey = -1;
+  const setCounter = (n) => { n = Math.round(n); if (n === cntKey) return; cntKey = n; const g = cntCanvas.getContext('2d');
+    g.fillStyle = '#0e1530'; g.fillRect(0, 0, 512, 192); g.fillStyle = '#ffd23f'; g.font = '900 40px Montserrat'; g.textAlign = 'center'; g.fillText('COMPLAINTS TODAY', 256, 52);
+    g.fillStyle = n < 50 ? '#3ee07a' : '#ff5a4f'; g.font = '900 104px Montserrat'; g.fillText(n.toLocaleString('en-US'), 256, 165); cntTex.needsUpdate = true; };
+  setCounter(1284);
+  const PROPS = [...beltBags, ...rollBags, ...papers, sw, swBig, bubble];
 
   // ------------------------------------------------------------ helpers
   const UP = new V3(0, 1, 0);
@@ -65,7 +83,9 @@ export function makeDirector({ scene, camera, W, env }) {
     const back = new V3(-0.25, 0, -0.74).applyAxisAngle(UP, yaw);
     bag.position.set(pose.x + back.x, 0, pose.z + back.z);
     bag.rotation.set(0, 0, 0); bag.rotation.order = 'YXZ'; bag.rotation.y = yaw; bag.rotation.x = 0.5;
-    pose.hands = [null, new V3(-0.25, 0.13, -0.3)];
+    if (pose.walk != null) { bag.rotation.z = Math.sin(pose.walk) * 0.04; bag.position.y = Math.abs(Math.sin(pose.walk * 2)) * 0.008; }
+    bag.updateMatrixWorld(true);
+    pose.handsWorld = [null, bag.localToWorld(new V3(0, 1.0, 0.07))];
     return pose;
   }
   function onBelt(bag, k, s) {
@@ -117,7 +137,8 @@ export function makeDirector({ scene, camera, W, env }) {
 
 
   // ------------------------------------------------------------ v4 helpers
-  const talkAt = (t) => { const T = window.TALK || []; return T[Math.max(0, Math.min(T.length - 1, Math.floor(t * 30)))] || 0; };
+  const talkAt = (t) => { const T = window.TALK || []; const tn = window.oldToNew ? window.oldToNew(t) : t; return T[Math.max(0, Math.min(T.length - 1, Math.floor(tn * 30)))] || 0; };
+  const pulse = (t, t0, d = 0.35) => (t > t0 && t < t0 + d ? Math.sin((t - t0) / d * PI) : 0);
   const sm = (u) => u * u * (3 - 2 * u);
   // Catmull-Rom camera path through keys [{t, p, l, fov, up?}]
   function camPath(t, keys, opt = {}) {
@@ -180,6 +201,7 @@ export function makeDirector({ scene, camera, W, env }) {
   ];
   shot(7.56, 21.92, 'take1', (lt, t) => {
     const cp = camPath(t, take1);
+    if (W.voids) W.voids[0].visible = false;
     const inBack = cp.p[0] > 188.2;
     env.set({ ...HALL_ENV, focus: inBack ? [194, 0, 2] : [178, 0, 0], ...(inBack ? { tintS: [0.74, 0.86, 1.1], keyI: 1.0 } : {}), dof: { target: cp.l, r: 3.0, a: 0.55 } });
     W.setBoard('8 MIN', 'ok', t > 18.2 ? '✔ FAST' : '');
@@ -190,8 +212,8 @@ export function makeDirector({ scene, camera, W, env }) {
       const stood = t > 9.6;
       let extra = { expr: t < 9.4 ? 'determined' : 'bored', lean: t < 9.4 ? 0.06 : 0 };
       if (stood) p.yaw = 0;
-      if (c === C.gus && t > 10.2 && t < 11.5) extra = { expr: 'angry', action: 'up', talk: talkAt(t) * 1.2, jump: talkAt(t) * 0.04 };
-      else if (t > 10.3 && t < 11.6 && stood) extra = { expr: 'angry', look: 0.5 };
+      if (c === C.gus && t > 10.2 && t < 11.5) extra = { expr: 'angry', action: 'up', talk: talkAt(t) * 1.2, jump: talkAt(t) * 0.05, take: pulse(t, 10.25, 0.4) };
+      else if (t > 10.3 && t < 11.6 && stood) extra = { expr: 'angry', look: 0.5, take: pulse(t, 10.4, 0.35) };
       if (t > 19.6) extra = { expr: c === C.rosa ? 'sad' : 'angry', tears: c === C.rosa, action: c === C.gus ? 'up' : c === C.ken ? 'hips' : undefined, look: -0.7, yaw: -0.9 };
       c.pose({ ...p, ...extra, ...(t > 19.6 ? { yaw: -1.1 } : {}) });
       if (t < 9.6) pullBag(rollBags[i], c, p); else { rollBags[i].visible = true; rollBags[i].rotation.set(0, 0, 0); rollBags[i].position.set(b[0] - 0.35, 0, b[1] - 0.55); }
@@ -202,7 +224,7 @@ export function makeDirector({ scene, camera, W, env }) {
       const bp = walkAlong(t, [174.0, -5.4], [176.4, -2.6], 11.3, 12.6);
       C.boss.pose({ ...bp, yaw: t > 12.6 ? 0.6 : bp.yaw, expr: 'smug', action: t > 12.4 && t < 13.4 ? 'point' : undefined, pitch: t > 12.6 && t < 13.2 ? Math.sin((t - 12.6) * 14) * 0.08 : 0 });
     } else {
-      C.boss.pose({ t, x: 173.0, z: -0.6, yaw: PI / 2 - 0.2, expr: t < 20.2 ? 'happy' : 'shock', sweat: t > 20.4, action: t < 20.2 ? 'up' : 'shrug', pitch: t > 20.2 ? -0.25 : 0 });
+      C.boss.pose({ t, x: 173.0, z: -0.6, yaw: PI / 2 - 0.2, expr: t < 20.2 ? 'happy' : 'shock', sweat: t > 20.3, action: t < 20.2 ? 'up' : 'shrug', pitch: t > 20.2 ? -0.25 : 0, take: pulse(t, 20.2, 0.4) });
       rainPapers(t, 19.6, 34, [171.0, 176.0, -2.4, 1.0], { y0: 4.2, speed: 1.9, spread: 2.0 });
     }
     // handlers pop in along the backstage feed belt
@@ -223,7 +245,7 @@ export function makeDirector({ scene, camera, W, env }) {
     if (t > 16.9) { const x = feedBag(beltBags[9], 0, (t - 16.9) * 2.4); if (x > 0) bx = Math.min(bx, x); }
     // camera passing through the flap opens it
     const cx = cp.p[0];
-    W.flaps[0].forEach((f, j) => { const near = Math.max(0, 1 - Math.abs(cx - 188) / 0.9), nb = (bx > 187.4 && bx < 188.6) ? 1 : 0; f.rotation.z = -Math.max(near * 1.25, nb * 0.9) * (0.75 + 0.25 * Math.sin(j * 1.7)) * (cx > 188 ? -1 : 1); });
+    W.flaps[0].forEach((f, j) => { const near = Math.max(0, Math.min(1, 1.6 - Math.abs(cx - 188) / 2.2)), nb = (bx > 187.4 && bx < 188.6) ? 1 : 0; f.rotation.z = -Math.max(near * 1.25, nb * 0.9) * (0.75 + 0.25 * Math.sin(j * 1.7)) * (cx > 188 ? -1 : 1); });
     if ((cx > 186.5 && cx < 189.5) || (t > 15.6 && t < 18.2)) env.patch({ dof: null });
     else if (t >= 18.2 && t < 19.75) env.patch({ dof: { target: [171.5, 3.8, 1.0], r: 4, a: 0.5 } });
   });
@@ -236,12 +258,12 @@ export function makeDirector({ scene, camera, W, env }) {
     const go = 23.0;
     const sneak = (x0, z, ph0, holdSW) => {
       const p = t < go ? { t, x: x0, z, yaw: PI / 2 - 0.3, lean: 0.12 } : { ...walkAlong(t, [x0, z], [x0 + 5.6, z + 0.9], go, 27.42, { stride: 0.42, ph0 }), lean: 0.32, lift: 1.5 };
-      return { ...p, expr: holdSW ? (t < 25.3 ? 'smug' : 'determined') : 'worried', action: holdSW && t > 22.35 ? 'stopwatch' : undefined };
+      return { ...p, expr: holdSW ? (t < 25.3 ? 'smug' : 'determined') : 'worried', sweat: !holdSW, action: holdSW && t > 22.35 ? 'stopwatch' : undefined, take: holdSW ? pulse(t, 22.35, 0.35) : 0 };
     };
     const bp = sneak(121.6, -2.6, 0, true); C.boss.pose(bp);
     C.asst.pose(sneak(120.6, -2.0, 1.5, false));
     const hw = C.boss.handWorld(1);
-    if (t > 22.35) { sw.visible = true; sw.position.copy(hw).add(new V3(0, 0.08, 0)); sw.scale.setScalar(t < 22.6 ? backOut((t - 22.35) / 0.25) : 1); sw.userData.set(clamp((t - 25.5) / 1.7) * 60); }
+    if (t > 22.35) { sw.visible = true; sw.position.copy(hw).add(new V3(0, 0.055, 0.02)); sw.scale.setScalar(t < 22.6 ? backOut((t - 22.35) / 0.25) : 1); sw.userData.set(clamp((t - 25.5) / 1.7) * 60); }
     const w = sm(clamp((t - 24.7) / 1.0));
     const followP = [bp.x + 1.9, 1.5, 1.7], followL = [bp.x + 0.5, 1.2, -1.6];
     const handP = [hw.x + 0.85, hw.y + 0.06, hw.z + 0.4], handL = [hw.x - 0.1, hw.y + 0.06, hw.z - 0.05];
@@ -269,9 +291,10 @@ export function makeDirector({ scene, camera, W, env }) {
     line.forEach(([c, x], i) => { show(c); c.pose({ t, x, z: -1.0, yaw: 0.05 * Math.sin(i), expr: c === C.rosa ? 'sad' : i % 2 ? 'bored' : 'sleepy', tears: c === C.rosa, tap: i === 3, action: i === 2 ? 'cross' : i === 4 ? 'hips' : undefined, pitch: 0.12 }); });
     show(C.boss);
     const e = t < 30.9 ? 'worried' : t < 31.5 ? 'shock' : 'smug';
-    C.boss.pose({ t, x: 183.5, z: -1.25, yaw: 0, expr: e, action: 'stopwatch', eyeX: t > 31.5 ? 0.5 : 0, jump: t > 30.9 && t < 31.2 ? Math.sin((t - 30.9) / 0.3 * PI) * 0.06 : 0, pitch: t > 31.5 ? 0.05 : 0 });
-    const hw = C.boss.handWorld(1); sw.visible = true; sw.position.copy(hw).add(new V3(0, 0.08, 0)); sw.userData.set(60 + clamp((t - 27.6) / 2.4) * 360); sw.lookAt(camera.position);
+    C.boss.pose({ t, x: 183.5, z: -1.25, yaw: 0, expr: e, action: 'stopwatch', sweat: t < 30.9, take: pulse(t, 30.9, 0.4), eyeX: t > 31.5 ? 0.5 : 0, jump: t > 30.9 && t < 31.2 ? Math.sin((t - 30.9) / 0.3 * PI) * 0.06 : 0, pitch: t > 31.5 ? 0.05 : 0 });
+    const hw = C.boss.handWorld(1); sw.visible = true; sw.position.copy(hw).add(new V3(0, 0.055, 0.02)); sw.userData.set(60 + clamp((t - 27.6) / 2.4) * 360); sw.lookAt(camera.position);
     W.setClock(10 + clamp((t - 27.5) / 2.6) * 360);
+    if (t > 31.0 && t < 32.6) { bubble.visible = true; const hp = C.boss.root.position; const sc = backOut(clamp((t - 31.0) / 0.3)) * 0.4; bubble.scale.set(sc, sc, 1); bubble.position.set(hp.x + 0.27, 1.86 + Math.sin(t * 4) * 0.01, hp.z + 0.3); }
     if (aerial) {
       const k = sm(clamp((t - 33.2) / 1.5));
       W.gateMarker.visible = true; W.gateMarker.position.set(lerp(150, 6, k), 6.5 + Math.sin(k * PI) * 3, 0); W.gateMarker.rotation.set(0, 0, Math.sin(k * PI * 2) * 0.1);
@@ -297,7 +320,7 @@ export function makeDirector({ scene, camera, W, env }) {
     env.set({ ...HALL_ENV, focus: [175, 0, 19], dof: { target: [175.0, 1.45, 18.9], r: 2.2, a: 0.7 } });
     show(C.boss, C.asst);
     const asking = t > 38.7 && t < 40.0;
-    C.asst.pose({ t, x: 175.9, z: 18.4, yaw: -2.2, expr: asking ? 'worried' : 'shock', sweat: true, talk: asking ? talkAt(t) * 1.2 : 0, action: asking ? 'shrug' : undefined });
+    C.asst.pose({ t, x: 175.9, z: 18.4, yaw: -2.2, expr: asking ? 'worried' : 'shock', sweat: true, take: pulse(t, 37.4, 0.4), talk: asking ? talkAt(t) * 1.2 : 0, action: asking ? 'shrug' : undefined });
     C.boss.pose({ t, x: 174.2, z: 19.1, yaw: 2.3, expr: t < 39.9 ? 'smug' : 'happy', action: 'hips', pitch: t > 39.95 ? Math.sin((t - 39.95) * 14) * 0.08 : 0 });
     const k = easeInOut(lt / 3.06);
     cam([lerp(175.9, 175.5, k), lerp(1.6, 1.55, k), lerp(13.0, 14.2, k)], [175.05, 1.35, 18.75], lerp(52, 48, k), { t });
@@ -335,6 +358,7 @@ export function makeDirector({ scene, camera, W, env }) {
     const laugh = t > 47.3;
     C.boss.pose({ t, x: 173.0, z: 17.6, yaw: 0.35, expr: laugh ? 'laugh' : t > 45.7 ? 'happy' : 'smug', action: laugh ? 'behindHead' : 'hips', tilt: laugh ? Math.sin(t * 22) * 0.05 : 0, roll: laugh ? Math.sin(t * 22) * 0.06 : 0, jump: laugh ? Math.abs(Math.sin(t * 11)) * 0.03 : 0, pitch: laugh ? -0.18 : 0 });
     W.complaintBox.visible = true;
+    setCounter(t < 45.6 ? 1284 : lerp(1284, 3, sm(clamp((t - 45.6) / 1.4))));
     const p = papers[0]; p.visible = t > 45.7; const dt = t - 45.7;
     p.position.set(172.4 + Math.sin(dt * 2.5) * 0.3, Math.max(0.02, 2.4 - dt * 0.8), 17.0); p.rotation.set(dt > 2.9 ? -PI / 2 : Math.sin(dt * 3) * 0.8, dt, 0.4);
   }, true);

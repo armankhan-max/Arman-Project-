@@ -149,9 +149,10 @@ const comp = pass(`
 
 // --------------------------------------------------------------- environment control
 const ENV0 = { sunI: 3.4, hemiI: 0.78, keyI: 0.85, keyFrom: [0.7, 0.6, 0.6], focus: [0, 0, 0], shadow: 16, exposure: 1.0, sat: 1.3, contrast: 1.2,
-  vignette: 0.45, tintS: [0.72, 0.78, 1.08], tintH: [1.04, 1.0, 0.94], bloom: 0.3, fade: 0, fadeColor: [0, 0, 0], whip: [0, 0], lineW: 2.0, lineS: 1,
-  fog: [180, 1100], fogColor: '#cfe6f7', spot: null, dof: null, hemiSky: '#a49cff', hemiGround: '#d9bf95', sunColor: '#fff0d2', grain: 0.012 };
+  vignette: 0.32, tintS: [0.72, 0.78, 1.08], tintH: [1.04, 1.0, 0.94], bloom: 0.3, fade: 0, fadeColor: [0, 0, 0], whip: [0, 0], lineW: 2.0, lineS: 1,
+  fog: [180, 1100], fogColor: '#cfe6f7', spot: null, dof: null, hemiSky: '#a49cff', hemiGround: '#d9bf95', sunColor: '#fff0d2', grain: 0.0 };
 let ENV = { ...ENV0 };
+const NO_DOF = true;
 const GLOBAL_EXPO = parseFloat(q.get("expo") || "0.97"), GLOBAL_HEMI = parseFloat(q.get('hemi') || '0.62');
 const env = { set(o) { ENV = { ...ENV0, ...o }; }, patch(o) { ENV = { ...ENV, ...o }; } };
 
@@ -173,7 +174,7 @@ function applyEnv() {
   u.exposure.value = e.exposure * GLOBAL_EXPO; u.sat.value = e.sat; u.contrast.value = e.contrast; u.vignette.value = e.vignette; u.bloom.value = e.bloom;
   u.tintS.value.set(...e.tintS); u.tintH.value.set(...e.tintH); u.fade.value = e.fade; u.fadeColor.value.setRGB(...e.fadeColor);
   u.whip.value.set(...e.whip); u.lineW.value = e.lineW * SCALE; u.lineS.value = e.lineS; u.grain.value = e.grain;
-  if (e.dof) { u.dofOn.value = 1; u.focusD.value = e.dof.target ? -new THREE.Vector3(...e.dof.target).applyMatrix4(camera.matrixWorldInverse).z : e.dof.d; u.focusR.value = e.dof.r; u.dofAmt.value = e.dof.a ?? 1; } else u.dofOn.value = 0;
+  if (e.dof && !NO_DOF) { u.dofOn.value = 1; u.focusD.value = e.dof.target ? -new THREE.Vector3(...e.dof.target).applyMatrix4(camera.matrixWorldInverse).z : e.dof.d; u.focusR.value = e.dof.r; u.dofAmt.value = e.dof.a ?? 1; } else u.dofOn.value = 0;
 }
 
 // --------------------------------------------------------------- captions
@@ -197,12 +198,22 @@ function drawCaption(t) {
 }
 
 // --------------------------------------------------------------- boot
-let director, WORLD;
+let director, WORLD, WARP = null;
+// piecewise-linear time warp between the choreography clock (old) and the voice clock (new)
+function warp(t, from, to) {
+  if (!WARP) return t;
+  const A = WARP;
+  if (t <= A[0][from]) return A[0][to];
+  for (let i = 0; i < A.length - 1; i++) if (t <= A[i + 1][from]) { const k = (t - A[i][from]) / (A[i + 1][from] - A[i][from]); return A[i][to] + k * (A[i + 1][to] - A[i][to]); }
+  return A[A.length - 1][to];
+}
+window.oldToNew = (t) => warp(t, 0, 1); window.newToOld = (t) => warp(t, 1, 0);
 async function boot() {
   await Promise.all(['900', '800', '700'].map((w) => document.fonts.load(`${w} 40px Montserrat`)));
   const nf = new FontFace('NunitoBlack', 'url(./fonts/Nunito-Black.ttf)'); await nf.load(); document.fonts.add(nf);
   try { CAPS = await (await fetch('./captions.json')).json(); } catch (e) { CAPS = []; }
   try { window.TALK = await (await fetch('./talk.json')).json(); } catch (e) { window.TALK = []; }
+  try { const wj = await (await fetch('./warp.json')).json(); WARP = wj.anchors; window.DUR_NEW = wj.durNew; } catch (e) { WARP = null; }
   WORLD = buildWorld(scene);
   director = makeDirector({ scene, camera, W: WORLD, env });
   window.DURATION = director.duration; window.DBG = { scene, camera, W: WORLD, THREE };
@@ -243,14 +254,15 @@ function renderScene(t, idx) {
   renderer.setRenderTarget(null); renderer.render(comp.s, quadCam);
 }
 const DISSOLVE = 0.3;
-function renderAt(t) {
+function renderAt(tNew) {
+  const t = window.newToOld(tNew);
   const i = director.index(t), sh = director.shots[i];
   if (sh.dissolve && i > 0 && t - sh.t0 < DISSOLVE) {
     renderScene(t, i - 1); octx.globalAlpha = 1; octx.drawImage(glc, 0, 0);
     const k = (t - sh.t0) / DISSOLVE;
     renderScene(t, i); octx.globalAlpha = k * k * (3 - 2 * k); octx.drawImage(glc, 0, 0); octx.globalAlpha = 1;
   } else { renderScene(t, i); octx.drawImage(glc, 0, 0); }
-  if (!q.has('nocap')) drawCaption(t);
+  if (!q.has('nocap')) drawCaption(tNew);
 }
 
 window.renderFrame = (f, fmt = 'jpeg') => {

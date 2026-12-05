@@ -266,7 +266,7 @@ export function buildWorld(scene) {
   W.corrSigns = [];
   for (let x = C.x0 + 14; x < C.x1 - 2; x += 24) {
     const s = sign('BAGGAGE CLAIM', { w: 3.6, h: 0.62, arrow: 'up' }); s.position.set(x, 3.65, 0); s.rotation.y = -Math.PI / 2; add(s);
-    const s2 = sign('GATES 1-7', { w: 3.6, h: 0.62, arrow: 'up', bg: '#1d2b53', fg: '#ffffff' }); s2.position.set(x + 0.1, 3.65, 0); s2.rotation.y = Math.PI / 2; add(s2);
+    const s2 = sign('BAGGAGE  6 MIN WALK', { w: 3.6, h: 0.62, arrow: 'up', bg: '#1d2b53', fg: '#ffffff' }); s2.position.set(x + 0.1, 3.65, 0); s2.rotation.y = Math.PI / 2; add(s2);
     for (const z of [-1.4, 1.4]) { const r = cyl(0.025, 0.025, 0.8, '#555', 6); r.position.set(x, 4.1, z); add(r); }
     W.corrSigns.push(s);
   }
@@ -343,6 +343,7 @@ export function buildWorld(scene) {
     W.flaps.push(flaps);
     // dark void behind the flaps
     const voidb = box(0.1, oY1 - oY0, oW, '#0d0e12', { cast: false }); voidb.position.set(ex + 0.25, (oY0 + oY1) / 2, c.z); voidb.visible = true; add(voidb);
+    (W.voids = W.voids || []).push(voidb);
   });
   // info board + clock + pillars + benches
   W.boardTex = canvasTex(1024, 512, () => {});

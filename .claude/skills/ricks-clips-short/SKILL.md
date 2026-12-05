@@ -6,6 +6,7 @@ description: Make a Rick's Clips-style vertical animated story short (stick-figu
 # Rick's Clips-style short — Arman's standing order
 
 ## How the user wants to work (IMPORTANT)
+- Trigger: when the user says "Rick's Clips" (or "Rick's Clips jaisa") without a topic, ask ONE short question: the title/topic of the video. As soon as they give a title, build the whole video without further questions.
 - The user writes in Hindi/Hinglish. They want NO chat text while working (it costs them credits). Do not narrate, do not send frames or stills. Work silently, keep tool calls lean, then send ONE finished mp4 with SendUserFile and at most one short line.
 - Single video only. When asked to improve, edit the existing project and re-render; do not make variants.
 - Channel name: **ARMAN** must appear in-world mid-video (signs, boards, banners, liveries), never as a watermark.
@@ -20,6 +21,15 @@ description: Make a Rick's Clips-style vertical animated story short (stick-figu
 - Voice: Kokoro TTS (`kokoro-onnx`, model from huggingface `fastrtc/kokoro-onnx`), narrator `am_puck` speed 1.12; dialogue lines in other voices (`am_fenrir`, `am_michael`). Word times with faster-whisper `small.en` (drop hallucinated words after the last script word). Build `web/captions.json` and `web/talk.json` from them.
 - Sound: `audio_mix_v4.py` – soft synthesized music ducked well under the voice, only ~5 gentle effects. NO whooshes (the user found them disturbing).
 - Encode: `ffmpeg -framerate 30 -i f%05d.jpg -i mix.wav -c:v libx264 -preset slow -crf 17 -pix_fmt yuv420p -af loudnorm=I=-14:TP=-1.5 -c:a aac -b:a 192k` (keep quality high; the user complained about low quality).
+
+## Feedback already given by the user (always apply)
+- NO depth-of-field blur, no film grain; crisp, high-quality frames (encode CRF 17-18).
+- Thick solid black outline around every character (head, body, hair, hats); black stick limbs and ball hands.
+- Faces must feel human, not robotic: eye saccades, head micro-motion, nods/brow lifts on speech, reaction "takes" (quick head-back + squash) on surprises, animated forehead sweat drops for tension, tears for crying, laugh with body shake. Mouth moves on every spoken line (talk.json envelope), gestures while talking.
+- Hands really hold objects (use `handsWorld` to put the hand on the exact grip point); objects have follow-through (bag wobble, papers flutter, flaps swing).
+- The story must be 100% clear with the sound OFF: in-world clocks, stopwatches, counters (e.g. COMPLAINTS TODAY 1,284 → 3), boards ("8 MIN"), signs ("6 MIN WALK"), thought bubble with a lightbulb for ideas, map/aerial for plans.
+- Voice: energetic and fast (~230 wpm, Kokoro speed 1.22, short gaps, "!" on punchy lines, EQ presence boost + compression). Re-time existing choreography to a new voice with `web/warp.json` (old→new word-start anchors) instead of re-animating.
+- Very few cuts; camera follows the action (the user liked the v4 camera). Minimal soft sound effects, no whooshes.
 
 ## Style targets (measured from the user's reference shorts)
 - Brightness: mean luma ~0.50 (signalstats YAVG ~103-116), pixels below 25% luma ~23% (cast shadows visible everywhere: sunlit interiors, long soft blue/lilac shadows), saturation SATAVG ~21-25.

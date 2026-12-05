@@ -38,7 +38,7 @@ function hullMat(thick) {
     side: THREE.BackSide,
   });
 }
-const HULL = hullMat(0.021), HULL_S = hullMat(0.012);
+const HULL = hullMat(0.03), HULL_S = hullMat(0.017);
 function outline(m, small = false) {
   const h = new THREE.Mesh(m.geometry, small ? HULL_S : HULL);
   h.layers.set(1); h.castShadow = false; h.receiveShadow = false;
@@ -89,7 +89,8 @@ export function drawFace(g, f) {
   // ---- brows (thick rounded bars)
   const brow = (x, s, tilt, dy, len = 0.12) => {
     g.strokeStyle = ink; g.lineWidth = 0.07 * R;
-    g.beginPath(); g.moveTo(x - len * R, ey - 0.25 * R + dy * R - s * tilt * R); g.lineTo(x + len * R, ey - 0.25 * R + dy * R + s * tilt * R); g.stroke();
+    dy -= (f.browUp || 0) * 0.07;
+    g.beginPath(); g.moveTo(x - len * R, ey - 0.25 * R + dy * R - s * tilt * R); g.quadraticCurveTo(x, ey - 0.28 * R + dy * R - (f.browArc || 0.02) * R, x + len * R, ey - 0.25 * R + dy * R + s * tilt * R); g.stroke();
   };
   const browMap = { angry: [0.06, 0.04], determined: [0.04, 0.03], worried: [-0.05, -0.02], sad: [-0.05, 0.0], shock: [-0.02, -0.1],
     bored: [0, 0.03], sleepy: [0, 0.04], neutral: [0, 0], happy: [-0.01, -0.03], laugh: [-0.01, -0.05] };
@@ -119,7 +120,7 @@ export function drawFace(g, f) {
   const my = cy + (f.mustache ? 0.36 : 0.32) * R, talk = f.talk || 0;
   g.strokeStyle = ink; g.fillStyle = ink; g.lineWidth = LW;
   if (talk > 0.05 && e !== 'happy' && e !== 'laugh') {
-    const h = (0.05 + talk * 0.12) * R, w = (0.08 + talk * 0.03) * R;
+    const vs = f.vowel || 0; const h = (0.05 + talk * 0.12) * R * (1 - 0.35 * vs), w = (0.08 + talk * 0.03) * R * (1 + 0.45 * vs);
     g.beginPath(); g.ellipse(cx, my, w, h, 0, 0, 7); g.fill();
     if (h > 0.08 * R) { g.fillStyle = '#e8616d'; g.beginPath(); g.ellipse(cx, my + h * 0.45, w * 0.6, h * 0.38, 0, 0, 7); g.fill(); }
   } else if (e === 'happy' || e === 'laugh') {
@@ -148,9 +149,13 @@ export function drawFace(g, f) {
     g.beginPath(); g.moveTo(cx - 0.09 * R, my); g.quadraticCurveTo(cx, my + 0.06 * R, cx + 0.09 * R, my); g.stroke();
   }
   if (f.sweat) {
-    g.fillStyle = '#8fdcff'; g.strokeStyle = ink; g.lineWidth = 5;
-    const sx = cx + 0.52 * R, sy = cy - 0.3 * R;
-    g.beginPath(); g.moveTo(sx, sy - 0.13 * R); g.quadraticCurveTo(sx + 0.09 * R, sy, sx, sy + 0.07 * R); g.quadraticCurveTo(sx - 0.09 * R, sy, sx, sy - 0.13 * R); g.fill(); g.stroke();
+    g.fillStyle = '#9fe3ff'; g.strokeStyle = ink; g.lineWidth = 5;
+    const drop = (sx, sy, sc) => { g.beginPath(); g.moveTo(sx, sy - 0.12 * R * sc); g.quadraticCurveTo(sx + 0.08 * R * sc, sy, sx, sy + 0.065 * R * sc); g.quadraticCurveTo(sx - 0.08 * R * sc, sy, sx, sy - 0.12 * R * sc); g.fill(); g.stroke();
+      g.fillStyle = 'rgba(255,255,255,0.9)'; g.beginPath(); g.arc(sx - 0.02 * R * sc, sy - 0.01 * R * sc, 0.018 * R * sc, 0, 7); g.fill(); g.fillStyle = '#9fe3ff'; };
+    const ph = f.sweatT || 0;
+    drop(cx + 0.46 * R, cy - 0.42 * R + ((ph * 0.9) % 1) * 0.28 * R, 1.0);
+    drop(cx - 0.44 * R, cy - 0.5 * R + (((ph + 0.5) * 0.7) % 1) * 0.22 * R, 0.75);
+    drop(cx + 0.18 * R, cy - 0.62 * R + (((ph + 0.25) * 0.8) % 1) * 0.12 * R, 0.6);
   }
   if (f.tears) {
     g.fillStyle = 'rgba(110,190,255,0.85)'; g.strokeStyle = ink; g.lineWidth = 4;
@@ -430,7 +435,16 @@ export class Char {
     const br = 1 + Math.sin(t * 2.4 + this.seed) * 0.012 + (ph != null ? 0.015 * Math.cos(4 * Math.PI * (ph / (Math.PI * 2))) : 0);
     this.body.scale.set(1, br, 1);
     if (p.squash) this.body.scale.set(1 + p.squash, br * (1 - p.squash), 1 + p.squash);
-    this.head.rotation.set((p.pitch || 0) - lean * 0.4 + (ph != null ? 0.03 * Math.cos(4 * Math.PI * ph / (Math.PI * 2) + 0.6) : 0), (p.look || 0) - twist * 0.6, (p.roll || 0) - roll * 0.5);
+    const hsh = (k) => { const x = Math.sin(k * 127.1 + this.seed * 311.7) * 43758.5453; return x - Math.floor(x); };
+    const sk = Math.floor((t + this.seed * 5.3) / 0.78);
+    const sacX = (hsh(sk) - 0.5) * 0.7, sacY = (hsh(sk + 31.7) - 0.5) * 0.35;
+    const talkV = p.talk || 0, take = p.take || 0;
+    const nodP = Math.sin(t * 1.7 + this.seed) * 0.025 + Math.sin(t * 3.1 + this.seed * 2) * 0.012 + talkV * 0.07 * Math.sin(t * 9) - take * 0.14;
+    const nodY = Math.sin(t * 0.9 + this.seed * 3) * 0.05;
+    const nodR = Math.sin(t * 1.3 + this.seed * 4) * 0.03 + talkV * 0.04 * Math.sin(t * 6.3);
+    this._life = { sacX, sacY, talkV, take };
+    if (take) this.body.scale.set(1 + take * 0.05, this.body.scale.y * (1 - take * 0.06), 1 + take * 0.05);
+    this.head.rotation.set(nodP + (p.pitch || 0) - lean * 0.4 + (ph != null ? 0.03 * Math.cos(4 * Math.PI * ph / (Math.PI * 2) + 0.6) : 0), (p.look || 0) + nodY - twist * 0.6, (p.roll || 0) + nodR - roll * 0.5);
     this.head.position.y = BODY_H * br + this.HR * 0.66 + (p.headBob || 0);
     T.updateMatrix();
     const act = p.action || (ph != null ? 'walk' : 'idle');
@@ -450,6 +464,7 @@ export class Char {
         case 'phone': if (i === 1) h.set(-0.07, 0.6, 0.32); else h.set(0.3, 0.12, 0.04); break;
         default: h.set(s * 0.3, 0.12 + Math.sin(t * 2.2 + this.seed + i) * 0.01, 0.05);
       }
+      if (p.gesture && i === 1 && !p.hands) h.set(-0.24, 0.42 + talkV * 0.22 + Math.sin(t * 5) * 0.04, 0.32 + talkV * 0.1);
       if (p.hands && p.hands[i]) h.copy(p.hands[i]);
     }
     const w = o.width;
@@ -466,7 +481,8 @@ export class Char {
       this.feet[i].position.set(footOut.x, footOut.y - 0.045, footOut.z);
       this.feet[i].rotation.set(this.footPitch[i], s * 0.1, 0);
       const sh = new V3(s * 0.2 * w, 0.5, 0.0).applyMatrix4(T.matrix);
-      const hand = this.handP[i].clone().applyMatrix4(T.matrix);
+      let hand = this.handP[i].clone().applyMatrix4(T.matrix);
+      if (p.handsWorld && p.handsWorld[i]) { const wv = p.handsWorld[i].clone().sub(R.position).applyAxisAngle(new V3(0, 1, 0), -(p.yaw || 0)).divideScalar(p.scale ?? 1); hand = wv; }
       const out = act === 'cross' || act === 'hips' || act === 'behindHead' || act === 'up' || act === 'shrug';
       const ehint = out ? new V3(s * 1, act === 'behindHead' ? 0.3 : -0.3, -0.4) : new V3(s * 0.4, -0.15, -1);
       const handOut = new V3();
@@ -482,7 +498,9 @@ export class Char {
     // face
     const blink = ((t + this.seed * 3.1) % 3.6) < 0.11 && !p.noBlink;
     const f = { expr: p.expr || 'neutral', blink, talk: p.talk ? Math.round(p.talk * 3) / 3 : 0, glasses: o.glasses, mustache: o.mustache,
-      sweat: p.sweat, blush: p.blush, tears: p.tears, lookX: p.eyeX || 0, lookY: p.eyeY || 0, skin: o.skin };
+      sweat: p.sweat, sweatT: p.sweat ? Math.round(t * 12) / 12 : 0, blush: p.blush, tears: p.tears, skin: o.skin,
+      lookX: (p.eyeX ?? 0) + (p.eyeX == null ? this._life.sacX : 0), lookY: (p.eyeY ?? 0) + (p.eyeY == null ? this._life.sacY : 0),
+      browUp: Math.round((this._life.talkV * 0.8 + this._life.take) * 4) / 4, vowel: p.talk ? Math.round((Math.sin(t * 17) * 0.5 + 0.5) * 2) / 2 : 0 };
     const key = JSON.stringify(f);
     if (key !== this.faceKey) { this.faceKey = key; drawFace(this.faceTex.userData.ctx, f); this.faceTex.needsUpdate = true; }
   }
