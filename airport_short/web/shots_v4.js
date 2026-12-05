@@ -245,7 +245,7 @@ export function makeDirector({ scene, camera, W, env }) {
     if (t > 16.9) { const x = feedBag(beltBags[9], 0, (t - 16.9) * 2.4); if (x > 0) bx = Math.min(bx, x); }
     // camera passing through the flap opens it
     const cx = cp.p[0];
-    W.flaps[0].forEach((f, j) => { const near = Math.max(0, Math.min(1, 1.6 - Math.abs(cx - 188) / 2.2)), nb = (bx > 187.4 && bx < 188.6) ? 1 : 0; f.rotation.z = -Math.max(near * 1.25, nb * 0.9) * (0.75 + 0.25 * Math.sin(j * 1.7)) * (cx > 188 ? -1 : 1); });
+    W.flaps[0].forEach((f, j) => { const near = Math.max(0, Math.min(1, 1.6 - Math.abs(cx - 188) / 2.2)), nb = (bx > 187.4 && bx < 188.6) ? 1 : 0; const jj = 0.75 + 0.25 * Math.sin(j * 1.7); f.rotation.z = near >= nb ? (cx < 188 ? 1 : -1) * near * 1.3 * jj : -nb * 0.9 * jj; });
     if ((cx > 186.5 && cx < 189.5) || (t > 15.6 && t < 18.2)) env.patch({ dof: null });
     else if (t >= 18.2 && t < 19.75) env.patch({ dof: { target: [171.5, 3.8, 1.0], r: 4, a: 0.5 } });
   });
