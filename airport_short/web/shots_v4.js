@@ -246,6 +246,7 @@ export function makeDirector({ scene, camera, W, env }) {
     // camera passing through the flap opens it
     const cx = cp.p[0];
     W.flaps[0].forEach((f, j) => { const near = Math.max(0, Math.min(1, 1.6 - Math.abs(cx - 188) / 2.2)), nb = (bx > 187.4 && bx < 188.6) ? 1 : 0; const jj = 0.75 + 0.25 * Math.sin(j * 1.7); f.rotation.z = near >= nb ? (cx < 188 ? 1 : -1) * near * 1.3 * jj : -nb * 0.9 * jj; });
+    if (cx > 186.8 && cx < 189.2) W.flaps[0].forEach((f) => { f.visible = false; });
     if ((cx > 186.5 && cx < 189.5) || (t > 15.6 && t < 18.2)) env.patch({ dof: null });
     else if (t >= 18.2 && t < 19.75) env.patch({ dof: { target: [171.5, 3.8, 1.0], r: 4, a: 0.5 } });
   });
@@ -276,7 +277,7 @@ export function makeDirector({ scene, camera, W, env }) {
   const line = [[C.dave, 176.6], [C.rosa, 177.7], [C.ken, 178.8], [C.gus, 180.0], [C.tia, 181.1], [C.omar, 182.2]];
   const take2 = [
     { t: 27.42, p: [174.6, 1.5, 0.7], l: [179.0, 1.15, -1.1], fov: 52 },
-    { t: 29.6, p: [178.6, 1.5, 0.75], l: [182.0, 1.25, -1.1], fov: 52 },
+    { t: 29.9, p: [174.6, 1.5, 0.7], l: [179.0, 1.15, -1.1], fov: 52 },
     { t: 30.6, p: [182.3, 1.55, 0.55], l: [183.5, 1.5, -1.2], fov: 46 },
     { t: 31.7, p: [183.45, 1.58, 0.05], l: [183.5, 1.55, -1.25], fov: 40 },
     { t: 32.5, p: [182.5, 4.5, 0.6], l: [182.5, 0.8, -2.0], fov: 48 },
@@ -284,16 +285,32 @@ export function makeDirector({ scene, camera, W, env }) {
     { t: 34.78, p: [12.0, 40.0, -2.0], l: [8.0, 0.0, -2.0], fov: 50, up: [-1, 0, 0] },
   ];
   shot(27.42, 34.78, 'take2', (lt, t) => {
-    const cp = camPath(t, take2, { shake: t < 32 ? 0.006 : 0 });
+    const cp = camPath(t, take2, { shake: t > 29.9 && t < 32 ? 0.006 : 0 });
     const aerial = cp.p[1] > 6.4;
     if (aerial) ceilOff();
     env.set({ ...HALL_ENV, focus: aerial ? [cp.p[0], 0, -6] : [180, 0, -1], shadow: aerial ? 60 : 16, lineW: aerial ? 1.3 : 2.0, fog: aerial ? [300, 1600] : [180, 1100], dof: aerial ? null : { target: t < 30.3 ? [177.7, 1.3, -1.0] : [183.5, 1.55, -1.2], r: t < 30.3 ? 3 : 1.2, a: 0.6 } });
-    line.forEach(([c, x], i) => { show(c); c.pose({ t, x, z: -1.0, yaw: 0.05 * Math.sin(i), expr: c === C.rosa ? 'sad' : i % 2 ? 'bored' : 'sleepy', tears: c === C.rosa, tap: i === 3, action: i === 2 ? 'cross' : i === 4 ? 'hips' : undefined, pitch: 0.12 }); });
+    // time-lapse: camera locked, sun sweeps to sunset, people slowly give up
+    const tl = clamp((t - 27.5) / 2.7);
+    env.patch({ sunDir: [lerp(-14, 10, tl), lerp(13, 6, tl), lerp(-10, -16, tl)], sunColor: tl < 0.5 ? '#fff0d2' : (tl < 0.8 ? '#ffd29a' : '#ffb06a'), hemiSky: tl > 0.7 ? '#b39cff' : '#a49cff' });
+    line.forEach(([c, x], i) => {
+      show(c);
+      const stage = tl < 0.3 ? 0 : tl < 0.62 ? 1 : 2;
+      let pz = { t, x, z: -1.0, yaw: 0.05 * Math.sin(i), expr: c === C.rosa ? 'sad' : i % 2 ? 'bored' : 'sleepy', tears: c === C.rosa && stage > 0, tap: i === 3 && stage === 0, action: i === 2 ? 'cross' : i === 4 ? 'hips' : undefined, pitch: 0.12 + stage * 0.06 };
+      const bag = rollBags[i % rollBags.length];
+      if (stage >= 1 && (i === 0 || i === 2 || i === 4)) {
+        bag.visible = true; bag.rotation.set(0, 0, 0); bag.position.set(x, 0, -1.25);
+        pz = { ...pz, y: 0.12, sit: true, sitH: 0.55, feet: [new V3(0.14, -0.12, 0.42), new V3(-0.14, -0.12, 0.42)], action: undefined, hands: [new V3(0.2, 0.12, 0.3), new V3(-0.2, 0.12, 0.3)], expr: 'sleepy', noBlob: true };
+      }
+      c.pose(pz);
+      if (stage === 2 && c === C.gus) { c.root.position.set(x + 0.2, 0.24, -2.4); c.root.rotation.set(-1.45, 0.3, 0); }
+      if (stage === 2 && c === C.ken) c.pose({ ...pz, expr: 'sleepy', pitch: 0.5, roll: 0.3, noBlink: true });
+    });
     show(C.boss);
     const e = t < 30.9 ? 'worried' : t < 31.5 ? 'shock' : 'smug';
     C.boss.pose({ t, x: 183.5, z: -1.25, yaw: 0, expr: e, action: 'stopwatch', sweat: t < 30.9, take: pulse(t, 30.9, 0.4), eyeX: t > 31.5 ? 0.5 : 0, jump: t > 30.9 && t < 31.2 ? Math.sin((t - 30.9) / 0.3 * PI) * 0.06 : 0, pitch: t > 31.5 ? 0.05 : 0 });
     const hw = C.boss.handWorld(1); sw.visible = true; sw.position.copy(hw).add(new V3(0, 0.055, 0.02)); sw.userData.set(60 + clamp((t - 27.6) / 2.4) * 360); sw.lookAt(camera.position);
     W.setClock(10 + clamp((t - 27.5) / 2.6) * 360);
+    if (cp.p[1] > 2.6) sw.visible = false;
     if (t > 31.0 && t < 32.6) { bubble.visible = true; const hp = C.boss.root.position; const sc = backOut(clamp((t - 31.0) / 0.3)) * 0.4; bubble.scale.set(sc, sc, 1); bubble.position.set(hp.x + 0.27, 1.86 + Math.sin(t * 4) * 0.01, hp.z + 0.3); }
     if (aerial) {
       const k = sm(clamp((t - 33.2) / 1.5));
@@ -326,31 +343,61 @@ export function makeDirector({ scene, camera, W, env }) {
     cam([lerp(175.9, 175.5, k), lerp(1.6, 1.55, k), lerp(13.0, 14.2, k)], [175.05, 1.35, 18.75], lerp(52, 48, k), { t });
   }, true);
 
-  // 10 — now they walk six whole minutes
-  shot(40.40, 42.32, 'longwalk', (lt, t) => {
-    env.set({ focus: [64, 0, 0], shadow: 14, bloom: 0.4, tintH: [1.07, 1.0, 0.9] });
-    const grp = [[C.dave, 0, -0.3], [C.rosa, -1.2, 0.6], [C.ken, -2.2, -0.8], [C.gus, -3.3, 0.3], [C.tia, -4.3, -0.5]];
+  // 10 — the long walk, ONE continuous follow from the far arrival gate to carousel 3 (timer counts to 6:00)
+  const W6 = [[6, 0.4], [148, 0.4], [158, 5.5], [168.5, 14.5], [174.0, 18.6]];
+  const W6len = []; { let L = 0; W6len.push(0); for (let i = 1; i < W6.length; i++) { L += Math.hypot(W6[i][0] - W6[i - 1][0], W6[i][1] - W6[i - 1][1]); W6len.push(L); } }
+  const onW6 = (d) => { d = clamp(d, 0, W6len[W6len.length - 1]); let i = 0; while (i < W6len.length - 2 && d > W6len[i + 1]) i++; const k = (d - W6len[i]) / (W6len[i + 1] - W6len[i]); const a = W6[i], b = W6[i + 1]; const dx = b[0] - a[0], dz = b[1] - a[1], l = Math.hypot(dx, dz); return { x: a[0] + dx * k, z: a[1] + dz * k, dx: dx / l, dz: dz / l }; };
+  const timerCanvas = document.createElement('canvas'); timerCanvas.width = 512; timerCanvas.height = 256; const timerTex = new THREE.CanvasTexture(timerCanvas); timerTex.colorSpace = THREE.SRGBColorSpace;
+  const timer = new THREE.Sprite(new THREE.SpriteMaterial({ map: timerTex, transparent: true, depthTest: false })); timer.layers.set(1); timer.renderOrder = 6; scene.add(timer); timer.visible = false; PROPS.push(timer);
+  let timerKey = -1;
+  const setTimer = (sec) => { const k = Math.floor(sec); if (k === timerKey) return; timerKey = k; const g = timerCanvas.getContext('2d'); g.clearRect(0, 0, 512, 256);
+    g.fillStyle = '#ffffff'; g.strokeStyle = '#14111b'; g.lineWidth = 16; g.beginPath(); g.roundRect(20, 30, 472, 196, 60); g.fill(); g.stroke();
+    g.fillStyle = '#e2463c'; g.beginPath(); g.arc(100, 128, 52, 0, 7); g.fill(); g.strokeStyle = '#fff'; g.lineWidth = 10; g.beginPath(); g.moveTo(100, 128); g.lineTo(100, 92); g.moveTo(100, 128); g.lineTo(126, 128); g.stroke();
+    g.fillStyle = '#14111b'; g.font = '900 120px Montserrat'; g.textAlign = 'left'; g.textBaseline = 'middle'; g.fillText(`${Math.floor(k / 60)}:${String(k % 60).padStart(2, '0')}`, 175, 134); timerTex.needsUpdate = true; };
+  const takeStart = 44.0;
+  shot(40.40, takeStart, 'walk6', (lt, t) => {
+    const u = clamp((t - 40.4) / (takeStart - 40.4 - 0.05));
+    const total = W6len[W6len.length - 1], d = total * (u < 0.1 ? 5 * u * u : u > 0.9 ? 1 - 5 * (1 - u) * (1 - u) : u * 1.0 - 0.05 + 0.05 * 1) ;
+    const dd = clamp(total * (0.5 - 0.5 * Math.cos(Math.PI * u)) * 0.35 + total * u * 0.65, 0, total);
+    const grp = [[C.dave, 0, 0.0], [C.rosa, 1.1, 0.7], [C.ken, 2.2, -0.6]];
     let lead;
-    grp.forEach(([c, dx, z], i) => { show(c); const p = walkAlong(t, [61 + dx, z], [64.4 + dx, z], 40.40, 42.32, { ph0: i * 1.1 }); c.pose(pullBag(rollBags[i], c, { ...p, expr: i === 1 ? 'happy' : 'neutral', talk: i === 1 ? Math.max(0, Math.sin(t * 15)) * 0.6 : 0, look: i === 1 ? -0.5 : i === 0 ? 0.4 : 0 })); if (!i) lead = p; });
-    const k = easeInOut(lt / 1.92);
-    cam([lead.x + lerp(1.0, -0.4, k), lerp(1.25, 2.0, k), -3.3], [lead.x + lerp(0.0, -1.2, k), 1.1, 0.6], lerp(56, 60, k), { t, shake: 0.01 });
-    focusOn(C.rosa, 3.0, 0.6);
+    grp.forEach(([c, back, side], i) => {
+      show(c);
+      const q = onW6(dd - back);
+      const yaw = Math.atan2(q.dx, q.dz);
+      const pz = { t, x: q.x + q.dz * side, z: q.z - q.dx * side, yaw, walk: t * PI * 2 * 2.3 + i * 1.7, stride: 0.6, expr: u < 0.5 ? 'determined' : 'bored', lean: 0.1 };
+      c.pose(pullBag(rollBags[i], c, pz));
+      if (!i) lead = q;
+    });
+    // aerial follow with screen-up along the walking direction, then land at carousel 3
+    const tgt = [lead.x, 0, lead.z];
+    const air = [tgt[0] - lead.dx * 6, 17, tgt[2] - lead.dz * 6], airL = [tgt[0] + lead.dx * 3, 0, tgt[2] + lead.dz * 3];
+    const land = sm(clamp((t - (takeStart - 1.2)) / 1.2));
+    const groundP = [179.6, 0.85, 21.6], groundL = [176.2, 1.15, 18.2];
+    const pp = lerpV(air, groundP, land), ll = lerpV(lerpV(airL, [lead.x, 1.1, lead.z], sm(clamp(land * 1.6))), groundL, sm(clamp((land - 0.65) / 0.35)));
+    const up = lerpV([lead.dx, 0.25, lead.dz], [0, 1, 0], land);
+    cam(pp, ll, lerp(55, 52, land), { t, up, shake: 0 });
+    if (pp[1] > 6.4) ceilOff();
+    env.set({ focus: [tgt[0], 0, tgt[2]], shadow: 26, lineW: lerp(1.5, 2.0, land), tintH: [1.06, 1.0, 0.92] });
+    if (t < 41.2) { W.gateMarker.visible = true; W.gateMarker.position.set(6, 6.5, 0); }
+    timer.visible = land < 0.8; timer.position.set(lead.x, 3.4, lead.z); timer.scale.set(3.2, 1.6, 1); setTimer(u * 360);
+    for (let i = 0; i < 7; i++) onBelt(beltBags[i], 2, i * 1.55 + (t - 40.4) * 0.9 + 0.2);
   }, true);
 
   // 11 — bags already rolling out at carousel 3 -> complaints ~0 -> the boss laughs
   const take3 = [
-    { t: 42.32, p: [179.6, 0.85, 21.6], l: [176.2, 1.15, 18.2], fov: 52 },
+    { t: takeStart, p: [179.6, 0.85, 21.6], l: [176.2, 1.15, 18.2], fov: 52 },
     { t: 45.4, p: [179.0, 0.95, 21.3], l: [176.8, 1.15, 18.2], fov: 52 },
     { t: 46.6, p: [175.6, 1.5, 20.4], l: [173.0, 1.3, 17.5], fov: 52 },
     { t: 49.84, p: [173.75, 1.58, 19.0], l: [173.0, 1.55, 17.6], fov: 44 },
   ];
-  shot(42.32, 49.84, 'take3', (lt, t) => {
+  shot(takeStart, 49.84, 'take3', (lt, t) => {
     const cp = camPath(t, take3);
     env.set({ ...HALL_ENV, focus: [176, 0, 19], shadow: 14, bloom: 0.42, tintH: [1.07, 1.0, 0.9], dof: { target: t < 45.6 ? [177, 1.2, 19] : [173.0, 1.5, 17.6], r: 2.8, a: 0.55 } });
-    for (let i = 0; i < 7; i++) onBelt(beltBags[i], 2, i * 1.55 + (t - 42.32) * 0.9 + 0.2);
+    for (let i = 0; i < 7; i++) onBelt(beltBags[i], 2, i * 1.55 + (t - 40.4) * 0.9 + 0.2);
     [[C.dave, 177.2, 'happy'], [C.rosa, 178.3, 'laugh'], [C.ken, 176.0, 'happy']].forEach(([c, x, e], i) => {
       show(c);
-      const p = walkAlong(t, [x - 3.0, 18.6 + i * 0.2], [x, 19.15 + i * 0.1], 42.32, 43.7 + i * 0.15, { ease: easeOut });
+      const p = walkAlong(t, [174.0 - i * 0.9, 18.6 + (i === 1 ? 0.5 : i === 2 ? -0.4 : 0)], [x, 19.15 + i * 0.1], takeStart, takeStart + 0.9 + i * 0.12, { ease: easeOut });
       c.pose({ ...p, expr: e, action: t > 43.8 && i === 0 ? 'point' : t > 44.4 && i === 1 ? 'up' : undefined, yaw: t > 43.75 ? 0 : p.yaw });
     });
     // complaint box (empty) + the boss laughing
@@ -361,7 +408,7 @@ export function makeDirector({ scene, camera, W, env }) {
     setCounter(t < 45.6 ? 1284 : lerp(1284, 3, sm(clamp((t - 45.6) / 1.4))));
     const p = papers[0]; p.visible = t > 45.7; const dt = t - 45.7;
     p.position.set(172.4 + Math.sin(dt * 2.5) * 0.3, Math.max(0.02, 2.4 - dt * 0.8), 17.0); p.rotation.set(dt > 2.9 ? -PI / 2 : Math.sin(dt * 3) * 0.8, dt, 0.4);
-  }, true);
+  });
 
   // 12 — the bags never got faster -> people hate standing still (spotlight on Dave)
   shot(49.84, 54.36, 'still', (lt, t) => {
@@ -405,7 +452,7 @@ export function makeDirector({ scene, camera, W, env }) {
     W.tug.position.set(201.6, 0, 26);
     W.complaintBox.visible = false;
     W.setBoard('8 MIN', 'ok', '');
-    for (const f of W.flaps.flat()) f.rotation.z = 0;
+    for (const f of W.flaps.flat()) { f.rotation.z = 0; f.visible = true; }
   }
   const index = (t) => { let i = S.findIndex((x) => t >= x.t0 && t < x.t1); return i < 0 ? S.length - 1 : i; };
   return {

@@ -30,6 +30,9 @@ description: Make a Rick's Clips-style vertical animated story short (stick-figu
 - The story must be 100% clear with the sound OFF: in-world clocks, stopwatches, counters (e.g. COMPLAINTS TODAY 1,284 → 3), boards ("8 MIN"), signs ("6 MIN WALK"), thought bubble with a lightbulb for ideas, map/aerial for plans.
 - Voice: energetic and fast (~230 wpm, Kokoro speed 1.22, short gaps, "!" on punchy lines, EQ presence boost + compression). Re-time existing choreography to a new voice with `web/warp.json` (old→new word-start anchors) instead of re-animating.
 - Very few cuts; camera follows the action (the user liked the v4 camera). Minimal soft sound effects, no whooshes.
+- Long journeys = ONE continuous aerial follow shot with the subject held in the same screen spot (screen-up along the walking direction), a big in-world timer counting up over them, then the camera lands at the destination. Never cut in the middle of a journey.
+- Time passing = camera LOCKED, subject stays in place, only the world changes (sun sweeps to sunset, shadows rotate, people sit on bags / lie down / fall asleep, clocks spin) — like the burglar reference's bedroom and couch time-lapses.
+- Script: short and dopamine-paced (~40-45 s, ~165-175 words, ~233 wpm, Kokoro speed 1.25, gaps 0.14-0.25 s), every line a new image, punchy one-liners with "!" and "?!".
 
 ## Style targets (measured from the user's reference shorts)
 - Brightness: mean luma ~0.50 (signalstats YAVG ~103-116), pixels below 25% luma ~23% (cast shadows visible everywhere: sunlit interiors, long soft blue/lilac shadows), saturation SATAVG ~21-25.

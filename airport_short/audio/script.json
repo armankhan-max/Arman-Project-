@@ -1,70 +1,17 @@
 [
- {
-  "t": "This airport got so many complaints about slow bags, it fixed them by making everyone walk six times farther!",
-  "gap": 0.21
- },
- {
-  "t": "Every day, people land, march straight to baggage claim, and then just stand there.",
-  "gap": 0.13
- },
- {
-  "t": "Where are our bags?",
-  "gap": 0.18,
-  "v": "am_fenrir",
-  "speed": 1.05
- },
- {
-  "t": "So the boss does the obvious thing. He hires more baggage handlers. A lot more!",
-  "gap": 0.15
- },
- {
-  "t": "And it works! Bags now hit the belt in eight minutes, which is fast for an airport.",
-  "gap": 0.15
- },
- {
-  "t": "But the complaints don't stop. They get worse!",
-  "gap": 0.18
- },
- {
-  "t": "So he grabs a stopwatch and follows the passengers himself.",
-  "gap": 0.13
- },
- {
-  "t": "Off the plane, it's one minute of walking. Then seven whole minutes of staring at an empty belt.",
-  "gap": 0.18
- },
- {
-  "t": "That's when he gets a crazy idea!",
-  "gap": 0.15
- },
- {
-  "t": "He moves the arrival gates to the far end of the terminal, and sends every bag to the farthest carousel.",
-  "gap": 0.15
- },
- {
-  "t": "His team thinks he's lost it.",
-  "gap": 0.09
- },
- {
-  "t": "You want them to walk more?",
-  "gap": 0.18,
-  "v": "am_michael",
-  "speed": 1.08
- },
- {
-  "t": "Now people walk for six whole minutes, and by the time they get there, their bags are already rolling out!",
-  "gap": 0.18
- },
- {
-  "t": "Complaints drop to almost zero! And luckily, nobody ever figured out why.",
-  "gap": 0.24
- },
- {
-  "t": "You see, the bags never got any faster. People don't hate waiting. They hate standing still.",
-  "gap": 0.18
- },
- {
-  "t": "So the airport never fixed the wait. It just hid it inside a very long hallway.",
-  "gap": 0.42
- }
+ {"t":"This airport got so many complaints about slow bags, it fixed them by making everyone walk six times farther!","gap":0.22},
+ {"t":"Every day, people land, rush to baggage claim, and then just stand there.","gap":0.14},
+ {"t":"Where are our bags?!","gap":0.18,"v":"am_fenrir","speed":1.1},
+ {"t":"So the boss hires more handlers. A lot more!","gap":0.15},
+ {"t":"Bags now hit the belt in eight minutes. That's fast!","gap":0.15},
+ {"t":"But the complaints? They get worse!","gap":0.18},
+ {"t":"So he grabs a stopwatch and follows the passengers himself.","gap":0.14},
+ {"t":"One minute of walking. Then seven whole minutes of staring at an empty belt.","gap":0.18},
+ {"t":"That's when he gets a crazy idea!","gap":0.15},
+ {"t":"He moves the arrival gates to the far end of the terminal, and sends every bag to the farthest carousel.","gap":0.15},
+ {"t":"You want them to walk more?!","gap":0.18,"v":"am_michael","speed":1.12},
+ {"t":"Now people walk for six whole minutes, and when they get there, their bags are already rolling out!","gap":0.18},
+ {"t":"Complaints drop to almost zero!","gap":0.25},
+ {"t":"You see, people don't hate waiting. They hate standing still.","gap":0.2},
+ {"t":"So the airport never fixed the wait. It just hid it in a very long hallway.","gap":0.6}
 ]

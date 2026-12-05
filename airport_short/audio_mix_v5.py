@@ -199,10 +199,10 @@ def fade_gain(n, segs):
 
 def build_music():
     m = Track(DUR)
-    cue_playful(m, 0.0, o2n(21.9), bpm=116, gain=0.8)
+    cue_playful(m, 0.0, o2n(21.9), bpm=124, gain=0.8)
     cue_sneaky(m, o2n(21.9), o2n(27.4), bpm=108, gain=0.8)
     cue_soft(m, o2n(27.4), o2n(32.0), bpm=86, gain=0.6)
-    cue_drive(m, o2n(32.0), o2n(49.8), bpm=122, gain=0.8)
+    cue_drive(m, o2n(32.0), o2n(49.8), bpm=128, gain=0.85)
     cue_soft(m, o2n(49.8), DUR, bpm=86, gain=0.8)
     final_chord(m, DUR - 1.4, ["F3", "A3", "C4", "F4"], 0.4, 2.0)
     return m.stereo(int(DUR * SR))

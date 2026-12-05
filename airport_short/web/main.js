@@ -160,7 +160,8 @@ function applyEnv() {
   const e = ENV;
   sun.intensity = e.sunI; sun.color.set(e.sunColor);
   const f = new THREE.Vector3(...e.focus);
-  sun.target.position.copy(f); sun.position.copy(f).addScaledVector(SUN_DIR, 120);
+  const sd = e.sunDir ? new THREE.Vector3(...e.sunDir).normalize() : SUN_DIR;
+  sun.target.position.copy(f); sun.position.copy(f).addScaledVector(sd, 120);
   const sc = sun.shadow.camera; sc.left = -e.shadow; sc.right = e.shadow; sc.top = e.shadow; sc.bottom = -e.shadow; sc.updateProjectionMatrix();
   hemi.intensity = e.hemiI * GLOBAL_HEMI; hemi.color.set(e.hemiSky); hemi.groundColor.set(e.hemiGround);
   key.intensity = e.keyI;
