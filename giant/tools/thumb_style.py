@@ -32,9 +32,11 @@ def cover(a, w, h, fy=0.5):
 bg = cover(load(bg_p), W, H)
 bg = cv2.GaussianBlur(bg, (0, 0), 9) * 0.45
 # person on the right, fading left
-per = photo_finish(cover(load(person_p), 1000, H, 0.3), 2)
-x0 = W - 1000
-m = np.clip((np.arange(1000) - 40) / 380, 0, 1)[None, :, None]
+pr = load(person_p); ph, pw = pr.shape[:2]
+pwid = int(pw * H / ph)
+per = photo_finish(cv2.resize(pr, (pwid, H), interpolation=cv2.INTER_LANCZOS4), 2)
+x0 = W - pwid
+m = np.clip((np.arange(pwid) - pwid * 0.30) / (pwid * 0.22), 0, 1)[None, :, None]
 bg[:, x0:] = bg[:, x0:] * (1 - m) + per * m
 canvas = photo_finish(bg, 1, 0.03)
 yy, xx = np.mgrid[0:H, 0:W].astype(np.float32)
