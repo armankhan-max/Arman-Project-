@@ -1,0 +1,1179 @@
+1
+00:00:00,600 --> 00:00:03,570
+Put your hand flat against a wall and push.
+
+2
+00:00:03,910 --> 00:00:08,009
+Nothing happens. The wall pushes back, and your hand stops.
+
+3
+00:00:08,349 --> 00:00:11,438
+It's one of the most ordinary things in the world.
+
+4
+00:00:12,288 --> 00:00:14,293
+But here's the strange part.
+
+5
+00:00:14,633 --> 00:00:18,113
+Your hand is made of atoms. So is the wall.
+
+6
+00:00:18,453 --> 00:00:21,464
+And atoms are almost completely empty.
+
+7
+00:00:21,804 --> 00:00:23,725
+Not a little bit empty.
+
+8
+00:00:24,065 --> 00:00:28,745
+If you could squeeze all the empty space out of every atom in your body,
+
+9
+00:00:28,745 --> 00:00:32,384
+what was left would be far smaller than a grain of salt.
+
+10
+00:00:32,724 --> 00:00:34,164
+Too small to see.
+
+11
+00:00:34,504 --> 00:00:37,999
+And if you did the same for every human being on Earth,
+
+12
+00:00:37,999 --> 00:00:43,084
+all eight billion of us would fit into something about the size of a sugar cube.
+
+13
+00:00:43,934 --> 00:00:48,004
+So if atoms are mostly nothing, and your hand is mostly nothing,
+
+14
+00:00:48,004 --> 00:00:52,519
+and the wall is mostly nothing, why can't nothing pass through nothing?
+
+15
+00:00:52,859 --> 00:00:54,560
+Why does your hand stop?
+
+16
+00:00:54,900 --> 00:00:56,989
+Why don't you sink through the floor?
+
+17
+00:00:57,329 --> 00:00:59,870
+Why doesn't your chair swallow you whole?
+
+18
+00:01:00,720 --> 00:01:06,173
+The answer most of us learn at school is simple. Electrons repel each other.
+
+19
+00:01:06,513 --> 00:01:10,111
+And that's part of the truth. But it isn't the whole truth.
+
+20
+00:01:10,451 --> 00:01:15,332
+The real reason involves one of the strangest rules in the universe.
+
+21
+00:01:15,672 --> 00:01:18,110
+A rule that holds up dying stars,
+
+22
+00:01:18,450 --> 00:01:21,978
+explains why you have never truly touched anything,
+
+23
+00:01:22,318 --> 00:01:25,997
+and is the only reason matter takes up space at all.
+
+24
+00:01:26,847 --> 00:01:31,485
+In this video, we're going to find out what's really stopping your hand,
+
+25
+00:01:31,485 --> 00:01:32,323
+step by step.
+
+26
+00:01:32,663 --> 00:01:36,663
+By the end, you'll see a wall, a table, even your own body,
+
+27
+00:01:36,663 --> 00:01:38,697
+in a completely different way.
+
+28
+00:01:39,037 --> 00:01:42,959
+Let's start with a man who fired bullets at a sheet of gold.
+
+29
+00:01:43,809 --> 00:01:46,277
+At the start of the twentieth century,
+
+30
+00:01:46,277 --> 00:01:49,589
+nobody knew what an atom looked like on the inside.
+
+31
+00:01:49,929 --> 00:01:57,663
+Scientists knew that atoms contained tiny negative particles called electrons,
+
+32
+00:01:57,663 --> 00:01:59,547
+discovered in 1897.
+
+33
+00:01:59,887 --> 00:02:02,260
+And since atoms are neutral overall,
+
+34
+00:02:02,260 --> 00:02:06,874
+there had to be some positive stuff in there too, to balance them out.
+
+35
+00:02:07,724 --> 00:02:11,562
+The most popular idea was called the plum pudding model.
+
+36
+00:02:11,902 --> 00:02:16,012
+The atom was pictured as a soft ball of positive charge,
+
+37
+00:02:16,012 --> 00:02:20,122
+with electrons dotted through it like raisins in a cake.
+
+38
+00:02:20,462 --> 00:02:22,274
+Solid, all the way through.
+
+39
+00:02:23,124 --> 00:02:27,928
+In 1909, in a laboratory in Manchester, two young scientists,
+
+40
+00:02:27,928 --> 00:02:34,071
+Hans Geiger and Ernest Marsden, working under the physicist Ernest Rutherford,
+
+41
+00:02:34,071 --> 00:02:36,119
+put that idea to the test.
+
+42
+00:02:36,459 --> 00:02:38,232
+They took a sheet of gold,
+
+43
+00:02:38,232 --> 00:02:41,983
+hammered so thin it was only a few hundred atoms thick.
+
+44
+00:02:42,323 --> 00:02:46,191
+And they fired tiny particles at it. Alpha particles,
+
+45
+00:02:46,191 --> 00:02:52,467
+shooting out of a radioactive source at around fifteen thousand kilometres per second.
+
+46
+00:02:53,317 --> 00:02:55,467
+If atoms really were soft puddings,
+
+47
+00:02:55,467 --> 00:02:58,967
+the alpha particles should have punched straight through,
+
+48
+00:02:58,967 --> 00:03:00,441
+maybe wobbling slightly.
+
+49
+00:03:00,781 --> 00:03:02,557
+And almost all of them did.
+
+50
+00:03:02,557 --> 00:03:06,043
+They sailed through as if the gold wasn't even there.
+
+51
+00:03:06,893 --> 00:03:10,640
+But a very small number did something nobody expected.
+
+52
+00:03:10,980 --> 00:03:14,164
+About one in every eight thousand bounced back.
+
+53
+00:03:14,504 --> 00:03:18,242
+They hit something, and came flying back towards the source.
+
+54
+00:03:19,092 --> 00:03:20,860
+Rutherford was stunned.
+
+55
+00:03:21,200 --> 00:03:24,649
+He later said it was almost as incredible as if you
+
+56
+00:03:24,649 --> 00:03:28,706
+had fired a huge artillery shell at a piece of tissue paper,
+
+57
+00:03:28,706 --> 00:03:30,937
+and it had come back and hit you.
+
+58
+00:03:31,787 --> 00:03:35,688
+By 1911, he had worked out what it meant.
+
+59
+00:03:36,028 --> 00:03:40,369
+Almost all of an atom's mass, and all of its positive charge,
+
+60
+00:03:40,369 --> 00:03:44,495
+must be packed into a tiny, dense core at the very centre.
+
+61
+00:03:44,835 --> 00:03:46,847
+He called it the nucleus.
+
+62
+00:03:47,187 --> 00:03:51,008
+The rest of the atom was almost entirely empty space,
+
+63
+00:03:51,008 --> 00:03:54,109
+with the electrons somewhere far out in it.
+
+64
+00:03:54,449 --> 00:03:58,308
+Most alpha particles passed straight through the emptiness.
+
+65
+00:03:58,308 --> 00:04:02,494
+Only the rare few that came close to a nucleus were thrown back.
+
+66
+00:04:03,344 --> 00:04:05,936
+So just how empty is an atom?
+
+67
+00:04:06,276 --> 00:04:11,303
+Let's take the simplest one, hydrogen. A single proton at the centre,
+
+68
+00:04:11,303 --> 00:04:12,905
+and a single electron.
+
+69
+00:04:13,245 --> 00:04:17,455
+If the nucleus of a hydrogen atom were the size of a blueberry,
+
+70
+00:04:17,455 --> 00:04:22,134
+the electron would typically be found about three hundred metres away.
+
+71
+00:04:22,474 --> 00:04:25,960
+That's three football pitches laid end to end.
+
+72
+00:04:26,300 --> 00:04:31,132
+And in between? Nothing. No air. No material. Just empty space.
+
+73
+00:04:31,982 --> 00:04:33,306
+In terms of volume,
+
+74
+00:04:33,306 --> 00:04:38,043
+the nucleus takes up about one millionth of a billionth of the atom.
+
+75
+00:04:38,383 --> 00:04:47,068
+That means an atom is about 99.9999999999999% empty.
+
+76
+00:04:47,408 --> 00:04:53,840
+And yet that tiny nucleus holds more than 99.9% of the atom's mass.
+
+77
+00:04:54,690 --> 00:04:57,198
+So when you look at a solid brick wall,
+
+78
+00:04:57,198 --> 00:05:00,799
+what you're really looking at is a vast, empty scaffold.
+
+79
+00:05:01,139 --> 00:05:04,679
+Tiny specks of mass, separated by enormous gaps,
+
+80
+00:05:04,679 --> 00:05:08,514
+with clouds of electrons spread thinly between them.
+
+81
+00:05:08,854 --> 00:05:11,495
+And that's what makes the sugar cube possible.
+
+82
+00:05:11,835 --> 00:05:15,130
+As we'll see later, the universe actually does this.
+
+83
+00:05:15,130 --> 00:05:20,642
+There are objects out there where the empty space really has been crushed out of atoms.
+
+84
+00:05:20,982 --> 00:05:25,088
+But first, the obvious question. If atoms are this empty,
+
+85
+00:05:25,088 --> 00:05:27,680
+how does anything feel solid at all?
+
+86
+00:05:28,530 --> 00:05:29,547
+To answer that,
+
+87
+00:05:29,547 --> 00:05:34,022
+we need to fix one picture that's stuck in almost everyone's head.
+
+88
+00:05:34,362 --> 00:05:38,530
+You've probably seen atoms drawn like tiny solar systems,
+
+89
+00:05:38,530 --> 00:05:43,210
+with electrons circling the nucleus like planets around the Sun.
+
+90
+00:05:43,550 --> 00:05:46,127
+It's a lovely picture. It's also wrong.
+
+91
+00:05:46,127 --> 00:05:49,498
+And the reason it's wrong is the key to everything.
+
+92
+00:05:50,348 --> 00:05:51,400
+In the 1910s,
+
+93
+00:05:51,400 --> 00:05:57,231
+physicists realised there was a serious problem with the planet picture.
+
+94
+00:05:57,571 --> 00:06:02,074
+An electron moving in a circle is constantly changing direction,
+
+95
+00:06:02,074 --> 00:06:06,156
+and an accelerating electric charge should give off light.
+
+96
+00:06:06,496 --> 00:06:09,147
+Giving off light means losing energy.
+
+97
+00:06:09,147 --> 00:06:14,377
+So an orbiting electron should spiral inwards and crash into the nucleus.
+
+98
+00:06:14,717 --> 00:06:20,624
+The calculation says this would happen in a tiny fraction of a billionth of a second.
+
+99
+00:06:21,474 --> 00:06:26,799
+If that were true, every atom in the universe would collapse almost instantly.
+
+100
+00:06:27,139 --> 00:06:30,494
+There would be no chemistry. No planets. No you.
+
+101
+00:06:30,834 --> 00:06:36,393
+But atoms are clearly stable. Many of them have lasted for billions of years.
+
+102
+00:06:36,733 --> 00:06:39,881
+So something about the picture had to be wrong.
+
+103
+00:06:40,731 --> 00:06:43,519
+The answer came from quantum mechanics.
+
+104
+00:06:43,859 --> 00:06:47,807
+An electron isn't a tiny ball following a neat path.
+
+105
+00:06:48,147 --> 00:06:50,325
+It's better described as a cloud.
+
+106
+00:06:50,325 --> 00:06:54,547
+A spread out wave that tells you where you're likely to find it.
+
+107
+00:06:54,887 --> 00:06:59,293
+Physicists call this cloud an orbital. Where the cloud is bright,
+
+108
+00:06:59,293 --> 00:07:03,902
+the electron is likely to be found. Where it's faint, it's unlikely.
+
+109
+00:07:04,752 --> 00:07:06,906
+And here's the important part.
+
+110
+00:07:07,246 --> 00:07:12,066
+There's a rule in quantum mechanics called the uncertainty principle.
+
+111
+00:07:12,406 --> 00:07:12,943
+Roughly,
+
+112
+00:07:12,943 --> 00:07:17,780
+it says that the more tightly you squeeze a particle into a small space,
+
+113
+00:07:17,780 --> 00:07:19,862
+the more wildly it has to move.
+
+114
+00:07:20,202 --> 00:07:22,839
+If the electron fell into the nucleus,
+
+115
+00:07:22,839 --> 00:07:26,379
+it would be squeezed into an incredibly tiny space,
+
+116
+00:07:26,379 --> 00:07:29,155
+and its energy of motion would shoot up.
+
+117
+00:07:29,495 --> 00:07:32,419
+So the electron settles at a balance point.
+
+118
+00:07:32,419 --> 00:07:35,070
+Close enough to be held by the nucleus,
+
+119
+00:07:35,070 --> 00:07:37,858
+but spread out enough not to be squeezed.
+
+120
+00:07:38,198 --> 00:07:41,306
+That balance sets the size of every atom.
+
+121
+00:07:42,156 --> 00:07:45,747
+So the outside of an atom isn't a hard shell.
+
+122
+00:07:45,747 --> 00:07:48,540
+It's a fuzzy region of probability.
+
+123
+00:07:48,880 --> 00:07:51,895
+Which makes our question even more puzzling.
+
+124
+00:07:52,235 --> 00:07:55,784
+How can a fuzzy cloud of almost nothing stop your hand?
+
+125
+00:07:56,634 --> 00:08:00,167
+Let's start with the answer most of us learn at school.
+
+126
+00:08:00,507 --> 00:08:04,235
+The outside of every atom is covered in electrons,
+
+127
+00:08:04,235 --> 00:08:07,068
+and electrons carry a negative charge.
+
+128
+00:08:07,408 --> 00:08:09,352
+Like charges repel.
+
+129
+00:08:09,692 --> 00:08:12,481
+So when your hand gets close to the wall,
+
+130
+00:08:12,481 --> 00:08:15,678
+the electrons on the outside of your atoms push
+
+131
+00:08:15,678 --> 00:08:19,555
+against the electrons on the outside of the wall's atoms.
+
+132
+00:08:20,405 --> 00:08:23,754
+And the electric force is astonishingly strong.
+
+133
+00:08:24,094 --> 00:08:25,514
+Between two protons,
+
+134
+00:08:25,514 --> 00:08:30,340
+it's about a trillion trillion trillion times stronger than gravity.
+
+135
+00:08:30,680 --> 00:08:34,158
+It's the reason a tiny fridge magnet can hold up
+
+136
+00:08:34,158 --> 00:08:38,144
+a sheet of paper against the pull of the entire planet.
+
+137
+00:08:38,994 --> 00:08:44,339
+So it's tempting to stop there. Electrons repel electrons. Case closed.
+
+138
+00:08:44,679 --> 00:08:46,325
+But there's a problem.
+
+139
+00:08:46,665 --> 00:08:51,920
+Atoms aren't just electrons. Every atom also has a positive nucleus,
+
+140
+00:08:51,920 --> 00:08:54,470
+and overall, the atom is neutral.
+
+141
+00:08:54,810 --> 00:08:59,889
+From the outside, the positive and negative charges almost cancel out.
+
+142
+00:09:00,229 --> 00:09:02,532
+In fact, as two atoms get close,
+
+143
+00:09:02,532 --> 00:09:07,427
+the electrons of one atom are attracted to the nucleus of the other.
+
+144
+00:09:07,767 --> 00:09:12,903
+That attraction is exactly how atoms stick together to make molecules.
+
+145
+00:09:13,753 --> 00:09:16,977
+And physicists have shown something surprising.
+
+146
+00:09:17,317 --> 00:09:22,678
+If electric forces were the only thing at work, matter would not be stable.
+
+147
+00:09:23,018 --> 00:09:26,873
+Pile enough atoms together, and the attractions would win.
+
+148
+00:09:27,213 --> 00:09:31,839
+The atoms would squeeze closer and closer, and everything would collapse.
+
+149
+00:09:32,179 --> 00:09:37,047
+Walls, hands, planets. All of it would shrink into a dense, crushed lump.
+
+150
+00:09:37,387 --> 00:09:42,488
+So something else must be stopping it. And it isn't a force at all. At least,
+
+151
+00:09:42,488 --> 00:09:44,012
+not in the usual sense.
+
+152
+00:09:44,862 --> 00:09:47,350
+But before we meet it, a quick favour.
+
+153
+00:09:47,690 --> 00:09:49,343
+If you're enjoying this,
+
+154
+00:09:49,343 --> 00:09:54,850
+and you'd like more videos that make the strangest parts of physics feel simple,
+
+155
+00:09:54,850 --> 00:09:58,292
+consider subscribing and turning on notifications.
+
+156
+00:09:58,632 --> 00:10:01,129
+It genuinely helps a new channel grow,
+
+157
+00:10:01,129 --> 00:10:03,824
+and it means you won't miss the next one.
+
+158
+00:10:04,164 --> 00:10:06,124
+Okay. Let's meet the rule.
+
+159
+00:10:06,974 --> 00:10:07,731
+In 1925,
+
+160
+00:10:07,731 --> 00:10:16,811
+a 25-year-old Austrian physicist named Wolfgang Pauli discovered a rule that changed everything.
+
+161
+00:10:17,151 --> 00:10:19,409
+It's called the exclusion principle.
+
+162
+00:10:19,749 --> 00:10:25,186
+And it says this. No two electrons can be in exactly the same quantum state,
+
+163
+00:10:25,186 --> 00:10:27,762
+at the same time, in the same place.
+
+164
+00:10:28,612 --> 00:10:30,587
+Here's one way to picture it.
+
+165
+00:10:30,927 --> 00:10:36,067
+Think of an atom as a hotel, with floors of rooms around the nucleus.
+
+166
+00:10:36,407 --> 00:10:39,284
+Each room can hold at most two electrons,
+
+167
+00:10:39,284 --> 00:10:42,442
+and only if they spin in opposite directions.
+
+168
+00:10:42,782 --> 00:10:45,859
+Once the rooms on the lower floors are full,
+
+169
+00:10:45,859 --> 00:10:49,006
+any new electron has to go to a higher floor.
+
+170
+00:10:49,346 --> 00:10:52,137
+And the higher floors cost more energy.
+
+171
+00:10:52,987 --> 00:10:56,054
+This one rule is why atoms have structure.
+
+172
+00:10:56,394 --> 00:11:01,534
+It's why chemistry works, and why the periodic table looks the way it does.
+
+173
+00:11:01,874 --> 00:11:05,693
+Without it, every electron would crowd into the lowest room,
+
+174
+00:11:05,693 --> 00:11:08,684
+and every element would behave almost the same.
+
+175
+00:11:09,534 --> 00:11:11,280
+Now, back to your hand.
+
+176
+00:11:11,620 --> 00:11:15,701
+As the atoms in your hand approach the atoms in the wall,
+
+177
+00:11:15,701 --> 00:11:18,493
+their electron clouds begin to overlap.
+
+178
+00:11:18,833 --> 00:11:20,595
+In that overlapping region,
+
+179
+00:11:20,595 --> 00:11:27,123
+the electrons from your hand and the electrons from the wall would be trying to fill the same rooms.
+
+180
+00:11:27,463 --> 00:11:29,075
+And Pauli says no.
+
+181
+00:11:29,415 --> 00:11:30,985
+To squeeze any closer,
+
+182
+00:11:30,985 --> 00:11:35,054
+electrons have to be pushed up into higher energy states.
+
+183
+00:11:35,054 --> 00:11:36,624
+And that costs energy.
+
+184
+00:11:36,964 --> 00:11:39,805
+More and more energy, the harder you push.
+
+185
+00:11:40,655 --> 00:11:43,252
+You feel that cost as a push back.
+
+186
+00:11:43,592 --> 00:11:47,785
+Physicists call it Pauli repulsion, or degeneracy pressure.
+
+187
+00:11:48,125 --> 00:11:52,440
+Together with the electric force, it's what makes the wall feel hard.
+
+188
+00:11:52,780 --> 00:11:57,110
+It's not that electrons are hard. It's that they refuse to share.
+
+189
+00:11:57,960 --> 00:11:58,685
+In 1967,
+
+190
+00:11:58,685 --> 00:12:05,579
+the physicists Freeman Dyson and Andrew Lenard proved this with mathematics.
+
+191
+00:12:05,919 --> 00:12:09,058
+They showed that without the exclusion principle,
+
+192
+00:12:09,058 --> 00:12:11,043
+ordinary matter would collapse.
+
+193
+00:12:11,383 --> 00:12:14,458
+Pauli's rule isn't carried by any particle.
+
+194
+00:12:14,458 --> 00:12:17,675
+It isn't pulling or pushing in the usual way.
+
+195
+00:12:18,015 --> 00:12:23,063
+It's simply a rule about how identical particles are allowed to behave.
+
+196
+00:12:23,403 --> 00:12:26,752
+And yet, it's the reason your hand stops at the wall.
+
+197
+00:12:27,602 --> 00:12:30,126
+Which leads to a strange conclusion.
+
+198
+00:12:30,466 --> 00:12:32,079
+When you press on the wall,
+
+199
+00:12:32,079 --> 00:12:36,321
+the nuclei in your hand never get anywhere near the nuclei in the wall.
+
+200
+00:12:36,661 --> 00:12:41,755
+What you feel is the push of electron clouds against electron clouds.
+
+201
+00:12:42,095 --> 00:12:47,316
+Nerve endings in your skin detect that push, and send a signal to your brain,
+
+202
+00:12:47,316 --> 00:12:48,944
+which reads it as solid.
+
+203
+00:12:49,794 --> 00:12:52,477
+So have you ever really touched anything?
+
+204
+00:12:52,817 --> 00:12:58,048
+If touching means your atoms meeting the atoms of something else, then no.
+
+205
+00:12:58,048 --> 00:12:58,472
+Never.
+
+206
+00:12:58,812 --> 00:13:04,360
+If it means your electron clouds pressing against another object's electron clouds,
+
+207
+00:13:04,360 --> 00:13:06,967
+then that's all touching has ever been.
+
+208
+00:13:07,817 --> 00:13:11,088
+The same is true right now, wherever you're sitting.
+
+209
+00:13:11,428 --> 00:13:15,082
+You aren't really resting on your chair in the way it feels.
+
+210
+00:13:15,422 --> 00:13:18,536
+You're being held up by trillions of electrons,
+
+211
+00:13:18,536 --> 00:13:20,789
+all refusing to share their rooms.
+
+212
+00:13:21,639 --> 00:13:25,182
+So Pauli's rule holds your hand against a wall.
+
+213
+00:13:25,522 --> 00:13:29,127
+But what happens if you push harder? Much, much harder?
+
+214
+00:13:29,467 --> 00:13:34,850
+The universe has already run that experiment for us, inside dying stars.
+
+215
+00:13:35,700 --> 00:13:39,697
+A star like the Sun spends its life in a balancing act.
+
+216
+00:13:40,037 --> 00:13:42,277
+Gravity pulls everything inwards,
+
+217
+00:13:42,277 --> 00:13:46,417
+while the heat of nuclear fusion in the core pushes outwards.
+
+218
+00:13:46,757 --> 00:13:52,471
+But eventually, the fuel runs out. The heat fades. And gravity begins to win.
+
+219
+00:13:53,321 --> 00:13:58,172
+The core of the star collapses, squeezing its atoms closer and closer.
+
+220
+00:13:58,512 --> 00:14:02,693
+So what finally stops it? Not heat. Not the electric force.
+
+221
+00:14:03,033 --> 00:14:04,206
+It's Pauli's rule.
+
+222
+00:14:04,206 --> 00:14:08,442
+The electrons are packed so tightly that they can't share states,
+
+223
+00:14:08,442 --> 00:14:09,680
+and they push back.
+
+224
+00:14:10,020 --> 00:14:13,916
+The result is a white dwarf. Roughly the mass of the Sun,
+
+225
+00:14:13,916 --> 00:14:17,196
+crushed into a ball about the size of the Earth.
+
+226
+00:14:17,536 --> 00:14:21,780
+A single teaspoon of it would weigh about as much as an elephant.
+
+227
+00:14:22,630 --> 00:14:23,359
+In 1930,
+
+228
+00:14:23,359 --> 00:14:29,287
+a 19-year-old Indian student named Subrahmanyan Chandrasekhar was
+
+229
+00:14:29,287 --> 00:14:32,934
+on a ship sailing from India to England.
+
+230
+00:14:33,274 --> 00:14:36,815
+During that voyage, he worked out something remarkable.
+
+231
+00:14:37,155 --> 00:14:39,425
+Pauli's pressure has a limit.
+
+232
+00:14:39,765 --> 00:14:45,333
+If a dead star's core is more than about 1.4 times the mass of the Sun,
+
+233
+00:14:45,333 --> 00:14:48,156
+even the electrons can't hold it up.
+
+234
+00:14:48,496 --> 00:14:52,860
+Decades later, that idea helped win him the Nobel Prize.
+
+235
+00:14:53,710 --> 00:14:58,140
+Beyond that limit, gravity crushes the electrons into the protons,
+
+236
+00:14:58,140 --> 00:14:59,952
+turning them into neutrons.
+
+237
+00:15:00,292 --> 00:15:04,730
+The empty space inside the atoms is finally squeezed out.
+
+238
+00:15:05,070 --> 00:15:08,936
+What's left is a neutron star. More mass than the Sun,
+
+239
+00:15:08,936 --> 00:15:13,949
+packed into a ball about twenty kilometres across. The size of a city.
+
+240
+00:15:14,289 --> 00:15:18,311
+A teaspoon of neutron star would weigh billions of tonnes.
+
+241
+00:15:18,651 --> 00:15:23,209
+And even here, what holds it up is partly the very same rule.
+
+242
+00:15:23,209 --> 00:15:25,899
+Neutrons obey Pauli's principle too.
+
+243
+00:15:26,749 --> 00:15:29,787
+This is the sugar cube idea, made real.
+
+244
+00:15:30,127 --> 00:15:35,032
+A neutron star is what matter looks like when the emptiness is removed.
+
+245
+00:15:35,372 --> 00:15:39,392
+And if even that isn't enough to stop gravity, nothing can.
+
+246
+00:15:39,392 --> 00:15:41,913
+The star collapses into a black hole.
+
+247
+00:15:42,763 --> 00:15:47,737
+But here's another twist. For some things, you really are mostly empty.
+
+248
+00:15:48,077 --> 00:15:50,509
+Light passes straight through glass,
+
+249
+00:15:50,509 --> 00:15:54,427
+because the electrons in glass can't absorb visible light.
+
+250
+00:15:55,277 --> 00:15:57,373
+And then there are neutrinos.
+
+251
+00:15:57,373 --> 00:16:00,987
+Ghostly particles made in huge numbers by the Sun.
+
+252
+00:16:01,327 --> 00:16:01,983
+Right now,
+
+253
+00:16:01,983 --> 00:16:07,618
+around sixty billion of them are passing through every square centimetre of your body,
+
+254
+00:16:07,618 --> 00:16:08,470
+every second.
+
+255
+00:16:08,810 --> 00:16:13,879
+Almost all of them pass straight through the entire Earth without hitting a thing.
+
+256
+00:16:14,219 --> 00:16:17,089
+Neutrinos don't feel the electric force,
+
+257
+00:16:17,089 --> 00:16:19,959
+so electron clouds mean nothing to them.
+
+258
+00:16:20,299 --> 00:16:24,601
+For a neutrino, a wall really is almost entirely empty.
+
+259
+00:16:25,451 --> 00:16:28,945
+So solid isn't something a wall simply is.
+
+260
+00:16:29,285 --> 00:16:31,639
+It depends on who is asking.
+
+261
+00:16:32,489 --> 00:16:34,918
+So could you ever walk through a wall?
+
+262
+00:16:35,258 --> 00:16:39,517
+Quantum mechanics has one more surprise. It's called tunnelling.
+
+263
+00:16:39,857 --> 00:16:43,862
+A particle facing a barrier it doesn't have enough energy
+
+264
+00:16:43,862 --> 00:16:47,727
+to cross can sometimes simply appear on the other side.
+
+265
+00:16:48,577 --> 00:16:52,335
+This isn't science fiction. It happens all the time.
+
+266
+00:16:52,675 --> 00:16:58,578
+The Sun shines because protons in its core tunnel close enough to each other to fuse.
+
+267
+00:16:58,918 --> 00:17:05,861
+And the memory chips in your phone store information using electrons that tunnel through thin barriers.
+
+268
+00:17:06,711 --> 00:17:12,571
+But the chance of tunnelling drops dramatically as things get heavier and barriers get thicker.
+
+269
+00:17:12,911 --> 00:17:15,656
+For a single electron, it's routine.
+
+270
+00:17:15,996 --> 00:17:16,529
+For you,
+
+271
+00:17:16,529 --> 00:17:21,258
+every one of your octillions of particles would have to tunnel at once,
+
+272
+00:17:21,258 --> 00:17:22,923
+in exactly the right way.
+
+273
+00:17:23,263 --> 00:17:26,990
+You could walk into a wall every second since the Big Bang,
+
+274
+00:17:26,990 --> 00:17:30,781
+and you would almost certainly never pass through even once.
+
+275
+00:17:31,121 --> 00:17:35,184
+So, technically, the chance isn't zero. But in practice,
+
+276
+00:17:35,184 --> 00:17:37,143
+it's never going to happen.
+
+277
+00:17:37,993 --> 00:17:39,957
+So let's bring it all together.
+
+278
+00:17:40,297 --> 00:17:44,295
+Rutherford showed that atoms are almost entirely empty,
+
+279
+00:17:44,295 --> 00:17:46,767
+with a tiny nucleus at the centre.
+
+280
+00:17:47,107 --> 00:17:51,317
+Quantum mechanics showed that electrons are spread out clouds,
+
+281
+00:17:51,317 --> 00:17:54,712
+kept from collapsing by the uncertainty principle.
+
+282
+00:17:55,052 --> 00:17:59,209
+The electric force pushes those clouds apart, but on its own,
+
+283
+00:17:59,209 --> 00:18:01,118
+it can't keep matter stable.
+
+284
+00:18:01,458 --> 00:18:05,000
+The missing piece is Pauli's exclusion principle.
+
+285
+00:18:05,000 --> 00:18:07,965
+Electrons refuse to share the same state,
+
+286
+00:18:07,965 --> 00:18:11,724
+and that refusal is what makes matter take up space.
+
+287
+00:18:12,064 --> 00:18:14,634
+The same rule holds up white dwarfs,
+
+288
+00:18:14,634 --> 00:18:19,274
+until Chandrasekhar's limit is broken and neutron stars are born.
+
+289
+00:18:20,124 --> 00:18:22,243
+Here's a thought to leave you with.
+
+290
+00:18:22,583 --> 00:18:27,213
+The next time you rest your hand on a table, remember what's really happening.
+
+291
+00:18:27,553 --> 00:18:32,391
+Not solid stuff meeting solid stuff. But clouds of almost nothing,
+
+292
+00:18:32,391 --> 00:18:33,491
+obeying a rule.
+
+293
+00:18:33,831 --> 00:18:38,383
+The solidity of the world isn't made of matter. It's made of rules.
+
+294
+00:18:38,723 --> 00:18:43,580
+If you enjoyed this, subscribe to Quarklight for more. Thanks for watching.
+
+295
+00:18:43,580 --> 00:18:44,745
+See you next time.

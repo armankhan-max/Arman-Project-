@@ -1,0 +1,1344 @@
+{
+ "duration": 1127.5858750000007,
+ "scenes": [
+  {
+   "scene": "hand_wall",
+   "start": 0.6,
+   "sents": [
+    {
+     "text": "Put your hand flat against a wall and push.",
+     "start": 0.6,
+     "end": 3.570125
+    },
+    {
+     "text": "Nothing happens. The wall pushes back, and your hand stops.",
+     "start": 3.910125,
+     "end": 8.009166666666665
+    },
+    {
+     "text": "It's one of the most ordinary things in the world.",
+     "start": 8.349166666666665,
+     "end": 11.438291666666665
+    }
+   ],
+   "end": 12.288291666666664
+  },
+  {
+   "scene": "zoom_atoms",
+   "start": 12.288291666666664,
+   "sents": [
+    {
+     "text": "But here's the strange part.",
+     "start": 12.288291666666664,
+     "end": 14.293374999999997
+    },
+    {
+     "text": "Your hand is made of atoms. So is the wall.",
+     "start": 14.633374999999997,
+     "end": 18.113874999999997
+    },
+    {
+     "text": "And atoms are almost completely empty.",
+     "start": 18.453874999999996,
+     "end": 21.464041666666663
+    }
+   ],
+   "end": 21.804041666666663
+  },
+  {
+   "scene": "salt_grain",
+   "start": 21.804041666666663,
+   "sents": [
+    {
+     "text": "Not a little bit empty.",
+     "start": 21.804041666666663,
+     "end": 23.725416666666664
+    },
+    {
+     "text": "If you could squeeze all the empty space out of every atom in your body, what was left would be far smaller than a grain of salt.",
+     "start": 24.065416666666664,
+     "end": 32.38475
+    },
+    {
+     "text": "Too small to see.",
+     "start": 32.72475,
+     "end": 34.164375
+    }
+   ],
+   "end": 34.504375
+  },
+  {
+   "scene": "sugar_cube",
+   "start": 34.504375,
+   "sents": [
+    {
+     "text": "And if you did the same for every human being on Earth, all eight billion of us would fit into something about the size of a sugar cube.",
+     "start": 34.504375,
+     "end": 43.084125
+    }
+   ],
+   "end": 43.934125
+  },
+  {
+   "scene": "questions",
+   "start": 43.934125,
+   "sents": [
+    {
+     "text": "So if atoms are mostly nothing, and your hand is mostly nothing, and the wall is mostly nothing, why can't nothing pass through nothing?",
+     "start": 43.934125,
+     "end": 52.519041666666666
+    },
+    {
+     "text": "Why does your hand stop?",
+     "start": 52.85904166666667,
+     "end": 54.560625
+    },
+    {
+     "text": "Why don't you sink through the floor?",
+     "start": 54.900625000000005,
+     "end": 56.98979166666667
+    },
+    {
+     "text": "Why doesn't your chair swallow you whole?",
+     "start": 57.32979166666667,
+     "end": 59.870375
+    }
+   ],
+   "end": 60.720375000000004
+  },
+  {
+   "scene": "school_answer",
+   "start": 60.720375000000004,
+   "sents": [
+    {
+     "text": "The answer most of us learn at school is simple. Electrons repel each other.",
+     "start": 60.720375000000004,
+     "end": 66.17375
+    },
+    {
+     "text": "And that's part of the truth. But it isn't the whole truth.",
+     "start": 66.51375,
+     "end": 70.111125
+    }
+   ],
+   "end": 70.451125
+  },
+  {
+   "scene": "teaser",
+   "start": 70.451125,
+   "sents": [
+    {
+     "text": "The real reason involves one of the strangest rules in the universe.",
+     "start": 70.451125,
+     "end": 75.33295833333334
+    },
+    {
+     "text": "A rule that holds up dying stars,",
+     "start": 75.67295833333334,
+     "end": 78.11070833333333
+    },
+    {
+     "text": "explains why you have never truly touched anything,",
+     "start": 78.45070833333334,
+     "end": 81.97804166666667
+    },
+    {
+     "text": "and is the only reason matter takes up space at all.",
+     "start": 82.31804166666667,
+     "end": 85.99716666666667
+    }
+   ],
+   "end": 86.84716666666667
+  },
+  {
+   "scene": "promise",
+   "start": 86.84716666666667,
+   "sents": [
+    {
+     "text": "In this video, we're going to find out what's really stopping your hand, step by step.",
+     "start": 86.84716666666667,
+     "end": 92.323375
+    },
+    {
+     "text": "By the end, you'll see a wall, a table, even your own body, in a completely different way.",
+     "start": 92.663375,
+     "end": 98.69716666666667
+    },
+    {
+     "text": "Let's start with a man who fired bullets at a sheet of gold.",
+     "start": 99.03716666666668,
+     "end": 102.95916666666668
+    }
+   ],
+   "end": 103.80916666666667
+  },
+  {
+   "scene": "electron_1897",
+   "start": 103.80916666666667,
+   "sents": [
+    {
+     "text": "At the start of the twentieth century, nobody knew what an atom looked like on the inside.",
+     "start": 103.80916666666667,
+     "end": 109.5895
+    },
+    {
+     "text": "Scientists knew that atoms contained tiny negative particles called electrons, discovered in 1897.",
+     "start": 109.9295,
+     "end": 119.54704166666667
+    },
+    {
+     "text": "And since atoms are neutral overall, there had to be some positive stuff in there too, to balance them out.",
+     "start": 119.88704166666668,
+     "end": 126.87491666666668
+    }
+   ],
+   "end": 127.72491666666667
+  },
+  {
+   "scene": "plum_pudding",
+   "start": 127.72491666666667,
+   "sents": [
+    {
+     "text": "The most popular idea was called the plum pudding model.",
+     "start": 127.72491666666667,
+     "end": 131.56245833333332
+    },
+    {
+     "text": "The atom was pictured as a soft ball of positive charge, with electrons dotted through it like raisins in a cake.",
+     "start": 131.90245833333333,
+     "end": 140.1225
+    },
+    {
+     "text": "Solid, all the way through.",
+     "start": 140.4625,
+     "end": 142.27429166666667
+    }
+   ],
+   "end": 143.12429166666666
+  },
+  {
+   "scene": "manchester_1909",
+   "start": 143.12429166666666,
+   "sents": [
+    {
+     "text": "In 1909, in a laboratory in Manchester, two young scientists, Hans Geiger and Ernest Marsden, working under the physicist Ernest Rutherford, put that idea to the test.",
+     "start": 143.12429166666666,
+     "end": 156.11941666666667
+    },
+    {
+     "text": "They took a sheet of gold, hammered so thin it was only a few hundred atoms thick.",
+     "start": 156.45941666666667,
+     "end": 161.98333333333335
+    },
+    {
+     "text": "And they fired tiny particles at it. Alpha particles, shooting out of a radioactive source at around fifteen thousand kilometres per second.",
+     "start": 162.32333333333335,
+     "end": 172.46775000000002
+    }
+   ],
+   "end": 173.31775000000002
+  },
+  {
+   "scene": "foil_pass",
+   "start": 173.31775000000002,
+   "sents": [
+    {
+     "text": "If atoms really were soft puddings, the alpha particles should have punched straight through, maybe wobbling slightly.",
+     "start": 173.31775000000002,
+     "end": 180.4414166666667
+    },
+    {
+     "text": "And almost all of them did. They sailed through as if the gold wasn't even there.",
+     "start": 180.7814166666667,
+     "end": 186.0431666666667
+    }
+   ],
+   "end": 186.8931666666667
+  },
+  {
+   "scene": "foil_bounce",
+   "start": 186.8931666666667,
+   "sents": [
+    {
+     "text": "But a very small number did something nobody expected.",
+     "start": 186.8931666666667,
+     "end": 190.6404166666667
+    },
+    {
+     "text": "About one in every eight thousand bounced back.",
+     "start": 190.9804166666667,
+     "end": 194.16458333333338
+    },
+    {
+     "text": "They hit something, and came flying back towards the source.",
+     "start": 194.5045833333334,
+     "end": 198.2423333333334
+    }
+   ],
+   "end": 199.09233333333339
+  },
+  {
+   "scene": "tissue_paper",
+   "start": 199.09233333333339,
+   "sents": [
+    {
+     "text": "Rutherford was stunned.",
+     "start": 199.09233333333339,
+     "end": 200.86087500000005
+    },
+    {
+     "text": "He later said it was almost as incredible as if you had fired a huge artillery shell at a piece of tissue paper, and it had come back and hit you.",
+     "start": 201.20087500000005,
+     "end": 210.93766666666673
+    }
+   ],
+   "end": 211.78766666666672
+  },
+  {
+   "scene": "nucleus_reveal",
+   "start": 211.78766666666672,
+   "sents": [
+    {
+     "text": "By 1911, he had worked out what it meant.",
+     "start": 211.78766666666672,
+     "end": 215.6889583333334
+    },
+    {
+     "text": "Almost all of an atom's mass, and all of its positive charge, must be packed into a tiny, dense core at the very centre.",
+     "start": 216.0289583333334,
+     "end": 224.49587500000007
+    },
+    {
+     "text": "He called it the nucleus.",
+     "start": 224.83587500000007,
+     "end": 226.84729166666673
+    },
+    {
+     "text": "The rest of the atom was almost entirely empty space, with the electrons somewhere far out in it.",
+     "start": 227.18729166666674,
+     "end": 234.10916666666674
+    },
+    {
+     "text": "Most alpha particles passed straight through the emptiness. Only the rare few that came close to a nucleus were thrown back.",
+     "start": 234.44916666666674,
+     "end": 242.49491666666674
+    }
+   ],
+   "end": 243.34491666666673
+  },
+  {
+   "scene": "blueberry",
+   "start": 243.34491666666673,
+   "sents": [
+    {
+     "text": "So just how empty is an atom?",
+     "start": 243.34491666666673,
+     "end": 245.93691666666675
+    },
+    {
+     "text": "Let's take the simplest one, hydrogen. A single proton at the centre, and a single electron.",
+     "start": 246.27691666666675,
+     "end": 252.90558333333342
+    },
+    {
+     "text": "If the nucleus of a hydrogen atom were the size of a blueberry, the electron would typically be found about three hundred metres away.",
+     "start": 253.24558333333343,
+     "end": 262.13404166666675
+    },
+    {
+     "text": "That's three football pitches laid end to end.",
+     "start": 262.4740416666667,
+     "end": 265.9605416666667
+    },
+    {
+     "text": "And in between? Nothing. No air. No material. Just empty space.",
+     "start": 266.3005416666667,
+     "end": 271.13295833333336
+    }
+   ],
+   "end": 271.9829583333334
+  },
+  {
+   "scene": "empty_percent",
+   "start": 271.9829583333334,
+   "sents": [
+    {
+     "text": "In terms of volume, the nucleus takes up about one millionth of a billionth of the atom.",
+     "start": 271.9829583333334,
+     "end": 278.0436250000001
+    },
+    {
+     "text": "That means an atom is about 99.9999999999999% empty.",
+     "start": 278.38362500000005,
+     "end": 287.06841666666674
+    },
+    {
+     "text": "And yet that tiny nucleus holds more than 99.9% of the atom's mass.",
+     "start": 287.4084166666667,
+     "end": 293.8406666666667
+    }
+   ],
+   "end": 294.69066666666674
+  },
+  {
+   "scene": "wall_atoms",
+   "start": 294.69066666666674,
+   "sents": [
+    {
+     "text": "So when you look at a solid brick wall, what you're really looking at is a vast, empty scaffold.",
+     "start": 294.69066666666674,
+     "end": 300.7997500000001
+    },
+    {
+     "text": "Tiny specks of mass, separated by enormous gaps, with clouds of electrons spread thinly between them.",
+     "start": 301.13975000000005,
+     "end": 308.51495833333337
+    },
+    {
+     "text": "And that's what makes the sugar cube possible.",
+     "start": 308.85495833333334,
+     "end": 311.495375
+    },
+    {
+     "text": "As we'll see later, the universe actually does this. There are objects out there where the empty space really has been crushed out of atoms.",
+     "start": 311.835375,
+     "end": 320.64275
+    },
+    {
+     "text": "But first, the obvious question. If atoms are this empty, how does anything feel solid at all?",
+     "start": 320.98274999999995,
+     "end": 327.68087499999996
+    }
+   ],
+   "end": 328.530875
+  },
+  {
+   "scene": "solar_atom",
+   "start": 328.530875,
+   "sents": [
+    {
+     "text": "To answer that, we need to fix one picture that's stuck in almost everyone's head.",
+     "start": 328.530875,
+     "end": 334.0224583333333
+    },
+    {
+     "text": "You've probably seen atoms drawn like tiny solar systems, with electrons circling the nucleus like planets around the Sun.",
+     "start": 334.3624583333333,
+     "end": 343.21058333333326
+    },
+    {
+     "text": "It's a lovely picture. It's also wrong. And the reason it's wrong is the key to everything.",
+     "start": 343.55058333333324,
+     "end": 349.4981666666666
+    }
+   ],
+   "end": 350.3481666666666
+  },
+  {
+   "scene": "spiral_death",
+   "start": 350.3481666666666,
+   "sents": [
+    {
+     "text": "In the 1910s, physicists realised there was a serious problem with the planet picture.",
+     "start": 350.3481666666666,
+     "end": 357.23124999999993
+    },
+    {
+     "text": "An electron moving in a circle is constantly changing direction, and an accelerating electric charge should give off light.",
+     "start": 357.5712499999999,
+     "end": 366.1563749999999
+    },
+    {
+     "text": "Giving off light means losing energy. So an orbiting electron should spiral inwards and crash into the nucleus.",
+     "start": 366.4963749999999,
+     "end": 374.37779166666655
+    },
+    {
+     "text": "The calculation says this would happen in a tiny fraction of a billionth of a second.",
+     "start": 374.7177916666665,
+     "end": 380.6242083333332
+    }
+   ],
+   "end": 381.4742083333332
+  },
+  {
+   "scene": "collapse_universe",
+   "start": 381.4742083333332,
+   "sents": [
+    {
+     "text": "If that were true, every atom in the universe would collapse almost instantly.",
+     "start": 381.4742083333332,
+     "end": 386.7997916666665
+    },
+    {
+     "text": "There would be no chemistry. No planets. No you.",
+     "start": 387.1397916666665,
+     "end": 390.49429166666647
+    },
+    {
+     "text": "But atoms are clearly stable. Many of them have lasted for billions of years.",
+     "start": 390.83429166666645,
+     "end": 396.3934583333331
+    },
+    {
+     "text": "So something about the picture had to be wrong.",
+     "start": 396.7334583333331,
+     "end": 399.88166666666643
+    }
+   ],
+   "end": 400.73166666666646
+  },
+  {
+   "scene": "electron_cloud",
+   "start": 400.73166666666646,
+   "sents": [
+    {
+     "text": "The answer came from quantum mechanics.",
+     "start": 400.73166666666646,
+     "end": 403.51945833333315
+    },
+    {
+     "text": "An electron isn't a tiny ball following a neat path.",
+     "start": 403.8594583333331,
+     "end": 407.8076249999998
+    },
+    {
+     "text": "It's better described as a cloud. A spread out wave that tells you where you're likely to find it.",
+     "start": 408.1476249999998,
+     "end": 414.5479166666664
+    },
+    {
+     "text": "Physicists call this cloud an orbital. Where the cloud is bright, the electron is likely to be found. Where it's faint, it's unlikely.",
+     "start": 414.8879166666664,
+     "end": 423.90274999999974
+    }
+   ],
+   "end": 424.75274999999976
+  },
+  {
+   "scene": "uncertainty",
+   "start": 424.75274999999976,
+   "sents": [
+    {
+     "text": "And here's the important part.",
+     "start": 424.75274999999976,
+     "end": 426.90637499999974
+    },
+    {
+     "text": "There's a rule in quantum mechanics called the uncertainty principle.",
+     "start": 427.2463749999997,
+     "end": 432.066583333333
+    },
+    {
+     "text": "Roughly, it says that the more tightly you squeeze a particle into a small space, the more wildly it has to move.",
+     "start": 432.406583333333,
+     "end": 439.86279166666634
+    },
+    {
+     "text": "If the electron fell into the nucleus, it would be squeezed into an incredibly tiny space, and its energy of motion would shoot up.",
+     "start": 440.2027916666663,
+     "end": 449.15537499999965
+    },
+    {
+     "text": "So the electron settles at a balance point. Close enough to be held by the nucleus, but spread out enough not to be squeezed.",
+     "start": 449.4953749999996,
+     "end": 457.85870833333297
+    },
+    {
+     "text": "That balance sets the size of every atom.",
+     "start": 458.19870833333295,
+     "end": 461.30608333333294
+    }
+   ],
+   "end": 462.15608333333296
+  },
+  {
+   "scene": "fuzzy_question",
+   "start": 462.15608333333296,
+   "sents": [
+    {
+     "text": "So the outside of an atom isn't a hard shell. It's a fuzzy region of probability.",
+     "start": 462.15608333333296,
+     "end": 468.54016666666627
+    },
+    {
+     "text": "Which makes our question even more puzzling.",
+     "start": 468.88016666666624,
+     "end": 471.89599999999956
+    },
+    {
+     "text": "How can a fuzzy cloud of almost nothing stop your hand?",
+     "start": 472.23599999999954,
+     "end": 475.7844999999995
+    }
+   ],
+   "end": 476.63449999999955
+  },
+  {
+   "scene": "repel",
+   "start": 476.63449999999955,
+   "sents": [
+    {
+     "text": "Let's start with the answer most of us learn at school.",
+     "start": 476.63449999999955,
+     "end": 480.1678333333329
+    },
+    {
+     "text": "The outside of every atom is covered in electrons, and electrons carry a negative charge.",
+     "start": 480.5078333333329,
+     "end": 487.06879166666624
+    },
+    {
+     "text": "Like charges repel.",
+     "start": 487.4087916666662,
+     "end": 489.35287499999953
+    },
+    {
+     "text": "So when your hand gets close to the wall, the electrons on the outside of your atoms push against the electrons on the outside of the wall's atoms.",
+     "start": 489.6928749999995,
+     "end": 499.5558333333328
+    }
+   ],
+   "end": 500.40583333333285
+  },
+  {
+   "scene": "magnet_strength",
+   "start": 500.40583333333285,
+   "sents": [
+    {
+     "text": "And the electric force is astonishingly strong.",
+     "start": 500.40583333333285,
+     "end": 503.7547499999995
+    },
+    {
+     "text": "Between two protons, it's about a trillion trillion trillion times stronger than gravity.",
+     "start": 504.09474999999946,
+     "end": 510.3403749999995
+    },
+    {
+     "text": "It's the reason a tiny fridge magnet can hold up a sheet of paper against the pull of the entire planet.",
+     "start": 510.68037499999946,
+     "end": 518.1445416666661
+    }
+   ],
+   "end": 518.9945416666661
+  },
+  {
+   "scene": "neutral_atoms",
+   "start": 518.9945416666661,
+   "sents": [
+    {
+     "text": "So it's tempting to stop there. Electrons repel electrons. Case closed.",
+     "start": 518.9945416666661,
+     "end": 524.3391666666661
+    },
+    {
+     "text": "But there's a problem.",
+     "start": 524.6791666666661,
+     "end": 526.3251249999994
+    },
+    {
+     "text": "Atoms aren't just electrons. Every atom also has a positive nucleus, and overall, the atom is neutral.",
+     "start": 526.6651249999994,
+     "end": 534.4706249999995
+    },
+    {
+     "text": "From the outside, the positive and negative charges almost cancel out.",
+     "start": 534.8106249999995,
+     "end": 539.8892916666662
+    },
+    {
+     "text": "In fact, as two atoms get close, the electrons of one atom are attracted to the nucleus of the other.",
+     "start": 540.2292916666662,
+     "end": 547.4277916666662
+    },
+    {
+     "text": "That attraction is exactly how atoms stick together to make molecules.",
+     "start": 547.7677916666662,
+     "end": 552.9030416666662
+    }
+   ],
+   "end": 553.7530416666663
+  },
+  {
+   "scene": "collapse_matter",
+   "start": 553.7530416666663,
+   "sents": [
+    {
+     "text": "And physicists have shown something surprising.",
+     "start": 553.7530416666663,
+     "end": 556.977458333333
+    },
+    {
+     "text": "If electric forces were the only thing at work, matter would not be stable.",
+     "start": 557.317458333333,
+     "end": 562.6788333333329
+    },
+    {
+     "text": "Pile enough atoms together, and the attractions would win.",
+     "start": 563.018833333333,
+     "end": 566.8735833333329
+    },
+    {
+     "text": "The atoms would squeeze closer and closer, and everything would collapse.",
+     "start": 567.213583333333,
+     "end": 571.8396666666663
+    },
+    {
+     "text": "Walls, hands, planets. All of it would shrink into a dense, crushed lump.",
+     "start": 572.1796666666663,
+     "end": 577.0473749999996
+    },
+    {
+     "text": "So something else must be stopping it. And it isn't a force at all. At least, not in the usual sense.",
+     "start": 577.3873749999997,
+     "end": 584.0120416666664
+    }
+   ],
+   "end": 584.8620416666664
+  },
+  {
+   "scene": "subscribe",
+   "start": 584.8620416666664,
+   "sents": [
+    {
+     "text": "But before we meet it, a quick favour.",
+     "start": 584.8620416666664,
+     "end": 587.3507916666664
+    },
+    {
+     "text": "If you're enjoying this, and you'd like more videos that make the strangest parts of physics feel simple, consider subscribing and turning on notifications.",
+     "start": 587.6907916666664,
+     "end": 598.2925416666665
+    },
+    {
+     "text": "It genuinely helps a new channel grow, and it means you won't miss the next one.",
+     "start": 598.6325416666665,
+     "end": 603.8241666666665
+    },
+    {
+     "text": "Okay. Let's meet the rule.",
+     "start": 604.1641666666666,
+     "end": 606.1247916666666
+    }
+   ],
+   "end": 606.9747916666666
+  },
+  {
+   "scene": "pauli_1925",
+   "start": 606.9747916666666,
+   "sents": [
+    {
+     "text": "In 1925, a 25-year-old Austrian physicist named Wolfgang Pauli discovered a rule that changed everything.",
+     "start": 606.9747916666666,
+     "end": 616.8111666666666
+    },
+    {
+     "text": "It's called the exclusion principle.",
+     "start": 617.1511666666667,
+     "end": 619.4094583333333
+    },
+    {
+     "text": "And it says this. No two electrons can be in exactly the same quantum state, at the same time, in the same place.",
+     "start": 619.7494583333333,
+     "end": 627.7620833333333
+    }
+   ],
+   "end": 628.6120833333333
+  },
+  {
+   "scene": "hotel",
+   "start": 628.6120833333333,
+   "sents": [
+    {
+     "text": "Here's one way to picture it.",
+     "start": 628.6120833333333,
+     "end": 630.587375
+    },
+    {
+     "text": "Think of an atom as a hotel, with floors of rooms around the nucleus.",
+     "start": 630.927375,
+     "end": 636.0677083333334
+    },
+    {
+     "text": "Each room can hold at most two electrons, and only if they spin in opposite directions.",
+     "start": 636.4077083333334,
+     "end": 642.4425000000001
+    },
+    {
+     "text": "Once the rooms on the lower floors are full, any new electron has to go to a higher floor.",
+     "start": 642.7825000000001,
+     "end": 649.0065000000002
+    },
+    {
+     "text": "And the higher floors cost more energy.",
+     "start": 649.3465000000002,
+     "end": 652.1378333333336
+    }
+   ],
+   "end": 652.9878333333336
+  },
+  {
+   "scene": "periodic",
+   "start": 652.9878333333336,
+   "sents": [
+    {
+     "text": "This one rule is why atoms have structure.",
+     "start": 652.9878333333336,
+     "end": 656.0540833333336
+    },
+    {
+     "text": "It's why chemistry works, and why the periodic table looks the way it does.",
+     "start": 656.3940833333336,
+     "end": 661.5343750000003
+    },
+    {
+     "text": "Without it, every electron would crowd into the lowest room, and every element would behave almost the same.",
+     "start": 661.8743750000003,
+     "end": 668.6849583333336
+    }
+   ],
+   "end": 669.5349583333336
+  },
+  {
+   "scene": "overlap",
+   "start": 669.5349583333336,
+   "sents": [
+    {
+     "text": "Now, back to your hand.",
+     "start": 669.5349583333336,
+     "end": 671.280666666667
+    },
+    {
+     "text": "As the atoms in your hand approach the atoms in the wall, their electron clouds begin to overlap.",
+     "start": 671.620666666667,
+     "end": 678.493291666667
+    },
+    {
+     "text": "In that overlapping region, the electrons from your hand and the electrons from the wall would be trying to fill the same rooms.",
+     "start": 678.833291666667,
+     "end": 687.1232500000003
+    },
+    {
+     "text": "And Pauli says no.",
+     "start": 687.4632500000004,
+     "end": 689.075166666667
+    },
+    {
+     "text": "To squeeze any closer, electrons have to be pushed up into higher energy states. And that costs energy.",
+     "start": 689.415166666667,
+     "end": 696.624541666667
+    },
+    {
+     "text": "More and more energy, the harder you push.",
+     "start": 696.9645416666671,
+     "end": 699.8053333333337
+    }
+   ],
+   "end": 700.6553333333337
+  },
+  {
+   "scene": "pauli_push",
+   "start": 700.6553333333337,
+   "sents": [
+    {
+     "text": "You feel that cost as a push back.",
+     "start": 700.6553333333337,
+     "end": 703.252166666667
+    },
+    {
+     "text": "Physicists call it Pauli repulsion, or degeneracy pressure.",
+     "start": 703.592166666667,
+     "end": 707.785916666667
+    },
+    {
+     "text": "Together with the electric force, it's what makes the wall feel hard.",
+     "start": 708.1259166666671,
+     "end": 712.4402916666671
+    },
+    {
+     "text": "It's not that electrons are hard. It's that they refuse to share.",
+     "start": 712.7802916666672,
+     "end": 717.1102500000005
+    }
+   ],
+   "end": 717.9602500000005
+  },
+  {
+   "scene": "dyson_1967",
+   "start": 717.9602500000005,
+   "sents": [
+    {
+     "text": "In 1967, the physicists Freeman Dyson and Andrew Lenard proved this with mathematics.",
+     "start": 717.9602500000005,
+     "end": 725.5794166666672
+    },
+    {
+     "text": "They showed that without the exclusion principle, ordinary matter would collapse.",
+     "start": 725.9194166666672,
+     "end": 731.0437500000005
+    },
+    {
+     "text": "Pauli's rule isn't carried by any particle. It isn't pulling or pushing in the usual way.",
+     "start": 731.3837500000005,
+     "end": 737.6752500000006
+    },
+    {
+     "text": "It's simply a rule about how identical particles are allowed to behave.",
+     "start": 738.0152500000006,
+     "end": 743.0632083333339
+    },
+    {
+     "text": "And yet, it's the reason your hand stops at the wall.",
+     "start": 743.403208333334,
+     "end": 746.7522916666672
+    }
+   ],
+   "end": 747.6022916666673
+  },
+  {
+   "scene": "never_touch",
+   "start": 747.6022916666673,
+   "sents": [
+    {
+     "text": "Which leads to a strange conclusion.",
+     "start": 747.6022916666673,
+     "end": 750.1267916666673
+    },
+    {
+     "text": "When you press on the wall, the nuclei in your hand never get anywhere near the nuclei in the wall.",
+     "start": 750.4667916666673,
+     "end": 756.321208333334
+    },
+    {
+     "text": "What you feel is the push of electron clouds against electron clouds.",
+     "start": 756.661208333334,
+     "end": 761.7555000000007
+    },
+    {
+     "text": "Nerve endings in your skin detect that push, and send a signal to your brain, which reads it as solid.",
+     "start": 762.0955000000007,
+     "end": 768.944083333334
+    }
+   ],
+   "end": 769.794083333334
+  },
+  {
+   "scene": "touch_meaning",
+   "start": 769.794083333334,
+   "sents": [
+    {
+     "text": "So have you ever really touched anything?",
+     "start": 769.794083333334,
+     "end": 772.4770000000007
+    },
+    {
+     "text": "If touching means your atoms meeting the atoms of something else, then no. Never.",
+     "start": 772.8170000000007,
+     "end": 778.4727916666674
+    },
+    {
+     "text": "If it means your electron clouds pressing against another object's electron clouds, then that's all touching has ever been.",
+     "start": 778.8127916666674,
+     "end": 786.967833333334
+    }
+   ],
+   "end": 787.8178333333341
+  },
+  {
+   "scene": "chair_hover",
+   "start": 787.8178333333341,
+   "sents": [
+    {
+     "text": "The same is true right now, wherever you're sitting.",
+     "start": 787.8178333333341,
+     "end": 791.0886666666675
+    },
+    {
+     "text": "You aren't really resting on your chair in the way it feels.",
+     "start": 791.4286666666675,
+     "end": 795.0827500000008
+    },
+    {
+     "text": "You're being held up by trillions of electrons, all refusing to share their rooms.",
+     "start": 795.4227500000009,
+     "end": 800.7892916666675
+    }
+   ],
+   "end": 801.6392916666675
+  },
+  {
+   "scene": "push_harder",
+   "start": 801.6392916666675,
+   "sents": [
+    {
+     "text": "So Pauli's rule holds your hand against a wall.",
+     "start": 801.6392916666675,
+     "end": 805.1825833333342
+    },
+    {
+     "text": "But what happens if you push harder? Much, much harder?",
+     "start": 805.5225833333342,
+     "end": 809.1277083333342
+    },
+    {
+     "text": "The universe has already run that experiment for us, inside dying stars.",
+     "start": 809.4677083333343,
+     "end": 814.8506666666676
+    }
+   ],
+   "end": 815.7006666666676
+  },
+  {
+   "scene": "star_balance",
+   "start": 815.7006666666676,
+   "sents": [
+    {
+     "text": "A star like the Sun spends its life in a balancing act.",
+     "start": 815.7006666666676,
+     "end": 819.697500000001
+    },
+    {
+     "text": "Gravity pulls everything inwards, while the heat of nuclear fusion in the core pushes outwards.",
+     "start": 820.037500000001,
+     "end": 826.417250000001
+    },
+    {
+     "text": "But eventually, the fuel runs out. The heat fades. And gravity begins to win.",
+     "start": 826.757250000001,
+     "end": 832.4717083333344
+    }
+   ],
+   "end": 833.3217083333344
+  },
+  {
+   "scene": "white_dwarf",
+   "start": 833.3217083333344,
+   "sents": [
+    {
+     "text": "The core of the star collapses, squeezing its atoms closer and closer.",
+     "start": 833.3217083333344,
+     "end": 838.1729583333345
+    },
+    {
+     "text": "So what finally stops it? Not heat. Not the electric force.",
+     "start": 838.5129583333345,
+     "end": 842.6937916666678
+    },
+    {
+     "text": "It's Pauli's rule. The electrons are packed so tightly that they can't share states, and they push back.",
+     "start": 843.0337916666679,
+     "end": 849.6806666666679
+    },
+    {
+     "text": "The result is a white dwarf. Roughly the mass of the Sun, crushed into a ball about the size of the Earth.",
+     "start": 850.0206666666679,
+     "end": 857.1964166666679
+    },
+    {
+     "text": "A single teaspoon of it would weigh about as much as an elephant.",
+     "start": 857.536416666668,
+     "end": 861.780416666668
+    }
+   ],
+   "end": 862.630416666668
+  },
+  {
+   "scene": "chandrasekhar",
+   "start": 862.630416666668,
+   "sents": [
+    {
+     "text": "In 1930, a 19-year-old Indian student named Subrahmanyan Chandrasekhar was on a ship sailing from India to England.",
+     "start": 862.630416666668,
+     "end": 872.934541666668
+    },
+    {
+     "text": "During that voyage, he worked out something remarkable.",
+     "start": 873.274541666668,
+     "end": 876.8158750000014
+    },
+    {
+     "text": "Pauli's pressure has a limit.",
+     "start": 877.1558750000014,
+     "end": 879.4250833333348
+    },
+    {
+     "text": "If a dead star's core is more than about 1.4 times the mass of the Sun, even the electrons can't hold it up.",
+     "start": 879.7650833333348,
+     "end": 888.1565416666681
+    },
+    {
+     "text": "Decades later, that idea helped win him the Nobel Prize.",
+     "start": 888.4965416666681,
+     "end": 892.8602916666681
+    }
+   ],
+   "end": 893.7102916666681
+  },
+  {
+   "scene": "neutron_star",
+   "start": 893.7102916666681,
+   "sents": [
+    {
+     "text": "Beyond that limit, gravity crushes the electrons into the protons, turning them into neutrons.",
+     "start": 893.7102916666681,
+     "end": 899.9526250000015
+    },
+    {
+     "text": "The empty space inside the atoms is finally squeezed out.",
+     "start": 900.2926250000015,
+     "end": 904.7300833333348
+    },
+    {
+     "text": "What's left is a neutron star. More mass than the Sun, packed into a ball about twenty kilometres across. The size of a city.",
+     "start": 905.0700833333349,
+     "end": 913.9490833333349
+    },
+    {
+     "text": "A teaspoon of neutron star would weigh billions of tonnes.",
+     "start": 914.2890833333349,
+     "end": 918.3119583333349
+    },
+    {
+     "text": "And even here, what holds it up is partly the very same rule. Neutrons obey Pauli's principle too.",
+     "start": 918.651958333335,
+     "end": 925.899708333335
+    }
+   ],
+   "end": 926.749708333335
+  },
+  {
+   "scene": "sugar_callback",
+   "start": 926.749708333335,
+   "sents": [
+    {
+     "text": "This is the sugar cube idea, made real.",
+     "start": 926.749708333335,
+     "end": 929.7874166666683
+    },
+    {
+     "text": "A neutron star is what matter looks like when the emptiness is removed.",
+     "start": 930.1274166666683,
+     "end": 935.0328333333349
+    },
+    {
+     "text": "And if even that isn't enough to stop gravity, nothing can. The star collapses into a black hole.",
+     "start": 935.3728333333349,
+     "end": 941.9137916666683
+    }
+   ],
+   "end": 942.7637916666683
+  },
+  {
+   "scene": "glass_light",
+   "start": 942.7637916666683,
+   "sents": [
+    {
+     "text": "But here's another twist. For some things, you really are mostly empty.",
+     "start": 942.7637916666683,
+     "end": 947.737333333335
+    },
+    {
+     "text": "Light passes straight through glass, because the electrons in glass can't absorb visible light.",
+     "start": 948.077333333335,
+     "end": 954.427458333335
+    }
+   ],
+   "end": 955.2774583333351
+  },
+  {
+   "scene": "neutrinos",
+   "start": 955.2774583333351,
+   "sents": [
+    {
+     "text": "And then there are neutrinos. Ghostly particles made in huge numbers by the Sun.",
+     "start": 955.2774583333351,
+     "end": 960.9878750000017
+    },
+    {
+     "text": "Right now, around sixty billion of them are passing through every square centimetre of your body, every second.",
+     "start": 961.3278750000018,
+     "end": 968.4705833333351
+    },
+    {
+     "text": "Almost all of them pass straight through the entire Earth without hitting a thing.",
+     "start": 968.8105833333351,
+     "end": 973.8796666666684
+    },
+    {
+     "text": "Neutrinos don't feel the electric force, so electron clouds mean nothing to them.",
+     "start": 974.2196666666684,
+     "end": 979.9590416666684
+    },
+    {
+     "text": "For a neutrino, a wall really is almost entirely empty.",
+     "start": 980.2990416666685,
+     "end": 984.6012916666684
+    }
+   ],
+   "end": 985.4512916666685
+  },
+  {
+   "scene": "who_asks",
+   "start": 985.4512916666685,
+   "sents": [
+    {
+     "text": "So solid isn't something a wall simply is.",
+     "start": 985.4512916666685,
+     "end": 988.9451666666685
+    },
+    {
+     "text": "It depends on who is asking.",
+     "start": 989.2851666666685,
+     "end": 991.6390000000018
+    }
+   ],
+   "end": 992.4890000000019
+  },
+  {
+   "scene": "tunnel_intro",
+   "start": 992.4890000000019,
+   "sents": [
+    {
+     "text": "So could you ever walk through a wall?",
+     "start": 992.4890000000019,
+     "end": 994.9185000000018
+    },
+    {
+     "text": "Quantum mechanics has one more surprise. It's called tunnelling.",
+     "start": 995.2585000000018,
+     "end": 999.5176666666686
+    },
+    {
+     "text": "A particle facing a barrier it doesn't have enough energy to cross can sometimes simply appear on the other side.",
+     "start": 999.8576666666686,
+     "end": 1007.7276250000019
+    }
+   ],
+   "end": 1008.577625000002
+  },
+  {
+   "scene": "tunnel_real",
+   "start": 1008.577625000002,
+   "sents": [
+    {
+     "text": "This isn't science fiction. It happens all the time.",
+     "start": 1008.577625000002,
+     "end": 1012.3356666666687
+    },
+    {
+     "text": "The Sun shines because protons in its core tunnel close enough to each other to fuse.",
+     "start": 1012.6756666666687,
+     "end": 1018.5781666666687
+    },
+    {
+     "text": "And the memory chips in your phone store information using electrons that tunnel through thin barriers.",
+     "start": 1018.9181666666688,
+     "end": 1025.8614166666687
+    }
+   ],
+   "end": 1026.7114166666686
+  },
+  {
+   "scene": "tunnel_you",
+   "start": 1026.7114166666686,
+   "sents": [
+    {
+     "text": "But the chance of tunnelling drops dramatically as things get heavier and barriers get thicker.",
+     "start": 1026.7114166666686,
+     "end": 1032.5711666666687
+    },
+    {
+     "text": "For a single electron, it's routine.",
+     "start": 1032.9111666666686,
+     "end": 1035.6565833333352
+    },
+    {
+     "text": "For you, every one of your octillions of particles would have to tunnel at once, in exactly the right way.",
+     "start": 1035.9965833333351,
+     "end": 1042.9234583333352
+    },
+    {
+     "text": "You could walk into a wall every second since the Big Bang, and you would almost certainly never pass through even once.",
+     "start": 1043.2634583333352,
+     "end": 1050.7810000000018
+    },
+    {
+     "text": "So, technically, the chance isn't zero. But in practice, it's never going to happen.",
+     "start": 1051.1210000000017,
+     "end": 1057.143708333335
+    }
+   ],
+   "end": 1057.993708333335
+  },
+  {
+   "scene": "recap",
+   "start": 1057.993708333335,
+   "sents": [
+    {
+     "text": "So let's bring it all together.",
+     "start": 1057.993708333335,
+     "end": 1059.957708333335
+    },
+    {
+     "text": "Rutherford showed that atoms are almost entirely empty, with a tiny nucleus at the centre.",
+     "start": 1060.2977083333349,
+     "end": 1066.7673333333348
+    },
+    {
+     "text": "Quantum mechanics showed that electrons are spread out clouds, kept from collapsing by the uncertainty principle.",
+     "start": 1067.1073333333347,
+     "end": 1074.7128333333346
+    },
+    {
+     "text": "The electric force pushes those clouds apart, but on its own, it can't keep matter stable.",
+     "start": 1075.0528333333345,
+     "end": 1081.1180000000013
+    },
+    {
+     "text": "The missing piece is Pauli's exclusion principle. Electrons refuse to share the same state, and that refusal is what makes matter take up space.",
+     "start": 1081.4580000000012,
+     "end": 1091.7246666666679
+    },
+    {
+     "text": "The same rule holds up white dwarfs, until Chandrasekhar's limit is broken and neutron stars are born.",
+     "start": 1092.0646666666678,
+     "end": 1099.2749166666679
+    }
+   ],
+   "end": 1100.1249166666678
+  },
+  {
+   "scene": "outro",
+   "start": 1100.1249166666678,
+   "sents": [
+    {
+     "text": "Here's a thought to leave you with.",
+     "start": 1100.1249166666678,
+     "end": 1102.2434583333345
+    },
+    {
+     "text": "The next time you rest your hand on a table, remember what's really happening.",
+     "start": 1102.5834583333344,
+     "end": 1107.213500000001
+    },
+    {
+     "text": "Not solid stuff meeting solid stuff. But clouds of almost nothing, obeying a rule.",
+     "start": 1107.553500000001,
+     "end": 1113.4913333333343
+    },
+    {
+     "text": "The solidity of the world isn't made of matter. It's made of rules.",
+     "start": 1113.8313333333342,
+     "end": 1118.3834583333341
+    },
+    {
+     "text": "If you enjoyed this, subscribe to Quarklight for more. Thanks for watching. See you next time.",
+     "start": 1118.723458333334,
+     "end": 1124.7458750000008
+    }
+   ],
+   "end": 1125.0858750000007
+  }
+ ]
+}
