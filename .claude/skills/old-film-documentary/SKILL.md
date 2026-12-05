@@ -47,7 +47,7 @@ Work in a new folder `videos/<slug>/` (or top-level `<slug>/` like `giant/`). `S
    `nohup bash -c 'python3 tools/render.py plan/edl.json render_parts --jobs 4 && cd render_parts && ffmpeg -y -f concat -safe 0 -i list.txt -c copy video_only.mp4 && cd .. && ffmpeg -y -i render_parts/video_only.mp4 -i mix.wav -map 0:v -map 1:a -c:v copy -c:a aac -b:a 192k -shortest -movflags +faststart <slug>_FULL.mp4 && echo RENDER_OK' > render.log 2>&1 &`
    ("Broken pipe" lines in the log are harmless.)
 
-8. **Thumbnail**: `python3 tools/thumbnail.py ai/thumb2_0.png thumbnail_1920x1080.jpg 1927` (big year at the bottom, sepia; same look as the channel).
+8. **Thumbnail** (the style the user likes): `cp $SKILL/fonts_anton.ttf . && python3 tools/thumb_style.py ai/<scariest-find>.png ai/<main-man-portrait>.png ai/<setting>.png "WHAT WAS IN" "HIS ARMS?" thumbnail_1920x1080.jpg`. This gives the inset with the orange frame top-left (use an image from the video), a big white line plus an orange line of curiosity text drawn from the script, the main character on the right, and a film finish so it does not look AI.
 
 9. **Deliver** (phone-safe: the user's app shows "failed" for files over about 90 MB):
    `ffmpeg -y -i <slug>_FULL.mp4 -vf "scale=854:480,hqdn3d=3:3:5:5" -c:v libx264 -preset slow -profile:v main -b:v 160k -maxrate 210k -bufsize 400k -c:a aac -b:a 40k -ac 1 -movflags +faststart <Title_Words>_FINAL.mp4` → about 70 MB for 47 min.
