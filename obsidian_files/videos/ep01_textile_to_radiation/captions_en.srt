@@ -1,0 +1,3176 @@
+1
+00:00:00,600 --> 00:00:02,227
+These are iodine tablets.
+
+2
+00:00:02,547 --> 00:00:03,605
+In early November,
+
+3
+00:00:03,605 --> 00:00:06,075
+an official in Iran's health ministry told
+
+4
+00:00:06,075 --> 00:00:08,133
+The Times of London they were being
+
+5
+00:00:08,133 --> 00:00:10,720
+handed out near the country's nuclear sites.
+
+6
+00:00:11,340 --> 00:00:12,565
+A few days earlier,
+
+7
+00:00:12,565 --> 00:00:15,144
+Iranian state media had published a film
+
+8
+00:00:15,144 --> 00:00:17,658
+teaching families how to live through a
+
+9
+00:00:17,658 --> 00:00:18,818
+nuclear explosion.
+
+10
+00:00:19,138 --> 00:00:20,032
+Get inside.
+
+11
+00:00:20,352 --> 00:00:21,343
+Stay inside.
+
+12
+00:00:21,663 --> 00:00:22,818
+Wait at least a day.
+
+13
+00:00:23,438 --> 00:00:25,149
+Those tablets block one thing.
+
+14
+00:00:25,469 --> 00:00:26,942
+Radioactive iodine.
+
+15
+00:00:27,262 --> 00:00:29,102
+And it's made in only two places.
+
+16
+00:00:29,422 --> 00:00:30,942
+Inside a nuclear reactor.
+
+17
+00:00:31,262 --> 00:00:32,863
+Or in a nuclear explosion.
+
+18
+00:00:33,483 --> 00:00:35,874
+Now go roughly 1,600 kilometers west,
+
+19
+00:00:35,874 --> 00:00:37,812
+to a fenced patch of the Negev
+
+20
+00:00:37,812 --> 00:00:39,880
+Desert with a silver dome in the
+
+21
+00:00:39,880 --> 00:00:40,720
+middle of it.
+
+22
+00:00:41,340 --> 00:00:44,299
+In March, two Iranian ballistic missiles got
+
+23
+00:00:44,299 --> 00:00:47,056
+through Israel's air defenses and hit the
+
+24
+00:00:47,056 --> 00:00:48,132
+towns beside it,
+
+25
+00:00:48,132 --> 00:00:49,208
+Dimona and Arad.
+
+26
+00:00:49,528 --> 00:00:51,897
+About 180 people were wounded.
+
+27
+00:00:52,517 --> 00:00:55,459
+Within hours, the UN's nuclear watchdog issued
+
+28
+00:00:55,459 --> 00:00:56,226
+a statement.
+
+29
+00:00:56,546 --> 00:00:57,913
+It wasn't about the towns.
+
+30
+00:00:58,233 --> 00:00:59,390
+It was about the dome.
+
+31
+00:00:59,710 --> 00:01:01,325
+No indication of damage.
+
+32
+00:01:01,645 --> 00:01:03,335
+No abnormal radiation.
+
+33
+00:01:03,955 --> 00:01:06,778
+In 1960, an Israeli official flying over
+
+34
+00:01:06,778 --> 00:01:09,249
+that same spot in a helicopter told
+
+35
+00:01:09,249 --> 00:01:12,355
+the American ambassador what was being built
+
+36
+00:01:12,355 --> 00:01:13,131
+down there.
+
+37
+00:01:13,451 --> 00:01:14,543
+A textile plant.
+
+38
+00:01:15,163 --> 00:01:16,318
+So, two countries.
+
+39
+00:01:16,638 --> 00:01:17,949
+Two holes in the ground.
+
+40
+00:01:18,269 --> 00:01:20,617
+One spent sixty years making sure nobody
+
+41
+00:01:20,617 --> 00:01:22,495
+could prove what was underneath.
+
+42
+00:01:22,815 --> 00:01:24,906
+The other is teaching its people to
+
+43
+00:01:24,906 --> 00:01:26,996
+survive whatever might land on top.
+
+44
+00:01:27,616 --> 00:01:29,238
+This is the story of both,
+
+45
+00:01:29,238 --> 00:01:30,486
+one level at a time.
+
+46
+00:01:30,806 --> 00:01:31,945
+What the record says,
+
+47
+00:01:31,945 --> 00:01:32,758
+where it stops,
+
+48
+00:01:32,758 --> 00:01:34,439
+and what has never been proven.
+
+49
+00:01:34,759 --> 00:01:35,909
+What you make of it is up
+
+50
+00:01:35,909 --> 00:01:36,231
+to you.
+
+51
+00:01:43,451 --> 00:01:45,041
+It begins with a war that went
+
+52
+00:01:45,041 --> 00:01:45,359
+wrong.
+
+53
+00:01:45,679 --> 00:01:47,006
+In 1956, Israel,
+
+54
+00:01:47,006 --> 00:01:50,572
+France and Britain moved against Egypt over
+
+55
+00:01:50,572 --> 00:01:51,816
+the Suez Canal.
+
+56
+00:01:52,136 --> 00:01:54,848
+Within days, Washington and Moscow forced all
+
+57
+00:01:54,848 --> 00:01:56,053
+three to stand down.
+
+58
+00:01:56,673 --> 00:01:58,953
+France walked away feeling it owed Israel.
+
+59
+00:01:59,273 --> 00:01:59,975
+A year later,
+
+60
+00:01:59,975 --> 00:02:02,189
+the two countries signed a secret nuclear
+
+61
+00:02:02,189 --> 00:02:02,729
+agreement.
+
+62
+00:02:03,049 --> 00:02:04,937
+France would help build a reactor in
+
+63
+00:02:04,937 --> 00:02:05,462
+the Negev.
+
+64
+00:02:06,082 --> 00:02:08,486
+Historians say there were also plans for
+
+65
+00:02:08,486 --> 00:02:10,109
+something deep underground.
+
+66
+00:02:10,429 --> 00:02:12,007
+Something nobody wrote down.
+
+67
+00:02:12,627 --> 00:02:15,505
+Construction began in 1958.
+
+68
+00:02:15,825 --> 00:02:16,765
+By one account,
+
+69
+00:02:16,765 --> 00:02:19,772
+the reactor tank crossed French customs declared
+
+70
+00:02:19,772 --> 00:02:22,154
+as equipment for a desalination plant,
+
+71
+00:02:22,154 --> 00:02:23,720
+headed for Latin America.
+
+72
+00:02:24,340 --> 00:02:26,211
+The Americans were slow to notice.
+
+73
+00:02:26,531 --> 00:02:29,484
+A former CIA photo analyst later said
+
+74
+00:02:29,484 --> 00:02:32,198
+U-2 pictures of the dig were shown
+
+75
+00:02:32,198 --> 00:02:34,753
+to President Eisenhower in 1958,
+
+76
+00:02:34,753 --> 00:02:36,270
+and nobody reacted.
+
+77
+00:02:36,590 --> 00:02:37,625
+That's his account.
+
+78
+00:02:37,945 --> 00:02:39,522
+No document confirms it.
+
+79
+00:02:40,142 --> 00:02:41,178
+In June 1959,
+
+80
+00:02:41,178 --> 00:02:44,046
+the US embassy in Oslo reported that
+
+81
+00:02:44,046 --> 00:02:47,152
+Norway would send Israel twenty tons of
+
+82
+00:02:47,152 --> 00:02:50,339
+heavy water, exactly what a reactor like
+
+83
+00:02:50,339 --> 00:02:51,374
+this runs on.
+
+84
+00:02:51,694 --> 00:02:53,753
+That message got lost in the government
+
+85
+00:02:53,753 --> 00:02:54,915
+for a year and a half.
+
+86
+00:02:55,535 --> 00:02:57,084
+Then came the helicopter.
+
+87
+00:02:57,404 --> 00:02:58,844
+1960.
+
+88
+00:02:59,164 --> 00:03:00,714
+The American ambassador,
+
+89
+00:03:00,714 --> 00:03:03,038
+Ogden Reid, is flying over the Negev
+
+90
+00:03:03,038 --> 00:03:05,750
+with an Israeli official named Addy Cohen.
+
+91
+00:03:06,070 --> 00:03:08,237
+Below them, a huge construction site.
+
+92
+00:03:08,557 --> 00:03:10,234
+Cohen says it's a textile plant.
+
+93
+00:03:10,854 --> 00:03:12,971
+Years later, Cohen admitted he made it
+
+94
+00:03:12,971 --> 00:03:13,807
+up on the spot.
+
+95
+00:03:14,127 --> 00:03:15,075
+It was not planned,
+
+96
+00:03:15,075 --> 00:03:15,474
+he said.
+
+97
+00:03:15,794 --> 00:03:16,628
+But it stuck.
+
+98
+00:03:17,248 --> 00:03:18,111
+Not for long.
+
+99
+00:03:18,431 --> 00:03:20,691
+On the 8th of December 1960,
+
+100
+00:03:20,691 --> 00:03:23,273
+the CIA gave the White House its
+
+101
+00:03:23,273 --> 00:03:23,918
+verdict.
+
+102
+00:03:24,238 --> 00:03:26,380
+A reactor complex near Beersheba,
+
+103
+00:03:26,380 --> 00:03:29,170
+and plutonium production for weapons was at
+
+104
+00:03:29,170 --> 00:03:30,727
+least one major purpose.
+
+105
+00:03:31,347 --> 00:03:32,494
+The story changed.
+
+106
+00:03:32,814 --> 00:03:35,709
+Now it was a metallurgical research installation.
+
+107
+00:03:36,329 --> 00:03:37,916
+On the 21st of December,
+
+108
+00:03:37,916 --> 00:03:41,620
+Prime Minister Ben-Gurion finally acknowledged the place
+
+109
+00:03:41,620 --> 00:03:42,545
+in parliament.
+
+110
+00:03:42,865 --> 00:03:43,966
+A research reactor,
+
+111
+00:03:43,966 --> 00:03:45,240
+he said, for industry,
+
+112
+00:03:45,240 --> 00:03:47,093
+agriculture, health and science.
+
+113
+00:03:47,713 --> 00:03:50,280
+The State Department complained of a clearly
+
+114
+00:03:50,280 --> 00:03:51,680
+apparent lack of candor.
+
+115
+00:03:52,000 --> 00:03:53,030
+That's level one.
+
+116
+00:03:53,350 --> 00:03:55,533
+The part they were eventually willing to
+
+117
+00:03:55,533 --> 00:03:56,024
+show you.
+
+118
+00:03:59,644 --> 00:04:01,078
+But a reactor is hungry,
+
+119
+00:04:01,078 --> 00:04:02,870
+and you can't just buy what it
+
+120
+00:04:02,870 --> 00:04:03,169
+eats.
+
+121
+00:04:03,489 --> 00:04:04,698
+Uranium is tracked,
+
+122
+00:04:04,698 --> 00:04:05,461
+and counted.
+
+123
+00:04:05,781 --> 00:04:06,955
+So, three stories.
+
+124
+00:04:07,275 --> 00:04:09,253
+Israel has never said what they add
+
+125
+00:04:09,253 --> 00:04:09,592
+up to.
+
+126
+00:04:10,212 --> 00:04:11,472
+Story one is a ship.
+
+127
+00:04:11,792 --> 00:04:13,950
+November 1968.
+
+128
+00:04:14,270 --> 00:04:16,677
+Two hundred tons of uranium ore are
+
+129
+00:04:16,677 --> 00:04:19,083
+loaded onto a freighter in Antwerp,
+
+130
+00:04:19,083 --> 00:04:20,733
+in drums marked PLUMBAT,
+
+131
+00:04:20,733 --> 00:04:22,864
+a dull word for a lead product.
+
+132
+00:04:23,184 --> 00:04:25,156
+On paper, it's headed for a paint
+
+133
+00:04:25,156 --> 00:04:26,172
+company in Italy.
+
+134
+00:04:26,792 --> 00:04:28,559
+The ship, the Scheersberg A,
+
+135
+00:04:28,559 --> 00:04:30,706
+had just been bought by a Liberian
+
+136
+00:04:30,706 --> 00:04:32,473
+company that barely existed.
+
+137
+00:04:32,793 --> 00:04:34,995
+It sailed for Genoa on the 17th
+
+138
+00:04:34,995 --> 00:04:35,847
+of November.
+
+139
+00:04:36,167 --> 00:04:37,323
+It never got there.
+
+140
+00:04:37,943 --> 00:04:39,568
+Weeks later, it turned up in a
+
+141
+00:04:39,568 --> 00:04:40,381
+port in Turkey.
+
+142
+00:04:40,701 --> 00:04:41,643
+A different crew.
+
+143
+00:04:41,963 --> 00:04:42,836
+No cargo.
+
+144
+00:04:43,156 --> 00:04:44,816
+Pages missing from the log.
+
+145
+00:04:45,436 --> 00:04:47,646
+The story that came out nine years
+
+146
+00:04:47,646 --> 00:04:50,052
+later: the drums were moved at night,
+
+147
+00:04:50,052 --> 00:04:50,962
+east of Crete,
+
+148
+00:04:50,962 --> 00:04:52,328
+onto an Israeli ship.
+
+149
+00:04:52,648 --> 00:04:54,316
+Israel said nothing at first.
+
+150
+00:04:54,636 --> 00:04:55,697
+Then it denied it.
+
+151
+00:04:56,317 --> 00:04:57,188
+Story two.
+
+152
+00:04:57,508 --> 00:04:59,922
+Apollo, a small town outside Pittsburgh.
+
+153
+00:05:00,242 --> 00:05:01,152
+In the 1960s,
+
+154
+00:05:01,152 --> 00:05:04,299
+a company there called NUMEC processed highly
+
+155
+00:05:04,299 --> 00:05:05,488
+enriched uranium.
+
+156
+00:05:05,808 --> 00:05:06,668
+Bomb-grade.
+
+157
+00:05:07,288 --> 00:05:10,838
+In 1965, federal auditors came up short.
+
+158
+00:05:11,158 --> 00:05:12,818
+More than two hundred pounds,
+
+159
+00:05:12,818 --> 00:05:13,504
+unexplained.
+
+160
+00:05:13,824 --> 00:05:15,329
+And the total kept growing.
+
+161
+00:05:15,949 --> 00:05:18,409
+In 1968, the CIA director asked the
+
+162
+00:05:18,409 --> 00:05:22,345
+Attorney General to investigate the company's president,
+
+163
+00:05:22,345 --> 00:05:24,735
+Zalman Shapiro, and in particular,
+
+164
+00:05:24,735 --> 00:05:27,616
+the nature and extent of his relationship
+
+165
+00:05:27,616 --> 00:05:29,725
+with the government of Israel.
+
+166
+00:05:30,345 --> 00:05:33,028
+That September, four Israelis toured the plant.
+
+167
+00:05:33,348 --> 00:05:34,990
+One was listed as a chemist.
+
+168
+00:05:35,310 --> 00:05:36,351
+Rafi Eitan.
+
+169
+00:05:36,671 --> 00:05:38,884
+Years later, he was exposed as the
+
+170
+00:05:38,884 --> 00:05:40,705
+handler of Jonathan Pollard,
+
+171
+00:05:40,705 --> 00:05:42,918
+the American who spied for Israel.
+
+172
+00:05:43,538 --> 00:05:44,620
+Now, the other side.
+
+173
+00:05:44,940 --> 00:05:49,180
+The FBI dropped its investigation in 1969.
+
+174
+00:05:49,500 --> 00:05:51,166
+Shapiro was never charged,
+
+175
+00:05:51,166 --> 00:05:52,961
+and denied it until he died.
+
+176
+00:05:53,281 --> 00:05:56,060
+A national security adviser wrote there was
+
+177
+00:05:56,060 --> 00:05:58,193
+no evidence to prove a diversion.
+
+178
+00:05:58,813 --> 00:06:01,434
+Agencies under four presidents looked at it.
+
+179
+00:06:01,754 --> 00:06:03,948
+None of them ever fully accounted for
+
+180
+00:06:03,948 --> 00:06:04,719
+that uranium.
+
+181
+00:06:05,339 --> 00:06:07,165
+Story three goes through Hollywood.
+
+182
+00:06:07,485 --> 00:06:11,103
+In 1985, a California engineer was indicted
+
+183
+00:06:11,103 --> 00:06:14,553
+for shipping about 800 krytrons to Israel
+
+184
+00:06:14,553 --> 00:06:16,068
+without a license.
+
+185
+00:06:16,388 --> 00:06:18,587
+A krytron is an ultra-fast switch.
+
+186
+00:06:18,907 --> 00:06:20,001
+One possible use:
+
+187
+00:06:20,001 --> 00:06:21,803
+triggering a nuclear weapon.
+
+188
+00:06:22,423 --> 00:06:23,913
+He ran for sixteen years,
+
+189
+00:06:23,913 --> 00:06:25,641
+until he was caught in Spain.
+
+190
+00:06:25,961 --> 00:06:27,980
+Israel returned most of the switches,
+
+191
+00:06:27,980 --> 00:06:29,836
+and said they were never meant for
+
+192
+00:06:29,836 --> 00:06:30,273
+weapons.
+
+193
+00:06:30,893 --> 00:06:33,629
+The company that received them was reported
+
+194
+00:06:33,629 --> 00:06:35,347
+to belong to Arnon Milchan,
+
+195
+00:06:35,347 --> 00:06:38,019
+the producer behind Pretty Woman and Fight
+
+196
+00:06:38,019 --> 00:06:38,337
+Club.
+
+197
+00:06:38,657 --> 00:06:41,815
+In 2013, he confirmed on Israeli television
+
+198
+00:06:41,815 --> 00:06:45,119
+that he'd worked for Israeli intelligence for
+
+199
+00:06:45,119 --> 00:06:45,560
+years.
+
+200
+00:06:45,880 --> 00:06:47,144
+I did it for my country,
+
+201
+00:06:47,144 --> 00:06:47,566
+he said.
+
+202
+00:06:48,186 --> 00:06:48,811
+A ship.
+
+203
+00:06:49,131 --> 00:06:49,861
+A town.
+
+204
+00:06:50,181 --> 00:06:51,319
+A movie producer.
+
+205
+00:06:51,639 --> 00:06:53,363
+None of it was ever proven in
+
+206
+00:06:53,363 --> 00:06:53,719
+court.
+
+207
+00:06:54,039 --> 00:06:56,026
+Either way, somebody still had to get
+
+208
+00:06:56,026 --> 00:06:57,422
+it all past the Americans.
+
+209
+00:07:01,042 --> 00:07:01,875
+John F.
+
+210
+00:07:02,195 --> 00:07:04,464
+Kennedy took the spread of nuclear weapons
+
+211
+00:07:04,464 --> 00:07:06,787
+personally, and pushed harder on this place
+
+212
+00:07:06,787 --> 00:07:08,137
+than any president since.
+
+213
+00:07:08,457 --> 00:07:11,749
+The first American visit came in May
+
+214
+00:07:11,749 --> 00:07:12,206
+1961.
+
+215
+00:07:12,526 --> 00:07:14,389
+They were told it was for training,
+
+216
+00:07:14,389 --> 00:07:15,773
+for nuclear power someday.
+
+217
+00:07:16,093 --> 00:07:17,579
+They found nothing alarming.
+
+218
+00:07:18,199 --> 00:07:19,883
+Kennedy wanted real access.
+
+219
+00:07:20,203 --> 00:07:22,303
+On the 15th of June 1963,
+
+220
+00:07:22,303 --> 00:07:25,915
+he sent Ben-Gurion his toughest letter yet.
+
+221
+00:07:26,235 --> 00:07:27,495
+Visits twice a year,
+
+222
+00:07:27,495 --> 00:07:30,140
+or America's commitment to Israel could be
+
+223
+00:07:30,140 --> 00:07:31,526
+seriously jeopardized.
+
+224
+00:07:32,146 --> 00:07:32,893
+The next day,
+
+225
+00:07:32,893 --> 00:07:35,018
+before the letter could be delivered,
+
+226
+00:07:35,018 --> 00:07:37,201
+Ben-Gurion announced he was resigning.
+
+227
+00:07:37,521 --> 00:07:38,703
+He never received it.
+
+228
+00:07:39,323 --> 00:07:41,582
+Kennedy sent the same message to the
+
+229
+00:07:41,582 --> 00:07:42,775
+new prime minister,
+
+230
+00:07:42,775 --> 00:07:44,971
+Levi Eshkol, who agreed to a visit.
+
+231
+00:07:45,291 --> 00:07:46,368
+Three months later,
+
+232
+00:07:46,368 --> 00:07:48,011
+Kennedy was killed in Dallas.
+
+233
+00:07:48,331 --> 00:07:50,571
+People online connect those two things.
+
+234
+00:07:50,891 --> 00:07:53,201
+Nothing in the declassified record does.
+
+235
+00:07:53,821 --> 00:07:56,468
+So the inspections happened under Lyndon Johnson.
+
+236
+00:07:56,788 --> 00:07:58,417
+And this is where it gets strange.
+
+237
+00:07:58,737 --> 00:07:59,837
+Weeks of notice.
+
+238
+00:08:00,157 --> 00:08:01,049
+Short visits.
+
+239
+00:08:01,369 --> 00:08:03,651
+In 1964, one day.
+
+240
+00:08:03,971 --> 00:08:05,296
+About eleven hours.
+
+241
+00:08:05,916 --> 00:08:07,978
+According to the journalist Seymour Hersh,
+
+242
+00:08:07,978 --> 00:08:09,549
+they were walking through a set.
+
+243
+00:08:09,869 --> 00:08:11,155
+A fake control room,
+
+244
+00:08:11,155 --> 00:08:13,725
+with false panels and gauges showing the
+
+245
+00:08:13,725 --> 00:08:16,489
+reactor running at exactly the power Israel
+
+246
+00:08:16,489 --> 00:08:17,003
+claimed.
+
+247
+00:08:17,623 --> 00:08:19,057
+Technicians rehearsed in it.
+
+248
+00:08:19,377 --> 00:08:21,760
+Others report the elevators leading down were
+
+249
+00:08:21,760 --> 00:08:22,449
+bricked over.
+
+250
+00:08:23,069 --> 00:08:24,899
+The Americans wrote down what they were
+
+251
+00:08:24,899 --> 00:08:25,181
+shown.
+
+252
+00:08:25,501 --> 00:08:29,593
+1964, all significant facilities inspected.
+
+253
+00:08:29,913 --> 00:08:33,799
+1965, no near-term possibility of a weapons
+
+254
+00:08:33,799 --> 00:08:34,522
+program.
+
+255
+00:08:34,842 --> 00:08:38,876
+April 1967, no reprocessing plant in existence,
+
+256
+00:08:38,876 --> 00:08:40,764
+or under construction.
+
+257
+00:08:41,384 --> 00:08:42,682
+About a month later,
+
+258
+00:08:42,682 --> 00:08:43,719
+with war coming,
+
+259
+00:08:43,719 --> 00:08:46,703
+Israel secretly assembled two or three nuclear
+
+260
+00:08:46,703 --> 00:08:47,222
+devices.
+
+261
+00:08:47,542 --> 00:08:50,194
+That's according to historians Avner Cohen and
+
+262
+00:08:50,194 --> 00:08:50,944
+William Burr.
+
+263
+00:08:51,564 --> 00:08:54,450
+A retired Israeli general later described a
+
+264
+00:08:54,450 --> 00:08:56,061
+plan to set one off on a
+
+265
+00:08:56,061 --> 00:08:57,739
+mountaintop in the Sinai,
+
+266
+00:08:57,739 --> 00:08:58,612
+as a warning.
+
+267
+00:08:58,932 --> 00:09:00,557
+The war ended in six days,
+
+268
+00:09:00,557 --> 00:09:01,932
+and it never happened.
+
+269
+00:09:02,252 --> 00:09:04,224
+It has never been officially confirmed.
+
+270
+00:09:04,844 --> 00:09:06,476
+So, were the inspectors fooled?
+
+271
+00:09:06,796 --> 00:09:07,425
+Clearly.
+
+272
+00:09:07,745 --> 00:09:10,320
+But the historians who published these files
+
+273
+00:09:10,320 --> 00:09:13,304
+titled one collection Duplicity and Self-Deception.
+
+274
+00:09:13,624 --> 00:09:15,311
+That second word is the one to
+
+275
+00:09:15,311 --> 00:09:15,817
+sit with.
+
+276
+00:09:16,137 --> 00:09:18,010
+How badly did anyone want to find
+
+277
+00:09:18,010 --> 00:09:18,181
+it?
+
+278
+00:09:18,801 --> 00:09:19,531
+Quick one.
+
+279
+00:09:19,851 --> 00:09:22,216
+Most people watching files like this aren't
+
+280
+00:09:22,216 --> 00:09:22,821
+subscribed.
+
+281
+00:09:23,141 --> 00:09:24,697
+If this is worth your time,
+
+282
+00:09:24,697 --> 00:09:25,851
+subscribing is free.
+
+283
+00:09:26,171 --> 00:09:27,853
+It's how the next file finds you.
+
+284
+00:09:28,173 --> 00:09:30,363
+Next level down is where the Americans
+
+285
+00:09:30,363 --> 00:09:31,228
+stopped asking.
+
+286
+00:09:34,848 --> 00:09:38,219
+By 1968, the CIA was convinced Israel
+
+287
+00:09:38,219 --> 00:09:39,403
+had the bomb.
+
+288
+00:09:39,723 --> 00:09:42,754
+That year, the Non-Proliferation Treaty opened for
+
+289
+00:09:42,754 --> 00:09:43,420
+signatures.
+
+290
+00:09:43,740 --> 00:09:44,935
+Israel didn't sign.
+
+291
+00:09:45,255 --> 00:09:46,261
+It still hasn't.
+
+292
+00:09:46,881 --> 00:09:49,328
+On the 26th of September 1969,
+
+293
+00:09:49,328 --> 00:09:52,428
+Richard Nixon and Golda Meir met alone
+
+294
+00:09:52,428 --> 00:09:53,978
+at the White House.
+
+295
+00:09:54,298 --> 00:09:55,912
+There is no record of what they
+
+296
+00:09:55,912 --> 00:09:56,173
+said.
+
+297
+00:09:56,793 --> 00:09:59,665
+What historians piece together is an understanding.
+
+298
+00:09:59,985 --> 00:10:01,114
+Israel doesn't test,
+
+299
+00:10:01,114 --> 00:10:02,299
+and doesn't announce.
+
+300
+00:10:02,619 --> 00:10:04,169
+America stops the visits,
+
+301
+00:10:04,169 --> 00:10:06,278
+and stops pressing Israel to sign.
+
+302
+00:10:06,898 --> 00:10:09,264
+A draft memo from Kissinger had warned
+
+303
+00:10:09,264 --> 00:10:12,004
+that public knowledge is almost as dangerous
+
+304
+00:10:12,004 --> 00:10:13,312
+as possession itself.
+
+305
+00:10:13,632 --> 00:10:15,367
+The inspections ended that year.
+
+306
+00:10:15,687 --> 00:10:16,899
+They've never come back.
+
+307
+00:10:17,519 --> 00:10:20,977
+In 1974, a top-secret US estimate said
+
+308
+00:10:20,977 --> 00:10:21,979
+it plainly.
+
+309
+00:10:22,299 --> 00:10:25,036
+Israel already has produced nuclear weapons.
+
+310
+00:10:25,356 --> 00:10:28,693
+In 1978, the CIA released that page
+
+311
+00:10:28,693 --> 00:10:29,741
+by mistake.
+
+312
+00:10:30,361 --> 00:10:32,198
+Israel's line: it will not be the
+
+313
+00:10:32,198 --> 00:10:34,592
+first to introduce nuclear weapons into the
+
+314
+00:10:34,592 --> 00:10:35,260
+Middle East.
+
+315
+00:10:35,580 --> 00:10:37,151
+But what does introduce mean?
+
+316
+00:10:37,471 --> 00:10:39,677
+To Israel, a test or an announcement.
+
+317
+00:10:39,997 --> 00:10:41,723
+To one American negotiator,
+
+318
+00:10:41,723 --> 00:10:42,810
+having the parts.
+
+319
+00:10:43,130 --> 00:10:44,768
+Both definitions survived.
+
+320
+00:10:45,388 --> 00:10:48,845
+Then, the 22nd of September 1979.
+
+321
+00:10:49,165 --> 00:10:51,315
+An American satellite called Vela,
+
+322
+00:10:51,315 --> 00:10:53,591
+built to catch secret nuclear tests,
+
+323
+00:10:53,591 --> 00:10:55,994
+recorded a double flash over the ocean
+
+324
+00:10:55,994 --> 00:10:58,271
+between South Africa and Antarctica.
+
+325
+00:10:58,891 --> 00:11:02,077
+Vela satellites had recorded forty-one double flashes
+
+326
+00:11:02,077 --> 00:11:03,160
+before that night.
+
+327
+00:11:03,480 --> 00:11:05,612
+Every single one had been a nuclear
+
+328
+00:11:05,612 --> 00:11:05,917
+test.
+
+329
+00:11:06,537 --> 00:11:08,234
+A White House panel said it was
+
+330
+00:11:08,234 --> 00:11:10,696
+probably a tiny meteor hitting the satellite.
+
+331
+00:11:11,016 --> 00:11:12,464
+But five months later,
+
+332
+00:11:12,464 --> 00:11:14,702
+Jimmy Carter wrote in his diary of
+
+333
+00:11:14,702 --> 00:11:17,466
+a growing belief among his scientists that
+
+334
+00:11:17,466 --> 00:11:20,164
+the Israelis did indeed conduct a nuclear
+
+335
+00:11:20,164 --> 00:11:20,493
+test.
+
+336
+00:11:21,113 --> 00:11:24,648
+Decades later, researchers found radioactive iodine in
+
+337
+00:11:24,648 --> 00:11:26,808
+the thyroids of Australian sheep,
+
+338
+00:11:26,808 --> 00:11:29,230
+consistent with a blast on that date.
+
+339
+00:11:29,550 --> 00:11:30,933
+Remember that substance.
+
+340
+00:11:31,253 --> 00:11:32,168
+It comes back.
+
+341
+00:11:32,488 --> 00:11:34,645
+No country has ever claimed that flash.
+
+342
+00:11:35,265 --> 00:11:37,251
+So why would a president write that,
+
+343
+00:11:37,251 --> 00:11:38,741
+and never say it in public?
+
+344
+00:11:39,061 --> 00:11:41,964
+Critics point to a 1976 law restricting
+
+345
+00:11:41,964 --> 00:11:45,314
+aid to countries that acquire this technology
+
+346
+00:11:45,314 --> 00:11:48,813
+outside inspections, unless a president signs a
+
+347
+00:11:48,813 --> 00:11:49,334
+waiver.
+
+348
+00:11:49,954 --> 00:11:51,479
+And according to The New Yorker,
+
+349
+00:11:51,479 --> 00:11:52,289
+there's a letter.
+
+350
+00:11:52,609 --> 00:11:54,938
+Bill Clinton, 1998.
+
+351
+00:11:55,258 --> 00:11:56,347
+George W.
+
+352
+00:11:56,667 --> 00:11:57,247
+Bush.
+
+353
+00:11:57,567 --> 00:11:58,630
+Barack Obama.
+
+354
+00:11:58,950 --> 00:12:00,199
+And in 2017,
+
+355
+00:12:00,199 --> 00:12:01,552
+Donald Trump.
+
+356
+00:12:02,172 --> 00:12:03,382
+The reported effect:
+
+357
+00:12:03,382 --> 00:12:04,713
+no pressure on Israel,
+
+358
+00:12:04,713 --> 00:12:06,347
+as long as it doesn't talk.
+
+359
+00:12:06,667 --> 00:12:08,667
+So everybody had a reason to keep
+
+360
+00:12:08,667 --> 00:12:09,030
+quiet.
+
+361
+00:12:09,350 --> 00:12:10,588
+Then one man didn't.
+
+362
+00:12:14,208 --> 00:12:17,645
+Mordechai Vanunu started at Dimona in 1977,
+
+363
+00:12:17,645 --> 00:12:20,523
+as a technician in the building with
+
+364
+00:12:20,523 --> 00:12:21,402
+no windows.
+
+365
+00:12:21,722 --> 00:12:23,179
+For almost nine years,
+
+366
+00:12:23,179 --> 00:12:24,966
+he rode its elevators down.
+
+367
+00:12:25,586 --> 00:12:28,271
+In 1985, he brought a camera to
+
+368
+00:12:28,271 --> 00:12:28,704
+work.
+
+369
+00:12:29,024 --> 00:12:30,607
+Fifty-seven photographs.
+
+370
+00:12:30,927 --> 00:12:31,963
+The control room.
+
+371
+00:12:32,283 --> 00:12:33,148
+The machinery.
+
+372
+00:12:33,468 --> 00:12:34,924
+Models of bomb parts.
+
+373
+00:12:35,244 --> 00:12:36,007
+Then he quit,
+
+374
+00:12:36,007 --> 00:12:38,297
+and drifted until he was washing dishes
+
+375
+00:12:38,297 --> 00:12:38,885
+in Sydney.
+
+376
+00:12:39,505 --> 00:12:41,631
+His story reached the Sunday Times in
+
+377
+00:12:41,631 --> 00:12:42,033
+London.
+
+378
+00:12:42,353 --> 00:12:43,580
+In September 1986,
+
+379
+00:12:43,580 --> 00:12:44,876
+they flew him over,
+
+380
+00:12:44,876 --> 00:12:47,194
+had experts check his photographs,
+
+381
+00:12:47,194 --> 00:12:49,376
+and listened to what he said was
+
+382
+00:12:49,376 --> 00:12:50,739
+under that building.
+
+383
+00:12:51,359 --> 00:12:52,971
+Six levels below ground,
+
+384
+00:12:52,971 --> 00:12:54,381
+reached by elevators.
+
+385
+00:12:54,701 --> 00:12:57,045
+A production hall running through the top
+
+386
+00:12:57,045 --> 00:12:58,589
+four, separating plutonium.
+
+387
+00:12:59,209 --> 00:13:01,147
+Below that, a level where the metal
+
+388
+00:13:01,147 --> 00:13:02,752
+was shaped into weapon parts.
+
+389
+00:13:03,072 --> 00:13:05,689
+Still the most detailed inside account ever
+
+390
+00:13:05,689 --> 00:13:06,419
+made public.
+
+391
+00:13:06,739 --> 00:13:09,337
+And exactly what the American teams never
+
+392
+00:13:09,337 --> 00:13:09,717
+found.
+
+393
+00:13:10,337 --> 00:13:12,344
+But Vanunu was alone in London,
+
+394
+00:13:12,344 --> 00:13:13,121
+and nervous.
+
+395
+00:13:13,441 --> 00:13:15,481
+He met an American tourist who called
+
+396
+00:13:15,481 --> 00:13:16,253
+herself Cindy.
+
+397
+00:13:16,573 --> 00:13:18,242
+She suggested a trip to Rome.
+
+398
+00:13:18,562 --> 00:13:20,445
+Her sister had an apartment there.
+
+399
+00:13:21,065 --> 00:13:22,786
+On the 30th of September,
+
+400
+00:13:22,786 --> 00:13:25,472
+they flew out on British Airways flight
+
+401
+00:13:25,472 --> 00:13:25,748
+504.
+
+402
+00:13:26,068 --> 00:13:27,624
+He walked into the apartment,
+
+403
+00:13:27,624 --> 00:13:29,018
+and three men grabbed him.
+
+404
+00:13:29,338 --> 00:13:31,371
+Her real name was Cheryl Bentov.
+
+405
+00:13:31,691 --> 00:13:33,045
+She worked for Mossad.
+
+406
+00:13:33,665 --> 00:13:35,036
+He was drugged and put on a
+
+407
+00:13:35,036 --> 00:13:35,289
+ship.
+
+408
+00:13:35,609 --> 00:13:36,634
+Five days later,
+
+409
+00:13:36,634 --> 00:13:38,812
+the Sunday Times published anyway.
+
+410
+00:13:39,132 --> 00:13:40,356
+For more than a month,
+
+411
+00:13:40,356 --> 00:13:41,746
+nobody knew where he was.
+
+412
+00:13:42,366 --> 00:13:43,644
+His trial was secret.
+
+413
+00:13:43,964 --> 00:13:45,493
+He was driven to court in a
+
+414
+00:13:45,493 --> 00:13:46,116
+closed van.
+
+415
+00:13:46,436 --> 00:13:47,040
+So one day,
+
+416
+00:13:47,040 --> 00:13:48,905
+he pressed his palm to the window.
+
+417
+00:13:49,225 --> 00:13:50,882
+On it, he'd written that he had
+
+418
+00:13:50,882 --> 00:13:52,059
+been hijacked in Rome,
+
+419
+00:13:52,059 --> 00:13:53,984
+with the date and the flight number.
+
+420
+00:13:54,604 --> 00:13:56,960
+He got eighteen years for treason and
+
+421
+00:13:56,960 --> 00:13:59,124
+espionage, and served all of them,
+
+422
+00:13:59,124 --> 00:14:00,970
+more than eleven in solitary.
+
+423
+00:14:01,290 --> 00:14:03,099
+He still isn't allowed to leave the
+
+424
+00:14:03,099 --> 00:14:03,512
+country.
+
+425
+00:14:04,132 --> 00:14:05,225
+To an Israeli court,
+
+426
+00:14:05,225 --> 00:14:06,045
+he's a traitor.
+
+427
+00:14:06,365 --> 00:14:08,318
+To others, the one person who told
+
+428
+00:14:08,318 --> 00:14:08,893
+the truth.
+
+429
+00:14:09,213 --> 00:14:11,259
+Either way, his is the only real
+
+430
+00:14:11,259 --> 00:14:13,114
+picture of the bottom floors.
+
+431
+00:14:13,434 --> 00:14:14,745
+And it's forty years old.
+
+432
+00:14:18,365 --> 00:14:19,718
+So what's down there today?
+
+433
+00:14:20,038 --> 00:14:21,547
+Nobody outside knows.
+
+434
+00:14:21,867 --> 00:14:23,387
+The most cited estimate,
+
+435
+00:14:23,387 --> 00:14:26,300
+from the Federation of American Scientists and
+
+436
+00:14:26,300 --> 00:14:28,326
+SIPRI, is about ninety warheads.
+
+437
+00:14:28,946 --> 00:14:30,205
+There's no official count,
+
+438
+00:14:30,205 --> 00:14:32,385
+because officially, there's nothing to count.
+
+439
+00:14:32,705 --> 00:14:33,594
+No treaty.
+
+440
+00:14:33,914 --> 00:14:35,015
+No inspectors.
+
+441
+00:14:35,635 --> 00:14:37,157
+But you can see it from space.
+
+442
+00:14:37,477 --> 00:14:38,839
+Since around 2018,
+
+443
+00:14:38,839 --> 00:14:41,109
+a very large hole has been dug
+
+444
+00:14:41,109 --> 00:14:44,136
+right beside the sixty-year-old reactor.
+
+445
+00:14:44,456 --> 00:14:46,584
+This image is from before the digging
+
+446
+00:14:46,584 --> 00:14:46,930
+began.
+
+447
+00:14:47,550 --> 00:14:50,865
+In 2025, the Associated Press showed new
+
+448
+00:14:50,865 --> 00:14:53,518
+images to seven outside experts.
+
+449
+00:14:53,838 --> 00:14:56,483
+A multi-story structure is rising in that
+
+450
+00:14:56,483 --> 00:14:56,741
+pit.
+
+451
+00:14:57,061 --> 00:14:58,870
+All seven tied it to the weapons
+
+452
+00:14:58,870 --> 00:14:59,322
+program.
+
+453
+00:14:59,642 --> 00:15:01,221
+Israel declined to comment.
+
+454
+00:15:01,841 --> 00:15:03,336
+That's one hole in the ground.
+
+455
+00:15:03,656 --> 00:15:05,703
+Now go 1,600 kilometers east,
+
+456
+00:15:05,703 --> 00:15:06,903
+to the other one.
+
+457
+00:15:10,523 --> 00:15:12,810
+Start with June 2025.
+
+458
+00:15:13,130 --> 00:15:15,389
+Israel strikes Iran's nuclear sites.
+
+459
+00:15:15,709 --> 00:15:16,651
+Nine days in,
+
+460
+00:15:16,651 --> 00:15:19,764
+seven American B-2 bombers drop fourteen of
+
+461
+00:15:19,764 --> 00:15:23,458
+America's heaviest conventional bombs on Fordow and
+
+462
+00:15:23,458 --> 00:15:23,964
+Natanz.
+
+463
+00:15:24,284 --> 00:15:25,578
+Twelve days of war.
+
+464
+00:15:25,898 --> 00:15:26,920
+Then a ceasefire.
+
+465
+00:15:27,540 --> 00:15:28,871
+But something went missing.
+
+466
+00:15:29,191 --> 00:15:31,740
+About four hundred and forty kilograms of
+
+467
+00:15:31,740 --> 00:15:33,854
+uranium enriched to sixty percent.
+
+468
+00:15:34,174 --> 00:15:35,734
+By the IAEA's yardstick,
+
+469
+00:15:35,734 --> 00:15:37,619
+enough for about ten weapons,
+
+470
+00:15:37,619 --> 00:15:38,919
+if enriched further.
+
+471
+00:15:39,239 --> 00:15:42,306
+Inspectors last saw it on the 10th
+
+472
+00:15:42,306 --> 00:15:43,478
+of June 2025.
+
+473
+00:15:44,098 --> 00:15:45,753
+Then Iran turned on itself.
+
+474
+00:15:46,073 --> 00:15:48,079
+In December, the currency collapsed.
+
+475
+00:15:48,399 --> 00:15:49,715
+People filled the streets.
+
+476
+00:15:50,035 --> 00:15:52,181
+In January, the internet was cut for
+
+477
+00:15:52,181 --> 00:15:53,374
+more than two weeks.
+
+478
+00:15:53,694 --> 00:15:55,586
+American warships started to move.
+
+479
+00:15:56,206 --> 00:15:57,384
+Then, in February,
+
+480
+00:15:57,384 --> 00:15:58,824
+peace talks in Geneva.
+
+481
+00:15:59,144 --> 00:16:00,636
+On Thursday the 26th,
+
+482
+00:16:00,636 --> 00:16:03,192
+Oman announced significant progress.
+
+483
+00:16:03,512 --> 00:16:05,494
+On Friday, it said Iran would cut
+
+484
+00:16:05,494 --> 00:16:08,075
+its stockpile to the lowest level possible.
+
+485
+00:16:08,395 --> 00:16:09,543
+On Saturday morning,
+
+486
+00:16:09,543 --> 00:16:10,404
+the bombs fell.
+
+487
+00:16:11,024 --> 00:16:13,477
+Hundreds of American and Israeli strikes.
+
+488
+00:16:13,797 --> 00:16:16,028
+One hit a compound in central Tehran.
+
+489
+00:16:16,348 --> 00:16:18,009
+Inside was Ali Khamenei,
+
+490
+00:16:18,009 --> 00:16:20,501
+Supreme Leader for thirty-six years.
+
+491
+00:16:20,821 --> 00:16:22,030
+By the next morning,
+
+492
+00:16:22,030 --> 00:16:24,084
+state media confirmed he was dead.
+
+493
+00:16:24,704 --> 00:16:25,778
+That same morning,
+
+494
+00:16:25,778 --> 00:16:27,748
+a girls' school in Minab was hit.
+
+495
+00:16:28,068 --> 00:16:30,440
+Around one hundred and seventy people were
+
+496
+00:16:30,440 --> 00:16:32,135
+killed, most of them children.
+
+497
+00:16:32,455 --> 00:16:34,324
+The New York Times pointed to an
+
+498
+00:16:34,324 --> 00:16:36,251
+American strike on a nearby base.
+
+499
+00:16:36,571 --> 00:16:39,145
+The Pentagon has not published its findings.
+
+500
+00:16:39,765 --> 00:16:40,811
+Eight days later,
+
+501
+00:16:40,811 --> 00:16:42,656
+Iran had a new Supreme Leader.
+
+502
+00:16:42,976 --> 00:16:44,737
+His son, Mojtaba Khamenei,
+
+503
+00:16:44,737 --> 00:16:46,363
+hurt in the same strike.
+
+504
+00:16:46,683 --> 00:16:48,426
+How badly is still disputed.
+
+505
+00:16:49,046 --> 00:16:50,479
+In more than eight months,
+
+506
+00:16:50,479 --> 00:16:52,188
+he has not made a single public
+
+507
+00:16:52,188 --> 00:16:52,794
+appearance.
+
+508
+00:16:53,114 --> 00:16:55,514
+His orders arrive as written statements,
+
+509
+00:16:55,514 --> 00:16:56,414
+read by others.
+
+510
+00:16:56,734 --> 00:16:58,111
+One, in late October:
+
+511
+00:16:58,111 --> 00:17:01,257
+be ready, and respond without geographic limits.
+
+512
+00:17:01,877 --> 00:17:03,885
+And his strongest weapon isn't a missile.
+
+513
+00:17:04,205 --> 00:17:04,960
+It's water.
+
+514
+00:17:05,280 --> 00:17:06,120
+Before the war,
+
+515
+00:17:06,120 --> 00:17:08,194
+about twenty million barrels of oil a
+
+516
+00:17:08,194 --> 00:17:10,323
+day went through the Strait of Hormuz.
+
+517
+00:17:10,643 --> 00:17:12,107
+A fifth of the world's oil.
+
+518
+00:17:12,427 --> 00:17:13,457
+From the first days,
+
+519
+00:17:13,457 --> 00:17:14,332
+shipping stalled.
+
+520
+00:17:14,952 --> 00:17:15,969
+Then a pattern.
+
+521
+00:17:16,289 --> 00:17:17,496
+Ceasefire, collapse.
+
+522
+00:17:17,816 --> 00:17:19,183
+A ceasefire in April,
+
+523
+00:17:19,183 --> 00:17:20,875
+then an American blockade.
+
+524
+00:17:21,195 --> 00:17:22,525
+An F-15E shot down,
+
+525
+00:17:22,525 --> 00:17:24,976
+and ninety Americans sent in to get
+
+526
+00:17:24,976 --> 00:17:25,956
+its crew back.
+
+527
+00:17:26,276 --> 00:17:27,369
+A deal in June.
+
+528
+00:17:27,689 --> 00:17:29,521
+Three ships hit in one night in
+
+529
+00:17:29,521 --> 00:17:31,470
+July, and the deal falling apart.
+
+530
+00:17:32,090 --> 00:17:33,213
+The bill so far.
+
+531
+00:17:33,533 --> 00:17:35,154
+Twenty-three Americans killed.
+
+532
+00:17:35,474 --> 00:17:37,544
+Eight hundred and sixty-five wounded.
+
+533
+00:17:37,864 --> 00:17:39,996
+At least forty-seven billion dollars.
+
+534
+00:17:40,316 --> 00:17:42,086
+In Iran, more than three and a
+
+535
+00:17:42,086 --> 00:17:43,855
+half thousand killed by April,
+
+536
+00:17:43,855 --> 00:17:44,976
+according to HRANA.
+
+537
+00:17:45,296 --> 00:17:47,016
+Nearly half of them civilians.
+
+538
+00:17:47,636 --> 00:17:48,580
+In late October,
+
+539
+00:17:48,580 --> 00:17:51,235
+Brent crude touched one hundred and seventeen
+
+540
+00:17:51,235 --> 00:17:51,707
+dollars.
+
+541
+00:17:52,027 --> 00:17:53,889
+That's the war most people can see.
+
+542
+00:17:54,209 --> 00:17:55,069
+At the pump.
+
+543
+00:17:55,389 --> 00:17:57,523
+The war Iran is preparing its people
+
+544
+00:17:57,523 --> 00:17:58,530
+for is different.
+
+545
+00:17:58,850 --> 00:18:00,773
+And again, it starts with a mountain.
+
+546
+00:18:04,393 --> 00:18:05,792
+Just south of Natanz,
+
+547
+00:18:05,792 --> 00:18:07,657
+Iran's main enrichment site,
+
+548
+00:18:07,657 --> 00:18:10,521
+there's a granite ridge called Kuh-e Kolang
+
+549
+00:18:10,521 --> 00:18:10,987
+Gaz La.
+
+550
+00:18:11,307 --> 00:18:12,540
+Kolang means pickaxe.
+
+551
+00:18:12,860 --> 00:18:14,283
+Since at least 2020,
+
+552
+00:18:14,283 --> 00:18:16,562
+Iran has been tunneling into it.
+
+553
+00:18:17,182 --> 00:18:19,808
+Analysts estimate the deepest halls sit about
+
+554
+00:18:19,808 --> 00:18:21,093
+a hundred meters down.
+
+555
+00:18:21,413 --> 00:18:23,296
+Roughly three hundred feet of rock.
+
+556
+00:18:23,616 --> 00:18:26,765
+America's heaviest conventional bomb is estimated to
+
+557
+00:18:26,765 --> 00:18:28,581
+get through about two hundred.
+
+558
+00:18:29,201 --> 00:18:31,441
+In July, the American president said,
+
+559
+00:18:31,441 --> 00:18:33,923
+we're going to take out Pickaxe Mountain.
+
+560
+00:18:34,243 --> 00:18:35,717
+On the 31st of October:
+
+561
+00:18:35,717 --> 00:18:36,806
+one or two sites,
+
+562
+00:18:36,806 --> 00:18:38,408
+but we can do that in ten
+
+563
+00:18:38,408 --> 00:18:38,921
+minutes.
+
+564
+00:18:39,541 --> 00:18:40,703
+So what's inside?
+
+565
+00:18:41,023 --> 00:18:42,871
+Nobody outside Iran knows.
+
+566
+00:18:43,191 --> 00:18:45,520
+Iran says no nuclear work happens there.
+
+567
+00:18:45,840 --> 00:18:48,705
+In mid-October, analysts at the Institute for
+
+568
+00:18:48,705 --> 00:18:52,016
+Science and International Security judged it neither
+
+569
+00:18:52,016 --> 00:18:54,627
+operational nor under major construction.
+
+570
+00:18:55,247 --> 00:18:56,644
+And the missing uranium?
+
+571
+00:18:56,964 --> 00:18:59,342
+The best public estimates put most of
+
+572
+00:18:59,342 --> 00:19:00,949
+it in tunnels at Isfahan,
+
+573
+00:19:00,949 --> 00:19:02,813
+more than seventy miles away.
+
+574
+00:19:03,133 --> 00:19:04,449
+Not under this mountain.
+
+575
+00:19:05,069 --> 00:19:07,537
+Which makes this mountain a strange mirror
+
+576
+00:19:07,537 --> 00:19:08,125
+of Dimona.
+
+577
+00:19:08,445 --> 00:19:10,491
+One site was called a textile plant,
+
+578
+00:19:10,491 --> 00:19:11,116
+and wasn't.
+
+579
+00:19:11,436 --> 00:19:13,015
+The other is called harmless.
+
+580
+00:19:13,335 --> 00:19:15,338
+And nobody is allowed in to check.
+
+581
+00:19:15,958 --> 00:19:17,433
+On the 1st of November,
+
+582
+00:19:17,433 --> 00:19:19,997
+TV host Tucker Carlson claimed a nuclear
+
+583
+00:19:19,997 --> 00:19:22,368
+strike on Pickaxe might be days away.
+
+584
+00:19:22,688 --> 00:19:23,931
+He offered no evidence,
+
+585
+00:19:23,931 --> 00:19:25,983
+and the president has said he wouldn't
+
+586
+00:19:25,983 --> 00:19:26,415
+use one.
+
+587
+00:19:26,735 --> 00:19:28,025
+But the question was out.
+
+588
+00:19:28,345 --> 00:19:29,495
+So, for a few minutes,
+
+589
+00:19:29,495 --> 00:19:30,749
+let's take it seriously.
+
+590
+00:19:31,369 --> 00:19:33,336
+America does have a bomb built for
+
+591
+00:19:33,336 --> 00:19:34,378
+targets like this.
+
+592
+00:19:34,698 --> 00:19:36,190
+The B61-12.
+
+593
+00:19:36,510 --> 00:19:37,493
+It has a dial.
+
+594
+00:19:37,813 --> 00:19:40,151
+0.3 kilotons, 1.5,
+
+595
+00:19:40,151 --> 00:19:41,450
+10, or 50.
+
+596
+00:19:41,770 --> 00:19:43,589
+It buries itself a few meters into
+
+597
+00:19:43,589 --> 00:19:45,194
+the ground before it goes off.
+
+598
+00:19:45,814 --> 00:19:48,208
+Those few meters make even the smallest
+
+599
+00:19:48,208 --> 00:19:50,601
+setting hit like a surface blast twenty
+
+600
+00:19:50,601 --> 00:19:52,626
+times bigger, by one calculation.
+
+601
+00:19:52,946 --> 00:19:54,251
+But they can't hold it in.
+
+602
+00:19:54,571 --> 00:19:57,810
+The National Academies concluded in 2005 that
+
+603
+00:19:57,810 --> 00:19:59,466
+it cannot be contained.
+
+604
+00:19:59,786 --> 00:20:00,912
+The ground opens.
+
+605
+00:20:01,232 --> 00:20:02,431
+The fallout goes up.
+
+606
+00:20:03,051 --> 00:20:04,953
+And here's where the tablets come back.
+
+607
+00:20:05,273 --> 00:20:08,357
+In 1970, an American underground test in
+
+608
+00:20:08,357 --> 00:20:11,673
+Nevada called Baneberry vented by accident.
+
+609
+00:20:11,993 --> 00:20:15,382
+About eighty thousand curies of radioactive iodine.
+
+610
+00:20:15,702 --> 00:20:17,731
+Exactly what those tablets block.
+
+611
+00:20:18,051 --> 00:20:19,915
+A conventional bomb would make none.
+
+612
+00:20:20,535 --> 00:20:21,795
+How far would it travel?
+
+613
+00:20:22,115 --> 00:20:23,371
+That depends on the bomb,
+
+614
+00:20:23,371 --> 00:20:24,023
+and the wind.
+
+615
+00:20:24,343 --> 00:20:27,042
+One estimate had debris nearly three hundred
+
+616
+00:20:27,042 --> 00:20:28,268
+kilometers downwind.
+
+617
+00:20:28,588 --> 00:20:30,865
+The town of Natanz is about seventeen
+
+618
+00:20:30,865 --> 00:20:32,342
+miles from the mountain.
+
+619
+00:20:32,662 --> 00:20:34,934
+Kashan, a city of around three hundred
+
+620
+00:20:34,934 --> 00:20:36,787
+thousand, is about twenty-five.
+
+621
+00:20:37,407 --> 00:20:40,106
+Experts call a nuclear strike highly unlikely.
+
+622
+00:20:40,426 --> 00:20:41,591
+Unlikely, one said,
+
+623
+00:20:41,591 --> 00:20:42,756
+but not impossible,
+
+624
+00:20:42,756 --> 00:20:45,392
+because the decision rests with one person.
+
+625
+00:20:45,712 --> 00:20:47,832
+No nuclear weapon has been used in
+
+626
+00:20:47,832 --> 00:20:49,329
+war in eighty-one years.
+
+627
+00:20:52,949 --> 00:20:54,785
+Iran isn't waiting to find out.
+
+628
+00:20:55,105 --> 00:20:56,641
+On the 29th of October,
+
+629
+00:20:56,641 --> 00:20:58,511
+during Passive Defense Week,
+
+630
+00:20:58,511 --> 00:21:01,651
+state media published an eight-minute film from
+
+631
+00:21:01,651 --> 00:21:04,255
+emergency services in Isfahan province.
+
+632
+00:21:04,575 --> 00:21:06,478
+The province that holds Natanz.
+
+633
+00:21:07,098 --> 00:21:08,131
+Four dangers.
+
+634
+00:21:08,451 --> 00:21:09,131
+The light.
+
+635
+00:21:09,451 --> 00:21:10,213
+The blast.
+
+636
+00:21:10,533 --> 00:21:11,242
+The heat.
+
+637
+00:21:11,562 --> 00:21:13,179
+The radioactive material.
+
+638
+00:21:13,499 --> 00:21:14,225
+Outside?
+
+639
+00:21:14,545 --> 00:21:15,692
+Don't look at the flash.
+
+640
+00:21:16,012 --> 00:21:17,817
+Lie flat behind something solid.
+
+641
+00:21:18,137 --> 00:21:19,562
+And don't stay out to film it.
+
+642
+00:21:20,182 --> 00:21:20,887
+Inside?
+
+643
+00:21:21,207 --> 00:21:22,847
+Get to a basement or an inner
+
+644
+00:21:22,847 --> 00:21:23,129
+room.
+
+645
+00:21:23,449 --> 00:21:24,984
+Turn off the air conditioning.
+
+646
+00:21:25,304 --> 00:21:27,060
+Stay at least twenty-four hours.
+
+647
+00:21:27,380 --> 00:21:29,095
+Afterwards, bag your clothes,
+
+648
+00:21:29,095 --> 00:21:30,042
+and use shampoo,
+
+649
+00:21:30,042 --> 00:21:31,165
+but no conditioner.
+
+650
+00:21:31,785 --> 00:21:34,131
+And one instruction that surprises people.
+
+651
+00:21:34,451 --> 00:21:36,112
+Don't take iodine tablets,
+
+652
+00:21:36,112 --> 00:21:37,007
+the film says,
+
+653
+00:21:37,007 --> 00:21:38,859
+unless a doctor tells you to.
+
+654
+00:21:39,479 --> 00:21:41,448
+The tablet report itself is thin.
+
+655
+00:21:41,768 --> 00:21:43,180
+One unnamed official,
+
+656
+00:21:43,180 --> 00:21:44,323
+in one newspaper.
+
+657
+00:21:44,643 --> 00:21:46,648
+Yes, we are distributing iodine.
+
+658
+00:21:46,968 --> 00:21:49,046
+No Iranian outlet has confirmed it.
+
+659
+00:21:49,366 --> 00:21:50,308
+No places.
+
+660
+00:21:50,628 --> 00:21:51,509
+No numbers.
+
+661
+00:21:52,129 --> 00:21:54,111
+But there is one documented case.
+
+662
+00:21:54,431 --> 00:21:55,868
+In April, in Bushehr,
+
+663
+00:21:55,868 --> 00:21:58,606
+home to Iran's only nuclear power plant,
+
+664
+00:21:58,606 --> 00:22:01,549
+officials handed out one hundred and eighty
+
+665
+00:22:01,549 --> 00:22:02,712
+thousand tablets.
+
+666
+00:22:03,032 --> 00:22:03,996
+That makes sense.
+
+667
+00:22:04,316 --> 00:22:06,537
+A reactor makes radioactive iodine.
+
+668
+00:22:06,857 --> 00:22:07,928
+Natanz doesn't.
+
+669
+00:22:08,548 --> 00:22:09,709
+In June 2025,
+
+670
+00:22:09,709 --> 00:22:12,834
+Iran's own health ministry said so.
+
+671
+00:22:13,154 --> 00:22:15,353
+No fission at the enrichment sites,
+
+672
+00:22:15,353 --> 00:22:16,546
+no need for iodine.
+
+673
+00:22:16,866 --> 00:22:18,184
+Sixteen months later,
+
+674
+00:22:18,184 --> 00:22:20,881
+the same government is teaching families to
+
+675
+00:22:20,881 --> 00:22:22,387
+survive a nuclear blast.
+
+676
+00:22:23,007 --> 00:22:24,852
+And the tablets do less than people
+
+677
+00:22:24,852 --> 00:22:25,168
+think.
+
+678
+00:22:25,488 --> 00:22:26,914
+One gland, the thyroid.
+
+679
+00:22:27,234 --> 00:22:28,272
+One substance.
+
+680
+00:22:28,592 --> 00:22:29,848
+A window of hours.
+
+681
+00:22:30,168 --> 00:22:31,427
+Mostly for children.
+
+682
+00:22:31,747 --> 00:22:34,573
+Against radiation from the fallout itself,
+
+683
+00:22:34,573 --> 00:22:37,129
+the CDC says they offer no protection.
+
+684
+00:22:37,749 --> 00:22:39,895
+Some in Tehran draw a different lesson.
+
+685
+00:22:40,215 --> 00:22:43,297
+Iran's stance against nuclear weapons rested on
+
+686
+00:22:43,297 --> 00:22:45,593
+a religious ruling by Ali Khamenei.
+
+687
+00:22:45,913 --> 00:22:46,715
+He's dead.
+
+688
+00:22:47,035 --> 00:22:48,713
+And on the 27th of October,
+
+689
+00:22:48,713 --> 00:22:51,322
+one member of parliament said it outright.
+
+690
+00:22:51,942 --> 00:22:54,805
+Iran's security chief says no such decision
+
+691
+00:22:54,805 --> 00:22:55,737
+has been made.
+
+692
+00:22:56,057 --> 00:22:57,599
+But look at the lesson they point
+
+693
+00:22:57,599 --> 00:22:57,740
+to.
+
+694
+00:22:58,060 --> 00:23:01,147
+The country that stayed outside the treaty,
+
+695
+00:23:01,147 --> 00:23:02,367
+and stayed quiet,
+
+696
+00:23:02,367 --> 00:23:05,383
+hasn't had an inspector inside since 1969.
+
+697
+00:23:05,703 --> 00:23:07,207
+The country that signed it,
+
+698
+00:23:07,207 --> 00:23:08,824
+and hid parts of its program,
+
+699
+00:23:08,824 --> 00:23:10,161
+is the one being bombed.
+
+700
+00:23:10,481 --> 00:23:12,211
+You can see why some in Tehran
+
+701
+00:23:12,211 --> 00:23:13,423
+draw that conclusion.
+
+702
+00:23:13,743 --> 00:23:15,558
+And why the region is terrified of
+
+703
+00:23:15,558 --> 00:23:15,718
+it.
+
+704
+00:23:19,338 --> 00:23:22,187
+Meanwhile, an Iranian lawmaker warned that if
+
+705
+00:23:22,187 --> 00:23:23,516
+Iran is bombed again,
+
+706
+00:23:23,516 --> 00:23:25,099
+Dimona could be a target.
+
+707
+00:23:25,419 --> 00:23:27,851
+And in Israel's election in October,
+
+708
+00:23:27,851 --> 00:23:30,351
+Benjamin Netanyahu lost his majority.
+
+709
+00:23:30,671 --> 00:23:33,707
+Sixty-seven of a hundred and twenty lawmakers
+
+710
+00:23:33,707 --> 00:23:35,123
+backed Gadi Eisenkot.
+
+711
+00:23:35,743 --> 00:23:38,002
+As caretaker, according to Axios,
+
+712
+00:23:38,002 --> 00:23:40,945
+Netanyahu has pressed for strikes to resume
+
+713
+00:23:40,945 --> 00:23:42,450
+after the US midterms.
+
+714
+00:23:43,070 --> 00:23:44,588
+On the 3rd of November,
+
+715
+00:23:44,588 --> 00:23:47,097
+Democrats won both houses of Congress.
+
+716
+00:23:47,417 --> 00:23:49,459
+But they won't sit until January,
+
+717
+00:23:49,459 --> 00:23:51,377
+or have the votes to override a
+
+718
+00:23:51,377 --> 00:23:51,686
+veto.
+
+719
+00:23:52,006 --> 00:23:54,109
+In September, a Senate vote to end
+
+720
+00:23:54,109 --> 00:23:55,779
+the war failed by one vote.
+
+721
+00:23:56,099 --> 00:23:57,447
+Forty-nine to fifty.
+
+722
+00:23:58,067 --> 00:23:58,745
+So for now,
+
+723
+00:23:58,745 --> 00:24:00,720
+the decision belongs to one man,
+
+724
+00:24:00,720 --> 00:24:02,880
+and the signals around him point in
+
+725
+00:24:02,880 --> 00:24:04,176
+different directions.
+
+726
+00:24:04,496 --> 00:24:06,387
+Which leaves five ways this goes.
+
+727
+00:24:07,007 --> 00:24:07,495
+One.
+
+728
+00:24:07,815 --> 00:24:08,545
+A deal.
+
+729
+00:24:08,865 --> 00:24:10,082
+Qatar has a draft.
+
+730
+00:24:10,402 --> 00:24:11,492
+Lift the blockade,
+
+731
+00:24:11,492 --> 00:24:12,582
+reopen the strait,
+
+732
+00:24:12,582 --> 00:24:13,491
+ease sanctions.
+
+733
+00:24:13,811 --> 00:24:15,091
+The catch is the order.
+
+734
+00:24:15,411 --> 00:24:17,283
+Each side wants the other to move
+
+735
+00:24:17,283 --> 00:24:17,624
+first.
+
+736
+00:24:18,244 --> 00:24:18,756
+Two.
+
+737
+00:24:19,076 --> 00:24:20,250
+No war, no deal.
+
+738
+00:24:20,570 --> 00:24:22,400
+Everyone waits to see who blinks.
+
+739
+00:24:22,720 --> 00:24:24,490
+The cheapest option on paper.
+
+740
+00:24:24,810 --> 00:24:26,880
+The most expensive way to stand still.
+
+741
+00:24:27,500 --> 00:24:28,085
+Three.
+
+742
+00:24:28,405 --> 00:24:29,993
+A short, intense campaign.
+
+743
+00:24:30,313 --> 00:24:32,173
+Reports say three to seven days.
+
+744
+00:24:32,493 --> 00:24:33,508
+Israel wants it.
+
+745
+00:24:34,128 --> 00:24:34,711
+Four.
+
+746
+00:24:35,031 --> 00:24:36,479
+A raid for the uranium.
+
+747
+00:24:36,799 --> 00:24:38,331
+Reportedly ready in May,
+
+748
+00:24:38,331 --> 00:24:39,672
+and judged too risky.
+
+749
+00:24:40,292 --> 00:24:41,052
+And five.
+
+750
+00:24:41,372 --> 00:24:42,434
+The nuclear option.
+
+751
+00:24:42,754 --> 00:24:44,880
+The one Iran is teaching its people
+
+752
+00:24:44,880 --> 00:24:45,548
+to survive.
+
+753
+00:24:45,868 --> 00:24:48,089
+Every expert calls it very unlikely,
+
+754
+00:24:48,089 --> 00:24:50,064
+and the president says he won't.
+
+755
+00:24:50,384 --> 00:24:52,285
+As one Israeli analyst put it,
+
+756
+00:24:52,285 --> 00:24:54,566
+there are no good options right now.
+
+757
+00:24:55,186 --> 00:24:56,819
+So go back to where we started.
+
+758
+00:24:57,139 --> 00:24:58,550
+Two holes in the ground,
+
+759
+00:24:58,550 --> 00:25:00,489
+sixteen hundred kilometers apart.
+
+760
+00:25:01,109 --> 00:25:04,196
+Under one, sixty-six years of building something
+
+761
+00:25:04,196 --> 00:25:05,804
+that will never be named,
+
+762
+00:25:05,804 --> 00:25:08,828
+protected by a silence American presidents keep
+
+763
+00:25:08,828 --> 00:25:09,728
+signing on to.
+
+764
+00:25:10,348 --> 00:25:11,186
+Over the other,
+
+765
+00:25:11,186 --> 00:25:13,253
+families are told they might have ten
+
+766
+00:25:13,253 --> 00:25:15,598
+to fifteen minutes before fallout arrives.
+
+767
+00:25:15,918 --> 00:25:17,041
+Three instructions.
+
+768
+00:25:17,361 --> 00:25:18,255
+Get inside.
+
+769
+00:25:18,575 --> 00:25:19,566
+Stay inside.
+
+770
+00:25:19,886 --> 00:25:21,099
+Listen for updates.
+
+771
+00:25:21,719 --> 00:25:24,536
+That's almost exactly what the US government
+
+772
+00:25:24,536 --> 00:25:25,560
+tells Americans.
+
+773
+00:25:25,880 --> 00:25:26,773
+Get inside.
+
+774
+00:25:27,093 --> 00:25:28,084
+Stay inside.
+
+775
+00:25:28,404 --> 00:25:29,282
+Stay tuned.
+
+776
+00:25:29,602 --> 00:25:31,017
+Two governments at war.
+
+777
+00:25:31,337 --> 00:25:32,877
+They agree on almost nothing.
+
+778
+00:25:33,197 --> 00:25:34,246
+They agree on that.
+
+779
+00:25:34,866 --> 00:25:37,028
+No city has been hit by a
+
+780
+00:25:37,028 --> 00:25:39,276
+nuclear weapon since 1945.
+
+781
+00:25:39,596 --> 00:25:41,667
+Everyone in this story is betting that
+
+782
+00:25:41,667 --> 00:25:42,375
+streak holds.
+
+783
+00:25:42,695 --> 00:25:44,645
+Some say silence is what kept it
+
+784
+00:25:44,645 --> 00:25:45,133
+holding.
+
+785
+00:25:45,453 --> 00:25:48,095
+Others say silence is exactly why everyone
+
+786
+00:25:48,095 --> 00:25:50,045
+else wants a bomb of their own.
+
+787
+00:25:50,665 --> 00:25:51,683
+So, which is it?
+
+788
+00:25:52,003 --> 00:25:53,796
+Should a government have to say out
+
+789
+00:25:53,796 --> 00:25:54,667
+loud what it has?
+
+790
+00:25:54,987 --> 00:25:56,226
+Tell us in the comments.
+
+791
+00:25:56,546 --> 00:25:57,584
+That's this file.
+
+792
+00:25:57,904 --> 00:25:59,372
+If you want to be here when
+
+793
+00:25:59,372 --> 00:26:00,405
+the next one opens,
+
+794
+00:26:00,405 --> 00:26:00,948
+subscribe.
+

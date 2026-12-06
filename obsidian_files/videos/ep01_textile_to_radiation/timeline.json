@@ -1,0 +1,3362 @@
+{
+ "duration": 1568.5688333333333,
+ "beats": [
+  {
+   "i": 0,
+   "start": 0.6,
+   "end": 11.340583333333335,
+   "text": "These are iodine tablets. In early November, an official in Iran's health ministry told The Times of London they were being handed out near the country's nuclear sites.",
+   "sents": [
+    {
+     "start": 0.6,
+     "end": 2.22725,
+     "text": "These are iodine tablets."
+    },
+    {
+     "start": 2.54725,
+     "end": 10.720583333333334,
+     "text": "In early November, an official in Iran's health ministry told The Times of London they were being handed out near the country's nuclear sites."
+    }
+   ]
+  },
+  {
+   "i": 1,
+   "start": 11.340583333333335,
+   "end": 23.43854166666667,
+   "text": "A few days earlier, Iranian state media had published a film teaching families how to live through a nuclear explosion. Get inside. Stay inside. Wait at least a day.",
+   "sents": [
+    {
+     "start": 11.340583333333335,
+     "end": 18.818958333333335,
+     "text": "A few days earlier, Iranian state media had published a film teaching families how to live through a nuclear explosion."
+    },
+    {
+     "start": 19.138958333333335,
+     "end": 20.032541666666667,
+     "text": "Get inside."
+    },
+    {
+     "start": 20.352541666666667,
+     "end": 21.343416666666666,
+     "text": "Stay inside."
+    },
+    {
+     "start": 21.663416666666667,
+     "end": 22.81854166666667,
+     "text": "Wait at least a day."
+    }
+   ]
+  },
+  {
+   "i": 2,
+   "start": 23.43854166666667,
+   "end": 33.48345833333334,
+   "text": "Those tablets block one thing. Radioactive iodine. And it's made in only two places. Inside a nuclear reactor. Or in a nuclear explosion.",
+   "sents": [
+    {
+     "start": 23.43854166666667,
+     "end": 25.149833333333337,
+     "text": "Those tablets block one thing."
+    },
+    {
+     "start": 25.469833333333337,
+     "end": 26.942458333333338,
+     "text": "Radioactive iodine."
+    },
+    {
+     "start": 27.26245833333334,
+     "end": 29.102791666666672,
+     "text": "And it's made in only two places."
+    },
+    {
+     "start": 29.422791666666672,
+     "end": 30.942375000000006,
+     "text": "Inside a nuclear reactor."
+    },
+    {
+     "start": 31.262375000000006,
+     "end": 32.86345833333334,
+     "text": "Or in a nuclear explosion."
+    }
+   ]
+  },
+  {
+   "i": 3,
+   "start": 33.48345833333334,
+   "end": 41.34075,
+   "text": "Now go roughly 1,600 kilometers west, to a fenced patch of the Negev Desert with a silver dome in the middle of it.",
+   "sents": [
+    {
+     "start": 33.48345833333334,
+     "end": 40.72075,
+     "text": "Now go roughly 1,600 kilometers west, to a fenced patch of the Negev Desert with a silver dome in the middle of it."
+    }
+   ]
+  },
+  {
+   "i": 4,
+   "start": 41.34075,
+   "end": 52.51720833333333,
+   "text": "In March, two Iranian ballistic missiles got through Israel's air defenses and hit the towns beside it, Dimona and Arad. About 180 people were wounded.",
+   "sents": [
+    {
+     "start": 41.34075,
+     "end": 49.20820833333333,
+     "text": "In March, two Iranian ballistic missiles got through Israel's air defenses and hit the towns beside it, Dimona and Arad."
+    },
+    {
+     "start": 49.52820833333333,
+     "end": 51.89720833333333,
+     "text": "About 180 people were wounded."
+    }
+   ]
+  },
+  {
+   "i": 5,
+   "start": 52.51720833333333,
+   "end": 63.955375,
+   "text": "Within hours, the UN's nuclear watchdog issued a statement. It wasn't about the towns. It was about the dome. No indication of damage. No abnormal radiation.",
+   "sents": [
+    {
+     "start": 52.51720833333333,
+     "end": 56.226791666666664,
+     "text": "Within hours, the UN's nuclear watchdog issued a statement."
+    },
+    {
+     "start": 56.546791666666664,
+     "end": 57.91358333333333,
+     "text": "It wasn't about the towns."
+    },
+    {
+     "start": 58.23358333333333,
+     "end": 59.391,
+     "text": "It was about the dome."
+    },
+    {
+     "start": 59.711,
+     "end": 61.32533333333333,
+     "text": "No indication of damage."
+    },
+    {
+     "start": 61.64533333333333,
+     "end": 63.335375,
+     "text": "No abnormal radiation."
+    }
+   ]
+  },
+  {
+   "i": 6,
+   "start": 63.955375,
+   "end": 75.16337499999999,
+   "text": "In 1960, an Israeli official flying over that same spot in a helicopter told the American ambassador what was being built down there. A textile plant.",
+   "sents": [
+    {
+     "start": 63.955375,
+     "end": 73.1315,
+     "text": "In 1960, an Israeli official flying over that same spot in a helicopter told the American ambassador what was being built down there."
+    },
+    {
+     "start": 73.4515,
+     "end": 74.543375,
+     "text": "A textile plant."
+    }
+   ]
+  },
+  {
+   "i": 7,
+   "start": 75.16337499999999,
+   "end": 87.6165833333333,
+   "text": "So, two countries. Two holes in the ground. One spent sixty years making sure nobody could prove what was underneath. The other is teaching its people to survive whatever might land on top.",
+   "sents": [
+    {
+     "start": 75.16337499999999,
+     "end": 76.31895833333333,
+     "text": "So, two countries."
+    },
+    {
+     "start": 76.63895833333332,
+     "end": 77.94908333333332,
+     "text": "Two holes in the ground."
+    },
+    {
+     "start": 78.26908333333331,
+     "end": 82.49587499999998,
+     "text": "One spent sixty years making sure nobody could prove what was underneath."
+    },
+    {
+     "start": 82.81587499999998,
+     "end": 86.9965833333333,
+     "text": "The other is teaching its people to survive whatever might land on top."
+    }
+   ]
+  },
+  {
+   "i": 8,
+   "start": 87.6165833333333,
+   "end": 96.85195833333327,
+   "text": "This is the story of both, one level at a time. What the record says, where it stops, and what has never been proven. What you make of it is up to you.",
+   "sents": [
+    {
+     "start": 87.6165833333333,
+     "end": 90.48654166666662,
+     "text": "This is the story of both, one level at a time."
+    },
+    {
+     "start": 90.80654166666662,
+     "end": 94.43924999999996,
+     "text": "What the record says, where it stops, and what has never been proven."
+    },
+    {
+     "start": 94.75924999999995,
+     "end": 96.23195833333328,
+     "text": "What you make of it is up to you."
+    }
+   ]
+  },
+  {
+   "i": 9,
+   "start": 96.85195833333327,
+   "end": 100.45195833333327,
+   "text": null,
+   "sents": []
+  },
+  {
+   "i": 10,
+   "start": 100.45195833333327,
+   "end": 103.45195833333327,
+   "text": null,
+   "sents": []
+  },
+  {
+   "i": 11,
+   "start": 103.45195833333327,
+   "end": 116.67399999999991,
+   "text": "It begins with a war that went wrong. In 1956, Israel, France and Britain moved against Egypt over the Suez Canal. Within days, Washington and Moscow forced all three to stand down.",
+   "sents": [
+    {
+     "start": 103.45195833333327,
+     "end": 105.3594166666666,
+     "text": "It begins with a war that went wrong."
+    },
+    {
+     "start": 105.6794166666666,
+     "end": 111.81674999999993,
+     "text": "In 1956, Israel, France and Britain moved against Egypt over the Suez Canal."
+    },
+    {
+     "start": 112.13674999999992,
+     "end": 116.05399999999992,
+     "text": "Within days, Washington and Moscow forced all three to stand down."
+    }
+   ]
+  },
+  {
+   "i": 12,
+   "start": 116.67399999999991,
+   "end": 126.08216666666655,
+   "text": "France walked away feeling it owed Israel. A year later, the two countries signed a secret nuclear agreement. France would help build a reactor in the Negev.",
+   "sents": [
+    {
+     "start": 116.67399999999991,
+     "end": 118.95379166666658,
+     "text": "France walked away feeling it owed Israel."
+    },
+    {
+     "start": 119.27379166666657,
+     "end": 122.7294999999999,
+     "text": "A year later, the two countries signed a secret nuclear agreement."
+    },
+    {
+     "start": 123.0494999999999,
+     "end": 125.46216666666656,
+     "text": "France would help build a reactor in the Negev."
+    }
+   ]
+  },
+  {
+   "i": 13,
+   "start": 126.08216666666655,
+   "end": 132.62754166666653,
+   "text": "Historians say there were also plans for something deep underground. Something nobody wrote down.",
+   "sents": [
+    {
+     "start": 126.08216666666655,
+     "end": 130.10974999999988,
+     "text": "Historians say there were also plans for something deep underground."
+    },
+    {
+     "start": 130.42974999999987,
+     "end": 132.00754166666653,
+     "text": "Something nobody wrote down."
+    }
+   ]
+  },
+  {
+   "i": 14,
+   "start": 132.62754166666653,
+   "end": 144.3408333333332,
+   "text": "Construction began in 1958. By one account, the reactor tank crossed French customs declared as equipment for a desalination plant, headed for Latin America.",
+   "sents": [
+    {
+     "start": 132.62754166666653,
+     "end": 135.5050833333332,
+     "text": "Construction began in 1958."
+    },
+    {
+     "start": 135.8250833333332,
+     "end": 143.7208333333332,
+     "text": "By one account, the reactor tank crossed French customs declared as equipment for a desalination plant, headed for Latin America."
+    }
+   ]
+  },
+  {
+   "i": 15,
+   "start": 144.3408333333332,
+   "end": 160.1428749999998,
+   "text": "The Americans were slow to notice. A former CIA photo analyst later said U-2 pictures of the dig were shown to President Eisenhower in 1958, and nobody reacted. That's his account. No document confirms it.",
+   "sents": [
+    {
+     "start": 144.3408333333332,
+     "end": 146.2112083333332,
+     "text": "The Americans were slow to notice."
+    },
+    {
+     "start": 146.53120833333318,
+     "end": 156.27012499999984,
+     "text": "A former CIA photo analyst later said U-2 pictures of the dig were shown to President Eisenhower in 1958, and nobody reacted."
+    },
+    {
+     "start": 156.59012499999983,
+     "end": 157.62537499999982,
+     "text": "That's his account."
+    },
+    {
+     "start": 157.9453749999998,
+     "end": 159.5228749999998,
+     "text": "No document confirms it."
+    }
+   ]
+  },
+  {
+   "i": 16,
+   "start": 160.1428749999998,
+   "end": 175.53508333333315,
+   "text": "In June 1959, the US embassy in Oslo reported that Norway would send Israel twenty tons of heavy water, exactly what a reactor like this runs on. That message got lost in the government for a year and a half.",
+   "sents": [
+    {
+     "start": 160.1428749999998,
+     "end": 171.37491666666648,
+     "text": "In June 1959, the US embassy in Oslo reported that Norway would send Israel twenty tons of heavy water, exactly what a reactor like this runs on."
+    },
+    {
+     "start": 171.69491666666647,
+     "end": 174.91508333333314,
+     "text": "That message got lost in the government for a year and a half."
+    }
+   ]
+  },
+  {
+   "i": 17,
+   "start": 175.53508333333315,
+   "end": 190.85420833333313,
+   "text": "Then came the helicopter. 1960. The American ambassador, Ogden Reid, is flying over the Negev with an Israeli official named Addy Cohen. Below them, a huge construction site. Cohen says it's a textile plant.",
+   "sents": [
+    {
+     "start": 175.53508333333315,
+     "end": 177.08437499999982,
+     "text": "Then came the helicopter."
+    },
+    {
+     "start": 177.40437499999982,
+     "end": 178.84437499999981,
+     "text": "1960."
+    },
+    {
+     "start": 179.1643749999998,
+     "end": 185.75054166666646,
+     "text": "The American ambassador, Ogden Reid, is flying over the Negev with an Israeli official named Addy Cohen."
+    },
+    {
+     "start": 186.07054166666646,
+     "end": 188.23745833333314,
+     "text": "Below them, a huge construction site."
+    },
+    {
+     "start": 188.55745833333313,
+     "end": 190.23420833333313,
+     "text": "Cohen says it's a textile plant."
+    }
+   ]
+  },
+  {
+   "i": 18,
+   "start": 190.85420833333313,
+   "end": 197.2481249999998,
+   "text": "Years later, Cohen admitted he made it up on the spot. It was not planned, he said. But it stuck.",
+   "sents": [
+    {
+     "start": 190.85420833333313,
+     "end": 193.8072499999998,
+     "text": "Years later, Cohen admitted he made it up on the spot."
+    },
+    {
+     "start": 194.1272499999998,
+     "end": 195.47445833333313,
+     "text": "It was not planned, he said."
+    },
+    {
+     "start": 195.79445833333313,
+     "end": 196.62812499999978,
+     "text": "But it stuck."
+    }
+   ]
+  },
+  {
+   "i": 19,
+   "start": 197.2481249999998,
+   "end": 211.34770833333312,
+   "text": "Not for long. On the 8th of December 1960, the CIA gave the White House its verdict. A reactor complex near Beersheba, and plutonium production for weapons was at least one major purpose.",
+   "sents": [
+    {
+     "start": 197.2481249999998,
+     "end": 198.11170833333313,
+     "text": "Not for long."
+    },
+    {
+     "start": 198.43170833333312,
+     "end": 203.9188749999998,
+     "text": "On the 8th of December 1960, the CIA gave the White House its verdict."
+    },
+    {
+     "start": 204.23887499999978,
+     "end": 210.7277083333331,
+     "text": "A reactor complex near Beersheba, and plutonium production for weapons was at least one major purpose."
+    }
+   ]
+  },
+  {
+   "i": 20,
+   "start": 211.34770833333312,
+   "end": 216.32929166666645,
+   "text": "The story changed. Now it was a metallurgical research installation.",
+   "sents": [
+    {
+     "start": 211.34770833333312,
+     "end": 212.49408333333312,
+     "text": "The story changed."
+    },
+    {
+     "start": 212.81408333333312,
+     "end": 215.70929166666645,
+     "text": "Now it was a metallurgical research installation."
+    }
+   ]
+  },
+  {
+   "i": 21,
+   "start": 216.32929166666645,
+   "end": 227.71341666666646,
+   "text": "On the 21st of December, Prime Minister Ben-Gurion finally acknowledged the place in parliament. A research reactor, he said, for industry, agriculture, health and science.",
+   "sents": [
+    {
+     "start": 216.32929166666645,
+     "end": 222.5458749999998,
+     "text": "On the 21st of December, Prime Minister Ben-Gurion finally acknowledged the place in parliament."
+    },
+    {
+     "start": 222.8658749999998,
+     "end": 227.09341666666646,
+     "text": "A research reactor, he said, for industry, agriculture, health and science."
+    }
+   ]
+  },
+  {
+   "i": 22,
+   "start": 227.71341666666646,
+   "end": 236.64408333333313,
+   "text": "The State Department complained of a clearly apparent lack of candor. That's level one. The part they were eventually willing to show you.",
+   "sents": [
+    {
+     "start": 227.71341666666646,
+     "end": 231.6808749999998,
+     "text": "The State Department complained of a clearly apparent lack of candor."
+    },
+    {
+     "start": 232.00087499999978,
+     "end": 233.03074999999978,
+     "text": "That's level one."
+    },
+    {
+     "start": 233.35074999999978,
+     "end": 236.02408333333312,
+     "text": "The part they were eventually willing to show you."
+    }
+   ]
+  },
+  {
+   "i": 23,
+   "start": 236.64408333333313,
+   "end": 239.64408333333313,
+   "text": null,
+   "sents": []
+  },
+  {
+   "i": 24,
+   "start": 239.64408333333313,
+   "end": 250.21274999999977,
+   "text": "But a reactor is hungry, and you can't just buy what it eats. Uranium is tracked, and counted. So, three stories. Israel has never said what they add up to.",
+   "sents": [
+    {
+     "start": 239.64408333333313,
+     "end": 243.16966666666647,
+     "text": "But a reactor is hungry, and you can't just buy what it eats."
+    },
+    {
+     "start": 243.48966666666647,
+     "end": 245.46141666666645,
+     "text": "Uranium is tracked, and counted."
+    },
+    {
+     "start": 245.78141666666644,
+     "end": 246.9554583333331,
+     "text": "So, three stories."
+    },
+    {
+     "start": 247.2754583333331,
+     "end": 249.59274999999977,
+     "text": "Israel has never said what they add up to."
+    }
+   ]
+  },
+  {
+   "i": 25,
+   "start": 250.21274999999977,
+   "end": 266.79241666666644,
+   "text": "Story one is a ship. November 1968. Two hundred tons of uranium ore are loaded onto a freighter in Antwerp, in drums marked PLUMBAT, a dull word for a lead product. On paper, it's headed for a paint company in Italy.",
+   "sents": [
+    {
+     "start": 250.21274999999977,
+     "end": 251.4723333333331,
+     "text": "Story one is a ship."
+    },
+    {
+     "start": 251.7923333333331,
+     "end": 253.95099999999977,
+     "text": "November 1968."
+    },
+    {
+     "start": 254.27099999999976,
+     "end": 262.86416666666645,
+     "text": "Two hundred tons of uranium ore are loaded onto a freighter in Antwerp, in drums marked PLUMBAT, a dull word for a lead product."
+    },
+    {
+     "start": 263.18416666666644,
+     "end": 266.17241666666644,
+     "text": "On paper, it's headed for a paint company in Italy."
+    }
+   ]
+  },
+  {
+   "i": 26,
+   "start": 266.79241666666644,
+   "end": 277.9437083333331,
+   "text": "The ship, the Scheersberg A, had just been bought by a Liberian company that barely existed. It sailed for Genoa on the 17th of November. It never got there.",
+   "sents": [
+    {
+     "start": 266.79241666666644,
+     "end": 272.4738333333331,
+     "text": "The ship, the Scheersberg A, had just been bought by a Liberian company that barely existed."
+    },
+    {
+     "start": 272.7938333333331,
+     "end": 275.84766666666644,
+     "text": "It sailed for Genoa on the 17th of November."
+    },
+    {
+     "start": 276.16766666666643,
+     "end": 277.3237083333331,
+     "text": "It never got there."
+    }
+   ]
+  },
+  {
+   "i": 27,
+   "start": 277.9437083333331,
+   "end": 285.4362083333331,
+   "text": "Weeks later, it turned up in a port in Turkey. A different crew. No cargo. Pages missing from the log.",
+   "sents": [
+    {
+     "start": 277.9437083333331,
+     "end": 280.38154166666646,
+     "text": "Weeks later, it turned up in a port in Turkey."
+    },
+    {
+     "start": 280.70154166666646,
+     "end": 281.64329166666647,
+     "text": "A different crew."
+    },
+    {
+     "start": 281.96329166666646,
+     "end": 282.8369999999998,
+     "text": "No cargo."
+    },
+    {
+     "start": 283.1569999999998,
+     "end": 284.8162083333331,
+     "text": "Pages missing from the log."
+    }
+   ]
+  },
+  {
+   "i": 28,
+   "start": 285.4362083333331,
+   "end": 296.3174583333331,
+   "text": "The story that came out nine years later: the drums were moved at night, east of Crete, onto an Israeli ship. Israel said nothing at first. Then it denied it.",
+   "sents": [
+    {
+     "start": 285.4362083333331,
+     "end": 292.32841666666644,
+     "text": "The story that came out nine years later: the drums were moved at night, east of Crete, onto an Israeli ship."
+    },
+    {
+     "start": 292.64841666666644,
+     "end": 294.3168333333331,
+     "text": "Israel said nothing at first."
+    },
+    {
+     "start": 294.6368333333331,
+     "end": 295.6974583333331,
+     "text": "Then it denied it."
+    }
+   ]
+  },
+  {
+   "i": 29,
+   "start": 296.3174583333331,
+   "end": 307.2889166666664,
+   "text": "Story two. Apollo, a small town outside Pittsburgh. In the 1960s, a company there called NUMEC processed highly enriched uranium. Bomb-grade.",
+   "sents": [
+    {
+     "start": 296.3174583333331,
+     "end": 297.1883333333331,
+     "text": "Story two."
+    },
+    {
+     "start": 297.5083333333331,
+     "end": 299.92279166666646,
+     "text": "Apollo, a small town outside Pittsburgh."
+    },
+    {
+     "start": 300.24279166666645,
+     "end": 305.48849999999976,
+     "text": "In the 1960s, a company there called NUMEC processed highly enriched uranium."
+    },
+    {
+     "start": 305.80849999999975,
+     "end": 306.6689166666664,
+     "text": "Bomb-grade."
+    }
+   ]
+  },
+  {
+   "i": 30,
+   "start": 307.2889166666664,
+   "end": 315.94987499999974,
+   "text": "In 1965, federal auditors came up short. More than two hundred pounds, unexplained. And the total kept growing.",
+   "sents": [
+    {
+     "start": 307.2889166666664,
+     "end": 310.8385416666664,
+     "text": "In 1965, federal auditors came up short."
+    },
+    {
+     "start": 311.1585416666664,
+     "end": 313.5047499999997,
+     "text": "More than two hundred pounds, unexplained."
+    },
+    {
+     "start": 313.8247499999997,
+     "end": 315.32987499999973,
+     "text": "And the total kept growing."
+    }
+   ]
+  },
+  {
+   "i": 31,
+   "start": 315.94987499999974,
+   "end": 330.34549999999973,
+   "text": "In 1968, the CIA director asked the Attorney General to investigate the company's president, Zalman Shapiro, and in particular, the nature and extent of his relationship with the government of Israel.",
+   "sents": [
+    {
+     "start": 315.94987499999974,
+     "end": 329.7254999999997,
+     "text": "In 1968, the CIA director asked the Attorney General to investigate the company's president, Zalman Shapiro, and in particular, the nature and extent of his relationship with the government of Israel."
+    }
+   ]
+  },
+  {
+   "i": 32,
+   "start": 330.34549999999973,
+   "end": 343.5380833333331,
+   "text": "That September, four Israelis toured the plant. One was listed as a chemist. Rafi Eitan. Years later, he was exposed as the handler of Jonathan Pollard, the American who spied for Israel.",
+   "sents": [
+    {
+     "start": 330.34549999999973,
+     "end": 333.02837499999976,
+     "text": "That September, four Israelis toured the plant."
+    },
+    {
+     "start": 333.34837499999975,
+     "end": 334.99062499999974,
+     "text": "One was listed as a chemist."
+    },
+    {
+     "start": 335.31062499999973,
+     "end": 336.3519583333331,
+     "text": "Rafi Eitan."
+    },
+    {
+     "start": 336.67195833333307,
+     "end": 342.9180833333331,
+     "text": "Years later, he was exposed as the handler of Jonathan Pollard, the American who spied for Israel."
+    }
+   ]
+  },
+  {
+   "i": 33,
+   "start": 343.5380833333331,
+   "end": 358.8133749999997,
+   "text": "Now, the other side. The FBI dropped its investigation in 1969. Shapiro was never charged, and denied it until he died. A national security adviser wrote there was no evidence to prove a diversion.",
+   "sents": [
+    {
+     "start": 343.5380833333331,
+     "end": 344.6202916666664,
+     "text": "Now, the other side."
+    },
+    {
+     "start": 344.9402916666664,
+     "end": 349.1800416666664,
+     "text": "The FBI dropped its investigation in 1969."
+    },
+    {
+     "start": 349.5000416666664,
+     "end": 352.9616666666664,
+     "text": "Shapiro was never charged, and denied it until he died."
+    },
+    {
+     "start": 353.2816666666664,
+     "end": 358.1933749999997,
+     "text": "A national security adviser wrote there was no evidence to prove a diversion."
+    }
+   ]
+  },
+  {
+   "i": 34,
+   "start": 358.8133749999997,
+   "end": 365.3395416666664,
+   "text": "Agencies under four presidents looked at it. None of them ever fully accounted for that uranium.",
+   "sents": [
+    {
+     "start": 358.8133749999997,
+     "end": 361.43424999999974,
+     "text": "Agencies under four presidents looked at it."
+    },
+    {
+     "start": 361.75424999999973,
+     "end": 364.7195416666664,
+     "text": "None of them ever fully accounted for that uranium."
+    }
+   ]
+  },
+  {
+   "i": 35,
+   "start": 365.3395416666664,
+   "end": 382.42362499999973,
+   "text": "Story three goes through Hollywood. In 1985, a California engineer was indicted for shipping about 800 krytrons to Israel without a license. A krytron is an ultra-fast switch. One possible use: triggering a nuclear weapon.",
+   "sents": [
+    {
+     "start": 365.3395416666664,
+     "end": 367.1657916666664,
+     "text": "Story three goes through Hollywood."
+    },
+    {
+     "start": 367.4857916666664,
+     "end": 376.06849999999974,
+     "text": "In 1985, a California engineer was indicted for shipping about 800 krytrons to Israel without a license."
+    },
+    {
+     "start": 376.38849999999974,
+     "end": 378.58712499999973,
+     "text": "A krytron is an ultra-fast switch."
+    },
+    {
+     "start": 378.9071249999997,
+     "end": 381.8036249999997,
+     "text": "One possible use: triggering a nuclear weapon."
+    }
+   ]
+  },
+  {
+   "i": 36,
+   "start": 382.42362499999973,
+   "end": 390.89345833333306,
+   "text": "He ran for sixteen years, until he was caught in Spain. Israel returned most of the switches, and said they were never meant for weapons.",
+   "sents": [
+    {
+     "start": 382.42362499999973,
+     "end": 385.64120833333305,
+     "text": "He ran for sixteen years, until he was caught in Spain."
+    },
+    {
+     "start": 385.96120833333305,
+     "end": 390.27345833333305,
+     "text": "Israel returned most of the switches, and said they were never meant for weapons."
+    }
+   ]
+  },
+  {
+   "i": 37,
+   "start": 390.89345833333306,
+   "end": 408.1862916666664,
+   "text": "The company that received them was reported to belong to Arnon Milchan, the producer behind Pretty Woman and Fight Club. In 2013, he confirmed on Israeli television that he'd worked for Israeli intelligence for years. I did it for my country, he said.",
+   "sents": [
+    {
+     "start": 390.89345833333306,
+     "end": 398.3377916666664,
+     "text": "The company that received them was reported to belong to Arnon Milchan, the producer behind Pretty Woman and Fight Club."
+    },
+    {
+     "start": 398.6577916666664,
+     "end": 405.5604583333331,
+     "text": "In 2013, he confirmed on Israeli television that he'd worked for Israeli intelligence for years."
+    },
+    {
+     "start": 405.8804583333331,
+     "end": 407.5662916666664,
+     "text": "I did it for my country, he said."
+    }
+   ]
+  },
+  {
+   "i": 38,
+   "start": 408.1862916666664,
+   "end": 418.04249999999973,
+   "text": "A ship. A town. A movie producer. None of it was ever proven in court. Either way, somebody still had to get it all past the Americans.",
+   "sents": [
+    {
+     "start": 408.1862916666664,
+     "end": 408.8115833333331,
+     "text": "A ship."
+    },
+    {
+     "start": 409.1315833333331,
+     "end": 409.86195833333306,
+     "text": "A town."
+    },
+    {
+     "start": 410.18195833333306,
+     "end": 411.31983333333307,
+     "text": "A movie producer."
+    },
+    {
+     "start": 411.63983333333306,
+     "end": 413.71999999999974,
+     "text": "None of it was ever proven in court."
+    },
+    {
+     "start": 414.03999999999974,
+     "end": 417.42249999999973,
+     "text": "Either way, somebody still had to get it all past the Americans."
+    }
+   ]
+  },
+  {
+   "i": 39,
+   "start": 418.04249999999973,
+   "end": 421.04249999999973,
+   "text": null,
+   "sents": []
+  },
+  {
+   "i": 40,
+   "start": 421.04249999999973,
+   "end": 438.19920833333305,
+   "text": "John F. Kennedy took the spread of nuclear weapons personally, and pushed harder on this place than any president since. The first American visit came in May 1961. They were told it was for training, for nuclear power someday. They found nothing alarming.",
+   "sents": [
+    {
+     "start": 421.04249999999973,
+     "end": 421.87537499999974,
+     "text": "John F."
+    },
+    {
+     "start": 422.19537499999973,
+     "end": 428.13758333333305,
+     "text": "Kennedy took the spread of nuclear weapons personally, and pushed harder on this place than any president since."
+    },
+    {
+     "start": 428.45758333333305,
+     "end": 432.20695833333303,
+     "text": "The first American visit came in May 1961."
+    },
+    {
+     "start": 432.526958333333,
+     "end": 435.77370833333305,
+     "text": "They were told it was for training, for nuclear power someday."
+    },
+    {
+     "start": 436.09370833333304,
+     "end": 437.57920833333304,
+     "text": "They found nothing alarming."
+    }
+   ]
+  },
+  {
+   "i": 41,
+   "start": 438.19920833333305,
+   "end": 452.14662499999963,
+   "text": "Kennedy wanted real access. On the 15th of June 1963, he sent Ben-Gurion his toughest letter yet. Visits twice a year, or America's commitment to Israel could be seriously jeopardized.",
+   "sents": [
+    {
+     "start": 438.19920833333305,
+     "end": 439.88383333333303,
+     "text": "Kennedy wanted real access."
+    },
+    {
+     "start": 440.203833333333,
+     "end": 445.91574999999966,
+     "text": "On the 15th of June 1963, he sent Ben-Gurion his toughest letter yet."
+    },
+    {
+     "start": 446.23574999999965,
+     "end": 451.5266249999996,
+     "text": "Visits twice a year, or America's commitment to Israel could be seriously jeopardized."
+    }
+   ]
+  },
+  {
+   "i": 42,
+   "start": 452.14662499999963,
+   "end": 459.32341666666633,
+   "text": "The next day, before the letter could be delivered, Ben-Gurion announced he was resigning. He never received it.",
+   "sents": [
+    {
+     "start": 452.14662499999963,
+     "end": 457.201083333333,
+     "text": "The next day, before the letter could be delivered, Ben-Gurion announced he was resigning."
+    },
+    {
+     "start": 457.52108333333297,
+     "end": 458.7034166666663,
+     "text": "He never received it."
+    }
+   ]
+  },
+  {
+   "i": 43,
+   "start": 459.32341666666633,
+   "end": 473.82166666666626,
+   "text": "Kennedy sent the same message to the new prime minister, Levi Eshkol, who agreed to a visit. Three months later, Kennedy was killed in Dallas. People online connect those two things. Nothing in the declassified record does.",
+   "sents": [
+    {
+     "start": 459.32341666666633,
+     "end": 464.971833333333,
+     "text": "Kennedy sent the same message to the new prime minister, Levi Eshkol, who agreed to a visit."
+    },
+    {
+     "start": 465.291833333333,
+     "end": 468.0110416666663,
+     "text": "Three months later, Kennedy was killed in Dallas."
+    },
+    {
+     "start": 468.3310416666663,
+     "end": 470.5711666666663,
+     "text": "People online connect those two things."
+    },
+    {
+     "start": 470.89116666666627,
+     "end": 473.20166666666626,
+     "text": "Nothing in the declassified record does."
+    }
+   ]
+  },
+  {
+   "i": 44,
+   "start": 473.82166666666626,
+   "end": 485.91683333333293,
+   "text": "So the inspections happened under Lyndon Johnson. And this is where it gets strange. Weeks of notice. Short visits. In 1964, one day. About eleven hours.",
+   "sents": [
+    {
+     "start": 473.82166666666626,
+     "end": 476.4685416666663,
+     "text": "So the inspections happened under Lyndon Johnson."
+    },
+    {
+     "start": 476.7885416666663,
+     "end": 478.41795833333293,
+     "text": "And this is where it gets strange."
+    },
+    {
+     "start": 478.7379583333329,
+     "end": 479.83758333333293,
+     "text": "Weeks of notice."
+    },
+    {
+     "start": 480.1575833333329,
+     "end": 481.0495833333329,
+     "text": "Short visits."
+    },
+    {
+     "start": 481.3695833333329,
+     "end": 483.6510833333329,
+     "text": "In 1964, one day."
+    },
+    {
+     "start": 483.9710833333329,
+     "end": 485.2968333333329,
+     "text": "About eleven hours."
+    }
+   ]
+  },
+  {
+   "i": 45,
+   "start": 485.91683333333293,
+   "end": 497.6231249999996,
+   "text": "According to the journalist Seymour Hersh, they were walking through a set. A fake control room, with false panels and gauges showing the reactor running at exactly the power Israel claimed.",
+   "sents": [
+    {
+     "start": 485.91683333333293,
+     "end": 489.5497499999996,
+     "text": "According to the journalist Seymour Hersh, they were walking through a set."
+    },
+    {
+     "start": 489.8697499999996,
+     "end": 497.0031249999996,
+     "text": "A fake control room, with false panels and gauges showing the reactor running at exactly the power Israel claimed."
+    }
+   ]
+  },
+  {
+   "i": 46,
+   "start": 497.6231249999996,
+   "end": 503.06933333333296,
+   "text": "Technicians rehearsed in it. Others report the elevators leading down were bricked over.",
+   "sents": [
+    {
+     "start": 497.6231249999996,
+     "end": 499.05712499999964,
+     "text": "Technicians rehearsed in it."
+    },
+    {
+     "start": 499.37712499999964,
+     "end": 502.44933333333296,
+     "text": "Others report the elevators leading down were bricked over."
+    }
+   ]
+  },
+  {
+   "i": 47,
+   "start": 503.06933333333296,
+   "end": 521.384833333333,
+   "text": "The Americans wrote down what they were shown. 1964, all significant facilities inspected. 1965, no near-term possibility of a weapons program. April 1967, no reprocessing plant in existence, or under construction.",
+   "sents": [
+    {
+     "start": 503.06933333333296,
+     "end": 505.18149999999963,
+     "text": "The Americans wrote down what they were shown."
+    },
+    {
+     "start": 505.5014999999996,
+     "end": 509.59358333333296,
+     "text": "1964, all significant facilities inspected."
+    },
+    {
+     "start": 509.91358333333295,
+     "end": 514.5224166666662,
+     "text": "1965, no near-term possibility of a weapons program."
+    },
+    {
+     "start": 514.8424166666663,
+     "end": 520.764833333333,
+     "text": "April 1967, no reprocessing plant in existence, or under construction."
+    }
+   ]
+  },
+  {
+   "i": 48,
+   "start": 521.384833333333,
+   "end": 531.564208333333,
+   "text": "About a month later, with war coming, Israel secretly assembled two or three nuclear devices. That's according to historians Avner Cohen and William Burr.",
+   "sents": [
+    {
+     "start": 521.384833333333,
+     "end": 527.2224999999996,
+     "text": "About a month later, with war coming, Israel secretly assembled two or three nuclear devices."
+    },
+    {
+     "start": 527.5424999999997,
+     "end": 530.944208333333,
+     "text": "That's according to historians Avner Cohen and William Burr."
+    }
+   ]
+  },
+  {
+   "i": 49,
+   "start": 531.564208333333,
+   "end": 544.8442083333331,
+   "text": "A retired Israeli general later described a plan to set one off on a mountaintop in the Sinai, as a warning. The war ended in six days, and it never happened. It has never been officially confirmed.",
+   "sents": [
+    {
+     "start": 531.564208333333,
+     "end": 538.6122499999997,
+     "text": "A retired Israeli general later described a plan to set one off on a mountaintop in the Sinai, as a warning."
+    },
+    {
+     "start": 538.9322499999997,
+     "end": 541.9329166666664,
+     "text": "The war ended in six days, and it never happened."
+    },
+    {
+     "start": 542.2529166666665,
+     "end": 544.2242083333331,
+     "text": "It has never been officially confirmed."
+    }
+   ]
+  },
+  {
+   "i": 50,
+   "start": 544.8442083333331,
+   "end": 558.8012916666665,
+   "text": "So, were the inspectors fooled? Clearly. But the historians who published these files titled one collection Duplicity and Self-Deception. That second word is the one to sit with. How badly did anyone want to find it?",
+   "sents": [
+    {
+     "start": 544.8442083333331,
+     "end": 546.4761666666665,
+     "text": "So, were the inspectors fooled?"
+    },
+    {
+     "start": 546.7961666666665,
+     "end": 547.4259583333331,
+     "text": "Clearly."
+    },
+    {
+     "start": 547.7459583333332,
+     "end": 553.3048333333331,
+     "text": "But the historians who published these files titled one collection Duplicity and Self-Deception."
+    },
+    {
+     "start": 553.6248333333332,
+     "end": 555.8171249999998,
+     "text": "That second word is the one to sit with."
+    },
+    {
+     "start": 556.1371249999999,
+     "end": 558.1812916666665,
+     "text": "How badly did anyone want to find it?"
+    }
+   ]
+  },
+  {
+   "i": 51,
+   "start": 558.8012916666665,
+   "end": 571.8486250000001,
+   "text": "Quick one. Most people watching files like this aren't subscribed. If this is worth your time, subscribing is free. It's how the next file finds you. Next level down is where the Americans stopped asking.",
+   "sents": [
+    {
+     "start": 558.8012916666665,
+     "end": 559.5316249999998,
+     "text": "Quick one."
+    },
+    {
+     "start": 559.8516249999999,
+     "end": 562.8211249999999,
+     "text": "Most people watching files like this aren't subscribed."
+    },
+    {
+     "start": 563.141125,
+     "end": 565.8510416666667,
+     "text": "If this is worth your time, subscribing is free."
+    },
+    {
+     "start": 566.1710416666667,
+     "end": 567.8530416666667,
+     "text": "It's how the next file finds you."
+    },
+    {
+     "start": 568.1730416666668,
+     "end": 571.2286250000001,
+     "text": "Next level down is where the Americans stopped asking."
+    }
+   ]
+  },
+  {
+   "i": 52,
+   "start": 571.8486250000001,
+   "end": 574.8486250000001,
+   "text": null,
+   "sents": []
+  },
+  {
+   "i": 53,
+   "start": 574.8486250000001,
+   "end": 586.8812083333336,
+   "text": "By 1968, the CIA was convinced Israel had the bomb. That year, the Non-Proliferation Treaty opened for signatures. Israel didn't sign. It still hasn't.",
+   "sents": [
+    {
+     "start": 574.8486250000001,
+     "end": 579.4032916666667,
+     "text": "By 1968, the CIA was convinced Israel had the bomb."
+    },
+    {
+     "start": 579.7232916666668,
+     "end": 583.4207916666668,
+     "text": "That year, the Non-Proliferation Treaty opened for signatures."
+    },
+    {
+     "start": 583.7407916666668,
+     "end": 584.9357083333335,
+     "text": "Israel didn't sign."
+    },
+    {
+     "start": 585.2557083333336,
+     "end": 586.2612083333336,
+     "text": "It still hasn't."
+    }
+   ]
+  },
+  {
+   "i": 54,
+   "start": 586.8812083333336,
+   "end": 596.7932500000003,
+   "text": "On the 26th of September 1969, Richard Nixon and Golda Meir met alone at the White House. There is no record of what they said.",
+   "sents": [
+    {
+     "start": 586.8812083333336,
+     "end": 593.9782916666669,
+     "text": "On the 26th of September 1969, Richard Nixon and Golda Meir met alone at the White House."
+    },
+    {
+     "start": 594.298291666667,
+     "end": 596.1732500000003,
+     "text": "There is no record of what they said."
+    }
+   ]
+  },
+  {
+   "i": 55,
+   "start": 596.7932500000003,
+   "end": 606.8983750000003,
+   "text": "What historians piece together is an understanding. Israel doesn't test, and doesn't announce. America stops the visits, and stops pressing Israel to sign.",
+   "sents": [
+    {
+     "start": 596.7932500000003,
+     "end": 599.6652916666669,
+     "text": "What historians piece together is an understanding."
+    },
+    {
+     "start": 599.985291666667,
+     "end": 602.2993333333336,
+     "text": "Israel doesn't test, and doesn't announce."
+    },
+    {
+     "start": 602.6193333333337,
+     "end": 606.2783750000003,
+     "text": "America stops the visits, and stops pressing Israel to sign."
+    }
+   ]
+  },
+  {
+   "i": 56,
+   "start": 606.8983750000003,
+   "end": 617.5192083333336,
+   "text": "A draft memo from Kissinger had warned that public knowledge is almost as dangerous as possession itself. The inspections ended that year. They've never come back.",
+   "sents": [
+    {
+     "start": 606.8983750000003,
+     "end": 613.3121666666669,
+     "text": "A draft memo from Kissinger had warned that public knowledge is almost as dangerous as possession itself."
+    },
+    {
+     "start": 613.632166666667,
+     "end": 615.3674166666669,
+     "text": "The inspections ended that year."
+    },
+    {
+     "start": 615.687416666667,
+     "end": 616.8992083333336,
+     "text": "They've never come back."
+    }
+   ]
+  },
+  {
+   "i": 57,
+   "start": 617.5192083333336,
+   "end": 630.3618333333337,
+   "text": "In 1974, a top-secret US estimate said it plainly. Israel already has produced nuclear weapons. In 1978, the CIA released that page by mistake.",
+   "sents": [
+    {
+     "start": 617.5192083333336,
+     "end": 621.9792083333336,
+     "text": "In 1974, a top-secret US estimate said it plainly."
+    },
+    {
+     "start": 622.2992083333337,
+     "end": 625.0365000000004,
+     "text": "Israel already has produced nuclear weapons."
+    },
+    {
+     "start": 625.3565000000004,
+     "end": 629.7418333333337,
+     "text": "In 1978, the CIA released that page by mistake."
+    }
+   ]
+  },
+  {
+   "i": 58,
+   "start": 630.3618333333337,
+   "end": 645.3881666666672,
+   "text": "Israel's line: it will not be the first to introduce nuclear weapons into the Middle East. But what does introduce mean? To Israel, a test or an announcement. To one American negotiator, having the parts. Both definitions survived.",
+   "sents": [
+    {
+     "start": 630.3618333333337,
+     "end": 635.2600000000003,
+     "text": "Israel's line: it will not be the first to introduce nuclear weapons into the Middle East."
+    },
+    {
+     "start": 635.5800000000004,
+     "end": 637.1517500000003,
+     "text": "But what does introduce mean?"
+    },
+    {
+     "start": 637.4717500000004,
+     "end": 639.6772916666671,
+     "text": "To Israel, a test or an announcement."
+    },
+    {
+     "start": 639.9972916666671,
+     "end": 642.8108750000005,
+     "text": "To one American negotiator, having the parts."
+    },
+    {
+     "start": 643.1308750000005,
+     "end": 644.7681666666672,
+     "text": "Both definitions survived."
+    }
+   ]
+  },
+  {
+   "i": 59,
+   "start": 645.3881666666672,
+   "end": 658.8910833333339,
+   "text": "Then, the 22nd of September 1979. An American satellite called Vela, built to catch secret nuclear tests, recorded a double flash over the ocean between South Africa and Antarctica.",
+   "sents": [
+    {
+     "start": 645.3881666666672,
+     "end": 648.8457916666672,
+     "text": "Then, the 22nd of September 1979."
+    },
+    {
+     "start": 649.1657916666672,
+     "end": 658.2710833333339,
+     "text": "An American satellite called Vela, built to catch secret nuclear tests, recorded a double flash over the ocean between South Africa and Antarctica."
+    }
+   ]
+  },
+  {
+   "i": 60,
+   "start": 658.8910833333339,
+   "end": 666.5376666666673,
+   "text": "Vela satellites had recorded forty-one double flashes before that night. Every single one had been a nuclear test.",
+   "sents": [
+    {
+     "start": 658.8910833333339,
+     "end": 663.1602083333339,
+     "text": "Vela satellites had recorded forty-one double flashes before that night."
+    },
+    {
+     "start": 663.480208333334,
+     "end": 665.9176666666673,
+     "text": "Every single one had been a nuclear test."
+    }
+   ]
+  },
+  {
+   "i": 61,
+   "start": 666.5376666666673,
+   "end": 681.1136666666673,
+   "text": "A White House panel said it was probably a tiny meteor hitting the satellite. But five months later, Jimmy Carter wrote in his diary of a growing belief among his scientists that the Israelis did indeed conduct a nuclear test.",
+   "sents": [
+    {
+     "start": 666.5376666666673,
+     "end": 670.6964583333339,
+     "text": "A White House panel said it was probably a tiny meteor hitting the satellite."
+    },
+    {
+     "start": 671.016458333334,
+     "end": 680.4936666666673,
+     "text": "But five months later, Jimmy Carter wrote in his diary of a growing belief among his scientists that the Israelis did indeed conduct a nuclear test."
+    }
+   ]
+  },
+  {
+   "i": 62,
+   "start": 681.1136666666673,
+   "end": 695.2652916666674,
+   "text": "Decades later, researchers found radioactive iodine in the thyroids of Australian sheep, consistent with a blast on that date. Remember that substance. It comes back. No country has ever claimed that flash.",
+   "sents": [
+    {
+     "start": 681.1136666666673,
+     "end": 689.2305833333339,
+     "text": "Decades later, researchers found radioactive iodine in the thyroids of Australian sheep, consistent with a blast on that date."
+    },
+    {
+     "start": 689.550583333334,
+     "end": 690.9332500000006,
+     "text": "Remember that substance."
+    },
+    {
+     "start": 691.2532500000007,
+     "end": 692.1688750000006,
+     "text": "It comes back."
+    },
+    {
+     "start": 692.4888750000007,
+     "end": 694.6452916666674,
+     "text": "No country has ever claimed that flash."
+    }
+   ]
+  },
+  {
+   "i": 63,
+   "start": 695.2652916666674,
+   "end": 709.9542916666674,
+   "text": "So why would a president write that, and never say it in public? Critics point to a 1976 law restricting aid to countries that acquire this technology outside inspections, unless a president signs a waiver.",
+   "sents": [
+    {
+     "start": 695.2652916666674,
+     "end": 698.7410416666673,
+     "text": "So why would a president write that, and never say it in public?"
+    },
+    {
+     "start": 699.0610416666674,
+     "end": 709.3342916666674,
+     "text": "Critics point to a 1976 law restricting aid to countries that acquire this technology outside inspections, unless a president signs a waiver."
+    }
+   ]
+  },
+  {
+   "i": 64,
+   "start": 709.9542916666674,
+   "end": 722.1726250000011,
+   "text": "And according to The New Yorker, there's a letter. Bill Clinton, 1998. George W. Bush. Barack Obama. And in 2017, Donald Trump.",
+   "sents": [
+    {
+     "start": 709.9542916666674,
+     "end": 712.289208333334,
+     "text": "And according to The New Yorker, there's a letter."
+    },
+    {
+     "start": 712.6092083333341,
+     "end": 714.9380000000008,
+     "text": "Bill Clinton, 1998."
+    },
+    {
+     "start": 715.2580000000008,
+     "end": 716.3472500000008,
+     "text": "George W."
+    },
+    {
+     "start": 716.6672500000009,
+     "end": 717.2477916666676,
+     "text": "Bush."
+    },
+    {
+     "start": 717.5677916666676,
+     "end": 718.6305416666677,
+     "text": "Barack Obama."
+    },
+    {
+     "start": 718.9505416666677,
+     "end": 721.5526250000011,
+     "text": "And in 2017, Donald Trump."
+    }
+   ]
+  },
+  {
+   "i": 65,
+   "start": 722.1726250000011,
+   "end": 731.2080833333346,
+   "text": "The reported effect: no pressure on Israel, as long as it doesn't talk. So everybody had a reason to keep quiet. Then one man didn't.",
+   "sents": [
+    {
+     "start": 722.1726250000011,
+     "end": 726.3475000000011,
+     "text": "The reported effect: no pressure on Israel, as long as it doesn't talk."
+    },
+    {
+     "start": 726.6675000000012,
+     "end": 729.0306666666678,
+     "text": "So everybody had a reason to keep quiet."
+    },
+    {
+     "start": 729.3506666666678,
+     "end": 730.5880833333346,
+     "text": "Then one man didn't."
+    }
+   ]
+  },
+  {
+   "i": 66,
+   "start": 731.2080833333346,
+   "end": 734.2080833333346,
+   "text": null,
+   "sents": []
+  },
+  {
+   "i": 67,
+   "start": 734.2080833333346,
+   "end": 745.5860833333346,
+   "text": "Mordechai Vanunu started at Dimona in 1977, as a technician in the building with no windows. For almost nine years, he rode its elevators down.",
+   "sents": [
+    {
+     "start": 734.2080833333346,
+     "end": 741.4028750000012,
+     "text": "Mordechai Vanunu started at Dimona in 1977, as a technician in the building with no windows."
+    },
+    {
+     "start": 741.7228750000013,
+     "end": 744.9660833333346,
+     "text": "For almost nine years, he rode its elevators down."
+    }
+   ]
+  },
+  {
+   "i": 68,
+   "start": 745.5860833333346,
+   "end": 759.5050416666683,
+   "text": "In 1985, he brought a camera to work. Fifty-seven photographs. The control room. The machinery. Models of bomb parts. Then he quit, and drifted until he was washing dishes in Sydney.",
+   "sents": [
+    {
+     "start": 745.5860833333346,
+     "end": 748.7048333333346,
+     "text": "In 1985, he brought a camera to work."
+    },
+    {
+     "start": 749.0248333333346,
+     "end": 750.607416666668,
+     "text": "Fifty-seven photographs."
+    },
+    {
+     "start": 750.927416666668,
+     "end": 751.9635000000013,
+     "text": "The control room."
+    },
+    {
+     "start": 752.2835000000014,
+     "end": 753.1481666666681,
+     "text": "The machinery."
+    },
+    {
+     "start": 753.4681666666681,
+     "end": 754.9242500000015,
+     "text": "Models of bomb parts."
+    },
+    {
+     "start": 755.2442500000016,
+     "end": 758.8850416666683,
+     "text": "Then he quit, and drifted until he was washing dishes in Sydney."
+    }
+   ]
+  },
+  {
+   "i": 69,
+   "start": 759.5050416666683,
+   "end": 771.3598750000016,
+   "text": "His story reached the Sunday Times in London. In September 1986, they flew him over, had experts check his photographs, and listened to what he said was under that building.",
+   "sents": [
+    {
+     "start": 759.5050416666683,
+     "end": 762.0333750000016,
+     "text": "His story reached the Sunday Times in London."
+    },
+    {
+     "start": 762.3533750000016,
+     "end": 770.7398750000016,
+     "text": "In September 1986, they flew him over, had experts check his photographs, and listened to what he said was under that building."
+    }
+   ]
+  },
+  {
+   "i": 70,
+   "start": 771.3598750000016,
+   "end": 779.2091666666682,
+   "text": "Six levels below ground, reached by elevators. A production hall running through the top four, separating plutonium.",
+   "sents": [
+    {
+     "start": 771.3598750000016,
+     "end": 774.3819583333349,
+     "text": "Six levels below ground, reached by elevators."
+    },
+    {
+     "start": 774.7019583333349,
+     "end": 778.5891666666682,
+     "text": "A production hall running through the top four, separating plutonium."
+    }
+   ]
+  },
+  {
+   "i": 71,
+   "start": 779.2091666666682,
+   "end": 790.3375000000017,
+   "text": "Below that, a level where the metal was shaped into weapon parts. Still the most detailed inside account ever made public. And exactly what the American teams never found.",
+   "sents": [
+    {
+     "start": 779.2091666666682,
+     "end": 782.7528750000016,
+     "text": "Below that, a level where the metal was shaped into weapon parts."
+    },
+    {
+     "start": 783.0728750000017,
+     "end": 786.4197500000016,
+     "text": "Still the most detailed inside account ever made public."
+    },
+    {
+     "start": 786.7397500000017,
+     "end": 789.7175000000017,
+     "text": "And exactly what the American teams never found."
+    }
+   ]
+  },
+  {
+   "i": 72,
+   "start": 790.3375000000017,
+   "end": 801.0652083333352,
+   "text": "But Vanunu was alone in London, and nervous. He met an American tourist who called herself Cindy. She suggested a trip to Rome. Her sister had an apartment there.",
+   "sents": [
+    {
+     "start": 790.3375000000017,
+     "end": 793.1211250000017,
+     "text": "But Vanunu was alone in London, and nervous."
+    },
+    {
+     "start": 793.4411250000018,
+     "end": 796.2530833333351,
+     "text": "He met an American tourist who called herself Cindy."
+    },
+    {
+     "start": 796.5730833333351,
+     "end": 798.2429166666685,
+     "text": "She suggested a trip to Rome."
+    },
+    {
+     "start": 798.5629166666686,
+     "end": 800.4452083333352,
+     "text": "Her sister had an apartment there."
+    }
+   ]
+  },
+  {
+   "i": 73,
+   "start": 801.0652083333352,
+   "end": 813.6656666666687,
+   "text": "On the 30th of September, they flew out on British Airways flight 504. He walked into the apartment, and three men grabbed him. Her real name was Cheryl Bentov. She worked for Mossad.",
+   "sents": [
+    {
+     "start": 801.0652083333352,
+     "end": 805.7482083333352,
+     "text": "On the 30th of September, they flew out on British Airways flight 504."
+    },
+    {
+     "start": 806.0682083333353,
+     "end": 809.0189166666686,
+     "text": "He walked into the apartment, and three men grabbed him."
+    },
+    {
+     "start": 809.3389166666686,
+     "end": 811.371875000002,
+     "text": "Her real name was Cheryl Bentov."
+    },
+    {
+     "start": 811.691875000002,
+     "end": 813.0456666666687,
+     "text": "She worked for Mossad."
+    }
+   ]
+  },
+  {
+   "i": 74,
+   "start": 813.6656666666687,
+   "end": 822.3665416666688,
+   "text": "He was drugged and put on a ship. Five days later, the Sunday Times published anyway. For more than a month, nobody knew where he was.",
+   "sents": [
+    {
+     "start": 813.6656666666687,
+     "end": 815.289875000002,
+     "text": "He was drugged and put on a ship."
+    },
+    {
+     "start": 815.609875000002,
+     "end": 818.8124583333354,
+     "text": "Five days later, the Sunday Times published anyway."
+    },
+    {
+     "start": 819.1324583333354,
+     "end": 821.7465416666688,
+     "text": "For more than a month, nobody knew where he was."
+    }
+   ]
+  },
+  {
+   "i": 75,
+   "start": 822.3665416666688,
+   "end": 834.6046250000023,
+   "text": "His trial was secret. He was driven to court in a closed van. So one day, he pressed his palm to the window. On it, he'd written that he had been hijacked in Rome, with the date and the flight number.",
+   "sents": [
+    {
+     "start": 822.3665416666688,
+     "end": 823.6448750000021,
+     "text": "His trial was secret."
+    },
+    {
+     "start": 823.9648750000022,
+     "end": 826.1169166666689,
+     "text": "He was driven to court in a closed van."
+    },
+    {
+     "start": 826.4369166666689,
+     "end": 828.9052083333356,
+     "text": "So one day, he pressed his palm to the window."
+    },
+    {
+     "start": 829.2252083333357,
+     "end": 833.9846250000023,
+     "text": "On it, he'd written that he had been hijacked in Rome, with the date and the flight number."
+    }
+   ]
+  },
+  {
+   "i": 76,
+   "start": 834.6046250000023,
+   "end": 844.1324583333358,
+   "text": "He got eighteen years for treason and espionage, and served all of them, more than eleven in solitary. He still isn't allowed to leave the country.",
+   "sents": [
+    {
+     "start": 834.6046250000023,
+     "end": 840.9708333333357,
+     "text": "He got eighteen years for treason and espionage, and served all of them, more than eleven in solitary."
+    },
+    {
+     "start": 841.2908333333357,
+     "end": 843.5124583333358,
+     "text": "He still isn't allowed to leave the country."
+    }
+   ]
+  },
+  {
+   "i": 77,
+   "start": 844.1324583333358,
+   "end": 855.365333333336,
+   "text": "To an Israeli court, he's a traitor. To others, the one person who told the truth. Either way, his is the only real picture of the bottom floors. And it's forty years old.",
+   "sents": [
+    {
+     "start": 844.1324583333358,
+     "end": 846.0450833333358,
+     "text": "To an Israeli court, he's a traitor."
+    },
+    {
+     "start": 846.3650833333359,
+     "end": 848.8932500000026,
+     "text": "To others, the one person who told the truth."
+    },
+    {
+     "start": 849.2132500000026,
+     "end": 853.1141250000027,
+     "text": "Either way, his is the only real picture of the bottom floors."
+    },
+    {
+     "start": 853.4341250000027,
+     "end": 854.745333333336,
+     "text": "And it's forty years old."
+    }
+   ]
+  },
+  {
+   "i": 78,
+   "start": 855.365333333336,
+   "end": 858.365333333336,
+   "text": null,
+   "sents": []
+  },
+  {
+   "i": 79,
+   "start": 858.365333333336,
+   "end": 868.9465000000027,
+   "text": "So what's down there today? Nobody outside knows. The most cited estimate, from the Federation of American Scientists and SIPRI, is about ninety warheads.",
+   "sents": [
+    {
+     "start": 858.365333333336,
+     "end": 859.7184166666693,
+     "text": "So what's down there today?"
+    },
+    {
+     "start": 860.0384166666694,
+     "end": 861.5479166666694,
+     "text": "Nobody outside knows."
+    },
+    {
+     "start": 861.8679166666694,
+     "end": 868.3265000000027,
+     "text": "The most cited estimate, from the Federation of American Scientists and SIPRI, is about ninety warheads."
+    }
+   ]
+  },
+  {
+   "i": 80,
+   "start": 868.9465000000027,
+   "end": 875.6352916666696,
+   "text": "There's no official count, because officially, there's nothing to count. No treaty. No inspectors.",
+   "sents": [
+    {
+     "start": 868.9465000000027,
+     "end": 872.3856666666694,
+     "text": "There's no official count, because officially, there's nothing to count."
+    },
+    {
+     "start": 872.7056666666695,
+     "end": 873.5946666666695,
+     "text": "No treaty."
+    },
+    {
+     "start": 873.9146666666695,
+     "end": 875.0152916666696,
+     "text": "No inspectors."
+    }
+   ]
+  },
+  {
+   "i": 81,
+   "start": 875.6352916666696,
+   "end": 887.5500000000029,
+   "text": "But you can see it from space. Since around 2018, a very large hole has been dug right beside the sixty-year-old reactor. This image is from before the digging began.",
+   "sents": [
+    {
+     "start": 875.6352916666696,
+     "end": 877.1574583333362,
+     "text": "But you can see it from space."
+    },
+    {
+     "start": 877.4774583333362,
+     "end": 884.1365000000029,
+     "text": "Since around 2018, a very large hole has been dug right beside the sixty-year-old reactor."
+    },
+    {
+     "start": 884.456500000003,
+     "end": 886.9300000000029,
+     "text": "This image is from before the digging began."
+    }
+   ]
+  },
+  {
+   "i": 82,
+   "start": 887.5500000000029,
+   "end": 901.8415000000032,
+   "text": "In 2025, the Associated Press showed new images to seven outside experts. A multi-story structure is rising in that pit. All seven tied it to the weapons program. Israel declined to comment.",
+   "sents": [
+    {
+     "start": 887.5500000000029,
+     "end": 893.5187916666696,
+     "text": "In 2025, the Associated Press showed new images to seven outside experts."
+    },
+    {
+     "start": 893.8387916666696,
+     "end": 896.741875000003,
+     "text": "A multi-story structure is rising in that pit."
+    },
+    {
+     "start": 897.061875000003,
+     "end": 899.3227500000031,
+     "text": "All seven tied it to the weapons program."
+    },
+    {
+     "start": 899.6427500000032,
+     "end": 901.2215000000032,
+     "text": "Israel declined to comment."
+    }
+   ]
+  },
+  {
+   "i": 83,
+   "start": 901.8415000000032,
+   "end": 907.5233750000032,
+   "text": "That's one hole in the ground. Now go 1,600 kilometers east, to the other one.",
+   "sents": [
+    {
+     "start": 901.8415000000032,
+     "end": 903.3368333333365,
+     "text": "That's one hole in the ground."
+    },
+    {
+     "start": 903.6568333333365,
+     "end": 906.9033750000032,
+     "text": "Now go 1,600 kilometers east, to the other one."
+    }
+   ]
+  },
+  {
+   "i": 84,
+   "start": 907.5233750000032,
+   "end": 910.5233750000032,
+   "text": null,
+   "sents": []
+  },
+  {
+   "i": 85,
+   "start": 910.5233750000032,
+   "end": 927.5405000000034,
+   "text": "Start with June 2025. Israel strikes Iran's nuclear sites. Nine days in, seven American B-2 bombers drop fourteen of America's heaviest conventional bombs on Fordow and Natanz. Twelve days of war. Then a ceasefire.",
+   "sents": [
+    {
+     "start": 910.5233750000032,
+     "end": 912.8100000000031,
+     "text": "Start with June 2025."
+    },
+    {
+     "start": 913.1300000000032,
+     "end": 915.3896250000032,
+     "text": "Israel strikes Iran's nuclear sites."
+    },
+    {
+     "start": 915.7096250000033,
+     "end": 923.9649583333365,
+     "text": "Nine days in, seven American B-2 bombers drop fourteen of America's heaviest conventional bombs on Fordow and Natanz."
+    },
+    {
+     "start": 924.2849583333366,
+     "end": 925.57816666667,
+     "text": "Twelve days of war."
+    },
+    {
+     "start": 925.89816666667,
+     "end": 926.9205000000034,
+     "text": "Then a ceasefire."
+    }
+   ]
+  },
+  {
+   "i": 86,
+   "start": 927.5405000000034,
+   "end": 944.0986666666703,
+   "text": "But something went missing. About four hundred and forty kilograms of uranium enriched to sixty percent. By the IAEA's yardstick, enough for about ten weapons, if enriched further. Inspectors last saw it on the 10th of June 2025.",
+   "sents": [
+    {
+     "start": 927.5405000000034,
+     "end": 928.8710833333367,
+     "text": "But something went missing."
+    },
+    {
+     "start": 929.1910833333368,
+     "end": 933.8540833333368,
+     "text": "About four hundred and forty kilograms of uranium enriched to sixty percent."
+    },
+    {
+     "start": 934.1740833333369,
+     "end": 938.9190833333369,
+     "text": "By the IAEA's yardstick, enough for about ten weapons, if enriched further."
+    },
+    {
+     "start": 939.2390833333369,
+     "end": 943.4786666666703,
+     "text": "Inspectors last saw it on the 10th of June 2025."
+    }
+   ]
+  },
+  {
+   "i": 87,
+   "start": 944.0986666666703,
+   "end": 956.2064166666704,
+   "text": "Then Iran turned on itself. In December, the currency collapsed. People filled the streets. In January, the internet was cut for more than two weeks. American warships started to move.",
+   "sents": [
+    {
+     "start": 944.0986666666703,
+     "end": 945.7530000000036,
+     "text": "Then Iran turned on itself."
+    },
+    {
+     "start": 946.0730000000036,
+     "end": 948.0794583333369,
+     "text": "In December, the currency collapsed."
+    },
+    {
+     "start": 948.399458333337,
+     "end": 949.7152083333369,
+     "text": "People filled the streets."
+    },
+    {
+     "start": 950.035208333337,
+     "end": 953.3741666666704,
+     "text": "In January, the internet was cut for more than two weeks."
+    },
+    {
+     "start": 953.6941666666704,
+     "end": 955.5864166666704,
+     "text": "American warships started to move."
+    }
+   ]
+  },
+  {
+   "i": 88,
+   "start": 956.2064166666704,
+   "end": 971.0240833333373,
+   "text": "Then, in February, peace talks in Geneva. On Thursday the 26th, Oman announced significant progress. On Friday, it said Iran would cut its stockpile to the lowest level possible. On Saturday morning, the bombs fell.",
+   "sents": [
+    {
+     "start": 956.2064166666704,
+     "end": 958.8248333333371,
+     "text": "Then, in February, peace talks in Geneva."
+    },
+    {
+     "start": 959.1448333333371,
+     "end": 963.1928333333371,
+     "text": "On Thursday the 26th, Oman announced significant progress."
+    },
+    {
+     "start": 963.5128333333372,
+     "end": 968.0755833333372,
+     "text": "On Friday, it said Iran would cut its stockpile to the lowest level possible."
+    },
+    {
+     "start": 968.3955833333373,
+     "end": 970.4040833333373,
+     "text": "On Saturday morning, the bombs fell."
+    }
+   ]
+  },
+  {
+   "i": 89,
+   "start": 971.0240833333373,
+   "end": 984.704500000004,
+   "text": "Hundreds of American and Israeli strikes. One hit a compound in central Tehran. Inside was Ali Khamenei, Supreme Leader for thirty-six years. By the next morning, state media confirmed he was dead.",
+   "sents": [
+    {
+     "start": 971.0240833333373,
+     "end": 973.4776666666706,
+     "text": "Hundreds of American and Israeli strikes."
+    },
+    {
+     "start": 973.7976666666707,
+     "end": 976.0284583333373,
+     "text": "One hit a compound in central Tehran."
+    },
+    {
+     "start": 976.3484583333374,
+     "end": 980.5017083333373,
+     "text": "Inside was Ali Khamenei, Supreme Leader for thirty-six years."
+    },
+    {
+     "start": 980.8217083333374,
+     "end": 984.084500000004,
+     "text": "By the next morning, state media confirmed he was dead."
+    }
+   ]
+  },
+  {
+   "i": 90,
+   "start": 984.704500000004,
+   "end": 999.7656666666709,
+   "text": "That same morning, a girls' school in Minab was hit. Around one hundred and seventy people were killed, most of them children. The New York Times pointed to an American strike on a nearby base. The Pentagon has not published its findings.",
+   "sents": [
+    {
+     "start": 984.704500000004,
+     "end": 987.7486666666707,
+     "text": "That same morning, a girls' school in Minab was hit."
+    },
+    {
+     "start": 988.0686666666708,
+     "end": 992.1355000000041,
+     "text": "Around one hundred and seventy people were killed, most of them children."
+    },
+    {
+     "start": 992.4555000000041,
+     "end": 996.2513750000041,
+     "text": "The New York Times pointed to an American strike on a nearby base."
+    },
+    {
+     "start": 996.5713750000042,
+     "end": 999.1456666666709,
+     "text": "The Pentagon has not published its findings."
+    }
+   ]
+  },
+  {
+   "i": 91,
+   "start": 999.7656666666709,
+   "end": 1009.0467083333375,
+   "text": "Eight days later, Iran had a new Supreme Leader. His son, Mojtaba Khamenei, hurt in the same strike. How badly is still disputed.",
+   "sents": [
+    {
+     "start": 999.7656666666709,
+     "end": 1002.6566666666708,
+     "text": "Eight days later, Iran had a new Supreme Leader."
+    },
+    {
+     "start": 1002.9766666666709,
+     "end": 1006.3631250000042,
+     "text": "His son, Mojtaba Khamenei, hurt in the same strike."
+    },
+    {
+     "start": 1006.6831250000042,
+     "end": 1008.4267083333375,
+     "text": "How badly is still disputed."
+    }
+   ]
+  },
+  {
+   "i": 92,
+   "start": 1009.0467083333375,
+   "end": 1021.8776250000042,
+   "text": "In more than eight months, he has not made a single public appearance. His orders arrive as written statements, read by others. One, in late October: be ready, and respond without geographic limits.",
+   "sents": [
+    {
+     "start": 1009.0467083333375,
+     "end": 1012.7947916666708,
+     "text": "In more than eight months, he has not made a single public appearance."
+    },
+    {
+     "start": 1013.1147916666708,
+     "end": 1016.4149583333375,
+     "text": "His orders arrive as written statements, read by others."
+    },
+    {
+     "start": 1016.7349583333375,
+     "end": 1021.2576250000042,
+     "text": "One, in late October: be ready, and respond without geographic limits."
+    }
+   ]
+  },
+  {
+   "i": 93,
+   "start": 1021.8776250000042,
+   "end": 1034.9525416666706,
+   "text": "And his strongest weapon isn't a missile. It's water. Before the war, about twenty million barrels of oil a day went through the Strait of Hormuz. A fifth of the world's oil. From the first days, shipping stalled.",
+   "sents": [
+    {
+     "start": 1021.8776250000042,
+     "end": 1023.8850833333375,
+     "text": "And his strongest weapon isn't a missile."
+    },
+    {
+     "start": 1024.2050833333376,
+     "end": 1024.9604583333376,
+     "text": "It's water."
+    },
+    {
+     "start": 1025.2804583333375,
+     "end": 1030.3233750000043,
+     "text": "Before the war, about twenty million barrels of oil a day went through the Strait of Hormuz."
+    },
+    {
+     "start": 1030.6433750000042,
+     "end": 1032.1075833333375,
+     "text": "A fifth of the world's oil."
+    },
+    {
+     "start": 1032.4275833333375,
+     "end": 1034.3325416666707,
+     "text": "From the first days, shipping stalled."
+    }
+   ]
+  },
+  {
+   "i": 94,
+   "start": 1034.9525416666706,
+   "end": 1052.0908750000033,
+   "text": "Then a pattern. Ceasefire, collapse. A ceasefire in April, then an American blockade. An F-15E shot down, and ninety Americans sent in to get its crew back. A deal in June. Three ships hit in one night in July, and the deal falling apart.",
+   "sents": [
+    {
+     "start": 1034.9525416666706,
+     "end": 1035.9691666666706,
+     "text": "Then a pattern."
+    },
+    {
+     "start": 1036.2891666666706,
+     "end": 1037.4962500000038,
+     "text": "Ceasefire, collapse."
+    },
+    {
+     "start": 1037.8162500000037,
+     "end": 1040.8752916666704,
+     "text": "A ceasefire in April, then an American blockade."
+    },
+    {
+     "start": 1041.1952916666703,
+     "end": 1045.956208333337,
+     "text": "An F-15E shot down, and ninety Americans sent in to get its crew back."
+    },
+    {
+     "start": 1046.2762083333369,
+     "end": 1047.3698750000035,
+     "text": "A deal in June."
+    },
+    {
+     "start": 1047.6898750000034,
+     "end": 1051.4708750000034,
+     "text": "Three ships hit in one night in July, and the deal falling apart."
+    }
+   ]
+  },
+  {
+   "i": 95,
+   "start": 1052.0908750000033,
+   "end": 1067.6367083333362,
+   "text": "The bill so far. Twenty-three Americans killed. Eight hundred and sixty-five wounded. At least forty-seven billion dollars. In Iran, more than three and a half thousand killed by April, according to HRANA. Nearly half of them civilians.",
+   "sents": [
+    {
+     "start": 1052.0908750000033,
+     "end": 1053.2139583333367,
+     "text": "The bill so far."
+    },
+    {
+     "start": 1053.5339583333366,
+     "end": 1055.1546250000033,
+     "text": "Twenty-three Americans killed."
+    },
+    {
+     "start": 1055.4746250000032,
+     "end": 1057.5444583333365,
+     "text": "Eight hundred and sixty-five wounded."
+    },
+    {
+     "start": 1057.8644583333364,
+     "end": 1059.9962916666698,
+     "text": "At least forty-seven billion dollars."
+    },
+    {
+     "start": 1060.3162916666697,
+     "end": 1064.9767083333363,
+     "text": "In Iran, more than three and a half thousand killed by April, according to HRANA."
+    },
+    {
+     "start": 1065.2967083333363,
+     "end": 1067.0167083333363,
+     "text": "Nearly half of them civilians."
+    }
+   ]
+  },
+  {
+   "i": 96,
+   "start": 1067.6367083333362,
+   "end": 1081.393916666669,
+   "text": "In late October, Brent crude touched one hundred and seventeen dollars. That's the war most people can see. At the pump. The war Iran is preparing its people for is different. And again, it starts with a mountain.",
+   "sents": [
+    {
+     "start": 1067.6367083333362,
+     "end": 1071.7070000000028,
+     "text": "In late October, Brent crude touched one hundred and seventeen dollars."
+    },
+    {
+     "start": 1072.0270000000028,
+     "end": 1073.8895416666694,
+     "text": "That's the war most people can see."
+    },
+    {
+     "start": 1074.2095416666693,
+     "end": 1075.0695000000026,
+     "text": "At the pump."
+    },
+    {
+     "start": 1075.3895000000025,
+     "end": 1078.5308333333357,
+     "text": "The war Iran is preparing its people for is different."
+    },
+    {
+     "start": 1078.8508333333357,
+     "end": 1080.773916666669,
+     "text": "And again, it starts with a mountain."
+    }
+   ]
+  },
+  {
+   "i": 97,
+   "start": 1081.393916666669,
+   "end": 1084.393916666669,
+   "text": null,
+   "sents": []
+  },
+  {
+   "i": 98,
+   "start": 1084.393916666669,
+   "end": 1097.182250000002,
+   "text": "Just south of Natanz, Iran's main enrichment site, there's a granite ridge called Kuh-e Kolang Gaz La. Kolang means pickaxe. Since at least 2020, Iran has been tunneling into it.",
+   "sents": [
+    {
+     "start": 1084.393916666669,
+     "end": 1090.987916666669,
+     "text": "Just south of Natanz, Iran's main enrichment site, there's a granite ridge called Kuh-e Kolang Gaz La."
+    },
+    {
+     "start": 1091.307916666669,
+     "end": 1092.5400000000022,
+     "text": "Kolang means pickaxe."
+    },
+    {
+     "start": 1092.8600000000022,
+     "end": 1096.5622500000022,
+     "text": "Since at least 2020, Iran has been tunneling into it."
+    }
+   ]
+  },
+  {
+   "i": 99,
+   "start": 1097.182250000002,
+   "end": 1109.2017500000018,
+   "text": "Analysts estimate the deepest halls sit about a hundred meters down. Roughly three hundred feet of rock. America's heaviest conventional bomb is estimated to get through about two hundred.",
+   "sents": [
+    {
+     "start": 1097.182250000002,
+     "end": 1101.0930833333355,
+     "text": "Analysts estimate the deepest halls sit about a hundred meters down."
+    },
+    {
+     "start": 1101.4130833333354,
+     "end": 1103.296500000002,
+     "text": "Roughly three hundred feet of rock."
+    },
+    {
+     "start": 1103.616500000002,
+     "end": 1108.5817500000019,
+     "text": "America's heaviest conventional bomb is estimated to get through about two hundred."
+    }
+   ]
+  },
+  {
+   "i": 100,
+   "start": 1109.2017500000018,
+   "end": 1119.5416666666683,
+   "text": "In July, the American president said, we're going to take out Pickaxe Mountain. On the 31st of October: one or two sites, but we can do that in ten minutes.",
+   "sents": [
+    {
+     "start": 1109.2017500000018,
+     "end": 1113.9230000000018,
+     "text": "In July, the American president said, we're going to take out Pickaxe Mountain."
+    },
+    {
+     "start": 1114.2430000000018,
+     "end": 1118.9216666666684,
+     "text": "On the 31st of October: one or two sites, but we can do that in ten minutes."
+    }
+   ]
+  },
+  {
+   "i": 101,
+   "start": 1119.5416666666683,
+   "end": 1135.2474166666682,
+   "text": "So what's inside? Nobody outside Iran knows. Iran says no nuclear work happens there. In mid-October, analysts at the Institute for Science and International Security judged it neither operational nor under major construction.",
+   "sents": [
+    {
+     "start": 1119.5416666666683,
+     "end": 1120.7034166666683,
+     "text": "So what's inside?"
+    },
+    {
+     "start": 1121.0234166666683,
+     "end": 1122.871833333335,
+     "text": "Nobody outside Iran knows."
+    },
+    {
+     "start": 1123.191833333335,
+     "end": 1125.5200416666682,
+     "text": "Iran says no nuclear work happens there."
+    },
+    {
+     "start": 1125.8400416666682,
+     "end": 1134.6274166666683,
+     "text": "In mid-October, analysts at the Institute for Science and International Security judged it neither operational nor under major construction."
+    }
+   ]
+  },
+  {
+   "i": 102,
+   "start": 1135.2474166666682,
+   "end": 1145.069166666668,
+   "text": "And the missing uranium? The best public estimates put most of it in tunnels at Isfahan, more than seventy miles away. Not under this mountain.",
+   "sents": [
+    {
+     "start": 1135.2474166666682,
+     "end": 1136.6447083333348,
+     "text": "And the missing uranium?"
+    },
+    {
+     "start": 1136.9647083333348,
+     "end": 1142.8130833333348,
+     "text": "The best public estimates put most of it in tunnels at Isfahan, more than seventy miles away."
+    },
+    {
+     "start": 1143.1330833333348,
+     "end": 1144.4491666666681,
+     "text": "Not under this mountain."
+    }
+   ]
+  },
+  {
+   "i": 103,
+   "start": 1145.069166666668,
+   "end": 1155.9589166666678,
+   "text": "Which makes this mountain a strange mirror of Dimona. One site was called a textile plant, and wasn't. The other is called harmless. And nobody is allowed in to check.",
+   "sents": [
+    {
+     "start": 1145.069166666668,
+     "end": 1148.125291666668,
+     "text": "Which makes this mountain a strange mirror of Dimona."
+    },
+    {
+     "start": 1148.445291666668,
+     "end": 1151.1161250000014,
+     "text": "One site was called a textile plant, and wasn't."
+    },
+    {
+     "start": 1151.4361250000013,
+     "end": 1153.0157500000014,
+     "text": "The other is called harmless."
+    },
+    {
+     "start": 1153.3357500000013,
+     "end": 1155.338916666668,
+     "text": "And nobody is allowed in to check."
+    }
+   ]
+  },
+  {
+   "i": 104,
+   "start": 1155.9589166666678,
+   "end": 1171.3692083333342,
+   "text": "On the 1st of November, TV host Tucker Carlson claimed a nuclear strike on Pickaxe might be days away. He offered no evidence, and the president has said he wouldn't use one. But the question was out. So, for a few minutes, let's take it seriously.",
+   "sents": [
+    {
+     "start": 1155.9589166666678,
+     "end": 1162.3688333333346,
+     "text": "On the 1st of November, TV host Tucker Carlson claimed a nuclear strike on Pickaxe might be days away."
+    },
+    {
+     "start": 1162.6888333333345,
+     "end": 1166.4159583333344,
+     "text": "He offered no evidence, and the president has said he wouldn't use one."
+    },
+    {
+     "start": 1166.7359583333343,
+     "end": 1168.0253333333344,
+     "text": "But the question was out."
+    },
+    {
+     "start": 1168.3453333333343,
+     "end": 1170.7492083333343,
+     "text": "So, for a few minutes, let's take it seriously."
+    }
+   ]
+  },
+  {
+   "i": 105,
+   "start": 1171.3692083333342,
+   "end": 1185.8147916666671,
+   "text": "America does have a bomb built for targets like this. The B61-12. It has a dial. 0.3 kilotons, 1.5, 10, or 50. It buries itself a few meters into the ground before it goes off.",
+   "sents": [
+    {
+     "start": 1171.3692083333342,
+     "end": 1174.3786666666676,
+     "text": "America does have a bomb built for targets like this."
+    },
+    {
+     "start": 1174.6986666666676,
+     "end": 1176.1903750000008,
+     "text": "The B61-12."
+    },
+    {
+     "start": 1176.5103750000007,
+     "end": 1177.4936666666674,
+     "text": "It has a dial."
+    },
+    {
+     "start": 1177.8136666666674,
+     "end": 1181.450833333334,
+     "text": "0.3 kilotons, 1.5, 10, or 50."
+    },
+    {
+     "start": 1181.770833333334,
+     "end": 1185.1947916666672,
+     "text": "It buries itself a few meters into the ground before it goes off."
+    }
+   ]
+  },
+  {
+   "i": 106,
+   "start": 1185.8147916666671,
+   "end": 1203.0515416666667,
+   "text": "Those few meters make even the smallest setting hit like a surface blast twenty times bigger, by one calculation. But they can't hold it in. The National Academies concluded in 2005 that it cannot be contained. The ground opens. The fallout goes up.",
+   "sents": [
+    {
+     "start": 1185.8147916666671,
+     "end": 1192.6262916666672,
+     "text": "Those few meters make even the smallest setting hit like a surface blast twenty times bigger, by one calculation."
+    },
+    {
+     "start": 1192.946291666667,
+     "end": 1194.2517500000004,
+     "text": "But they can't hold it in."
+    },
+    {
+     "start": 1194.5717500000003,
+     "end": 1199.4665000000002,
+     "text": "The National Academies concluded in 2005 that it cannot be contained."
+    },
+    {
+     "start": 1199.7865000000002,
+     "end": 1200.912916666667,
+     "text": "The ground opens."
+    },
+    {
+     "start": 1201.2329166666668,
+     "end": 1202.4315416666668,
+     "text": "The fallout goes up."
+    }
+   ]
+  },
+  {
+   "i": 107,
+   "start": 1203.0515416666667,
+   "end": 1220.535458333333,
+   "text": "And here's where the tablets come back. In 1970, an American underground test in Nevada called Baneberry vented by accident. About eighty thousand curies of radioactive iodine. Exactly what those tablets block. A conventional bomb would make none.",
+   "sents": [
+    {
+     "start": 1203.0515416666667,
+     "end": 1204.9536666666668,
+     "text": "And here's where the tablets come back."
+    },
+    {
+     "start": 1205.2736666666667,
+     "end": 1211.6730416666667,
+     "text": "In 1970, an American underground test in Nevada called Baneberry vented by accident."
+    },
+    {
+     "start": 1211.9930416666666,
+     "end": 1215.3828333333333,
+     "text": "About eighty thousand curies of radioactive iodine."
+    },
+    {
+     "start": 1215.7028333333333,
+     "end": 1217.7313333333332,
+     "text": "Exactly what those tablets block."
+    },
+    {
+     "start": 1218.051333333333,
+     "end": 1219.9154583333332,
+     "text": "A conventional bomb would make none."
+    }
+   ]
+  },
+  {
+   "i": 108,
+   "start": 1220.535458333333,
+   "end": 1237.407666666666,
+   "text": "How far would it travel? That depends on the bomb, and the wind. One estimate had debris nearly three hundred kilometers downwind. The town of Natanz is about seventeen miles from the mountain. Kashan, a city of around three hundred thousand, is about twenty-five.",
+   "sents": [
+    {
+     "start": 1220.535458333333,
+     "end": 1221.7958333333331,
+     "text": "How far would it travel?"
+    },
+    {
+     "start": 1222.115833333333,
+     "end": 1224.0239999999997,
+     "text": "That depends on the bomb, and the wind."
+    },
+    {
+     "start": 1224.3439999999996,
+     "end": 1228.2687916666662,
+     "text": "One estimate had debris nearly three hundred kilometers downwind."
+    },
+    {
+     "start": 1228.588791666666,
+     "end": 1232.3421249999994,
+     "text": "The town of Natanz is about seventeen miles from the mountain."
+    },
+    {
+     "start": 1232.6621249999994,
+     "end": 1236.7876666666662,
+     "text": "Kashan, a city of around three hundred thousand, is about twenty-five."
+    }
+   ]
+  },
+  {
+   "i": 109,
+   "start": 1237.407666666666,
+   "end": 1249.9491666666659,
+   "text": "Experts call a nuclear strike highly unlikely. Unlikely, one said, but not impossible, because the decision rests with one person. No nuclear weapon has been used in war in eighty-one years.",
+   "sents": [
+    {
+     "start": 1237.407666666666,
+     "end": 1240.1067499999995,
+     "text": "Experts call a nuclear strike highly unlikely."
+    },
+    {
+     "start": 1240.4267499999994,
+     "end": 1245.3921249999994,
+     "text": "Unlikely, one said, but not impossible, because the decision rests with one person."
+    },
+    {
+     "start": 1245.7121249999993,
+     "end": 1249.329166666666,
+     "text": "No nuclear weapon has been used in war in eighty-one years."
+    }
+   ]
+  },
+  {
+   "i": 110,
+   "start": 1249.9491666666659,
+   "end": 1252.9491666666659,
+   "text": null,
+   "sents": []
+  },
+  {
+   "i": 111,
+   "start": 1252.9491666666659,
+   "end": 1267.0987916666656,
+   "text": "Iran isn't waiting to find out. On the 29th of October, during Passive Defense Week, state media published an eight-minute film from emergency services in Isfahan province. The province that holds Natanz.",
+   "sents": [
+    {
+     "start": 1252.9491666666659,
+     "end": 1254.785541666666,
+     "text": "Iran isn't waiting to find out."
+    },
+    {
+     "start": 1255.1055416666659,
+     "end": 1264.2558333333325,
+     "text": "On the 29th of October, during Passive Defense Week, state media published an eight-minute film from emergency services in Isfahan province."
+    },
+    {
+     "start": 1264.5758333333324,
+     "end": 1266.4787916666658,
+     "text": "The province that holds Natanz."
+    }
+   ]
+  },
+  {
+   "i": 112,
+   "start": 1267.0987916666656,
+   "end": 1280.1829999999982,
+   "text": "Four dangers. The light. The blast. The heat. The radioactive material. Outside? Don't look at the flash. Lie flat behind something solid. And don't stay out to film it.",
+   "sents": [
+    {
+     "start": 1267.0987916666656,
+     "end": 1268.1319166666656,
+     "text": "Four dangers."
+    },
+    {
+     "start": 1268.4519166666655,
+     "end": 1269.1317499999989,
+     "text": "The light."
+    },
+    {
+     "start": 1269.4517499999988,
+     "end": 1270.213708333332,
+     "text": "The blast."
+    },
+    {
+     "start": 1270.533708333332,
+     "end": 1271.242583333332,
+     "text": "The heat."
+    },
+    {
+     "start": 1271.562583333332,
+     "end": 1273.179333333332,
+     "text": "The radioactive material."
+    },
+    {
+     "start": 1273.4993333333318,
+     "end": 1274.225416666665,
+     "text": "Outside?"
+    },
+    {
+     "start": 1274.545416666665,
+     "end": 1275.692541666665,
+     "text": "Don't look at the flash."
+    },
+    {
+     "start": 1276.012541666665,
+     "end": 1277.8172499999982,
+     "text": "Lie flat behind something solid."
+    },
+    {
+     "start": 1278.1372499999982,
+     "end": 1279.5629999999983,
+     "text": "And don't stay out to film it."
+    }
+   ]
+  },
+  {
+   "i": 113,
+   "start": 1280.1829999999982,
+   "end": 1291.7858749999978,
+   "text": "Inside? Get to a basement or an inner room. Turn off the air conditioning. Stay at least twenty-four hours. Afterwards, bag your clothes, and use shampoo, but no conditioner.",
+   "sents": [
+    {
+     "start": 1280.1829999999982,
+     "end": 1280.887874999998,
+     "text": "Inside?"
+    },
+    {
+     "start": 1281.207874999998,
+     "end": 1283.129874999998,
+     "text": "Get to a basement or an inner room."
+    },
+    {
+     "start": 1283.449874999998,
+     "end": 1284.9846666666647,
+     "text": "Turn off the air conditioning."
+    },
+    {
+     "start": 1285.3046666666646,
+     "end": 1287.0602083333313,
+     "text": "Stay at least twenty-four hours."
+    },
+    {
+     "start": 1287.3802083333312,
+     "end": 1291.1658749999979,
+     "text": "Afterwards, bag your clothes, and use shampoo, but no conditioner."
+    }
+   ]
+  },
+  {
+   "i": 114,
+   "start": 1291.7858749999978,
+   "end": 1299.4798333333308,
+   "text": "And one instruction that surprises people. Don't take iodine tablets, the film says, unless a doctor tells you to.",
+   "sents": [
+    {
+     "start": 1291.7858749999978,
+     "end": 1294.131583333331,
+     "text": "And one instruction that surprises people."
+    },
+    {
+     "start": 1294.451583333331,
+     "end": 1298.859833333331,
+     "text": "Don't take iodine tablets, the film says, unless a doctor tells you to."
+    }
+   ]
+  },
+  {
+   "i": 115,
+   "start": 1299.4798333333308,
+   "end": 1312.1299166666638,
+   "text": "The tablet report itself is thin. One unnamed official, in one newspaper. Yes, we are distributing iodine. No Iranian outlet has confirmed it. No places. No numbers.",
+   "sents": [
+    {
+     "start": 1299.4798333333308,
+     "end": 1301.4488749999975,
+     "text": "The tablet report itself is thin."
+    },
+    {
+     "start": 1301.7688749999975,
+     "end": 1304.323291666664,
+     "text": "One unnamed official, in one newspaper."
+    },
+    {
+     "start": 1304.643291666664,
+     "end": 1306.648541666664,
+     "text": "Yes, we are distributing iodine."
+    },
+    {
+     "start": 1306.968541666664,
+     "end": 1309.0463749999972,
+     "text": "No Iranian outlet has confirmed it."
+    },
+    {
+     "start": 1309.366374999997,
+     "end": 1310.3087916666639,
+     "text": "No places."
+    },
+    {
+     "start": 1310.6287916666638,
+     "end": 1311.509916666664,
+     "text": "No numbers."
+    }
+   ]
+  },
+  {
+   "i": 116,
+   "start": 1312.1299166666638,
+   "end": 1328.54845833333,
+   "text": "But there is one documented case. In April, in Bushehr, home to Iran's only nuclear power plant, officials handed out one hundred and eighty thousand tablets. That makes sense. A reactor makes radioactive iodine. Natanz doesn't.",
+   "sents": [
+    {
+     "start": 1312.1299166666638,
+     "end": 1314.1110416666638,
+     "text": "But there is one documented case."
+    },
+    {
+     "start": 1314.4310416666638,
+     "end": 1322.7127499999972,
+     "text": "In April, in Bushehr, home to Iran's only nuclear power plant, officials handed out one hundred and eighty thousand tablets."
+    },
+    {
+     "start": 1323.0327499999971,
+     "end": 1323.996749999997,
+     "text": "That makes sense."
+    },
+    {
+     "start": 1324.316749999997,
+     "end": 1326.537249999997,
+     "text": "A reactor makes radioactive iodine."
+    },
+    {
+     "start": 1326.8572499999968,
+     "end": 1327.9284583333301,
+     "text": "Natanz doesn't."
+    }
+   ]
+  },
+  {
+   "i": 117,
+   "start": 1328.54845833333,
+   "end": 1343.0074583333299,
+   "text": "In June 2025, Iran's own health ministry said so. No fission at the enrichment sites, no need for iodine. Sixteen months later, the same government is teaching families to survive a nuclear blast.",
+   "sents": [
+    {
+     "start": 1328.54845833333,
+     "end": 1332.8349999999966,
+     "text": "In June 2025, Iran's own health ministry said so."
+    },
+    {
+     "start": 1333.1549999999966,
+     "end": 1336.5469166666633,
+     "text": "No fission at the enrichment sites, no need for iodine."
+    },
+    {
+     "start": 1336.8669166666632,
+     "end": 1342.38745833333,
+     "text": "Sixteen months later, the same government is teaching families to survive a nuclear blast."
+    }
+   ]
+  },
+  {
+   "i": 118,
+   "start": 1343.0074583333299,
+   "end": 1357.7491666666629,
+   "text": "And the tablets do less than people think. One gland, the thyroid. One substance. A window of hours. Mostly for children. Against radiation from the fallout itself, the CDC says they offer no protection.",
+   "sents": [
+    {
+     "start": 1343.0074583333299,
+     "end": 1345.16845833333,
+     "text": "And the tablets do less than people think."
+    },
+    {
+     "start": 1345.4884583333298,
+     "end": 1346.914416666663,
+     "text": "One gland, the thyroid."
+    },
+    {
+     "start": 1347.234416666663,
+     "end": 1348.2723749999964,
+     "text": "One substance."
+    },
+    {
+     "start": 1348.5923749999963,
+     "end": 1349.8484999999964,
+     "text": "A window of hours."
+    },
+    {
+     "start": 1350.1684999999964,
+     "end": 1351.427791666663,
+     "text": "Mostly for children."
+    },
+    {
+     "start": 1351.747791666663,
+     "end": 1357.129166666663,
+     "text": "Against radiation from the fallout itself, the CDC says they offer no protection."
+    }
+   ]
+  },
+  {
+   "i": 119,
+   "start": 1357.7491666666629,
+   "end": 1371.9427083333294,
+   "text": "Some in Tehran draw a different lesson. Iran's stance against nuclear weapons rested on a religious ruling by Ali Khamenei. He's dead. And on the 27th of October, one member of parliament said it outright.",
+   "sents": [
+    {
+     "start": 1357.7491666666629,
+     "end": 1359.895541666663,
+     "text": "Some in Tehran draw a different lesson."
+    },
+    {
+     "start": 1360.2155416666628,
+     "end": 1365.5933333333296,
+     "text": "Iran's stance against nuclear weapons rested on a religious ruling by Ali Khamenei."
+    },
+    {
+     "start": 1365.9133333333295,
+     "end": 1366.7154583333295,
+     "text": "He's dead."
+    },
+    {
+     "start": 1367.0354583333294,
+     "end": 1371.3227083333295,
+     "text": "And on the 27th of October, one member of parliament said it outright."
+    }
+   ]
+  },
+  {
+   "i": 120,
+   "start": 1371.9427083333294,
+   "end": 1396.3385833333289,
+   "text": "Iran's security chief says no such decision has been made. But look at the lesson they point to. The country that stayed outside the treaty, and stayed quiet, hasn't had an inspector inside since 1969. The country that signed it, and hid parts of its program, is the one being bombed. You can see why some in Tehran draw that conclusion. And why the region is terrified of it.",
+   "sents": [
+    {
+     "start": 1371.9427083333294,
+     "end": 1375.737499999996,
+     "text": "Iran's security chief says no such decision has been made."
+    },
+    {
+     "start": 1376.057499999996,
+     "end": 1377.7402083333293,
+     "text": "But look at the lesson they point to."
+    },
+    {
+     "start": 1378.0602083333292,
+     "end": 1385.3831666666626,
+     "text": "The country that stayed outside the treaty, and stayed quiet, hasn't had an inspector inside since 1969."
+    },
+    {
+     "start": 1385.7031666666626,
+     "end": 1390.1615833333292,
+     "text": "The country that signed it, and hid parts of its program, is the one being bombed."
+    },
+    {
+     "start": 1390.4815833333291,
+     "end": 1393.4230416666624,
+     "text": "You can see why some in Tehran draw that conclusion."
+    },
+    {
+     "start": 1393.7430416666623,
+     "end": 1395.718583333329,
+     "text": "And why the region is terrified of it."
+    }
+   ]
+  },
+  {
+   "i": 121,
+   "start": 1396.3385833333289,
+   "end": 1399.3385833333289,
+   "text": null,
+   "sents": []
+  },
+  {
+   "i": 122,
+   "start": 1399.3385833333289,
+   "end": 1415.7438749999951,
+   "text": "Meanwhile, an Iranian lawmaker warned that if Iran is bombed again, Dimona could be a target. And in Israel's election in October, Benjamin Netanyahu lost his majority. Sixty-seven of a hundred and twenty lawmakers backed Gadi Eisenkot.",
+   "sents": [
+    {
+     "start": 1399.3385833333289,
+     "end": 1405.0993333333288,
+     "text": "Meanwhile, an Iranian lawmaker warned that if Iran is bombed again, Dimona could be a target."
+    },
+    {
+     "start": 1405.4193333333287,
+     "end": 1410.351291666662,
+     "text": "And in Israel's election in October, Benjamin Netanyahu lost his majority."
+    },
+    {
+     "start": 1410.671291666662,
+     "end": 1415.1238749999952,
+     "text": "Sixty-seven of a hundred and twenty lawmakers backed Gadi Eisenkot."
+    }
+   ]
+  },
+  {
+   "i": 123,
+   "start": 1415.7438749999951,
+   "end": 1423.0708333333284,
+   "text": "As caretaker, according to Axios, Netanyahu has pressed for strikes to resume after the US midterms.",
+   "sents": [
+    {
+     "start": 1415.7438749999951,
+     "end": 1422.4508333333285,
+     "text": "As caretaker, according to Axios, Netanyahu has pressed for strikes to resume after the US midterms."
+    }
+   ]
+  },
+  {
+   "i": 124,
+   "start": 1423.0708333333284,
+   "end": 1438.0671666666615,
+   "text": "On the 3rd of November, Democrats won both houses of Congress. But they won't sit until January, or have the votes to override a veto. In September, a Senate vote to end the war failed by one vote. Forty-nine to fifty.",
+   "sents": [
+    {
+     "start": 1423.0708333333284,
+     "end": 1427.0971666666617,
+     "text": "On the 3rd of November, Democrats won both houses of Congress."
+    },
+    {
+     "start": 1427.4171666666616,
+     "end": 1431.686624999995,
+     "text": "But they won't sit until January, or have the votes to override a veto."
+    },
+    {
+     "start": 1432.006624999995,
+     "end": 1435.7793333333284,
+     "text": "In September, a Senate vote to end the war failed by one vote."
+    },
+    {
+     "start": 1436.0993333333283,
+     "end": 1437.4471666666616,
+     "text": "Forty-nine to fifty."
+    }
+   ]
+  },
+  {
+   "i": 125,
+   "start": 1438.0671666666615,
+   "end": 1447.007708333328,
+   "text": "So for now, the decision belongs to one man, and the signals around him point in different directions. Which leaves five ways this goes.",
+   "sents": [
+    {
+     "start": 1438.0671666666615,
+     "end": 1444.1765833333282,
+     "text": "So for now, the decision belongs to one man, and the signals around him point in different directions."
+    },
+    {
+     "start": 1444.496583333328,
+     "end": 1446.3877083333282,
+     "text": "Which leaves five ways this goes."
+    }
+   ]
+  },
+  {
+   "i": 126,
+   "start": 1447.007708333328,
+   "end": 1458.2440833333274,
+   "text": "One. A deal. Qatar has a draft. Lift the blockade, reopen the strait, ease sanctions. The catch is the order. Each side wants the other to move first.",
+   "sents": [
+    {
+     "start": 1447.007708333328,
+     "end": 1447.4950416666613,
+     "text": "One."
+    },
+    {
+     "start": 1447.8150416666613,
+     "end": 1448.5457083333279,
+     "text": "A deal."
+    },
+    {
+     "start": 1448.8657083333278,
+     "end": 1450.0825833333279,
+     "text": "Qatar has a draft."
+    },
+    {
+     "start": 1450.4025833333278,
+     "end": 1453.4913333333277,
+     "text": "Lift the blockade, reopen the strait, ease sanctions."
+    },
+    {
+     "start": 1453.8113333333276,
+     "end": 1455.091291666661,
+     "text": "The catch is the order."
+    },
+    {
+     "start": 1455.4112916666609,
+     "end": 1457.6240833333275,
+     "text": "Each side wants the other to move first."
+    }
+   ]
+  },
+  {
+   "i": 127,
+   "start": 1458.2440833333274,
+   "end": 1467.500499999994,
+   "text": "Two. No war, no deal. Everyone waits to see who blinks. The cheapest option on paper. The most expensive way to stand still.",
+   "sents": [
+    {
+     "start": 1458.2440833333274,
+     "end": 1458.7564583333274,
+     "text": "Two."
+    },
+    {
+     "start": 1459.0764583333273,
+     "end": 1460.2506666666607,
+     "text": "No war, no deal."
+    },
+    {
+     "start": 1460.5706666666606,
+     "end": 1462.4004583333274,
+     "text": "Everyone waits to see who blinks."
+    },
+    {
+     "start": 1462.7204583333273,
+     "end": 1464.4908333333274,
+     "text": "The cheapest option on paper."
+    },
+    {
+     "start": 1464.8108333333273,
+     "end": 1466.880499999994,
+     "text": "The most expensive way to stand still."
+    }
+   ]
+  },
+  {
+   "i": 128,
+   "start": 1467.500499999994,
+   "end": 1474.1281666666603,
+   "text": "Three. A short, intense campaign. Reports say three to seven days. Israel wants it.",
+   "sents": [
+    {
+     "start": 1467.500499999994,
+     "end": 1468.0850833333272,
+     "text": "Three."
+    },
+    {
+     "start": 1468.4050833333272,
+     "end": 1469.9930416666605,
+     "text": "A short, intense campaign."
+    },
+    {
+     "start": 1470.3130416666604,
+     "end": 1472.1739999999938,
+     "text": "Reports say three to seven days."
+    },
+    {
+     "start": 1472.4939999999938,
+     "end": 1473.5081666666604,
+     "text": "Israel wants it."
+    }
+   ]
+  },
+  {
+   "i": 129,
+   "start": 1474.1281666666603,
+   "end": 1480.29291666666,
+   "text": "Four. A raid for the uranium. Reportedly ready in May, and judged too risky.",
+   "sents": [
+    {
+     "start": 1474.1281666666603,
+     "end": 1474.711958333327,
+     "text": "Four."
+    },
+    {
+     "start": 1475.0319583333269,
+     "end": 1476.4791666666601,
+     "text": "A raid for the uranium."
+    },
+    {
+     "start": 1476.79916666666,
+     "end": 1479.67291666666,
+     "text": "Reportedly ready in May, and judged too risky."
+    }
+   ]
+  },
+  {
+   "i": 130,
+   "start": 1480.29291666666,
+   "end": 1495.1860833333262,
+   "text": "And five. The nuclear option. The one Iran is teaching its people to survive. Every expert calls it very unlikely, and the president says he won't. As one Israeli analyst put it, there are no good options right now.",
+   "sents": [
+    {
+     "start": 1480.29291666666,
+     "end": 1481.0529583333266,
+     "text": "And five."
+    },
+    {
+     "start": 1481.3729583333266,
+     "end": 1482.4344583333266,
+     "text": "The nuclear option."
+    },
+    {
+     "start": 1482.7544583333265,
+     "end": 1485.5489166666598,
+     "text": "The one Iran is teaching its people to survive."
+    },
+    {
+     "start": 1485.8689166666597,
+     "end": 1490.064249999993,
+     "text": "Every expert calls it very unlikely, and the president says he won't."
+    },
+    {
+     "start": 1490.384249999993,
+     "end": 1494.5660833333263,
+     "text": "As one Israeli analyst put it, there are no good options right now."
+    }
+   ]
+  },
+  {
+   "i": 131,
+   "start": 1495.1860833333262,
+   "end": 1501.1091249999927,
+   "text": "So go back to where we started. Two holes in the ground, sixteen hundred kilometers apart.",
+   "sents": [
+    {
+     "start": 1495.1860833333262,
+     "end": 1496.8199166666595,
+     "text": "So go back to where we started."
+    },
+    {
+     "start": 1497.1399166666595,
+     "end": 1500.4891249999928,
+     "text": "Two holes in the ground, sixteen hundred kilometers apart."
+    }
+   ]
+  },
+  {
+   "i": 132,
+   "start": 1501.1091249999927,
+   "end": 1510.348833333326,
+   "text": "Under one, sixty-six years of building something that will never be named, protected by a silence American presidents keep signing on to.",
+   "sents": [
+    {
+     "start": 1501.1091249999927,
+     "end": 1509.728833333326,
+     "text": "Under one, sixty-six years of building something that will never be named, protected by a silence American presidents keep signing on to."
+    }
+   ]
+  },
+  {
+   "i": 133,
+   "start": 1510.348833333326,
+   "end": 1521.719666666659,
+   "text": "Over the other, families are told they might have ten to fifteen minutes before fallout arrives. Three instructions. Get inside. Stay inside. Listen for updates.",
+   "sents": [
+    {
+     "start": 1510.348833333326,
+     "end": 1515.598708333326,
+     "text": "Over the other, families are told they might have ten to fifteen minutes before fallout arrives."
+    },
+    {
+     "start": 1515.9187083333259,
+     "end": 1517.041708333326,
+     "text": "Three instructions."
+    },
+    {
+     "start": 1517.3617083333259,
+     "end": 1518.255291666659,
+     "text": "Get inside."
+    },
+    {
+     "start": 1518.575291666659,
+     "end": 1519.566166666659,
+     "text": "Stay inside."
+    },
+    {
+     "start": 1519.886166666659,
+     "end": 1521.099666666659,
+     "text": "Listen for updates."
+    }
+   ]
+  },
+  {
+   "i": 134,
+   "start": 1521.719666666659,
+   "end": 1534.866208333325,
+   "text": "That's almost exactly what the US government tells Americans. Get inside. Stay inside. Stay tuned. Two governments at war. They agree on almost nothing. They agree on that.",
+   "sents": [
+    {
+     "start": 1521.719666666659,
+     "end": 1525.560291666659,
+     "text": "That's almost exactly what the US government tells Americans."
+    },
+    {
+     "start": 1525.8802916666589,
+     "end": 1526.7738749999921,
+     "text": "Get inside."
+    },
+    {
+     "start": 1527.093874999992,
+     "end": 1528.084749999992,
+     "text": "Stay inside."
+    },
+    {
+     "start": 1528.404749999992,
+     "end": 1529.282499999992,
+     "text": "Stay tuned."
+    },
+    {
+     "start": 1529.602499999992,
+     "end": 1531.017499999992,
+     "text": "Two governments at war."
+    },
+    {
+     "start": 1531.337499999992,
+     "end": 1532.8772499999918,
+     "text": "They agree on almost nothing."
+    },
+    {
+     "start": 1533.1972499999918,
+     "end": 1534.246208333325,
+     "text": "They agree on that."
+    }
+   ]
+  },
+  {
+   "i": 135,
+   "start": 1534.866208333325,
+   "end": 1550.6658333333246,
+   "text": "No city has been hit by a nuclear weapon since 1945. Everyone in this story is betting that streak holds. Some say silence is what kept it holding. Others say silence is exactly why everyone else wants a bomb of their own.",
+   "sents": [
+    {
+     "start": 1534.866208333325,
+     "end": 1539.2765416666582,
+     "text": "No city has been hit by a nuclear weapon since 1945."
+    },
+    {
+     "start": 1539.5965416666581,
+     "end": 1542.3755416666581,
+     "text": "Everyone in this story is betting that streak holds."
+    },
+    {
+     "start": 1542.695541666658,
+     "end": 1545.1333333333248,
+     "text": "Some say silence is what kept it holding."
+    },
+    {
+     "start": 1545.4533333333247,
+     "end": 1550.0458333333247,
+     "text": "Others say silence is exactly why everyone else wants a bomb of their own."
+    }
+   ]
+  },
+  {
+   "i": 136,
+   "start": 1550.6658333333246,
+   "end": 1561.5688333333242,
+   "text": "So, which is it? Should a government have to say out loud what it has? Tell us in the comments. That's this file. If you want to be here when the next one opens, subscribe.",
+   "sents": [
+    {
+     "start": 1550.6658333333246,
+     "end": 1551.6833749999912,
+     "text": "So, which is it?"
+    },
+    {
+     "start": 1552.0033749999911,
+     "end": 1554.6673333333244,
+     "text": "Should a government have to say out loud what it has?"
+    },
+    {
+     "start": 1554.9873333333244,
+     "end": 1556.2260833333244,
+     "text": "Tell us in the comments."
+    },
+    {
+     "start": 1556.5460833333243,
+     "end": 1557.5841666666577,
+     "text": "That's this file."
+    },
+    {
+     "start": 1557.9041666666576,
+     "end": 1560.9488333333243,
+     "text": "If you want to be here when the next one opens, subscribe."
+    }
+   ]
+  },
+  {
+   "i": 137,
+   "start": 1561.5688333333242,
+   "end": 1567.5688333333242,
+   "text": null,
+   "sents": []
+  }
+ ]
+}

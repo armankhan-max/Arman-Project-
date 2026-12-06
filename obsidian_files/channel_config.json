@@ -1,0 +1,17 @@
+{
+  "channel": "Obsidian Files",
+  "handle": "@ObsidianFiles",
+  "voice": {
+    "engine": "kokoro-82M (onnx, local, Apache-2.0)",
+    "voice": "am_michael",
+    "lang": "en-us",
+    "speed": 1.12,
+    "sentence_gap": 0.32,
+    "beat_gap": 0.62,
+    "model_path": "/home/user/Arman-Project-/obsidian_files/pipeline/models/model.onnx",
+    "voices_path": "/home/user/Arman-Project-/obsidian_files/pipeline/models/voices.npz"
+  },
+  "video": {"width": 1920, "height": 1080, "fps": 30, "target_minutes": 25},
+  "palette": {"bg": "#0b0f14", "ink": "#ECE8E1", "accent": "#E8A33D", "alert": "#D7262B", "map_sea": "#17222d", "map_land": "#223241", "paper": "#EFE9DC"},
+  "fonts": {"head": "Bebas Neue Bold", "body": "IBM Plex Sans", "mono": "IBM Plex Mono", "doc": "Courier Prime", "hand": "DkgHandwriting"}
+}

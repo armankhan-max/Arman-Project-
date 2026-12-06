@@ -1,3 +1,10 @@
 __pycache__/
 *_parts/
 *_FULL.mp4
+obsidian_files/pipeline/models/
+obsidian_files/videos/*/_parts/
+obsidian_files/videos/*/*.wav
+obsidian_files/videos/*/video_noaudio.mp4
+obsidian_files/videos/*/*FINAL*.mp4
+obsidian_files/videos/*/assets/
+obsidian_files/videos/*/tts.log
