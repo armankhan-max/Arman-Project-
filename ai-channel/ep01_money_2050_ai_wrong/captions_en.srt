@@ -1,0 +1,587 @@
+1
+00:00:00,600 --> 00:00:04,575
+This is your money in 2050, if we get AI wrong.
+
+2
+00:00:05,075 --> 00:00:06,867
+Odds are, you'll live to see it.
+
+3
+00:00:07,266 --> 00:00:10,497
+Superintelligence came. It worked perfectly.
+
+4
+00:00:10,747 --> 00:00:12,211
+Just not for you.
+
+5
+00:00:13,511 --> 00:00:17,079
+You wake up to the only sound you still hear every morning.
+
+6
+00:00:17,229 --> 00:00:18,596
+A payment notice.
+
+7
+00:00:18,996 --> 00:00:21,824
+Your grandson is holding your old wallet.
+
+8
+00:00:21,974 --> 00:00:24,105
+Cracked leather, stuffed with paper.
+
+9
+00:00:24,405 --> 00:00:25,758
+What was this for?
+
+10
+00:00:26,158 --> 00:00:30,340
+You try to explain. It held the money you earned. From a job.
+
+11
+00:00:30,640 --> 00:00:32,267
+He thinks you're joking.
+
+12
+00:00:32,417 --> 00:00:35,975
+He has never met anyone who earns money from a job.
+
+13
+00:00:36,375 --> 00:00:38,705
+And here's the part that should scare you.
+
+14
+00:00:38,855 --> 00:00:40,398
+He isn't rich, either.
+
+15
+00:00:40,898 --> 00:00:42,768
+So where did all the money go?
+
+16
+00:00:42,918 --> 00:00:45,598
+Let's follow it. One hour at a time.
+
+17
+00:00:46,898 --> 00:00:48,606
+You open the front door.
+
+18
+00:00:48,756 --> 00:00:51,666
+It's your street. Same houses. Same corner.
+
+19
+00:00:51,816 --> 00:00:56,266
+But every window glows the same blue, and nobody leaves for work.
+
+20
+00:00:56,566 --> 00:00:58,431
+There is no work to leave for.
+
+21
+00:00:58,931 --> 00:01:02,153
+In your old life, the end of the month was payday.
+
+22
+00:01:02,303 --> 00:01:04,646
+Here, it's the day the stipend lands.
+
+23
+00:01:04,846 --> 00:01:09,465
+1,100 credits. Flat. The same for everyone on the street.
+
+24
+00:01:09,765 --> 00:01:11,681
+It covers food. Mostly.
+
+25
+00:01:12,881 --> 00:01:18,064
+The paperwork. The customer calls. The code. The contracts. The diagnoses.
+
+26
+00:01:18,214 --> 00:01:20,170
+The machines took those first.
+
+27
+00:01:20,370 --> 00:01:23,240
+Not the hard jobs. The well-paid ones.
+
+28
+00:01:24,440 --> 00:01:28,089
+Back in the twenties, the warnings were already on paper.
+
+29
+00:01:28,389 --> 00:01:34,562
+The IMF said almost 40% of jobs on Earth were exposed to AI.
+
+30
+00:01:34,712 --> 00:01:37,044
+In rich countries, 60%.
+
+31
+00:01:37,344 --> 00:01:42,637
+Goldman Sachs put it at the equivalent of 300 million full-time jobs.
+
+32
+00:01:42,937 --> 00:01:50,593
+And the head of one of the biggest AI labs warned it could wipe out half of all entry-level white-collar jobs.
+
+33
+00:01:51,093 --> 00:01:54,497
+Most people heard those numbers and went back to work.
+
+34
+00:01:54,647 --> 00:01:56,856
+Because new jobs always came.
+
+35
+00:01:57,006 --> 00:01:58,651
+They did this time, too.
+
+36
+00:01:58,951 --> 00:02:00,043
+For a while.
+
+37
+00:02:01,443 --> 00:02:03,779
+The forecasts in your day were hopeful.
+
+38
+00:02:03,929 --> 00:02:12,704
+The World Economic Forum expected 170 million new jobs by 2030, and 92 million lost.
+
+39
+00:02:13,004 --> 00:02:15,061
+More created than destroyed.
+
+40
+00:02:15,361 --> 00:02:17,854
+Then the machines learned the new jobs, too.
+
+41
+00:02:18,154 --> 00:02:23,145
+Every time a new kind of work appeared, a model could do it a few months later.
+
+42
+00:02:23,295 --> 00:02:24,313
+For less.
+
+43
+00:02:24,813 --> 00:02:28,192
+So you did what everyone did. You picked up gigs.
+
+44
+00:02:28,342 --> 00:02:31,067
+Driving. Delivering. Writing. Designing.
+
+45
+00:02:31,367 --> 00:02:33,943
+But every gig had a bidder you couldn't see.
+
+46
+00:02:34,093 --> 00:02:38,197
+A machine that never sleeps, asking for a fraction of a cent.
+
+47
+00:02:38,697 --> 00:02:41,045
+You didn't lose your job in one day.
+
+48
+00:02:41,195 --> 00:02:43,569
+You lost it a few dollars at a time.
+
+49
+00:02:44,969 --> 00:02:48,828
+So if nobody earns a salary, where does the money go?
+
+50
+00:02:49,128 --> 00:02:50,552
+Look up at the hill.
+
+51
+00:02:50,702 --> 00:02:54,401
+A grey building with no windows. It hums all night.
+
+52
+00:02:54,601 --> 00:02:56,535
+It employs eleven people.
+
+53
+00:02:56,685 --> 00:02:58,774
+It earns more than the whole town.
+
+54
+00:02:59,174 --> 00:03:03,524
+Every task this town used to be paid for now flows up that hill.
+
+55
+00:03:03,674 --> 00:03:05,834
+And from there, to whoever owns it.
+
+56
+00:03:07,034 --> 00:03:10,333
+That's the part nobody explained to you in your day.
+
+57
+00:03:10,533 --> 00:03:14,313
+When machines do the work, the money doesn't go to workers.
+
+58
+00:03:14,463 --> 00:03:15,923
+It goes to owners.
+
+59
+00:03:16,423 --> 00:03:19,892
+And in the twenties, the owning was already lopsided.
+
+60
+00:03:20,092 --> 00:03:26,082
+The richest 10% of American households held close to 90% of all stocks.
+
+61
+00:03:26,382 --> 00:03:30,649
+Workers' share of national income had been sliding for decades.
+
+62
+00:03:30,949 --> 00:03:35,222
+Then a single chip company became worth 4 trillion dollars.
+
+63
+00:03:35,372 --> 00:03:36,979
+The first in history.
+
+64
+00:03:37,479 --> 00:03:39,673
+The machines didn't steal anything.
+
+65
+00:03:39,823 --> 00:03:44,343
+They just made the line between owners and everybody else permanent.
+
+66
+00:03:45,743 --> 00:03:48,041
+Your rent changed again this morning.
+
+67
+00:03:48,191 --> 00:03:50,120
+It changes every morning.
+
+68
+00:03:50,420 --> 00:03:52,045
+An algorithm sets it.
+
+69
+00:03:52,195 --> 00:03:54,555
+It knows your stipend to the last credit.
+
+70
+00:03:54,705 --> 00:03:57,236
+It knows exactly how much you can pay.
+
+71
+00:03:57,386 --> 00:03:59,090
+So that's what it charges.
+
+72
+00:03:59,590 --> 00:04:04,434
+Everything is priced that way now. Groceries. Insurance. The bus.
+
+73
+00:04:04,634 --> 00:04:06,144
+Not what it costs.
+
+74
+00:04:06,294 --> 00:04:07,600
+What you can bear.
+
+75
+00:04:08,800 --> 00:04:11,607
+Back in the twenties, it had already started.
+
+76
+00:04:11,807 --> 00:04:17,751
+The U.S. Justice Department sued a company whose software helped landlords set their rents.
+
+77
+00:04:17,901 --> 00:04:21,697
+The charge: it helped landlords push rents up together.
+
+78
+00:04:22,097 --> 00:04:24,250
+In your day, that was a lawsuit.
+
+79
+00:04:24,400 --> 00:04:26,835
+Here, it's simply how prices work.
+
+80
+00:04:28,235 --> 00:04:31,118
+So you did the sensible thing. You saved.
+
+81
+00:04:31,318 --> 00:04:34,852
+Your whole life. Every month. A careful little pile.
+
+82
+00:04:35,252 --> 00:04:36,801
+Here's what happened to it.
+
+83
+00:04:37,201 --> 00:04:42,374
+When machines can make almost anything, the things they can't make get expensive.
+
+84
+00:04:42,524 --> 00:04:45,540
+Land. Water. Power. The building on the hill.
+
+85
+00:04:45,840 --> 00:04:47,203
+Those were owned.
+
+86
+00:04:47,353 --> 00:04:49,964
+Your savings account wasn't any of those.
+
+87
+00:04:50,264 --> 00:04:54,283
+Cash sat still while everything worth owning ran away from it.
+
+88
+00:04:55,483 --> 00:04:56,764
+And the pension?
+
+89
+00:04:56,914 --> 00:05:00,880
+It was built on a promise. Young workers pay for old ones.
+
+90
+00:05:01,180 --> 00:05:03,444
+Fewer workers. Fewer paychecks.
+
+91
+00:05:03,594 --> 00:05:05,233
+The promise ran dry.
+
+92
+00:05:05,733 --> 00:05:09,179
+Your grandson learned about money in one school lesson.
+
+93
+00:05:09,329 --> 00:05:12,108
+The word salary is in the history unit.
+
+94
+00:05:13,508 --> 00:05:15,813
+This channel exists for one reason.
+
+95
+00:05:15,963 --> 00:05:21,040
+So that when superintelligence arrives, nobody ends up on the wrong side of it.
+
+96
+00:05:21,240 --> 00:05:22,483
+Want that too?
+
+97
+00:05:22,633 --> 00:05:24,012
+Then subscribe.
+
+98
+00:05:25,412 --> 00:05:27,936
+Every person on your street has a number.
+
+99
+00:05:28,136 --> 00:05:30,753
+Not a credit score. Something bigger.
+
+100
+00:05:30,903 --> 00:05:34,757
+An AI reads everything you've ever bought, said and searched.
+
+101
+00:05:34,907 --> 00:05:36,897
+Then it decides what you're worth.
+
+102
+00:05:37,047 --> 00:05:39,953
+To a lender. To an insurer. To a landlord.
+
+103
+00:05:40,353 --> 00:05:42,308
+Your number dropped last week.
+
+104
+00:05:42,458 --> 00:05:45,806
+Nobody can tell you why. Not even the company.
+
+105
+00:05:45,956 --> 00:05:47,751
+The model just decided.
+
+106
+00:05:48,151 --> 00:05:49,721
+You can't argue with it.
+
+107
+00:05:49,871 --> 00:05:52,028
+There's no one left to argue with.
+
+108
+00:05:53,328 --> 00:05:56,374
+The customer service line is a machine too.
+
+109
+00:05:56,674 --> 00:06:05,853
+Back in the twenties, one payments company said its AI assistant was already doing the work of seven hundred customer service agents.
+
+110
+00:06:06,003 --> 00:06:07,395
+In its first month.
+
+111
+00:06:07,795 --> 00:06:11,426
+That was the beginning of never talking to a human again.
+
+112
+00:06:12,826 --> 00:06:14,701
+At sunset, you can see it.
+
+113
+00:06:14,851 --> 00:06:17,091
+Across the river. The other town.
+
+114
+00:06:17,391 --> 00:06:20,417
+Same machines. Same superintelligence.
+
+115
+00:06:20,717 --> 00:06:24,133
+But there, every citizen owns a share of the machines.
+
+116
+00:06:24,283 --> 00:06:26,054
+Every month, a dividend.
+
+117
+00:06:26,554 --> 00:06:31,909
+Back in the twenties, the people building AI were already describing this fork.
+
+118
+00:06:32,059 --> 00:06:39,143
+One lab chief wrote about a fund that would give every adult a share of the biggest companies and the land.
+
+119
+00:06:39,293 --> 00:06:40,801
+Paid out every year.
+
+120
+00:06:41,201 --> 00:06:42,872
+Some countries listened.
+
+121
+00:06:43,022 --> 00:06:45,551
+Yours argued about it. For too long.
+
+122
+00:06:46,051 --> 00:06:49,278
+The machines were the same on both sides of the river.
+
+123
+00:06:49,428 --> 00:06:51,438
+The difference was a decision.
+
+124
+00:06:51,588 --> 00:06:52,917
+Who owns them.
+
+125
+00:06:54,417 --> 00:06:58,645
+Your grandson sits down beside you, the wallet still in his hand.
+
+126
+00:06:58,945 --> 00:07:02,070
+If you knew it was coming, why didn't you do anything?
+
+127
+00:07:02,570 --> 00:07:04,083
+You try to explain.
+
+128
+00:07:04,233 --> 00:07:05,720
+Everyone was busy.
+
+129
+00:07:05,870 --> 00:07:07,869
+The numbers sounded far away.
+
+130
+00:07:08,019 --> 00:07:10,476
+2050 felt like science fiction.
+
+131
+00:07:10,876 --> 00:07:18,008
+He listens the way you'd listen to a story about people who saw a flood coming, and kept building by the river.
+
+132
+00:07:19,408 --> 00:07:22,209
+But here's the thing. It isn't 2050.
+
+133
+00:07:22,609 --> 00:07:23,595
+It's now.
+
+134
+00:07:24,295 --> 00:07:26,356
+Nothing in this story is settled.
+
+135
+00:07:26,506 --> 00:07:28,450
+Every warning in it was real.
+
+136
+00:07:28,600 --> 00:07:31,098
+And every one of them can still be answered.
+
+137
+00:07:31,498 --> 00:07:32,916
+By what you learn.
+
+138
+00:07:33,066 --> 00:07:35,605
+By what you own, even a small piece.
+
+139
+00:07:35,755 --> 00:07:39,885
+And by what you vote for, when someone asks who all this is for.
+
+140
+00:07:40,485 --> 00:07:43,171
+The machines will make the money either way.
+
+141
+00:07:43,321 --> 00:07:46,489
+The only question left is whose name is on it.
+
+142
+00:07:47,889 --> 00:07:51,433
+This channel exists so the answer is, everybody's.
+
+143
+00:07:51,583 --> 00:07:53,688
+If you want that too, subscribe.
+
+144
+00:07:54,388 --> 00:07:57,018
+Your grandson opens the old wallet.
+
+145
+00:07:57,168 --> 00:08:00,374
+Inside, a single paper banknote from your day.
+
+146
+00:08:00,674 --> 00:08:03,325
+He holds it up to the light like it's treasure.
+
+147
+00:08:03,825 --> 00:08:05,122
+To him, it is.
