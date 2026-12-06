@@ -141,7 +141,7 @@ def thumbs(ep):
     os.makedirs(out, exist_ok=True)
     Wt, Ht = 1920, 1080
     specs = [
-        ("A_not_a_textile_plant", "dome_dusk", (["IT WAS NEVER A"], "TEXTILE PLANT"), (1.35, 0.62, 0.55), (1010, 520, 1330, 560)),
+        ("A_not_a_textile_plant", "dome_dusk", (["IT WAS NEVER A"], "TEXTILE PLANT"), (1.35, 0.62, 0.55), (1180, 660, 800, 560)),
         ("B_iran_ready_for_radiation", "tablets", (["IRAN IS GETTING"], "READY FOR THIS"), (1.15, 0.7, 0.4), (1000, 600, 1290, 430)),
         ("C_what_is_underneath", "schematic_bottom", (["WHAT'S ON THE"], "BOTTOM FLOOR?"), (1.25, 0.75, 0.6), (980, 640, 1240, 860)),
     ]
