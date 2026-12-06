@@ -12,6 +12,7 @@ import numpy as np
 def soft(c, x, y, r, color, a, blur):
     p = P(color, a)
     p.setMaskFilter(skia.MaskFilter.MakeBlur(skia.kNormal_BlurStyle, blur))
+    p.setBlendMode(skia.BlendMode.kScreen)
     c.drawCircle(x, y, r, p)
 
 
@@ -107,12 +108,13 @@ def figure(c, x, y, s, coat, coat2, skin, hair=None, beanie=None, arm_up=False, 
 
 def draw(c):
     # sky
-    vgrad(c, 0, 0, W, H, "#0b123a", "#2a3c8f")
-    stars(c, 0, 140, seed=8, y1=700, a=0.9)
-    # warm/red horizon glow and sun behind
     gx, gy = 1250, 680
-    soft(c, gx, gy, 520, "#ff6a3d", 0.38, 140)
-    soft(c, gx, gy, 300, "#ffb35c", 0.55, 90)
+    sk = skia.Paint(AntiAlias=True)
+    sk.setShader(skia.GradientShader.MakeRadial(skia.Point(gx, gy - 40), 1500,
+        [C("#fff1c0"), C("#ffd66a"), C("#f7c24c"), C("#e9d6a6"), C("#5f86d8"), C("#2a4aa6"), C("#0c1a50"), C("#08113a")],
+        [0.0, 0.10, 0.17, 0.22, 0.30, 0.45, 0.75, 1.0]))
+    c.drawRect(skia.Rect.MakeWH(W, H), sk)
+    stars(c, 0, 140, seed=8, y1=700, a=0.9)
     # far city silhouettes (with the data centre tower)
     rng = np.random.default_rng(3)
     x = 560
@@ -120,22 +122,22 @@ def draw(c):
         w_ = rng.uniform(50, 120)
         h_ = rng.uniform(60, 260)
         a_ = 0.55 + 0.25 * rng.uniform()
-        rect(c, x, 790 - h_, w_ - 6, h_ + 10, mix("#2a3470", "#5a3f6a", (x - 560) / 1400), a_)
+        rect(c, x, 790 - h_, w_ - 6, h_ + 10, mix("#22346f", "#3a4f96", (x - 560) / 1400), a_)
         for yy in np.arange(800 - h_ + 14, 780, 26):
             if rng.uniform() < 0.3:
                 rect(c, x + 12, yy, 8, 12, "#ffcf7a", 0.8)
         x += w_
-    soft(c, gx, gy - 40, 260, "#ffb35c", 0.5, 60)
-    circle(c, gx, gy - 40, 150, "#ffd9a0", 0.95)
+    soft(c, gx, gy - 40, 260, "#ffd27a", 0.55, 60)
+    circle(c, gx, gy - 40, 150, "#ffe7a6", 0.97)
     soft(c, gx, gy - 40, 150, "#fff0cc", 0.5, 30)
     # big windowless AI tower right of the sun, red beacon
-    rect(c, 1560, 380, 150, 420, "#1d2452")
+    rect(c, 1560, 380, 150, 420, "#1a2a66")
     for k in range(8):
-        rect(c, 1578, 420 + k * 44, 114, 5, "#ff6b5b", 0.75)
-    soft(c, 1635, 360, 16, "#ff4b3e", 0.9, 8)
+        rect(c, 1578, 420 + k * 44, 114, 5, "#ffd27a", 0.7)
+    soft(c, 1635, 360, 16, "#ffd27a", 0.9, 8)
     # near buildings left and right (blocky, warm windows)
     for bx, by, bw, bh in ((-40, 540, 330, 600), (250, 640, 260, 500), (1760, 560, 220, 600)):
-        vgrad(c, bx, by, bw, bh, "#1a2258", "#10163c")
+        vgrad(c, bx, by, bw, bh, "#1b2c6e", "#0f1a48")
         for yy in range(by + 40, 1000, 70):
             for xx in range(bx + 30, bx + bw - 30, 70):
                 if (xx * 7 + yy) % 5 < 2:
@@ -143,22 +145,22 @@ def draw(c):
                     soft(c, xx + 11, yy + 17, 26, "#ffb347", 0.25, 14)
         # rooftop plants
         for k in range(4):
-            soft(c, bx + 40 + k * bw / 4, by - 8, 26, "#1f3a40", 0.9, 2)
+            pass
     # ground + road glowing toward the horizon
-    vgrad(c, 0, 800, W, 280, "#1a2560", "#0c1230")
+    vgrad(c, 0, 800, W, 280, "#1c2f78", "#0b1640")
     p = skia.Paint(AntiAlias=True)
-    p.setShader(linear(0, 800, 0, H, ["#ffb35c", "#2b3a86"]))
-    p.setAlphaf(0.55)
+    p.setShader(linear(0, 800, 0, H, ["#ffe39a", "#f2c45a", "#4a6cc4", "#1c3484"], [0, 0.25, 0.7, 1]))
+    p.setAlphaf(0.8)
     c.drawPath(path([(1300, 800), (1500, 800), (1900, H), (700, H)]), p)
-    soft(c, 1400, 820, 300, "#ffb35c", 0.35, 60)
+    soft(c, 1400, 820, 300, "#ffd27a", 0.4, 60)
     # long shadows
     for sx, sw in ((690, 80), (820, 60), (1330, 150)):
         poly(c, [(sx - sw / 2, 1010), (sx + sw / 2, 1010), (sx + sw * 0.8 - 160, H), (sx - sw * 0.8 - 200, H)],
-             "#060a22", 0.55)
+             "#081238", 0.55)
     # characters
     robot(c, 1330, 1010, 1.0)
-    figure(c, 690, 1010, 1.25, "#c4502f", "#7a2a1c", "#8a5a3c", hair="#d9d4cc")
-    figure(c, 815, 1010, 0.85, "#2f8a8e", "#1b4f55", "#6b4430", beanie="#e57b2e", arm_up=True, wallet=True)
+    figure(c, 690, 1010, 1.25, "#f2b53a", "#a8701c", "#8a5a3c", hair="#d9d4cc")
+    figure(c, 815, 1010, 0.85, "#d9772e", "#8f4418", "#6b4430", beanie="#1d2c6a", arm_up=True, wallet=True)
     # floating dust/sparkles in the glow
     for k in range(70):
         sx, sy = rng.uniform(900, 1900), rng.uniform(150, 900)
