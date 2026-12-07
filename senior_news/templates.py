@@ -502,14 +502,15 @@ def t_timeline(points, labels):
         sk = Sketch()
         sk.stroke(bezier((xs[0], y - 60), (xs[0], y - 120), ((xs[0] + a_end) / 2, y - 120), 20) +
                   bezier(((xs[0] + a_end) / 2, y - 120), (a_end, y - 120), (a_end, y - 60), 20)[1:], 7, C("B"))
-        sk.text(labels[0], (xs[0] + a_end) / 2, y - 190, fit_size(labels[0], 80, a_end - xs[0] + 200), C("B"), "hand", "mm")
+        lw = (a_end - xs[0] + 200) if (len(labels) < 2 or not labels[1]) else (a_end - xs[0] - 40)
+        sk.text(labels[0], (xs[0] + a_end) / 2, y - 190, fit_size(labels[0], 80, lw), C("B"), "hand", "mm")
         out.append(el(sk, "tl-lab0-" + labels[0]))
     if len(labels) > 1 and labels[1]:
         a0, a1 = xs[-2], xs[-1]
         sk = Sketch()
-        sk.stroke(bezier((a0, y - 60), (a0, y - 270), ((a0 + a1) / 2, y - 270), 20) +
-                  bezier(((a0 + a1) / 2, y - 270), (a1, y - 270), (a1, y - 60), 20)[1:], 7, C("R"))
-        sk.text(labels[1], (a0 + a1) / 2, y - 330, fit_size(labels[1], 66, 900), C("R"), "hand", "mm")
+        sk.stroke(bezier((a0 + 20, y - 60), (a0 + 20, y - 120), ((a0 + a1) / 2, y - 120), 20) +
+                  bezier(((a0 + a1) / 2, y - 120), (a1, y - 120), (a1, y - 60), 20)[1:], 7, C("R"))
+        sk.text(labels[1], (a0 + a1) / 2 + 10, y - 190, fit_size(labels[1], 70, a1 - a0 - 40), C("R"), "hand", "mm")
         out.append(el(sk, "tl-lab1-" + labels[1]))
     return out
 

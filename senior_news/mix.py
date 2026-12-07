@@ -126,8 +126,7 @@ def main():
             elif ev[0] == "swish":
                 fx.add(swish(ev[2] - ev[1]), ev[1], 1.0)
     sx = fx.stereo(n + SR * 2)
-    print("stats", np.abs(v).max(), np.isnan(v).sum(), np.abs(mu).max(), np.isnan(mu).sum(), np.abs(sx).max(), np.isnan(sx).sum(), flush=True)
-    out = v[:, None] * np.array([[1.0, 1.0]]) + mu * 0.55 + sx
+    out = v[:, None] * np.array([[1.0, 1.0]]) + mu * 0.45  # no sound effects: voice + soft music only
     out = out[: int((total + 0.5) * SR)]
     try:
         import pyloudnorm as pyln
