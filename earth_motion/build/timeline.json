@@ -1,0 +1,749 @@
+{
+ "duration": 813.915,
+ "lines": [
+  {
+   "id": "h1",
+   "start": 0.7,
+   "end": 4.801,
+   "cap": "Right now, as you sit perfectly still watching this, you are moving."
+  },
+  {
+   "id": "h2",
+   "start": 5.366,
+   "end": 9.04,
+   "cap": "Not a little. More than a million kilometres every hour."
+  },
+  {
+   "id": "h3",
+   "start": 9.593,
+   "end": 16.018,
+   "cap": "You're spinning, you're circling, you're wobbling, and you're falling through the galaxy. All at the same time."
+  },
+  {
+   "id": "h4",
+   "start": 16.589,
+   "end": 18.383,
+   "cap": "And you can't feel any of it."
+  },
+  {
+   "id": "h5",
+   "start": 19.15,
+   "end": 24.263,
+   "cap": "Most of us learned this at school. The Earth spins. The Earth goes round the Sun."
+  },
+  {
+   "id": "h6",
+   "start": 24.744,
+   "end": 29.603,
+   "cap": "But knowing it is one thing. Actually seeing it is something else entirely."
+  },
+  {
+   "id": "h7",
+   "start": 30.169,
+   "end": 35.184,
+   "cap": "Which way are you really moving? How fast? And why doesn't any of it make you dizzy?"
+  },
+  {
+   "id": "h8",
+   "start": 35.67,
+   "end": 43.924,
+   "cap": "In this video, we're going to build Earth's motion one piece at a time, using nothing more complicated than three straight lines."
+  },
+  {
+   "id": "h9",
+   "start": 44.426,
+   "end": 51.631,
+   "cap": "And by the end, you'll discover that the question \"how fast is Earth moving?\" doesn't really have one answer at all."
+  },
+  {
+   "id": "a1",
+   "start": 52.647,
+   "end": 54.884,
+   "cap": "Let's start with those three lines."
+  },
+  {
+   "id": "a2",
+   "start": 55.305,
+   "end": 58.569,
+   "cap": "Draw one line from left to right. Call it x."
+  },
+  {
+   "id": "a3",
+   "start": 58.896,
+   "end": 63.102,
+   "cap": "Draw another at right angles, from front to back. Call it y."
+  },
+  {
+   "id": "a4",
+   "start": 63.465,
+   "end": 66.242,
+   "cap": "And one more, straight up. Call it z."
+  },
+  {
+   "id": "a5",
+   "start": 66.769,
+   "end": 73.974,
+   "cap": "These are coordinate axes. With them, you can describe any position in space using just three numbers."
+  },
+  {
+   "id": "a6",
+   "start": 74.478,
+   "end": 80.295,
+   "cap": "And if that position is changing, you can describe motion. Which is exactly what we need."
+  },
+  {
+   "id": "a7",
+   "start": 80.712,
+   "end": 83.246,
+   "cap": "Now let's put the Earth right in the middle."
+  },
+  {
+   "id": "s1",
+   "start": 84.132,
+   "end": 89.398,
+   "cap": "The first motion is the one you notice every single day. The Earth spins."
+  },
+  {
+   "id": "s2",
+   "start": 89.864,
+   "end": 96.802,
+   "cap": "It turns around an invisible line through the North and South Poles. Let's make that line our z axis."
+  },
+  {
+   "id": "s3",
+   "start": 97.221,
+   "end": 103.071,
+   "cap": "Now put yourself on the surface, somewhere on the equator. Here you are: one glowing dot."
+  },
+  {
+   "id": "s4",
+   "start": 103.448,
+   "end": 108.01,
+   "cap": "As the Earth turns, you're carried around a huge circle, once every day."
+  },
+  {
+   "id": "s5",
+   "start": 108.488,
+   "end": 112.47,
+   "cap": "Watch what happens if we stretch that circle out along time."
+  },
+  {
+   "id": "s6",
+   "start": 112.846,
+   "end": 118.649,
+   "cap": "Seen from the side, your height rises, falls, and rises again. A perfect wave."
+  },
+  {
+   "id": "s7",
+   "start": 119.06,
+   "end": 123.409,
+   "cap": "Seen from above, it's the same wave, just shifted by a quarter turn."
+  },
+  {
+   "id": "s8",
+   "start": 123.849,
+   "end": 130.86,
+   "cap": "These are sine and cosine waves: the mathematical fingerprint of anything that goes round in a circle."
+  },
+  {
+   "id": "s9",
+   "start": 131.262,
+   "end": 137.473,
+   "cap": "Every sunrise and sunset you've ever seen is really just you, riding up and down this wave."
+  },
+  {
+   "id": "s10",
+   "start": 138.253,
+   "end": 144.289,
+   "cap": "So how fast is that circle? The equator is about 40,000 km around."
+  },
+  {
+   "id": "s11",
+   "start": 144.678,
+   "end": 150.772,
+   "cap": "You cover all of it in one day. That's roughly 1,670 km/h."
+  },
+  {
+   "id": "s12",
+   "start": 151.126,
+   "end": 155.121,
+   "cap": "Faster than a passenger jet. Faster than the speed of sound."
+  },
+  {
+   "id": "s13",
+   "start": 155.697,
+   "end": 158.127,
+   "cap": "But not everyone moves that fast."
+  },
+  {
+   "id": "s14",
+   "start": 158.468,
+   "end": 165.255,
+   "cap": "Move away from the equator and your circle gets smaller. Smaller circle, same day, so less speed."
+  },
+  {
+   "id": "s15",
+   "start": 165.628,
+   "end": 171.806,
+   "cap": "In Delhi, it's nearly 1,500 km/h. In London, about 1,040."
+  },
+  {
+   "id": "s16",
+   "start": 172.265,
+   "end": 178.941,
+   "cap": "And standing exactly on the North Pole, you'd simply turn on the spot, once a day, going nowhere at all."
+  },
+  {
+   "id": "f1",
+   "start": 179.907,
+   "end": 187.056,
+   "cap": "So here's the obvious question. If the ground beneath you is moving faster than sound, why don't you feel a thing?"
+  },
+  {
+   "id": "f2",
+   "start": 187.532,
+   "end": 193.72,
+   "cap": "The answer goes back almost four hundred years, to the Italian scientist Galileo Galilei."
+  },
+  {
+   "id": "f3",
+   "start": 194.148,
+   "end": 200.451,
+   "cap": "He asked his readers to imagine shutting themselves in a cabin below the deck of a large ship."
+  },
+  {
+   "id": "f4",
+   "start": 200.804,
+   "end": 208.093,
+   "cap": "Butterflies flutter. Water drips into a bowl. A ball tossed across the room flies just as it would on land."
+  },
+  {
+   "id": "f5",
+   "start": 208.517,
+   "end": 215.731,
+   "cap": "As long as the ship glides along smoothly, nothing inside can tell you whether you're moving, or tied up at the dock."
+  },
+  {
+   "id": "f6",
+   "start": 216.184,
+   "end": 222.858,
+   "cap": "Your body doesn't feel speed. It only feels changes in speed. A push. A brake. A turn."
+  },
+  {
+   "id": "f7",
+   "start": 223.352,
+   "end": 230.236,
+   "cap": "And Earth is the smoothest ship imaginable. Its spin barely changes from one century to the next."
+  },
+  {
+   "id": "f8",
+   "start": 230.746,
+   "end": 236.64,
+   "cap": "Strictly speaking, going round in a circle is a kind of turn, so you should feel a little something."
+  },
+  {
+   "id": "f9",
+   "start": 236.981,
+   "end": 244.088,
+   "cap": "And you do. At the equator, the spin flings you outward just enough to make you about a third of a percent lighter."
+  },
+  {
+   "id": "f10",
+   "start": 244.515,
+   "end": 248.686,
+   "cap": "Far too small to notice, but sensitive scales can measure it."
+  },
+  {
+   "id": "f11",
+   "start": 249.28,
+   "end": 253.465,
+   "cap": "Of course, things would be very different if the Earth suddenly stopped."
+  },
+  {
+   "id": "f12",
+   "start": 253.855,
+   "end": 264.571,
+   "cap": "The ground would halt. But you, the air, and the oceans would not. Anything not bolted down would keep flying east at more than 1,600 km/h."
+  },
+  {
+   "id": "f13",
+   "start": 265.026,
+   "end": 271.453,
+   "cap": "So feeling nothing isn't a sign that Earth is still. It's a sign that it moves beautifully smoothly."
+  },
+  {
+   "id": "p1",
+   "start": 272.356,
+   "end": 276.313,
+   "cap": "Still, if we can't feel the spin, how can we be sure it's real?"
+  },
+  {
+   "id": "p2",
+   "start": 276.823,
+   "end": 287.329,
+   "cap": "In 1851, the French physicist L\u00e9on Foucault hung a heavy ball on a 67-metre wire inside the Panth\u00e9on in Paris, and set it swinging."
+  },
+  {
+   "id": "p3",
+   "start": 287.75,
+   "end": 293.343,
+   "cap": "A pendulum like that keeps swinging in the same direction in space. Nothing twists it."
+  },
+  {
+   "id": "p4",
+   "start": 293.783,
+   "end": 301.063,
+   "cap": "But hour after hour, the crowd watched its swing slowly turn, scratching new marks into a ring of sand beneath it."
+  },
+  {
+   "id": "p5",
+   "start": 301.584,
+   "end": 307.547,
+   "cap": "The pendulum wasn't turning. The floor was. The whole of Paris was rotating underneath it."
+  },
+  {
+   "id": "p6",
+   "start": 308.029,
+   "end": 312.534,
+   "cap": "For the first time, people could watch the Earth spin with their own eyes."
+  },
+  {
+   "id": "sub",
+   "start": 313.442,
+   "end": 326.18,
+   "cap": "Quick favour before we zoom out. If you're enjoying this, and you'd like more videos that make the strangest parts of physics simple, consider subscribing. It genuinely helps, and you won't miss the next one."
+  },
+  {
+   "id": "o1",
+   "start": 327.146,
+   "end": 329.417,
+   "cap": "Okay. Let's pull the camera back."
+  },
+  {
+   "id": "o2",
+   "start": 329.871,
+   "end": 336.815,
+   "cap": "Move the origin of our axes to the centre of the Sun, and Earth becomes a small dot on a huge loop."
+  },
+  {
+   "id": "o3",
+   "start": 337.186,
+   "end": 340.137,
+   "cap": "This is the second motion: Earth's orbit."
+  },
+  {
+   "id": "o4",
+   "start": 340.506,
+   "end": 346.044,
+   "cap": "Each year, we travel about 940 million km around the Sun."
+  },
+  {
+   "id": "o5",
+   "start": 346.39,
+   "end": 353.062,
+   "cap": "Divide that by the hours in a year, and you get about 107,000 km/h."
+  },
+  {
+   "id": "o6",
+   "start": 353.526,
+   "end": 359.593,
+   "cap": "That's more than sixty times faster than the spin. Thirty kilometres, every single second."
+  },
+  {
+   "id": "o7",
+   "start": 359.964,
+   "end": 365.918,
+   "cap": "In the few seconds it took me to say that, you travelled more than a hundred kilometres around the Sun."
+  },
+  {
+   "id": "o8",
+   "start": 366.428,
+   "end": 371.695,
+   "cap": "And the loop isn't quite a circle. It's a very slightly stretched oval, called an ellipse."
+  },
+  {
+   "id": "o9",
+   "start": 372.075,
+   "end": 383.01,
+   "cap": "In early January, we're closest to the Sun: about 147 million km. In early July, we're furthest: about 152 million."
+  },
+  {
+   "id": "o10",
+   "start": 383.375,
+   "end": 390.064,
+   "cap": "And as Johannes Kepler discovered four centuries ago, a planet moves faster when it's closer to the Sun."
+  },
+  {
+   "id": "o11",
+   "start": 390.447,
+   "end": 394.95,
+   "cap": "So in January, Earth speeds up. In July, it slows down."
+  },
+  {
+   "id": "t1",
+   "start": 395.884,
+   "end": 399.739,
+   "cap": "Now, you might think being closer to the Sun is what makes summer."
+  },
+  {
+   "id": "t2",
+   "start": 400.056,
+   "end": 405.747,
+   "cap": "But if you live in the northern half of the world, we're closest to the Sun in the middle of winter."
+  },
+  {
+   "id": "t3",
+   "start": 406.198,
+   "end": 411.052,
+   "cap": "The real reason for the seasons is the third piece of the puzzle: the tilt."
+  },
+  {
+   "id": "t4",
+   "start": 411.417,
+   "end": 419.697,
+   "cap": "Earth's spin axis isn't straight up and down compared to its orbit. It leans over by about 23.5 degrees."
+  },
+  {
+   "id": "t5",
+   "start": 420.12,
+   "end": 428.755,
+   "cap": "And here's the key. As Earth travels round the Sun, that axis keeps pointing the same way in space, towards a spot near the North Star."
+  },
+  {
+   "id": "t6",
+   "start": 429.273,
+   "end": 438.176,
+   "cap": "So for half the year, the northern half of the planet leans towards the Sun. Sunlight hits it more directly, days are longer, and it's summer."
+  },
+  {
+   "id": "t7",
+   "start": 438.534,
+   "end": 445.894,
+   "cap": "Six months later, on the other side of the orbit, that same lean points the north away from the Sun. And it's winter."
+  },
+  {
+   "id": "t8",
+   "start": 446.383,
+   "end": 451.884,
+   "cap": "Plot the length of a day in London across a year, and you get, once again, a wave."
+  },
+  {
+   "id": "t9",
+   "start": 452.245,
+   "end": 457.018,
+   "cap": "From under 8 hours in December, to more than 16 and a half in June."
+  },
+  {
+   "id": "c1",
+   "start": 457.972,
+   "end": 463.291,
+   "cap": "Now let's put the spin and the orbit together, and trace your actual path through space."
+  },
+  {
+   "id": "c2",
+   "start": 463.746,
+   "end": 468.0,
+   "cap": "You might expect a loopy spiral, like a dot on a rolling wheel."
+  },
+  {
+   "id": "c3",
+   "start": 468.385,
+   "end": 473.546,
+   "cap": "But the orbit is so much faster than the spin that you never actually move backwards."
+  },
+  {
+   "id": "c4",
+   "start": 473.878,
+   "end": 479.036,
+   "cap": "Your path is a gently wavy line, speeding up and slowing down once a day."
+  },
+  {
+   "id": "c5",
+   "start": 479.487,
+   "end": 488.446,
+   "cap": "And here's a strange consequence. At midnight, your side of the Earth is turning the same way as the orbit, so the two speeds add together."
+  },
+  {
+   "id": "c6",
+   "start": 488.833,
+   "end": 493.751,
+   "cap": "At noon, you're on the other side, turning against it, so they partly cancel."
+  },
+  {
+   "id": "c7",
+   "start": 494.179,
+   "end": 501.809,
+   "cap": "At the equator, you're moving more than 3,000 km/h faster through space at midnight than at lunchtime."
+  },
+  {
+   "id": "c8",
+   "start": 502.24,
+   "end": 505.454,
+   "cap": "Every night, while you sleep, you're in the fast lane."
+  },
+  {
+   "id": "w1",
+   "start": 506.499,
+   "end": 511.067,
+   "cap": "There's a fourth motion, and it's far too slow for any human to notice."
+  },
+  {
+   "id": "w2",
+   "start": 511.521,
+   "end": 519.893,
+   "cap": "Earth's tilted axis doesn't stay fixed forever. It slowly swings round in a circle, like a spinning top that's starting to wobble."
+  },
+  {
+   "id": "w3",
+   "start": 520.315,
+   "end": 525.593,
+   "cap": "This is called precession, and one full wobble takes about 26,000 years."
+  },
+  {
+   "id": "w4",
+   "start": 526.011,
+   "end": 529.457,
+   "cap": "It means the North Star won't always be the North Star."
+  },
+  {
+   "id": "w5",
+   "start": 529.885,
+   "end": 538.734,
+   "cap": "About four and a half thousand years ago, when the great pyramids of Egypt were being built, the axis pointed near a star called Thuban."
+  },
+  {
+   "id": "w6",
+   "start": 539.076,
+   "end": 545.452,
+   "cap": "And in about twelve thousand years, it will point close to Vega, one of the brightest stars in the sky."
+  },
+  {
+   "id": "g1",
+   "start": 546.406,
+   "end": 549.664,
+   "cap": "Now let's zoom out one more time. Much further."
+  },
+  {
+   "id": "g2",
+   "start": 550.218,
+   "end": 557.595,
+   "cap": "The Sun isn't sitting still either. It's one of hundreds of billions of stars orbiting the centre of the Milky Way."
+  },
+  {
+   "id": "g3",
+   "start": 558.028,
+   "end": 565.774,
+   "cap": "And it's moving at about 230 kilometres every second. More than 800,000 km/h."
+  },
+  {
+   "id": "g4",
+   "start": 566.222,
+   "end": 572.559,
+   "cap": "Even at that speed, one lap around the galaxy takes about 230 million years."
+  },
+  {
+   "id": "g5",
+   "start": 572.993,
+   "end": 579.192,
+   "cap": "The last time the Sun was in this part of its orbit, the very first dinosaurs were just appearing."
+  },
+  {
+   "id": "g6",
+   "start": 579.839,
+   "end": 586.52,
+   "cap": "So what does Earth's path look like now? The Sun races forward, and Earth circles around it as it goes."
+  },
+  {
+   "id": "g7",
+   "start": 586.89,
+   "end": 594.591,
+   "cap": "Our orbit is tilted compared to the Sun's direction of travel, so the path stretches out into a long helix. A coil."
+  },
+  {
+   "id": "g8",
+   "start": 595.03,
+   "end": 606.929,
+   "cap": "But a coil stretched so far it barely looks like one. Each year, the Sun carries us more than 7 billion km forward, while our loop is only 300 million km wide."
+  },
+  {
+   "id": "v1",
+   "start": 607.852,
+   "end": 619.29,
+   "cap": "And even this isn't the end. The Milky Way itself is moving, falling towards our neighbour, the Andromeda Galaxy, and pulled through space by even larger clusters of galaxies."
+  },
+  {
+   "id": "v2",
+   "start": 619.748,
+   "end": 622.409,
+   "cap": "So how do we add all of these motions up?"
+  },
+  {
+   "id": "v3",
+   "start": 622.767,
+   "end": 630.522,
+   "cap": "This is where our axes help again. Each motion is a speed in a particular direction, so we can draw it as an arrow."
+  },
+  {
+   "id": "v4",
+   "start": 630.978,
+   "end": 635.92,
+   "cap": "To combine arrows, you don't just add the numbers. You place them head to tail."
+  },
+  {
+   "id": "v5",
+   "start": 636.374,
+   "end": 642.711,
+   "cap": "Spin. Orbit. Galaxy. Some arrows point partly the same way, others partly cancel."
+  },
+  {
+   "id": "v6",
+   "start": 643.176,
+   "end": 648.443,
+   "cap": "The total is a single arrow, from the start of the first to the tip of the last."
+  },
+  {
+   "id": "v7",
+   "start": 648.907,
+   "end": 652.533,
+   "cap": "And astronomers can actually measure that final arrow."
+  },
+  {
+   "id": "v8",
+   "start": 652.895,
+   "end": 659.193,
+   "cap": "The faint afterglow of the Big Bang, called the cosmic microwave background, fills the whole sky."
+  },
+  {
+   "id": "v9",
+   "start": 659.602,
+   "end": 667.286,
+   "cap": "Because we're moving through it, it looks very slightly warmer in the direction we're heading, and very slightly cooler behind us."
+  },
+  {
+   "id": "v10",
+   "start": 667.747,
+   "end": 677.748,
+   "cap": "From that tiny difference, we know our speed: about 370 km every second. Roughly 1.3 million km/h."
+  },
+  {
+   "id": "r1",
+   "start": 678.779,
+   "end": 683.531,
+   "cap": "So that's our answer, right? 1.3 million km/h."
+  },
+  {
+   "id": "r2",
+   "start": 684.149,
+   "end": 689.21,
+   "cap": "Well, not quite. And this is the most important idea in the whole video."
+  },
+  {
+   "id": "r3",
+   "start": 689.678,
+   "end": 697.163,
+   "cap": "Look at what we did with our axes. Every time we measured a speed, we first had to choose where to put the origin."
+  },
+  {
+   "id": "r4",
+   "start": 697.675,
+   "end": 701.151,
+   "cap": "Put the origin on your chair, and your speed is zero."
+  },
+  {
+   "id": "r5",
+   "start": 701.452,
+   "end": 706.906,
+   "cap": "Put it at the centre of the Earth, and it's 1,670 km/h."
+  },
+  {
+   "id": "r6",
+   "start": 707.266,
+   "end": 717.423,
+   "cap": "At the Sun: 107,000. At the centre of the galaxy: 800,000. Against the afterglow of the Big Bang: 1.3 million."
+  },
+  {
+   "id": "r7",
+   "start": 717.879,
+   "end": 720.458,
+   "cap": "Every one of those answers is correct."
+  },
+  {
+   "id": "r8",
+   "start": 720.978,
+   "end": 729.244,
+   "cap": "Speed is never a property of an object on its own. It's a relationship between that object and whatever you measure it against."
+  },
+  {
+   "id": "r9",
+   "start": 729.698,
+   "end": 738.518,
+   "cap": "That's the idea Galileo found in the cabin of his ship. And it's the same idea Einstein built on, nearly three centuries later."
+  },
+  {
+   "id": "r10",
+   "start": 739.011,
+   "end": 746.874,
+   "cap": "The laws of physics don't pick out any one place in the universe as truly standing still. There's no master set of axes."
+  },
+  {
+   "id": "r11",
+   "start": 747.461,
+   "end": 752.638,
+   "cap": "The speed of Earth was never really about Earth. It's about where you choose to stand."
+  },
+  {
+   "id": "e1",
+   "start": 753.901,
+   "end": 755.953,
+   "cap": "So, let's bring it all together."
+  },
+  {
+   "id": "e2",
+   "start": 756.409,
+   "end": 761.503,
+   "cap": "You spin with the Earth, at up to 1,670 km/h."
+  },
+  {
+   "id": "e3",
+   "start": 761.899,
+   "end": 768.252,
+   "cap": "You circle the Sun at 107,000, on a tilted axis that gives us the seasons."
+  },
+  {
+   "id": "e4",
+   "start": 768.562,
+   "end": 772.696,
+   "cap": "That axis wobbles, once every 26,000 years."
+  },
+  {
+   "id": "e5",
+   "start": 773.043,
+   "end": 778.495,
+   "cap": "And the Sun carries you around the galaxy, tracing a long, stretched coil through space."
+  },
+  {
+   "id": "e6",
+   "start": 778.854,
+   "end": 784.121,
+   "cap": "None of it can be felt, because smooth motion feels exactly like standing still."
+  },
+  {
+   "id": "e7",
+   "start": 784.799,
+   "end": 790.175,
+   "cap": "Here's a thought to leave you with. Tonight, when you go to sleep, lie perfectly still."
+  },
+  {
+   "id": "e8",
+   "start": 790.721,
+   "end": 801.178,
+   "cap": "You'll be racing around the Sun faster than at any other time of your day, on a journey through space that hasn't repeated itself once in four and a half billion years."
+  },
+  {
+   "id": "e9",
+   "start": 801.932,
+   "end": 809.907,
+   "cap": "If you enjoyed this, there's more on the strange physics of light and time on the channel. Thanks for watching. See you next time."
+  }
+ ]
+}
