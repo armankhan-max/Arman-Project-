@@ -1,0 +1,1522 @@
+1
+00:00:00,700 --> 00:00:04,244
+Here's one of the most unsettling
+facts in all of economics.
+
+2
+00:00:04,631 --> 00:00:07,704
+Imagine your great-great-grandparents
+hid a hundred-dollar
+
+3
+00:00:07,724 --> 00:00:10,382
+bill under a mattress
+in nineteen thirteen.
+
+4
+00:00:10,402 --> 00:00:12,570
+Nobody touched it. Nobody stole it.
+
+5
+00:00:12,590 --> 00:00:14,477
+Nobody spent a single cent.
+
+6
+00:00:14,511 --> 00:00:16,183
+And today, you find it.
+
+7
+00:00:16,548 --> 00:00:18,240
+It's still a hundred dollars.
+
+8
+00:00:18,260 --> 00:00:21,285
+But it buys about what three
+dollars bought back then.
+
+9
+00:00:21,323 --> 00:00:24,923
+Ninety-seven percent of its
+value has simply evaporated.
+
+10
+00:00:25,880 --> 00:00:29,751
+No thief broke in. No bank
+collapsed. Nobody sent a bill.
+
+11
+00:00:29,771 --> 00:00:33,701
+The money just quietly melted,
+a little bit, every single year.
+
+12
+00:00:34,173 --> 00:00:36,473
+Now, we're told to be afraid of debt.
+
+13
+00:00:36,528 --> 00:00:39,434
+Credit cards. Loans. Mortgages.
+
+14
+00:00:39,454 --> 00:00:43,556
+National debts with so many zeros that
+the numbers stop meaning anything.
+
+15
+00:00:43,576 --> 00:00:45,277
+And debt can be frightening.
+
+16
+00:00:45,749 --> 00:00:48,013
+But in this video, I
+want to convince you of
+
+17
+00:00:48,033 --> 00:00:50,633
+something that sounds
+completely backwards.
+
+18
+00:00:50,671 --> 00:00:53,064
+That there's something
+more terrifying than debt.
+
+19
+00:00:53,122 --> 00:00:57,402
+Something that never sends you a
+statement, never asks for your signature,
+
+20
+00:00:57,422 --> 00:01:00,847
+and can reach you even if you've
+never borrowed a penny in your life.
+
+21
+00:01:01,296 --> 00:01:02,889
+It's called inflation.
+
+22
+00:01:03,973 --> 00:01:06,088
+You've heard of it, of
+course. Prices go up.
+
+23
+00:01:06,108 --> 00:01:08,683
+Everyone grumbles. Life goes on.
+
+24
+00:01:08,717 --> 00:01:11,430
+But hearing about inflation is one thing.
+
+25
+00:01:11,450 --> 00:01:15,675
+Understanding why it can be so
+dangerous is something else entirely.
+
+26
+00:01:16,064 --> 00:01:19,835
+Why should prices rising by a few
+percent a year matter so much?
+
+27
+00:01:19,903 --> 00:01:23,007
+Why do governments seem almost
+happy to have a little of it?
+
+28
+00:01:23,027 --> 00:01:26,589
+And how can something so quiet
+have destroyed entire countries?
+
+29
+00:01:27,035 --> 00:01:30,094
+In this video, we're going
+to see why, step by step,
+
+30
+00:01:30,114 --> 00:01:32,757
+using nothing more
+complicated than an island,
+
+31
+00:01:32,777 --> 00:01:35,512
+a shrinking ruler, and one simple curve.
+
+32
+00:01:35,532 --> 00:01:38,172
+And by the end, you might
+discover that inflation
+
+33
+00:01:38,192 --> 00:01:40,688
+and debt aren't really opposites at all.
+
+34
+00:01:40,708 --> 00:01:42,631
+Let's start with a loaf of bread.
+
+35
+00:01:43,683 --> 00:01:46,789
+At the end of nineteen
+twenty-two, in Berlin, a loaf
+
+36
+00:01:46,809 --> 00:01:49,971
+of bread cost about one
+hundred and sixty marks.
+
+37
+00:01:50,039 --> 00:01:52,505
+That was already far
+more than before the war.
+
+38
+00:01:52,526 --> 00:01:56,281
+Germany had borrowed enormously
+to fight the First World War.
+
+39
+00:01:56,301 --> 00:02:00,576
+And after losing it, the country
+owed huge reparations to the winners.
+
+40
+00:02:00,623 --> 00:02:03,654
+The government's answer was
+simple. It printed money.
+
+41
+00:02:03,682 --> 00:02:08,095
+Then, in nineteen twenty-three, French
+and Belgian troops occupied the Ruhr,
+
+42
+00:02:08,115 --> 00:02:10,507
+Germany's industrial heartland.
+
+43
+00:02:10,527 --> 00:02:13,045
+Workers went on strike,
+and the government printed
+
+44
+00:02:13,065 --> 00:02:15,255
+even more money to keep paying them.
+
+45
+00:02:15,275 --> 00:02:17,495
+And the price of bread began to climb.
+
+46
+00:02:17,959 --> 00:02:20,689
+By the summer, it cost thousands of marks.
+
+47
+00:02:20,747 --> 00:02:22,955
+By September, more than a million.
+
+48
+00:02:22,981 --> 00:02:27,889
+And by November, that same loaf of bread
+cost around two hundred billion marks.
+
+49
+00:02:28,349 --> 00:02:32,263
+At the peak, prices were doubling
+roughly every three to four days.
+
+50
+00:02:32,756 --> 00:02:35,882
+Workers were paid, sometimes
+twice a day, and ran
+
+51
+00:02:35,902 --> 00:02:38,720
+to the shops before their
+wages lost their value.
+
+52
+00:02:38,740 --> 00:02:42,004
+People carried their cash
+in baskets and wheelbarrows.
+
+53
+00:02:42,024 --> 00:02:45,686
+Children played with bundles of
+banknotes like building blocks.
+
+54
+00:02:45,754 --> 00:02:49,359
+One US dollar, which had bought
+about four marks before the war,
+
+55
+00:02:49,379 --> 00:02:51,779
+now bought about four point two trillion.
+
+56
+00:02:52,220 --> 00:02:56,118
+Now think about what that meant for
+the most careful people in the country.
+
+57
+00:02:56,138 --> 00:02:59,160
+A retired teacher who had
+saved for forty years.
+
+58
+00:02:59,180 --> 00:03:01,260
+A widow living on a pension.
+
+59
+00:03:01,280 --> 00:03:04,982
+A family that had bought
+government bonds out of patriotism.
+
+60
+00:03:05,002 --> 00:03:07,498
+Their savings didn't
+shrink. They vanished.
+
+61
+00:03:08,037 --> 00:03:11,674
+Meanwhile, anyone who owed money
+in marks could pay off an entire
+
+62
+00:03:11,694 --> 00:03:15,197
+mortgage with a sum that
+would barely buy a newspaper.
+
+63
+00:03:15,217 --> 00:03:18,714
+In Germany in nineteen
+twenty-three, debt became painless,
+
+64
+00:03:18,734 --> 00:03:20,834
+and savings became worthless.
+
+65
+00:03:21,711 --> 00:03:24,634
+And the damage went far
+beyond bank accounts.
+
+66
+00:03:24,654 --> 00:03:27,759
+Many historians believe the
+trauma of those years helped
+
+67
+00:03:27,779 --> 00:03:31,107
+push Germany toward
+extremism a decade later.
+
+68
+00:03:31,127 --> 00:03:35,784
+Even today, a century on, Germany is
+famous for its deep fear of inflation.
+
+69
+00:03:35,818 --> 00:03:39,168
+So what actually happened?
+Where does inflation come from?
+
+70
+00:03:40,233 --> 00:03:43,927
+Imagine a tiny island with just
+one thing to buy: coconuts.
+
+71
+00:03:44,009 --> 00:03:47,852
+There are one hundred coconuts on
+the island, and one hundred coins.
+
+72
+00:03:47,924 --> 00:03:50,609
+If everyone spends all
+their coins on coconuts,
+
+73
+00:03:50,629 --> 00:03:53,011
+each coconut sells for one coin.
+
+74
+00:03:53,031 --> 00:03:56,636
+Now suppose the island's chief
+finds a way to make more coins,
+
+75
+00:03:56,656 --> 00:03:58,881
+and simply creates another hundred.
+
+76
+00:03:58,909 --> 00:04:01,739
+Nobody has planted a single extra tree.
+
+77
+00:04:01,759 --> 00:04:04,384
+There are still exactly
+one hundred coconuts.
+
+78
+00:04:04,454 --> 00:04:08,084
+So now two hundred coins are
+chasing one hundred coconuts,
+
+79
+00:04:08,104 --> 00:04:11,104
+and the price of a coconut
+rises to two coins.
+
+80
+00:04:11,155 --> 00:04:14,460
+Nobody became richer. There's
+no more food on the island.
+
+81
+00:04:14,480 --> 00:04:16,930
+But every coin now buys half as much.
+
+82
+00:04:17,006 --> 00:04:21,604
+That's inflation in its simplest form:
+too much money chasing too few goods.
+
+83
+00:04:22,478 --> 00:04:25,871
+Real economies are far more
+complicated, of course.
+
+84
+00:04:25,891 --> 00:04:28,858
+Prices can also rise when
+things become scarce,
+
+85
+00:04:28,878 --> 00:04:32,603
+like when a war cuts off oil,
+or a drought ruins a harvest.
+
+86
+00:04:32,644 --> 00:04:37,085
+But the deepest, longest inflations
+in history have one thing in common.
+
+87
+00:04:37,105 --> 00:04:41,105
+The amount of money grew much, much
+faster than the amount of stuff.
+
+88
+00:04:41,555 --> 00:04:44,819
+Now here's the idea that
+makes inflation so sneaky.
+
+89
+00:04:44,839 --> 00:04:49,356
+We use money to measure value, the same
+way we use a ruler to measure length.
+
+90
+00:04:49,376 --> 00:04:53,040
+Now imagine if the metre got a
+little bit shorter every year.
+
+91
+00:04:53,060 --> 00:04:56,463
+Your table would seem to grow.
+Your door would seem to grow.
+
+92
+00:04:56,483 --> 00:05:00,371
+Everything would measure bigger, even
+though nothing had actually changed.
+
+93
+00:05:00,440 --> 00:05:03,317
+That's exactly what
+inflation does to prices.
+
+94
+00:05:03,337 --> 00:05:06,217
+The things we buy aren't
+becoming more valuable.
+
+95
+00:05:06,237 --> 00:05:08,912
+The ruler we measure
+them with is shrinking.
+
+96
+00:05:09,716 --> 00:05:12,382
+And that's why inflation
+is so hard to see.
+
+97
+00:05:12,402 --> 00:05:14,332
+We don't notice the ruler shrinking.
+
+98
+00:05:14,352 --> 00:05:17,102
+We just see bigger numbers
+on everything else.
+
+99
+00:05:17,157 --> 00:05:21,855
+In nineteen twenty-eight, the economist
+Irving Fisher gave this blind spot a name:
+
+100
+00:05:21,875 --> 00:05:23,314
+the money illusion.
+
+101
+00:05:23,334 --> 00:05:26,506
+A five percent pay rise
+feels like good news.
+
+102
+00:05:26,526 --> 00:05:31,451
+But if prices rose by seven percent, you're
+actually poorer than you were last year.
+
+103
+00:05:31,871 --> 00:05:34,660
+But before we see just how
+fast this shrinking can happen,
+
+104
+00:05:34,680 --> 00:05:35,941
+a quick favour.
+
+105
+00:05:35,961 --> 00:05:38,680
+If you're enjoying this, and
+you'd like more videos that
+
+106
+00:05:38,700 --> 00:05:41,843
+explain how money really
+works in simple language,
+
+107
+00:05:41,863 --> 00:05:45,277
+consider subscribing and
+turning on notifications.
+
+108
+00:05:45,297 --> 00:05:49,620
+It genuinely helps the channel grow, and
+it means you won't miss the next one.
+
+109
+00:05:49,640 --> 00:05:51,935
+Okay. Back to our shrinking ruler.
+
+110
+00:05:52,990 --> 00:05:56,301
+In physics, there's a beautiful
+idea called a half-life.
+
+111
+00:05:56,321 --> 00:05:59,961
+Radioactive atoms decay at a
+steady rate, and the half-life
+
+112
+00:05:59,981 --> 00:06:02,684
+is the time it takes for
+half of them to disappear.
+
+113
+00:06:02,704 --> 00:06:05,651
+Inflation does something
+very similar to money.
+
+114
+00:06:05,671 --> 00:06:08,785
+If prices rise by a fixed
+percentage every year,
+
+115
+00:06:08,805 --> 00:06:12,855
+the buying power of your money shrinks
+by a fixed fraction every year.
+
+116
+00:06:13,266 --> 00:06:16,022
+And that creates a curve. A decay curve.
+
+117
+00:06:16,042 --> 00:06:19,905
+Exactly like the ones physicists
+draw for radioactive atoms.
+
+118
+00:06:19,959 --> 00:06:22,963
+There's a handy shortcut for
+finding money's half-life.
+
+119
+00:06:22,983 --> 00:06:25,870
+Just divide seventy by the inflation rate.
+
+120
+00:06:25,900 --> 00:06:29,877
+At two percent inflation, which is
+what most central banks aim for,
+
+121
+00:06:29,897 --> 00:06:33,472
+your money loses half its value
+in about thirty-five years.
+
+122
+00:06:33,503 --> 00:06:36,905
+That's slow enough that you'll
+never notice it in a single year.
+
+123
+00:06:36,925 --> 00:06:40,725
+But across a working life, it's
+half of everything you saved.
+
+124
+00:06:40,755 --> 00:06:44,251
+At five percent, the half-life
+drops to fourteen years.
+
+125
+00:06:44,298 --> 00:06:46,325
+At ten percent, about seven.
+
+126
+00:06:46,806 --> 00:06:49,526
+Now watch what happens
+as we turn up the dial.
+
+127
+00:06:49,546 --> 00:06:52,478
+In Germany in late nineteen
+twenty-three, prices
+
+128
+00:06:52,498 --> 00:06:54,985
+doubled about every three to four days.
+
+129
+00:06:55,032 --> 00:07:00,042
+In Zimbabwe in two thousand and eight,
+they doubled about every twenty-five hours.
+
+130
+00:07:00,105 --> 00:07:05,090
+And in Hungary in nineteen forty-six,
+the worst hyperinflation ever recorded,
+
+131
+00:07:05,110 --> 00:07:07,785
+prices doubled every fifteen hours.
+
+132
+00:07:07,816 --> 00:07:12,269
+Hungary ended up printing a banknote
+worth one hundred quintillion pengo.
+
+133
+00:07:12,289 --> 00:07:14,676
+That's a one followed by twenty zeros.
+
+134
+00:07:15,051 --> 00:07:18,401
+At that point, money isn't
+decaying. It's evaporating.
+
+135
+00:07:19,359 --> 00:07:23,242
+And there's something about this curve
+that makes it especially dangerous.
+
+136
+00:07:23,272 --> 00:07:26,276
+In normal times, it
+almost never goes back up.
+
+137
+00:07:26,330 --> 00:07:30,480
+When people hear that inflation has
+fallen from nine percent to three percent,
+
+138
+00:07:30,500 --> 00:07:34,330
+they often expect prices to
+come back down. They don't.
+
+139
+00:07:34,350 --> 00:07:37,283
+It just means prices
+are rising more slowly.
+
+140
+00:07:37,303 --> 00:07:40,147
+Every bit of buying power
+you lose is gone for good.
+
+141
+00:07:40,167 --> 00:07:42,367
+The ratchet only turns one way.
+
+142
+00:07:43,830 --> 00:07:46,835
+So now let's put debt and
+inflation side by side,
+
+143
+00:07:46,855 --> 00:07:49,205
+and ask which one should really scare us.
+
+144
+00:07:49,682 --> 00:07:51,299
+First, you can see debt.
+
+145
+00:07:51,366 --> 00:07:54,221
+A debt has a number, an
+interest rate, and a date.
+
+146
+00:07:54,241 --> 00:07:55,646
+It arrives in a letter.
+
+147
+00:07:55,666 --> 00:07:57,991
+You can write it down and plan around it.
+
+148
+00:07:58,034 --> 00:07:59,989
+Inflation sends no letter.
+
+149
+00:08:00,009 --> 00:08:02,377
+Nobody tells you that
+this year, your savings
+
+150
+00:08:02,397 --> 00:08:04,989
+quietly lost two percent of their value.
+
+151
+00:08:05,009 --> 00:08:08,459
+You have to work it out for
+yourself, and most people never do.
+
+152
+00:08:08,942 --> 00:08:11,217
+Second, you usually choose your debt.
+
+153
+00:08:11,291 --> 00:08:12,783
+Somebody signed something.
+
+154
+00:08:12,803 --> 00:08:15,371
+Somebody decided that the
+house, or the education,
+
+155
+00:08:15,391 --> 00:08:16,458
+was worth it.
+
+156
+00:08:16,478 --> 00:08:18,533
+Nobody signs up for inflation.
+
+157
+00:08:18,553 --> 00:08:20,783
+It reaches everyone who holds money.
+
+158
+00:08:20,803 --> 00:08:23,583
+The child with a piggy
+bank. The pensioner.
+
+159
+00:08:23,603 --> 00:08:26,578
+The person who has never
+borrowed a penny in their life.
+
+160
+00:08:27,067 --> 00:08:31,728
+Third, and this is the strange part:
+inflation actually rewards borrowers.
+
+161
+00:08:31,790 --> 00:08:35,341
+Imagine you borrow money to buy
+a home, at a fixed interest rate,
+
+162
+00:08:35,361 --> 00:08:36,886
+for twenty-five years.
+
+163
+00:08:36,933 --> 00:08:39,079
+What you owe is fixed in dollars.
+
+164
+00:08:39,099 --> 00:08:42,354
+But if inflation runs at four
+percent a year, every dollar
+
+165
+00:08:42,374 --> 00:08:45,245
+you pay back is worth less
+than the one you borrowed.
+
+166
+00:08:45,265 --> 00:08:47,909
+By the end, your last payment
+is worth only a little
+
+167
+00:08:47,929 --> 00:08:50,609
+over a third of what it
+was worth on day one.
+
+168
+00:08:50,629 --> 00:08:53,029
+Your debt shrinks, all by itself.
+
+169
+00:08:53,090 --> 00:08:55,270
+So who pays for that? The lender.
+
+170
+00:08:55,290 --> 00:08:58,837
+And behind the lender, the savers
+whose money funded the loan.
+
+171
+00:08:58,857 --> 00:09:03,068
+Inflation quietly moves wealth from
+people who save to people who owe.
+
+172
+00:09:03,088 --> 00:09:05,991
+Economists measure this
+with the real interest rate:
+
+173
+00:09:06,011 --> 00:09:08,694
+the interest you earn, minus inflation.
+
+174
+00:09:08,714 --> 00:09:12,528
+If your savings earn one percent,
+and inflation is four percent,
+
+175
+00:09:12,548 --> 00:09:14,791
+your real rate is minus three.
+
+176
+00:09:14,811 --> 00:09:17,541
+You lose three percent of
+your buying power every year,
+
+177
+00:09:17,561 --> 00:09:19,248
+just for being careful.
+
+178
+00:09:19,966 --> 00:09:23,006
+Fourth, inflation hits
+hardest where it hurts most.
+
+179
+00:09:23,061 --> 00:09:26,046
+Poorer families spend most
+of their income on food,
+
+180
+00:09:26,066 --> 00:09:30,321
+energy and rent, exactly the
+things that often jump first.
+
+181
+00:09:30,341 --> 00:09:33,466
+And they're more likely to keep
+what little they save in cash.
+
+182
+00:09:33,540 --> 00:09:37,302
+Wealthier families tend to own
+things, like homes and shares,
+
+183
+00:09:37,322 --> 00:09:40,052
+whose prices can rise
+along with inflation.
+
+184
+00:09:40,072 --> 00:09:45,411
+The economist Milton Friedman called
+inflation taxation without legislation.
+
+185
+00:09:45,431 --> 00:09:49,256
+And it's a tax that often falls
+hardest on the people with the least.
+
+186
+00:09:50,328 --> 00:09:52,454
+But the most frightening
+difference is this.
+
+187
+00:09:52,474 --> 00:09:55,304
+A debt grows at a rate
+written in a contract.
+
+188
+00:09:55,324 --> 00:09:57,486
+Inflation can speed itself up.
+
+189
+00:09:57,541 --> 00:10:01,693
+In physics, a chain reaction happens
+when one event triggers more events,
+
+190
+00:10:01,713 --> 00:10:03,343
+which trigger even more.
+
+191
+00:10:03,363 --> 00:10:07,783
+Inflation can behave the same way,
+because it runs on expectations.
+
+192
+00:10:08,251 --> 00:10:11,648
+If workers expect prices to
+rise ten percent next year,
+
+193
+00:10:11,668 --> 00:10:14,143
+they ask for a ten percent pay rise.
+
+194
+00:10:14,172 --> 00:10:17,644
+Businesses, facing higher
+wages, raise their prices.
+
+195
+00:10:17,664 --> 00:10:20,853
+And that makes everyone
+expect even more inflation.
+
+196
+00:10:20,873 --> 00:10:23,350
+Economists call it a wage-price spiral.
+
+197
+00:10:23,370 --> 00:10:26,320
+And once it gets going,
+it's very hard to stop.
+
+198
+00:10:26,805 --> 00:10:29,244
+That's what happened in
+the nineteen seventies.
+
+199
+00:10:29,264 --> 00:10:33,056
+After oil shocks and years of
+easy money, American inflation
+
+200
+00:10:33,076 --> 00:10:36,044
+reached almost fifteen
+percent in nineteen eighty.
+
+201
+00:10:36,064 --> 00:10:38,543
+To break the spiral, the
+head of the Federal Reserve,
+
+202
+00:10:38,563 --> 00:10:42,513
+Paul Volcker, raised interest
+rates to around twenty percent.
+
+203
+00:10:42,555 --> 00:10:46,210
+Mortgage rates passed eighteen
+percent. Businesses failed.
+
+204
+00:10:46,230 --> 00:10:48,730
+Unemployment climbed above ten percent.
+
+205
+00:10:48,761 --> 00:10:51,086
+It worked. Inflation came down.
+
+206
+00:10:51,106 --> 00:10:53,848
+But the cure was a deep
+and painful recession.
+
+207
+00:10:53,868 --> 00:10:56,347
+That's the cruel arithmetic of inflation.
+
+208
+00:10:56,367 --> 00:10:59,842
+It's easy to start, and
+brutally expensive to stop.
+
+209
+00:11:00,326 --> 00:11:03,224
+We saw a smaller echo of
+this in twenty twenty-two,
+
+210
+00:11:03,244 --> 00:11:06,924
+when inflation hit nine point
+one percent in the United States,
+
+211
+00:11:06,944 --> 00:11:09,287
+and over eleven percent in Britain.
+
+212
+00:11:09,307 --> 00:11:11,669
+The highest in about forty years.
+
+213
+00:11:11,721 --> 00:11:15,276
+Central banks raised rates at
+the fastest pace in decades,
+
+214
+00:11:15,296 --> 00:11:18,646
+and millions of households watched
+their mortgage payments jump.
+
+215
+00:11:19,716 --> 00:11:23,946
+So far, we've treated debt and
+inflation as two separate monsters.
+
+216
+00:11:23,966 --> 00:11:27,946
+But they're connected, and this is
+where the story gets really interesting.
+
+217
+00:11:27,966 --> 00:11:30,787
+Imagine you're a government
+with an enormous debt.
+
+218
+00:11:30,829 --> 00:11:32,728
+You have three obvious ways out.
+
+219
+00:11:32,748 --> 00:11:35,865
+You can grow your way out,
+by making the economy bigger.
+
+220
+00:11:35,885 --> 00:11:38,890
+You can pay it back, with
+higher taxes and less spending,
+
+221
+00:11:38,910 --> 00:11:40,228
+which voters hate.
+
+222
+00:11:40,248 --> 00:11:44,240
+Or you can default, and refuse to
+pay, which wrecks your reputation.
+
+223
+00:11:44,260 --> 00:11:47,147
+But there's a fourth way.
+Quieter than all the others.
+
+224
+00:11:47,225 --> 00:11:49,659
+You can let inflation
+shrink the debt for you.
+
+225
+00:11:50,130 --> 00:11:52,694
+After the Second World
+War, America's government
+
+226
+00:11:52,714 --> 00:11:55,769
+debt was bigger than its entire economy.
+
+227
+00:11:55,789 --> 00:11:58,835
+About a hundred and six percent of G D P.
+
+228
+00:11:58,855 --> 00:12:00,932
+America never paid that debt back.
+
+229
+00:12:00,952 --> 00:12:03,077
+In dollars, it actually grew.
+
+230
+00:12:03,114 --> 00:12:06,290
+But the economy grew faster,
+and bursts of inflation
+
+231
+00:12:06,310 --> 00:12:09,488
+quietly shrank what each
+of those dollars was worth.
+
+232
+00:12:09,508 --> 00:12:11,897
+By the mid nineteen
+seventies, that debt had
+
+233
+00:12:11,917 --> 00:12:14,481
+fallen to about a quarter of the economy.
+
+234
+00:12:14,501 --> 00:12:16,177
+Growth did much of the work.
+
+235
+00:12:16,197 --> 00:12:19,202
+But inflation helped, by
+taking value from everyone
+
+236
+00:12:19,222 --> 00:12:21,672
+who held dollars and government bonds.
+
+237
+00:12:22,159 --> 00:12:25,025
+The economist John Maynard
+Keynes saw this clearly,
+
+238
+00:12:25,045 --> 00:12:26,752
+back in nineteen nineteen.
+
+239
+00:12:26,772 --> 00:12:29,827
+He wrote that by a continuing
+process of inflation,
+
+240
+00:12:29,847 --> 00:12:33,414
+governments can confiscate,
+secretly and unobserved,
+
+241
+00:12:33,434 --> 00:12:36,134
+an important part of the
+wealth of their citizens.
+
+242
+00:12:36,808 --> 00:12:38,708
+Secretly. And unobserved.
+
+243
+00:12:39,800 --> 00:12:42,845
+Now look back at the great
+hyperinflations of history.
+
+244
+00:12:42,865 --> 00:12:47,207
+Germany in nineteen twenty-three,
+buried under war debts and reparations.
+
+245
+00:12:47,227 --> 00:12:50,720
+Hungary in nineteen
+forty-six, shattered by war.
+
+246
+00:12:50,740 --> 00:12:53,245
+Zimbabwe in two thousand and eight.
+
+247
+00:12:53,265 --> 00:12:58,179
+Venezuela, where inflation passed a hundred
+thousand percent in twenty eighteen.
+
+248
+00:12:58,199 --> 00:13:01,597
+The details are different.
+But the pattern is the same.
+
+249
+00:13:01,617 --> 00:13:05,399
+A government couldn't pay its bills,
+so it printed the money instead.
+
+250
+00:13:05,419 --> 00:13:08,532
+In Venezuela, the collapse
+was so severe that more
+
+251
+00:13:08,552 --> 00:13:11,068
+than seven million
+people left the country.
+
+252
+00:13:11,088 --> 00:13:12,539
+Debt was the illness.
+
+253
+00:13:12,559 --> 00:13:15,122
+Inflation was how it
+spread to everyone else.
+
+254
+00:13:15,602 --> 00:13:18,920
+And that's why inflation is
+more terrifying than debt.
+
+255
+00:13:18,940 --> 00:13:21,858
+Debt is a problem for
+borrowers and lenders.
+
+256
+00:13:21,878 --> 00:13:25,915
+Inflation is how a debt problem
+becomes everybody's problem.
+
+257
+00:13:26,945 --> 00:13:29,413
+But there's a catch, and
+it's an important one.
+
+258
+00:13:29,470 --> 00:13:33,470
+None of this means all inflation
+is evil, or that debt is harmless.
+
+259
+00:13:33,506 --> 00:13:36,643
+Most central banks actually
+aim for a little inflation,
+
+260
+00:13:36,663 --> 00:13:38,394
+around two percent a year.
+
+261
+00:13:38,414 --> 00:13:42,367
+Partly because the opposite,
+falling prices, can be even worse.
+
+262
+00:13:42,853 --> 00:13:47,414
+When prices fall, people delay buying
+things, because they'll be cheaper tomorrow.
+
+263
+00:13:47,434 --> 00:13:50,626
+Businesses earn less,
+and cut jobs and wages.
+
+264
+00:13:50,646 --> 00:13:55,239
+And debts get harder to repay, because
+the money you owe is worth more and more.
+
+265
+00:13:55,259 --> 00:13:59,051
+In the Great Depression, American
+prices fell by about a quarter
+
+266
+00:13:59,071 --> 00:14:02,149
+between nineteen twenty-nine
+and nineteen thirty-three.
+
+267
+00:14:02,169 --> 00:14:05,978
+Irving Fisher, the same economist
+who named the money illusion,
+
+268
+00:14:05,998 --> 00:14:10,804
+showed how falling prices and heavy debts
+can feed each other in a downward spiral.
+
+269
+00:14:10,824 --> 00:14:13,608
+Debt and deflation together
+can be a nightmare.
+
+270
+00:14:14,070 --> 00:14:18,059
+And Japan shows that debt alone
+doesn't always mean disaster.
+
+271
+00:14:18,079 --> 00:14:22,496
+Its government owes more than twice
+the size of its entire economy.
+
+272
+00:14:22,516 --> 00:14:26,804
+Yet for decades, its problem
+was prices that refused to rise.
+
+273
+00:14:26,871 --> 00:14:30,876
+So the real danger isn't a small,
+steady, predictable inflation.
+
+274
+00:14:30,896 --> 00:14:32,624
+It's losing control of it.
+
+275
+00:14:32,644 --> 00:14:34,654
+Two percent is a gentle slope.
+
+276
+00:14:34,674 --> 00:14:36,637
+Two hundred percent is a cliff.
+
+277
+00:14:38,100 --> 00:14:39,805
+And now, here's the twist.
+
+278
+00:14:39,879 --> 00:14:43,554
+We've been treating inflation and
+debt as if they were opposites.
+
+279
+00:14:43,574 --> 00:14:47,051
+But take a banknote out of your
+wallet, and look at it closely.
+
+280
+00:14:47,071 --> 00:14:49,391
+Bank of England notes carry a sentence.
+
+281
+00:14:49,411 --> 00:14:52,554
+On a five-pound note, it
+reads: I promise to pay
+
+282
+00:14:52,574 --> 00:14:55,336
+the bearer on demand
+the sum of five pounds.
+
+283
+00:14:55,376 --> 00:14:57,894
+A promise to pay. That's what a debt is.
+
+284
+00:14:58,852 --> 00:15:01,683
+The money in your wallet, and
+the numbers in your bank account,
+
+285
+00:15:01,703 --> 00:15:03,133
+are a kind of debt.
+
+286
+00:15:03,153 --> 00:15:05,858
+Banknotes are promises
+from a central bank.
+
+287
+00:15:05,878 --> 00:15:08,653
+Your bank balance is
+money your bank owes you.
+
+288
+00:15:08,722 --> 00:15:11,402
+So whenever you hold
+money, you're a lender.
+
+289
+00:15:11,422 --> 00:15:14,697
+You're trusting that the promise will
+still be worth something tomorrow.
+
+290
+00:15:14,734 --> 00:15:18,493
+And inflation is what happens
+when that promise slowly breaks.
+
+291
+00:15:18,943 --> 00:15:22,405
+When a government defaults on
+its bonds, it makes headlines.
+
+292
+00:15:22,425 --> 00:15:25,993
+But inflation is a default on
+the debt that everybody holds.
+
+293
+00:15:26,013 --> 00:15:29,223
+Paid out a little at a time,
+with no announcement at all.
+
+294
+00:15:29,243 --> 00:15:32,872
+That's the real reason inflation
+is more terrifying than debt.
+
+295
+00:15:32,892 --> 00:15:34,697
+It isn't the opposite of debt.
+
+296
+00:15:34,717 --> 00:15:37,542
+It's a default that nobody ever announces.
+
+297
+00:15:39,265 --> 00:15:41,190
+So, let's bring it all together.
+
+298
+00:15:41,224 --> 00:15:45,411
+A hundred dollars hidden in nineteen
+thirteen lost almost all of its value,
+
+299
+00:15:45,431 --> 00:15:47,291
+without anyone touching it.
+
+300
+00:15:47,311 --> 00:15:52,375
+On our island, more coins chasing the
+same coconuts made every coin worth less.
+
+301
+00:15:52,430 --> 00:15:54,782
+Inflation is a shrinking ruler.
+
+302
+00:15:54,802 --> 00:15:59,260
+It changes the numbers on everything,
+and hides behind the money illusion.
+
+303
+00:15:59,280 --> 00:16:02,140
+Like a radioactive atom,
+money has a half-life.
+
+304
+00:16:02,160 --> 00:16:05,665
+Decades at two percent.
+Hours in a hyperinflation.
+
+305
+00:16:05,685 --> 00:16:08,208
+Debt is visible, chosen and fixed.
+
+306
+00:16:08,228 --> 00:16:11,408
+Inflation is invisible,
+imposed on everyone, and
+
+307
+00:16:11,428 --> 00:16:14,440
+quietly moves wealth
+from savers to borrowers.
+
+308
+00:16:14,472 --> 00:16:18,993
+It can feed itself like a chain reaction,
+and stopping it can cost a recession.
+
+309
+00:16:19,013 --> 00:16:21,125
+And when governments
+can't pay their debts,
+
+310
+00:16:21,145 --> 00:16:23,665
+inflation is where those debts go to hide.
+
+311
+00:16:23,685 --> 00:16:26,458
+Because in the end, money
+itself is a promise.
+
+312
+00:16:26,478 --> 00:16:28,928
+And inflation is that promise fading.
+
+313
+00:16:30,463 --> 00:16:32,181
+Here's a thought to leave you with.
+
+314
+00:16:32,201 --> 00:16:34,862
+Right now, the money in
+your pocket is ticking down,
+
+315
+00:16:34,882 --> 00:16:36,712
+like a very slow clock.
+
+316
+00:16:36,732 --> 00:16:40,904
+At two percent a year, so slowly
+you'll never feel a single day of it.
+
+317
+00:16:40,924 --> 00:16:42,652
+That's not a reason to panic.
+
+318
+00:16:42,672 --> 00:16:44,715
+It's a reason to ask a better question.
+
+319
+00:16:44,735 --> 00:16:48,194
+Not, how much money do I
+have? But, what will it buy?
+
+320
+00:16:48,214 --> 00:16:50,642
+Debt is the monster you can see coming.
+
+321
+00:16:50,662 --> 00:16:53,499
+Inflation is the one
+that's already in the room.
+
+322
+00:16:54,106 --> 00:16:56,081
+If you enjoyed this,
+tell us in the comments
+
+323
+00:16:56,101 --> 00:16:58,631
+which money mystery we
+should explore next.
+
+324
+00:16:58,651 --> 00:17:01,064
+Thanks for watching. See you next time.
+
