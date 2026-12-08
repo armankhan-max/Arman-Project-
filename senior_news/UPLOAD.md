@@ -1,12 +1,12 @@
 # Upload kit: Senior News, 2027 IRS rules video
 
 **Video file:** `senior_news_2027_FULL.mp4` (26:28, 1920x1080, 30 fps)
-**Thumbnail:** `thumbnail_1280x720.png` (also `thumbnail_1920x1080.png`)
+**Thumbnail:** `thumbnail_1280x720.png` (also `thumbnail_1920x1080.png`), channel style: header + yellow/black bars + person on blue
 
 ## Title
 IRS Just Released the 2027 Tax Rules: Seniors 65+ Can Now Deduct $24,700
 
-(Backup: 2027 Tax Rules for Seniors 65+: The New $24,700 Deduction, COLA, Medicare & RMD Changes)
+(Backup: New $24,700 Tax Deduction for Seniors 65+: IRS 2027 Rules, COLA, Medicare & RMDs)
 
 ## Description
 The IRS just released the official 2027 tax numbers. If you are 65 or older, you can now deduct up to $24,700 before you owe federal income tax ($48,600 for a married couple, both 65+). In this video we walk through every 2027 change that matters for retirees: the new standard deduction, the extra 65+ amount, the $6,000 senior bonus and its income phase-out, the new tax brackets, the 3.6% Social Security COLA, Medicare Part B ($209.40), 401(k) and IRA limits, RMD rules, QCDs, the 0% capital gains window, Roth conversions, and a simple 2027 checklist.

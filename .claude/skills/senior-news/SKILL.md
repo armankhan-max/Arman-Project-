@@ -35,13 +35,16 @@ work silently, deliver the finished files. They write in Hindi/Hinglish.
    "new laws" or urgent orders. Say "roughly" when a figure isn't confirmed.
 4. Write numbers in words in the narration (TTS reads them better); the board shows the digits.
 
-## Thumbnail rules (same layout every time)
+## Thumbnail rules (same layout every time, matches the channel's reference thumbnails)
 
-Left white card with a red frame: small red "IRS 2027 UPDATE"-type badge, then 3-4 lines of heavy
-condensed caps (Anton), last line on a yellow highlight. Right side: a photo of a surprised senior on a
-soft US-flag background. 1280x720 and 1920x1080.
-**No fake tweets or quotes from real officials and no real politicians' faces**: the competitor
-thumbnails do this, but it impersonates real people and YouTube removes it.
+1920x1080 (+1280x720), thin red frame. Top-left: round red SENIOR NEWS avatar + "Senior News" + @SeniorNewsUSA
+with a red check badge (this replaces the old "IRS 2027 UPDATE" badge). Below it 4 heavy Anton caps bars:
+yellow bar (black text) / black bar (white text) / black bar / yellow bar. Right: a senior face
+(AI-generated, not a real person) fading into a white-to-blue gradient. Bottom: white pills with a document / check /
+calendar icon and true facts (e.g. "Rev. Proc. 2026-35", "Official 2027 numbers", "Updated Dec 2026").
+Run: `python thumbnail.py "NEW $24,700|TAX DEDUCTION|FOR SENIORS 65+|IRS 2027 RULES!" thumb_senior`
+**Never use real officials' names, faces, handles or invented tweets/quotes, and no invented Signed/Shares/Views
+numbers.** The competitor thumbnails do this, but it impersonates real people and YouTube removes it.
 
 ## Title formula
 
