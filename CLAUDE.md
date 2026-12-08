@@ -13,13 +13,14 @@
 - Script: Netflix-style crime / documentary narration, facts with dates and numbers, hook first, ends with comment question + subscribe.
 - Editing: dark crime-doc look (grain, vignette, caution tape, case cards, stamps, maps, charts, document/newspaper inserts, kinetic text), mixed with Mr. Company style (clean floating rounded photo cards, charts, article screenshots with yellow highlight). Keep improving quality every video.
 
-## THUMBNAIL RULE (important — always)
-Thumbnail must be 100% in the **Mr. Company** style:
-- Light grey/white soft gradient background, no dark colours.
-- Short 2-3 word sentence-case line at the top in big black bold sans (e.g. "it's Finally over", "it Sucks now", "they're too Greedy", "Nobody Eats"),
-  with the key word(s) underlined by a thick RED line.
-- Centre: clean cut-out product hero composite of the brand (cup + main item + fries/sides, brand packaging), soft drop shadow,
-  often a gold crown / small brand prop. Nothing else, no stamps, no clutter.
+## THUMBNAIL RULE (important — always, latest owner instruction wins)
+Owner's latest choice: **Steve Talks Food look** for background + text, products must look 3D/realistic (never flat 2D).
+- Background: dark navy/purple with a faint square grid, warm red/magenta glow behind the products, dark vignette.
+- Text: ONE big white bold lowercase word with a full stop at the top (e.g. "poison.", "banned.", "radioactive.", "stale."), soft shadow.
+- 3-4 small grey rotated label tags in the corners ("toxic?", "illegal", "fake tuna?"...), a hand-drawn red arrow pointing at the hero item.
+- Centre: real cut-out product photos (u2net background removal) + code-rendered 3D-lit props (cup, crown, cookies...) with shadows.
+- Earlier option (if asked): Mr. Company style = light grey bg, black sentence-case line with red underline under the key word.
+- See subway-finally/code/thumb_steve.py (current) and thumb3d.py (light version).
 
 ## Pipeline (code lives in each video folder under code/)
 script.py (beats: narration + visual) -> tts.py (Kokoro, am_michael 0.75 + am_onyx 0.25) -> build.py video (PIL frames -> ffmpeg segments) -> audio.py (voice + synthesized music/sfx) -> ffmpeg concat + loudnorm -14 LUFS.
