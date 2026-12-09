@@ -6,6 +6,14 @@
 - Commit + push the final video, thumbnail and code to the session branch.
 - Credits are low: don't spend Higgsfield/AI-generation credits. Build everything with code (Python/PIL/numpy/ffmpeg), free stock/archival footage (Internet Archive Prelinger = public domain), Wikimedia Commons photos (credit them on screen), Kokoro TTS voiceover (HF/GitHub model, runs locally).
 
+## How to start a new video
+- The owner types `/video <topic>` (skill in .claude/skills/video/SKILL.md). Find the title, facts and script yourself.
+- Engine code + fonts + map data live in `engine/`; `bash engine/setup.sh <workdir>` prepares everything in a fresh container.
+
+## Owner's standing rules (latest)
+- In animations always use REAL products (real photos, cut out with u2net). Code-drawn props only as a last fallback, made to look like the real product.
+- Make the animations better with every video (new effects, smoother motion, better 3D/parallax), never reuse the old look unchanged.
+
 ## Content rules
 - Niche: FOOD (food brands, fast food, snacks, drinks).
 - Reference channels: "Steve Talks Food" (Deadliest ... Ever Sold, dark crime/countdown style) and "Mr. Company" (Brand Is (Finally) Getting What They Deserve..., brand-collapse story).
@@ -22,5 +30,5 @@ Owner's latest choice: **Steve Talks Food look** for background + text, products
 - Earlier option (if asked): Mr. Company style = light grey bg, black sentence-case line with red underline under the key word.
 - See subway-finally/code/thumb_steve.py (current) and thumb3d.py (light version).
 
-## Pipeline (code lives in each video folder under code/)
+## Pipeline (latest engine in engine/code, each video folder keeps its own code/ copy)
 script.py (beats: narration + visual) -> tts.py (Kokoro, am_michael 0.75 + am_onyx 0.25) -> build.py video (PIL frames -> ffmpeg segments) -> audio.py (voice + synthesized music/sfx) -> ffmpeg concat + loudnorm -14 LUFS.
