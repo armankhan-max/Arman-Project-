@@ -1,0 +1,274 @@
+## intro
+From a console that came with health warnings printed right on the box,
+to a VR headset that left thousands of players with rashes on their faces,
+to a pair of headphones that exploded on a passenger's head, in the middle of a flight.
+These are the deadliest gaming headsets ever sold.
+## title
+## i1
+And we're starting with the one Nintendo would rather you forgot.
+This is the Nintendo Virtual Boy.
+It launched in Japan in July 1995, and in North America that August, for 180 dollars.
+It promised something no console had ever done before. Real 3D games, right in front of your eyes.
+But to see them, you had to press your face into a headset, sitting on a little stand on the table.
+And everything inside was red. Red on black. Nothing else.
+Within minutes, a lot of players started to feel it.
+Headaches. Eye strain. Dizziness. Sore necks from hunching over the stand.
+And Nintendo knew this could be a problem.
+Before launch, it asked an eye researcher in Boston to study whether the display could hurt young eyes.
+In Japan, strict product safety laws pushed Nintendo to print health warnings right on the box.
+Games even had an automatic pause feature, reminding you to stop and take a break.
+And Nintendo warned that children under seven shouldn't play it at all.
+Nintendo hoped to sell three million units.
+It sold about 770,000.
+In Japan, it was discontinued in December 1995. Just five months after launch.
+Only 22 games were ever released.
+Now, the Virtual Boy didn't seriously hurt anyone.
+But it taught the whole industry one lesson. Put a screen on someone's face, and their body will fight back.
+And Nintendo wasn't even the first to find that out.
+Sega's own VR headset was cancelled before it ever reached stores, after testers reportedly got headaches and motion sickness.
+But the next headset on this list made it to stores just fine.
+And something was growing inside it.
+## i2
+This is the Turtle Beach Ear Force XO FOUR Stealth.
+Turtle Beach is one of the biggest names in gaming headsets. And in 2015, this was one of its headsets for the brand new Xbox One.
+It was sold at Best Buy, GameStop, Target, Walmart and Amazon, for about a hundred dollars.
+Between June and September 2015, tens of thousands of them went out to gamers.
+And then the reports started coming in.
+People were finding mold on their headsets.
+Mold. On something you press against your ears, and hold an inch from your mouth, for hours at a time.
+In October 2015, Turtle Beach and the U.S. Consumer Product Safety Commission recalled about 59,500 headsets.
+The warning said the mold spores posed a risk of respiratory or other infections, especially for people with chronic health problems.
+Turtle Beach had received six reports of mold. Thankfully, no injuries were reported.
+Owners were told to stop using them right away, and get a free replacement.
+And there was a simple way to tell if yours was safe.
+The good ones had a little green dot, hidden under the microphone's windscreen.
+Now, mold on a headset is gross.
+But at least you can see it.
+The next problem was completely invisible.
+And it was built into headphones made for kids.
+## i3
+Walk into any electronics store, and you'll find headphones made just for children.
+Bright colors. Cartoon characters. And one big promise on the box.
+Volume limited. Safe for little ears.
+The magic number is usually 85 decibels.
+That's a level safety experts often use as the limit for long listening sessions.
+And kids wear these for games, tablets and long car rides. For hours.
+But in December 2016, the gadget review site The Wirecutter, owned by The New York Times, decided to test that promise.
+And the results were not great.
+Up to one third of the kids' headphones they tested went louder than 85 decibels.
+Later research found the same problem.
+Plug some of these headphones into a laptop, and they could go well past safe listening levels.
+And the labels on the boxes were often vague, or just plain unclear.
+Even in 2023, testers at SoundGuys found that many kids' headphones still didn't limit volume to the standard.
+And here's the scary part.
+Noise-induced hearing loss is permanent.
+The tiny hair cells in your inner ear don't grow back.
+And a child can't tell you their headphones are too loud. They just turn the game up.
+So parents paid extra for safety.
+And in a lot of cases, they didn't get it.
+But volume can't set your head on fire.
+The next headset could have.
+Because it was built for a phone that became famous for exploding.
+## i4
+This is the Samsung Gear VR.
+And in August 2016, Samsung released a brand new version of it, for 99 dollars.
+The idea was simple. You don't need an expensive gaming PC.
+Just slide your Samsung phone into the front, strap it to your face, and you're in virtual reality.
+And this new Gear VR was made for one phone in particular.
+The Galaxy Note 7.
+The Note 7 was Samsung's first big flagship with a USB-C port. The old headset didn't fit it.
+So the new Gear VR launched right alongside it. Both went on sale on the same day. August 19th, 2016.
+Within weeks, Note 7s started catching fire.
+In the U.S. alone, there were 92 reports of batteries overheating.
+Including 26 reports of burns, and 55 reports of property damage, including fires in cars and a garage.
+On September 15th, the U.S. government recalled about one million Note 7s.
+Samsung handed out replacement phones.
+And then some of the replacements caught fire too.
+In October, Samsung killed the Note 7 for good. The U.S. recall grew to about 1.9 million phones.
+And the government banned it from every single flight.
+Now, the Gear VR itself was never recalled.
+But think about what that headset was designed to do.
+Hold one of the most dangerous phones of the decade, a few centimeters from your eyes, while it worked hard and got hot.
+Luckily, the phone was pulled before anyone had to find out.
+But just a few months later, on a flight to Australia, a pair of headphones did exactly what everyone was afraid of.
+## i5
+February 19th, 2017. A flight from Beijing to Melbourne.
+About two hours in, a woman was sleeping, with her battery-powered headphones on.
+Then she heard an explosion.
+She grabbed the headphones off her head, and threw them to the floor. They were sparking, and on fire.
+And she could feel her face burning.
+Flight attendants rushed over and poured a bucket of water on them.
+But the battery and the cover had already melted, and stuck to the floor of the plane.
+For the rest of the flight, passengers were coughing and choking, on the smell of melted plastic, electronics, and burnt hair.
+When she landed, her face was black with soot. Her hair was singed. And her hand was covered in blisters.
+The Australian Transport Safety Bureau investigated.
+And it concluded that the batteries inside the headphones had most likely caught fire.
+The brand was never made public.
+And that's the scary part.
+Almost every wireless headset today runs on the same kind of lithium battery.
+Most of the time, it's perfectly fine.
+But when a lithium battery is damaged, overcharged, or badly made, it can overheat in seconds.
+And when it's strapped to your head, there's nowhere for it to go.
+But fire isn't the only way a headset can hurt you.
+Sometimes, the danger is that you can't see anything at all.
+## i6
+December 2017. Moscow, Russia.
+A 44-year-old man put on a virtual reality headset in his apartment, and started moving around.
+Inside the headset, he was somewhere else entirely.
+But his real living room was still there.
+Including a glass table.
+He tripped, and crashed straight into it.
+He was badly cut, and died at the scene from blood loss.
+His body was found on December 21st.
+Russian investigators confirmed what happened, and it was reported around the world as the first death linked to VR gaming.
+We still don't know which headset he was wearing.
+But the problem isn't one brand. It's the whole idea.
+A VR headset is designed to make you forget the room you're standing in.
+And it works.
+In 2017, U.S. emergency rooms saw an estimated 125 injuries linked to virtual reality.
+By 2021, as headsets got cheaper and sold in the millions, that estimate had jumped to 1,336.
+Broken bones were among the most common injuries. Then cuts, bruises and sprains.
+Young kids mostly hurt their faces. Adults hurt their knees, fingers and wrists.
+People punch walls. They trip over coffee tables. They fall over furniture they forgot was there.
+And those are only the ones who ended up in the hospital.
+But you don't even need a VR headset for this next one.
+Just a normal pair of headphones. And a phone cable.
+## i7
+It's late at night. You're in bed, playing games on your phone. Headphones in.
+The battery is dying, so you plug in the charger and keep playing.
+Millions of people do this every single night.
+In 2018, a 16-year-old boy in Malaysia was found dead, wearing headphones connected to his charging phone.
+His brother had also felt a small shock from the same charging cable.
+In September 2019, in Chonburi, Thailand, a 25-year-old named Sastra Mo-in was found dead in his bed.
+His aunt said he played video games constantly, and often fell asleep with his gadgets still plugged in.
+One of his phones was charging. Another had headphones attached.
+A post-mortem concluded he had been electrocuted.
+And in February 2020, a 24-year-old in Thailand named Kritsada Supol was found dead, with earphones connected to his phone, while it charged on a cheap cable.
+Police believed he was electrocuted through the earphones.
+So how is that even possible? A phone charger only puts out about five volts.
+The problem is when something goes wrong between the wall and the phone.
+A cheap or broken charger can fail, and let mains voltage from the wall leak through.
+That current can travel up the cable, through the phone, through the headphone wire, and into the person wearing them.
+These deaths are very rare.
+And experts say they usually involve a faulty cable, a cheap charger, or an unsafe outlet.
+So if your charger cost one dollar online, maybe don't fall asleep wearing it.
+Now, the next headset never shocked anyone.
+But it did leave thousands of people with something on their faces.
+## i8
+This is the Oculus Quest 2.
+It launched in October 2020, for just 299 dollars.
+No wires. No gaming PC. Just put it on, and play.
+And it became one of the best-selling VR headsets ever made.
+But soon after launch, some players started noticing something.
+After playing, their faces were red. Itchy. Burning.
+Rashes, swelling, hives and bumps. Right where the foam pad pressed against their skin.
+In July 2021, Facebook, which owned Oculus, recalled the removable foam face pads.
+About four million of them in the U.S., plus another 172,600 in Canada.
+The company had received about 5,716 reports of skin irritation.
+And about 45 people needed medical attention.
+Facebook even paused sales of the Quest 2 while it fixed the problem.
+The fix was a free silicone cover that goes over the foam.
+And starting August 24th, every new Quest 2 came with one in the box.
+Facebook said its manufacturing process was safe, and that the rate of reports was small.
+But for the people with rashes on their faces, it didn't feel small.
+And it raises a question nobody really asked.
+If the foam on your face could do that, what about the rest of the plastic you wear for hours?
+Hold that thought. We'll come back to it.
+But first, a danger that has nothing to do with chemicals, and everything to do with silence.
+## i9
+Headphones and gaming headsets are built to do one thing really well.
+Block out the world.
+Noise canceling. Closed backs. Thick padding. You can't hear the doorbell, your phone, or anything else.
+That's great in your bedroom.
+It's not so great outside.
+In 2012, researchers at the University of Maryland looked for every case they could find of a pedestrian hit by a car or a train while wearing headphones.
+Between 2004 and 2011, they found 116.
+About 70 percent of those people died.
+More than half were hit by trains.
+Most of the victims were young men, under 30.
+And in about 29 percent of the cases, there was a warning. A horn, a whistle, someone shouting.
+They just didn't hear it.
+The yearly count was rising, too. From 16 cases at the start of the study, to 47 by the end.
+And those were only the cases that made it into the news.
+The researchers couldn't prove the headphones caused every crash.
+But they pointed to two big problems.
+You can't hear the danger coming. And your attention is somewhere else.
+Which brings us to the most expensive headset on this list.
+Because some people decided to wear it while driving.
+## i10
+This is the Apple Vision Pro.
+It launched on February 2nd, 2024. And the price? 3,499 dollars.
+Apple doesn't even call it a VR headset. It calls it a spatial computer.
+Apps float around you, and cameras show you the room you're in.
+And within days, the internet found the worst possible way to use it.
+A video went viral, of a man driving a Tesla Cybertruck, while wearing a Vision Pro, tapping the air like he was using apps.
+Then more clips showed up. People wearing it on the road, behind the wheel.
+It got so bad, the U.S. Transportation Secretary, Pete Buttigieg, had to post a reminder.
+That every driver assistance system available today still needs a human driver in control, and fully engaged, at all times.
+The original clip had more than 24 million views.
+The man who made it later said it was a skit, and that he only wore the headset for about 30 to 40 seconds while driving.
+Apple's own safety guide says it very clearly. Never use Vision Pro while operating a moving vehicle.
+Because seeing the road through cameras, with apps floating in front of you, is still a distraction.
+And at 60 miles an hour, one second of distraction means you've traveled almost 27 meters without really looking.
+Thankfully, no one has been reported killed this way.
+But the next danger isn't a headset you wear for a few seconds.
+It's one that millions of gamers wear every single day.
+## i11
+Around three billion people play video games.
+And a huge number of them do it with a headset on. For hours.
+Footsteps. Gunshots. Explosions. Teammates yelling in your ears.
+In competitive games, louder can feel like an advantage. You turn it up, so you can hear every footstep.
+And that's the trap.
+The World Health Organization estimates that more than one billion young people are at risk of hearing loss, because of unsafe listening.
+But until 2025, there was no safe listening standard for video games at all.
+Not for consoles. Not for games. Not for gaming headsets.
+In February 2025, the WHO and the International Telecommunication Union finally released the first global standard for safe listening in video games and esports.
+It asks for things like volume limits, warnings, and tracking how much sound you've been exposed to over time.
+But it's a recommendation. Not a law.
+And here's what makes this so dangerous.
+Hearing damage doesn't hurt. There's no pain. No warning.
+At first, you might notice some ringing after a long session.
+Sometimes it goes away.
+But some of that damage can stay. And it adds up.
+Once those hair cells in your inner ear are gone, they don't come back.
+So the deadliest part of your headset might not be the battery, or the cable.
+It might be the volume slider.
+But remember that foam face pad from earlier?
+Turns out, it wasn't only the foam.
+## i12
+In early 2026, a Czech environmental group called Arnika, working with an EU-funded project called ToxFree LIFE for All, did something nobody had done at this scale.
+They bought more than 81 different headphones, from over 50 well-known brands. Including Samsung, Apple, Sony and Sennheiser.
+Then they took them apart.
+And tested 180 samples of the plastic.
+Every single pair contained hazardous chemicals.
+Bisphenol A, better known as BPA, was found in 98 percent of the samples.
+Its replacement, BPS, was in more than three quarters.
+They also found phthalates and flame retardants.
+Chemicals that have been linked to hormone disruption.
+Most of the amounts were small, and legal.
+But one pair of children's headphones, sold on Temu, had a phthalate level about five times over the EU limit.
+The researchers warned that heat and sweat can help these chemicals move from the plastic onto your skin.
+Now think about how gamers use a headset.
+Hours at a time. Pressed against your head. Hot and sweaty, during long sessions.
+To be fair, the experts were careful.
+They said there's no immediate health risk.
+And the study measured what's inside the plastic, not how much actually gets into your body.
+But they said long-term exposure, especially for teenagers, is a real concern.
+And that brings us back to the question from earlier.
+The thing you wear on your head for hours every day.
+What is it actually made of?
+## outro
+Today, most of these problems have been recalled, fixed, or quietly forgotten.
+The Virtual Boy is a collector's item. The foam pads got silicone covers. The Note 7 is gone.
+But there's one more headset you should know about. And it was never sold. On purpose.
+In November 2022, Palmer Luckey, the man who founded Oculus, revealed a headset he had built.
+It had three explosive charges mounted above the screen, aimed at the wearer's forehead.
+And a sensor watching the screen.
+If you died in the game, the screen would flash red, and the headset would kill you in real life.
+It was inspired by the NerveGear, from the anime Sword Art Online.
+Luckey called it a piece of office art.
+And he admitted he hadn't used it himself, because he wasn't sure it would only go off at the right moment.
+So the deadliest headset ever made was never sold.
+The ones to worry about are the ones we wear every day, without thinking twice.
+So check your chargers. Turn down the volume. Clear some space. And take a break once in a while.
+And if you want more stories like this, make sure you subscribe, because there are plenty more where these came from.
