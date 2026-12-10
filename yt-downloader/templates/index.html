@@ -1,0 +1,164 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Video Grabber</title>
+<style>
+  :root{--bg:#0f1115;--card:#181b22;--line:#2a2f3a;--txt:#e9ecf2;--mut:#9aa3b2;--acc:#ff4d4d;--ok:#3ecf8e}
+  *{box-sizing:border-box}
+  body{margin:0;font-family:system-ui,-apple-system,Segoe UI,Roboto,sans-serif;background:var(--bg);color:var(--txt)}
+  .wrap{max-width:900px;margin:0 auto;padding:28px 16px 60px}
+  h1{margin:0 0 4px;font-size:28px}
+  h1 span{color:var(--acc)}
+  .sub{color:var(--mut);margin:0 0 22px}
+  .bar{display:flex;gap:8px}
+  input,select{background:var(--card);border:1px solid var(--line);color:var(--txt);border-radius:10px;padding:13px 14px;font-size:15px}
+  input{flex:1;min-width:0}
+  button,.btn{background:var(--acc);color:#fff;border:0;border-radius:10px;padding:12px 16px;font-weight:600;font-size:14px;cursor:pointer;text-decoration:none;display:inline-flex;align-items:center;gap:6px;white-space:nowrap}
+  .btn.ghost{background:transparent;border:1px solid var(--line);color:var(--txt)}
+  .btn.ghost:hover{border-color:var(--acc)}
+  .card{background:var(--card);border:1px solid var(--line);border-radius:14px;padding:18px;margin-top:18px}
+  .top{display:grid;grid-template-columns:280px 1fr;gap:18px}
+  .top img{width:100%;border-radius:10px;display:block}
+  .meta{color:var(--mut);font-size:14px;margin:6px 0 12px}
+  .title{font-size:19px;font-weight:700;margin:0}
+  .row{display:flex;flex-wrap:wrap;gap:8px}
+  details{margin-top:12px} summary{cursor:pointer;color:var(--mut)}
+  pre{white-space:pre-wrap;font-family:inherit;font-size:14px;color:#cfd5df;max-height:260px;overflow:auto}
+  h3{margin:0 0 12px;font-size:16px}
+  table{width:100%;border-collapse:collapse;font-size:14px}
+  td,th{padding:10px 8px;border-bottom:1px solid var(--line);text-align:left}
+  th{color:var(--mut);font-weight:500}
+  .tag{font-size:11px;padding:2px 7px;border-radius:99px;background:#26303d;color:var(--mut)}
+  .tag.ok{background:#173a2b;color:var(--ok)}
+  .presets{display:grid;grid-template-columns:repeat(auto-fill,minmax(160px,1fr));gap:10px}
+  .preset{border:1px solid var(--line);border-radius:12px;padding:12px;cursor:pointer;text-decoration:none;color:var(--txt);display:block}
+  .preset:hover{border-color:var(--acc)}
+  .preset b{display:block;font-size:15px} .preset small{color:var(--mut)}
+  .custom{display:flex;flex-wrap:wrap;gap:8px;align-items:center;margin-top:12px}
+  .custom input{flex:0 0 110px}
+  .msg{margin-top:16px;color:var(--mut)} .err{color:#ff8080}
+  .spin{display:inline-block;width:14px;height:14px;border:2px solid #fff6;border-top-color:#fff;border-radius:50%;animation:s .8s linear infinite}
+  @keyframes s{to{transform:rotate(360deg)}}
+  .hide{display:none}
+  @media(max-width:640px){.top{grid-template-columns:1fr}.bar{flex-direction:column}}
+</style>
+</head>
+<body>
+<div class="wrap">
+  <h1>Video <span>Grabber</span></h1>
+  <p class="sub">Link paste karo → Title, Description, Thumbnail, Transcript aur Video (144p–1080p) download karo. Chhota size chahiye? 10 / 30 / 50 MB presets use karo.</p>
+
+  <form class="bar" id="f">
+    <input id="url" placeholder="https://www.youtube.com/watch?v=..." required>
+    <button id="go" type="submit">Fetch</button>
+  </form>
+  <div id="msg" class="msg"></div>
+
+  <div id="out" class="hide">
+    <div class="card top">
+      <div><img id="thumb" alt=""></div>
+      <div>
+        <p class="title" id="title"></p>
+        <div class="meta" id="meta"></div>
+        <div class="row">
+          <a class="btn ghost" id="dlThumb">🖼 Thumbnail</a>
+          <a class="btn ghost" id="dlText">📝 Title + Description</a>
+          <button class="btn ghost" type="button" id="copyDesc">📋 Copy Description</button>
+        </div>
+        <details><summary>Description dekho</summary><pre id="desc"></pre></details>
+      </div>
+    </div>
+
+    <div class="card">
+      <h3>⚡ Chhota size, accha quality (Recommended)</h3>
+      <div class="presets" id="presets"></div>
+      <div class="custom">
+        <span>Custom:</span>
+        <select id="cH"></select>
+        <input id="cMB" type="number" min="2" value="30"> <span>MB</span>
+        <a class="btn" id="cGo">Download</a>
+      </div>
+    </div>
+
+    <div class="card">
+      <h3>🎬 Original Quality (video + sound, MP4)</h3>
+      <table><thead><tr><th>Quality</th><th>Approx size</th><th></th></tr></thead><tbody id="qt"></tbody></table>
+    </div>
+
+    <div class="card">
+      <h3>🗒 Transcript & 🎵 Audio</h3>
+      <div class="row">
+        <select id="lang"></select>
+        <a class="btn ghost" id="dlTr">Transcript (.txt)</a>
+        <a class="btn ghost" id="dlVtt">Subtitles (.vtt)</a>
+        <a class="btn ghost" id="dlMp3">🎵 MP3 (128k)</a>
+        <a class="btn ghost" id="dlMp3s">🎵 MP3 small (64k)</a>
+      </div>
+    </div>
+    <p class="msg">⏳ Video download/compress server pe hota hai — bade videos me 1-3 minute lag sakte hain. Button dabane ke baad wait karo, file khud download ho jayegi.</p>
+  </div>
+</div>
+
+<script>
+const $ = id => document.getElementById(id);
+const mb = b => b ? (b/1048576).toFixed(b<10485760?1:0)+' MB' : '—';
+const q = (p, o) => '/api/'+p+'?'+new URLSearchParams(Object.assign({url:$('url').value.trim()}, o||{}));
+const dur = s => { s=Math.round(s||0); const h=Math.floor(s/3600),m=Math.floor(s%3600/60),x=s%60; return (h?h+':':'')+String(m).padStart(h?2:1,'0')+':'+String(x).padStart(2,'0'); };
+
+$('f').onsubmit = async e => {
+  e.preventDefault();
+  $('go').innerHTML = '<span class="spin"></span>'; $('msg').textContent=''; $('out').classList.add('hide');
+  try {
+    const r = await fetch(q('info')); const d = await r.json();
+    if (!r.ok || d.error) throw new Error(d.error || 'Error');
+    render(d);
+  } catch (err) { $('msg').innerHTML = '<span class="err">❌ '+err.message+'</span>'; }
+  $('go').textContent = 'Fetch';
+};
+
+function render(d){
+  $('thumb').src = d.thumbnail || '';
+  $('title').textContent = d.title;
+  $('meta').textContent = [d.uploader, dur(d.duration), d.views ? d.views.toLocaleString()+' views' : ''].filter(Boolean).join(' • ');
+  $('desc').textContent = d.description || '(no description)';
+  $('dlThumb').href = q('thumbnail'); $('dlText').href = q('text');
+  $('copyDesc').onclick = () => navigator.clipboard.writeText(d.title+'\n\n'+d.description).then(()=>$('copyDesc').textContent='✅ Copied');
+
+  const hs = d.qualities.map(x=>x.height); const maxH = Math.max(...hs, 360);
+  // Original quality table
+  $('qt').innerHTML = d.qualities.slice().reverse().map(x =>
+    `<tr><td><b>${x.height}p</b> ${x.height>=720?'<span class="tag ok">HD</span>':''}</td><td>${mb(x.size)}</td>
+     <td><a class="btn" href="${q('download',{height:x.height})}">Download</a></td></tr>`).join('');
+
+  // Smart presets: size targets
+  const pick = h => hs.filter(x=>x<=h).pop() || hs[0];
+  const sizeOf = h => (d.qualities.find(x=>x.height===h)||{}).size || 0;
+  const presets = [
+    {t:'WhatsApp', mb:15, h:480}, {t:'Balanced', mb:30, h:720}, {t:'Good HD', mb:50, h:720},
+    {t:'Full HD small', mb:80, h:1080}, {t:'Full HD', mb:150, h:1080}, {t:'Tiny', mb:8, h:360},
+  ].map(p => ({...p, h: pick(Math.min(p.h, maxH))}));
+  $('presets').innerHTML = presets.map(p => {
+    const orig = sizeOf(p.h), already = orig && orig <= p.mb*1048576;
+    return `<a class="preset" href="${q('download',{height:p.h, target_mb: already?0:p.mb})}">
+      <b>${p.h}p · ≤ ${p.mb} MB</b><small>${p.t}${already?' — original already fits ('+mb(orig)+')':' — compressed from '+mb(orig)}</small></a>`;
+  }).join('');
+
+  $('cH').innerHTML = hs.slice().reverse().map(h=>`<option value="${h}" ${h===pick(720)?'selected':''}>${h}p</option>`).join('');
+  const upd = () => $('cGo').href = q('download',{height:$('cH').value, target_mb:$('cMB').value||0});
+  $('cH').onchange = $('cMB').oninput = upd; upd();
+
+  // Transcript languages
+  const langs = [...d.subtitles.map(l=>[l,l+' (official)']), ...d.auto_captions.map(l=>[l,l+' (auto)'])];
+  const pref = langs.find(l=>l[0].startsWith('en')) || langs.find(l=>l[0].startsWith('hi')) || langs[0];
+  $('lang').innerHTML = langs.length ? langs.map(l=>`<option value="${l[0]}" ${pref&&l[0]===pref[0]?'selected':''}>${l[1]}</option>`).join('') : '<option value="en">No transcript</option>';
+  const updT = () => { $('dlTr').href = q('transcript',{lang:$('lang').value}); $('dlVtt').href = q('transcript',{lang:$('lang').value, format:'vtt'}); };
+  $('lang').onchange = updT; updT();
+  $('dlMp3').href = q('download',{mode:'audio'}); $('dlMp3s').href = q('download',{mode:'audio', target_mb:1});
+
+  $('out').classList.remove('hide');
+}
+</script>
+</body>
+</html>
