@@ -4,6 +4,10 @@ Every image, clip and track in the video is public domain, CC0, Creative Commons
 (with attribution below), or used under the Mixkit Free License. On-screen credits
 appear in the lower-right corner of each shot that uses third-party material.
 
+## Thumbnail (`thumbnail.jpg`)
+Uses the Nokia BL-5C cut-out (Kaga tau / Wikimedia Commons, CC BY-SA 4.0) and the
+Samsung Galaxy Note 7 and Anker PowerCore 10000 product images from U.S. CPSC (public domain).
+
 ## Music
 All music by **Kevin MacLeod (incompetech.com)**, licensed under
 Creative Commons: By Attribution 4.0 — https://creativecommons.org/licenses/by/4.0/

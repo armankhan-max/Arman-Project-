@@ -5,6 +5,7 @@ Finished YouTube video: 15 min 7 s, 1920×1080, 30 fps, stereo AAC, normalized t
 | File | What it is |
 |---|---|
 | `The_Most_Dangerous_Phone_Batteries_Ever_Made.mp4` | The final video. This copy is compressed so it stays under GitHub's 100 MB file limit. |
+| `thumbnail.jpg` | YouTube thumbnail, 1280×720. |
 | `captions_en.srt` | English subtitles you can upload to YouTube. |
 | `script.txt` | The full narration script. |
 | `CREDITS.md` | Every source and license. Paste the music credit and the CC BY / CC BY-SA photo credits into the YouTube description. |
