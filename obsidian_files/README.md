@@ -44,3 +44,16 @@ Pick a story with: a secret site or covert deal + a documented paper trail + a l
 Good next files: Fordow before and after the bombs · the missing 440 kg of uranium · North Korea's Yongbyon ·
 Pakistan's A.Q. Khan network · South Africa's six bombs it dismantled · the Vela flash on its own · Saudi Arabia's
 missile bases · the Strait of Hormuz playbook. Keep the title formula: *[Actor] [did/said X]. [Twist / what happens next].*
+
+## Starting a new chat (owner's workflow)
+Open a new Claude Code chat on this repo (`armankhan-max/Arman-Project-`, branch `claude/youtube-channel-video-editing-wluabc`),
+then run: `/episode <topic>`. `CLAUDE.md` at the repo root loads the standing rules automatically.
+Setup of a fresh machine: see "Pipeline" above, then `python pipeline/setup_models.py`.
+
+## Standing rules (owner, 2026-12)
+1. **Real products only.** Any product, device or object in an animation/3D scene must be the real thing (true shape,
+   labels, materials), researched first. No generic placeholder boxes.
+2. **Better animation every episode.** Continuous camera motion, real lighting, detailed materials, animated reveals,
+   no static holds. Ep01 is the minimum bar, not the target.
+3. **Thumbnails** use `pipeline/thumbs_v2.py` (reference style: real image, white line + red box line, thin red arrow, red ellipse).
+4. The title is chosen by Claude from the topic using the channel formula. No video is made until a topic is given.

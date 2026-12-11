@@ -34,3 +34,8 @@ visuals are original; facts and attributions follow the reporting cited in the d
 - Label anything that is not a real photograph.
 - Keep attributions and "not confirmed" caveats in the narration itself.
 - Target 24–27 minutes; ~3,700 words at the channel voice speed.
+
+## Owner's standing rules
+- Real products only in any animation or 3D scene (research the true object, model true proportions/labels/materials).
+- Animation quality must go up every episode: constant motion, real lighting, detailed materials, animated reveals.
+- Thumbnails: `pipeline/thumbs_v2.py` (white line + white-on-red box line, thin red arrow, red ellipse, vivid real imagery).
