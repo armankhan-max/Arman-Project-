@@ -1,0 +1,194 @@
+## intro
+From a phone so dangerous, airlines banned it from every flight,
+to a cargo plane that went down with eighty thousand batteries on board,
+to a tiny power bank that set a passenger jet on fire.
+These are the most dangerous phone batteries ever made.
+## title
+## i1
+And we're starting with the one that turned a whole company into a punchline.
+This is the Samsung Galaxy Note 7.
+It launched in August 2016, and reviewers called it the best phone Samsung had ever built.
+A giant curved screen, a stylus, an iris scanner, and a big 3,500 milliamp-hour battery squeezed into a body less than 8 millimeters thick.
+Preorders broke records.
+It looked like Samsung had finally built the phone that would beat the iPhone.
+But within days, photos started showing up online. Melted phones. Burned bedsheets. A Jeep in Florida, completely gutted by fire.
+On September 2nd, just two weeks after launch, Samsung stopped sales and recalled about 2.5 million phones.
+In the U.S. alone, there had been 92 reports of overheating, including 26 burns, and 55 reports of property damage.
+People described phones that got hot on the nightstand, then started hissing, then burst into flames.
+Samsung blamed one battery supplier, swapped in batteries from another, and shipped out replacement phones.
+Problem solved. Or so they thought.
+Samsung even made the battery icon on the new phones green, so everyone could tell they were the safe ones.
+On October 5th, a Southwest Airlines plane was boarding in Louisville, Kentucky, when a passenger's phone started smoking in his pocket.
+He dropped it, and it burned a hole through the carpet. The whole plane was evacuated.
+Luckily, the plane was still at the gate, and everyone got off safely.
+That phone was a replacement Note 7. One of the safe ones.
+More replacement phones started catching fire, in homes, in cars, and in bedrooms.
+Six days later, Samsung gave up and killed the Note 7 completely.
+The U.S. government then banned the phone from every single flight, and airlines around the world started announcing it at the gate.
+Samsung said the whole disaster would cost it at least 5.3 billion dollars.
+So what actually went wrong?
+In January 2017, Samsung finally explained.
+Inside every lithium-ion battery, there's a positive layer and a negative layer, separated by a plastic film thinner than a human hair.
+If those two layers ever touch, the battery short-circuits, and all of its energy dumps out as heat. Fast.
+In the first batteries, the casing was too tight. The layers got bent and pinched in the corner.
+In the replacements, there were tiny welding burrs that could poke straight through the separator.
+Two different suppliers. Two completely different defects. Same result.
+After that, Samsung created an eight-point battery safety check, including X-ray scans and stress tests, for every phone it makes.
+And millions of people still remember a phone that wasn't allowed on a plane.
+But the Note 7 wasn't even the biggest battery recall in phone history.
+That record belongs to a phone that was practically indestructible.
+## i2
+This is the Nokia BL-5C.
+If you owned a Nokia in the 2000s, there's a good chance this exact battery was inside it.
+It powered dozens of models, and suppliers made hundreds of millions of them.
+This was the era of phones you could throw at a wall, and they'd still work.
+But in August 2007, Nokia made an announcement nobody expected.
+Some of its BL-5C batteries could overheat while charging.
+Not all of them. Just the ones from one specific factory, during one specific year.
+The faulty ones were made by Matsushita, the company behind Panasonic, between December 2005 and November 2006.
+And there were 46 million of them.
+Nokia knew of about 100 overheating incidents around the world.
+The batteries could short-circuit while charging, then swell up and pop out of the phone.
+Luckily, no serious injuries were reported, and Nokia called it a product advisory, not a recall.
+But it still offered free replacements for every single one of those 46 million batteries.
+It was one of the largest consumer electronics battery replacements the world had ever seen.
+And most of those batteries just quietly overheated in someone's pocket.
+Because a phone battery holds a surprising amount of energy, and all it takes is one tiny short circuit to release it.
+But when lithium batteries fail in huge numbers, in one place, at forty thousand feet, it is not quiet at all.
+## i3
+This is UPS Flight 6.
+On September 3rd, 2010, a Boeing 747 cargo plane took off from Dubai, heading for Germany.
+In its hold were thousands of packages. And among them, a pallet carrying more than 81,000 lithium batteries.
+Just over twenty minutes into the flight, a fire warning went off on the main cargo deck.
+The pilots turned back toward Dubai.
+They had time. Or at least, it seemed like they did.
+But the fire spread incredibly fast. Within minutes, the cockpit filled with smoke so thick, the pilots couldn't even see their own instruments.
+The captain's oxygen mask stopped working, and he left his seat.
+The first officer was left flying a burning jumbo jet almost completely blind, guided by radio.
+About 28 minutes after the first warning, the plane crashed near Dubai. Both pilots were killed.
+In 2013, the UAE's investigators released their final report.
+It said the fire most likely started in cargo containing lithium batteries, which caught fire on their own.
+And that's the scary thing about lithium batteries.
+When one cell overheats, it can heat up the cell next to it, which heats the next one, and the next one.
+It's called thermal runaway. And it's almost impossible to put out with a normal fire extinguisher.
+The battery makes its own heat, and some of the gases it releases can burn too. So even when you think the fire is out, it can flare right back up.
+After this crash, and several others, the rules started to change.
+And in 2016, the UN's aviation agency banned lithium-ion batteries as cargo on passenger planes.
+Now, the batteries on that pallet were at least real.
+But this next battery was a fake. And millions of people had no idea.
+## i4
+This is the counterfeit Kyocera battery.
+In 2004, Kyocera was one of the big cell phone brands in America.
+And its batteries came from suppliers it trusted.
+But in October 2004, Kyocera and the U.S. Consumer Product Safety Commission announced a recall of about 1 million batteries.
+The reason? Some of them weren't really Kyocera batteries at all.
+They came from a supplier in El Paso, Texas, and the cells inside them were counterfeit.
+On the outside, they looked completely legit. The right logo, the right label, the right shape.
+Even the people selling them in stores couldn't tell the difference.
+But inside, the cheap cells could short-circuit and overheat, and burn the person holding the phone.
+And Kyocera said it was working with the FBI to track down whoever was behind it.
+That's what makes fake batteries so dangerous.
+To save a few cents, counterfeiters cut corners in exactly the places you can't see.
+A real battery has protection circuits, tested cells, and quality control.
+A fake one is built to look right. Not to be safe.
+And they're still everywhere today, on cheap marketplaces, at street stalls, and inside sketchy repair shops.
+But sometimes, it isn't the battery that's fake. It's the thing you plug it into.
+## i5
+This is the fake phone charger.
+In July 2013, a 23-year-old flight attendant in China named Ma Ailun picked up her iPhone to answer a call, while it was charging.
+She was electrocuted, and she died.
+Chinese media later reported that she had probably been using a cheap, unofficial charger.
+Inside a charger, there's dangerous wall voltage on one side, and the low voltage that goes to your phone on the other.
+In a real charger, those two sides are carefully separated.
+In a bad fake, they can be just a hair apart. And if they touch, the full voltage from the wall can go straight through the cable. And into you.
+Just weeks later, Apple launched a takeback program, letting people swap fake and third-party chargers for real ones at a discount.
+In 2016, Apple said that when it bought its own chargers and cables off Amazon, nearly 90 percent of them were counterfeit.
+And in tests, cheap knockoff chargers have failed safety checks again and again.
+Some of them cost less than a cup of coffee.
+And that's the whole problem. The parts that keep you safe are the parts that cost money.
+But then there was a battery problem that Apple didn't warn anyone about at all.
+## i6
+This is the iPhone battery scandal. Or, as the internet called it, Batterygate.
+Every lithium battery wears out. The older it gets, the harder it is to deliver power fast.
+And when a phone suddenly asks for a burst of power, an old battery's voltage can dip too low.
+And in 2016, older iPhones started shutting down at random. Even with 30 or 40 percent battery left.
+So Apple quietly pushed out a software update.
+It slowed down the phone's processor whenever an old battery couldn't keep up.
+Fewer shutdowns. But a slower phone. And Apple didn't clearly explain it.
+For a whole year, people with older iPhones just thought their phones were getting slow, and bought new ones.
+Then, in December 2017, a developer ran benchmarks and showed the slowdown was tied to the battery.
+Apple admitted it, and apologized.
+It said it never meant to make people upgrade, only to stop old phones from suddenly dying.
+It cut the price of a battery replacement from 79 dollars to 29.
+And it added a battery health screen to the iPhone, so people could see what was going on.
+But the lawsuits came anyway.
+Apple agreed to pay up to 500 million dollars in one class action settlement.
+And another 113 million to settle with 33 states and Washington D.C.
+Apple didn't admit any wrongdoing.
+Apple's slowdown was meant to stop surprise shutdowns.
+This next phone got slowed down for a much scarier reason.
+## i7
+This is the Google Pixel 6a.
+It came out in 2022 as Google's cheap phone, and a lot of people loved it.
+But a few years later, reports started popping up of Pixel 6a phones overheating. Some of them even catching fire.
+In July 2025, Google rolled out something unusual.
+A mandatory update.
+Once a battery passed 400 charge cycles, the update cut its capacity and charging speed, to lower the risk of it overheating.
+Owners couldn't opt out. They just woke up to a phone that died sooner.
+And a lot of them were furious, because the phone they paid for suddenly did less than before.
+For the affected phones, Google offered a free battery replacement, 100 dollars in cash, or 150 dollars in store credit.
+And it wasn't the first time. Earlier that year, Google had done almost the same thing to the Pixel 4a.
+So your phone might be getting a software update, to stop its own battery from catching fire.
+But at least that battery is inside a phone. This next one rides in your pocket, your backpack, and your carry-on.
+## i8
+This is the Anker PowerCore 10000.
+Anker is one of the most popular power bank brands in the world, and this one was a bestseller on Amazon for years.
+Small, cheap, about 27 dollars.
+It was sold from 2016 all the way to the end of 2022, so millions of people had one in a drawer, a bag, or a car.
+But in June 2025, Anker recalled more than 1.1 million of them in the U.S.
+The lithium-ion battery inside could overheat and catch fire.
+There had been 19 reports of fires and explosions, two people with burns, and more than 60,000 dollars in property damage.
+And just a week later, in China, Anker recalled over 710,000 more power banks, after one of its cell suppliers changed materials without telling anyone.
+And it wasn't just Anker.
+Over the years, power banks from all kinds of brands have been recalled for the same reason. Batteries that overheat.
+Which is a problem, because by 2025, almost every passenger on a plane was carrying one.
+## i9
+This is Air Busan Flight 391.
+On January 28th, 2025, an Airbus A321 was getting ready to leave Busan, South Korea, for Hong Kong.
+There were 176 people on board.
+And then, smoke started pouring out of an overhead bin.
+Within minutes, the fire burned straight through the roof of the plane.
+Passengers filmed the flames from the cabin, as the crew pushed everyone toward the exits.
+Everyone escaped down the slides. Seven people had minor injuries.
+If it had happened an hour later, over the ocean, it could have been a completely different story.
+But the plane itself was destroyed.
+In March, Korean investigators said the fire most likely started in a power bank, sitting in the overhead bin.
+The battery's insulation had broken down inside.
+Nobody even noticed it until the smoke came out.
+And that's not rare. According to the FAA, lithium battery incidents on U.S. flights now happen almost twice a week.
+And that's exactly why airlines worry about power banks in overhead bins.
+If it catches fire in your hand, the crew can see it. Hidden in a bin, it can burn for minutes before anyone notices.
+After the fire, Air Busan banned power banks from overhead bins completely.
+And Korea made that a rule for all its airlines.
+Passengers were also told to keep their power banks in clear plastic bags, or tape over the ports.
+Southwest started requiring that power banks stay visible while you use them.
+But the biggest crackdown came from China. Because of one brand.
+## i10
+This is the Romoss power bank.
+Romoss was one of China's biggest power bank makers, selling millions of units a year.
+Cheap, colorful, and sold everywhere from supermarkets to train stations.
+On March 20th, 2025, a Hong Kong Airlines flight caught fire in the overhead bin, and had to make an emergency landing.
+Reports later linked that fire to a power bank.
+In June, Romoss recalled about 490,000 power banks, because cells in them could catch fire.
+Then on June 28th, China banned passengers from bringing power banks onto domestic flights, unless they had a national safety certification.
+At Chinese airports, travelers started having their power banks confiscated at security.
+And Romoss shut down production for at least six months.
+Then in September, Chinese regulators ordered even more recalls, from Romoss, Anker, and Xiaomi.
+One cheap power bank had changed the rules for hundreds of millions of travelers.
+## outro
+So today, the Note 7 is banned. Nokia replaced 46 million batteries. Apple paid hundreds of millions.
+And every airline now asks you the same question at the gate.
+Because a phone battery is basically a tiny bomb of stored energy. It is safe, but only when it's built right.
+So if your phone ever gets hot, swells up, or smells weird, stop charging it, and put it somewhere it can't burn anything.
+And never, ever buy the cheapest battery you can find.
+If you made it this far, make sure to subscribe, because next time, we're digging into another thing that should never have been sold.

@@ -1,0 +1,1903 @@
+1
+00:00:00,450 --> 00:00:01,650
+From a phone so dangerous,
+
+2
+00:00:02,450 --> 00:00:03,770
+airlines banned it from every flight,
+
+3
+00:00:04,008 --> 00:00:06,068
+to a cargo plane that went down with
+
+4
+00:00:06,068 --> 00:00:07,648
+eighty thousand batteries on board,
+
+5
+00:00:07,868 --> 00:00:10,168
+to a tiny power bank that set a passenger
+
+6
+00:00:10,168 --> 00:00:10,948
+jet on fire.
+
+7
+00:00:11,266 --> 00:00:13,206
+These are the most dangerous phone batteries
+
+8
+00:00:13,206 --> 00:00:13,926
+ever made.
+
+9
+00:00:17,478 --> 00:00:18,878
+And we're starting with the one that
+
+10
+00:00:18,878 --> 00:00:20,778
+turned a whole company into a punchline.
+
+11
+00:00:21,052 --> 00:00:22,992
+This is the Samsung Galaxy Note 7.
+
+12
+00:00:23,291 --> 00:00:24,931
+It launched in August 2016,
+
+13
+00:00:25,511 --> 00:00:27,231
+and reviewers called it the best phone
+
+14
+00:00:27,231 --> 00:00:28,391
+Samsung had ever built.
+
+15
+00:00:28,697 --> 00:00:30,077
+A giant curved screen,
+
+16
+00:00:30,497 --> 00:00:32,277
+a stylus, an iris scanner,
+
+17
+00:00:32,717 --> 00:00:35,497
+and a big 3,500 milliamp-hour battery
+
+18
+00:00:35,497 --> 00:00:37,917
+squeezed into a body less than 8 millimeters
+
+19
+00:00:37,917 --> 00:00:38,517
+thick.
+
+20
+00:00:38,675 --> 00:00:39,735
+Preorders broke records.
+
+21
+00:00:40,131 --> 00:00:42,231
+It looked like Samsung had finally built
+
+22
+00:00:42,231 --> 00:00:43,991
+the phone that would beat the iPhone.
+
+23
+00:00:44,438 --> 00:00:46,498
+But within days, photos started showing
+
+24
+00:00:46,498 --> 00:00:48,618
+up online. Melted phones.
+
+25
+00:00:49,178 --> 00:00:51,438
+Burned bedsheets. A Jeep in Florida,
+
+26
+00:00:51,438 --> 00:00:53,078
+completely gutted by fire.
+
+27
+00:00:53,408 --> 00:00:55,628
+On September 2nd, just two weeks after
+
+28
+00:00:55,628 --> 00:00:58,408
+launch, Samsung stopped sales and recalled
+
+29
+00:00:58,408 --> 00:01:00,008
+about 2.5 million phones.
+
+30
+00:01:00,446 --> 00:01:03,586
+In the U.S. alone, there had been 92
+
+31
+00:01:03,586 --> 00:01:05,266
+reports of overheating,
+
+32
+00:01:05,346 --> 00:01:06,786
+including 26 burns,
+
+33
+00:01:06,786 --> 00:01:09,286
+and 55 reports of property damage.
+
+34
+00:01:09,687 --> 00:01:11,547
+People described phones that got hot
+
+35
+00:01:11,547 --> 00:01:13,807
+on the nightstand, then started hissing,
+
+36
+00:01:14,167 --> 00:01:15,267
+then burst into flames.
+
+37
+00:01:15,718 --> 00:01:17,818
+Samsung blamed one battery supplier,
+
+38
+00:01:18,258 --> 00:01:19,578
+swapped in batteries from another,
+
+39
+00:01:20,018 --> 00:01:21,438
+and shipped out replacement phones.
+
+40
+00:01:21,866 --> 00:01:23,626
+Problem solved. Or so they thought.
+
+41
+00:01:24,263 --> 00:01:26,563
+Samsung even made the battery icon on
+
+42
+00:01:26,563 --> 00:01:27,563
+the new phones green,
+
+43
+00:01:27,803 --> 00:01:29,443
+so everyone could tell they were the
+
+44
+00:01:29,443 --> 00:01:30,043
+safe ones.
+
+45
+00:01:30,250 --> 00:01:32,670
+On October 5th, a Southwest Airlines
+
+46
+00:01:32,670 --> 00:01:34,330
+plane was boarding in Louisville,
+
+47
+00:01:34,870 --> 00:01:37,370
+Kentucky, when a passenger's phone started
+
+48
+00:01:37,370 --> 00:01:38,470
+smoking in his pocket.
+
+49
+00:01:38,847 --> 00:01:40,527
+He dropped it, and it burned a hole
+
+50
+00:01:40,527 --> 00:01:41,267
+through the carpet.
+
+51
+00:01:41,827 --> 00:01:43,107
+The whole plane was evacuated.
+
+52
+00:01:43,483 --> 00:01:45,083
+Luckily, the plane was still at the
+
+53
+00:01:45,083 --> 00:01:46,923
+gate, and everyone got off safely.
+
+54
+00:01:47,321 --> 00:01:49,181
+That phone was a replacement Note 7.
+
+55
+00:01:49,681 --> 00:01:50,601
+One of the safe ones.
+
+56
+00:01:51,244 --> 00:01:52,904
+More replacement phones started catching
+
+57
+00:01:52,904 --> 00:01:55,024
+fire, in homes, in cars,
+
+58
+00:01:55,304 --> 00:01:55,904
+and in bedrooms.
+
+59
+00:01:56,294 --> 00:01:58,514
+Six days later, Samsung gave up and
+
+60
+00:01:58,514 --> 00:01:59,974
+killed the Note 7 completely.
+
+61
+00:02:00,607 --> 00:02:03,187
+The U.S. government then banned the
+
+62
+00:02:03,187 --> 00:02:04,747
+phone from every single flight,
+
+63
+00:02:05,167 --> 00:02:06,847
+and airlines around the world started
+
+64
+00:02:06,847 --> 00:02:07,967
+announcing it at the gate.
+
+65
+00:02:08,280 --> 00:02:10,040
+Samsung said the whole disaster would
+
+66
+00:02:10,040 --> 00:02:13,030
+cost it at least 5.3 billion dollars.
+
+67
+00:02:13,156 --> 00:02:14,296
+So what actually went wrong?
+
+68
+00:02:14,656 --> 00:02:17,916
+In January 2017, Samsung finally explained.
+
+69
+00:02:18,276 --> 00:02:20,276
+Inside every lithium-ion battery,
+
+70
+00:02:20,816 --> 00:02:22,676
+there's a positive layer and a negative
+
+71
+00:02:22,676 --> 00:02:25,496
+layer, separated by a plastic film thinner
+
+72
+00:02:25,496 --> 00:02:26,476
+than a human hair.
+
+73
+00:02:26,754 --> 00:02:28,174
+If those two layers ever touch,
+
+74
+00:02:28,614 --> 00:02:29,814
+the battery short-circuits,
+
+75
+00:02:29,814 --> 00:02:31,974
+and all of its energy dumps out as heat.
+
+76
+00:02:32,514 --> 00:02:33,114
+Fast.
+
+77
+00:02:33,258 --> 00:02:34,178
+In the first batteries,
+
+78
+00:02:34,598 --> 00:02:35,798
+the casing was too tight.
+
+79
+00:02:36,338 --> 00:02:38,158
+The layers got bent and pinched in the
+
+80
+00:02:38,158 --> 00:02:38,758
+corner.
+
+81
+00:02:38,709 --> 00:02:39,449
+In the replacements,
+
+82
+00:02:39,949 --> 00:02:41,809
+there were tiny welding burrs that could
+
+83
+00:02:41,809 --> 00:02:43,229
+poke straight through the separator.
+
+84
+00:02:43,513 --> 00:02:44,493
+Two different suppliers.
+
+85
+00:02:44,993 --> 00:02:46,273
+Two completely different defects.
+
+86
+00:02:46,813 --> 00:02:47,413
+Same result.
+
+87
+00:02:47,653 --> 00:02:49,953
+After that, Samsung created an eight-point
+
+88
+00:02:49,953 --> 00:02:51,193
+battery safety check,
+
+89
+00:02:51,493 --> 00:02:53,953
+including X-ray scans and stress tests,
+
+90
+00:02:54,253 --> 00:02:55,413
+for every phone it makes.
+
+91
+00:02:55,757 --> 00:02:57,597
+And millions of people still remember
+
+92
+00:02:57,597 --> 00:02:59,697
+a phone that wasn't allowed on a plane.
+
+93
+00:03:00,204 --> 00:03:02,404
+But the Note 7 wasn't even the biggest
+
+94
+00:03:02,404 --> 00:03:04,084
+battery recall in phone history.
+
+95
+00:03:04,477 --> 00:03:06,497
+That record belongs to a phone that
+
+96
+00:03:06,497 --> 00:03:07,937
+was practically indestructible.
+
+97
+00:03:08,452 --> 00:03:10,112
+This is the Nokia BL-5C.
+
+98
+00:03:10,385 --> 00:03:12,565
+If you owned a Nokia in the 2000s,
+
+99
+00:03:12,745 --> 00:03:14,785
+there's a good chance this exact battery
+
+100
+00:03:14,785 --> 00:03:15,765
+was inside it.
+
+101
+00:03:15,924 --> 00:03:17,384
+It powered dozens of models,
+
+102
+00:03:17,844 --> 00:03:19,604
+and suppliers made hundreds of millions
+
+103
+00:03:19,604 --> 00:03:20,204
+of them.
+
+104
+00:03:20,276 --> 00:03:21,836
+This was the era of phones you could
+
+105
+00:03:21,836 --> 00:03:23,816
+throw at a wall, and they'd still work.
+
+106
+00:03:24,135 --> 00:03:25,695
+But in August 2007,
+
+107
+00:03:26,315 --> 00:03:28,495
+Nokia made an announcement nobody expected.
+
+108
+00:03:28,862 --> 00:03:31,562
+Some of its BL-5C batteries could overheat
+
+109
+00:03:31,562 --> 00:03:32,202
+while charging.
+
+110
+00:03:32,548 --> 00:03:34,508
+Not all of them. Just the ones from
+
+111
+00:03:34,508 --> 00:03:35,708
+one specific factory,
+
+112
+00:03:35,708 --> 00:03:37,328
+during one specific year.
+
+113
+00:03:37,609 --> 00:03:40,549
+The faulty ones were made by Matsushita,
+
+114
+00:03:40,549 --> 00:03:42,169
+the company behind Panasonic,
+
+115
+00:03:42,689 --> 00:03:46,189
+between December 2005 and November 2006.
+
+116
+00:03:46,633 --> 00:03:48,133
+And there were 46 million of them.
+
+117
+00:03:48,686 --> 00:03:51,186
+Nokia knew of about 100 overheating
+
+118
+00:03:51,186 --> 00:03:52,526
+incidents around the world.
+
+119
+00:03:52,831 --> 00:03:54,371
+The batteries could short-circuit while
+
+120
+00:03:54,371 --> 00:03:56,571
+charging, then swell up and pop out
+
+121
+00:03:56,571 --> 00:03:57,171
+of the phone.
+
+122
+00:03:57,276 --> 00:03:59,816
+Luckily, no serious injuries were reported,
+
+123
+00:04:00,276 --> 00:04:02,096
+and Nokia called it a product advisory,
+
+124
+00:04:02,516 --> 00:04:03,116
+not a recall.
+
+125
+00:04:03,422 --> 00:04:05,022
+But it still offered free replacements
+
+126
+00:04:05,022 --> 00:04:07,802
+for every single one of those 46 million
+
+127
+00:04:07,802 --> 00:04:08,402
+batteries.
+
+128
+00:04:08,747 --> 00:04:11,107
+It was one of the largest consumer electronics
+
+129
+00:04:11,107 --> 00:04:13,527
+battery replacements the world had ever
+
+130
+00:04:13,527 --> 00:04:14,127
+seen.
+
+131
+00:04:14,139 --> 00:04:16,319
+And most of those batteries just quietly
+
+132
+00:04:16,319 --> 00:04:17,879
+overheated in someone's pocket.
+
+133
+00:04:18,301 --> 00:04:20,281
+Because a phone battery holds a surprising
+
+134
+00:04:20,281 --> 00:04:22,761
+amount of energy, and all it takes is
+
+135
+00:04:22,761 --> 00:04:24,921
+one tiny short circuit to release it.
+
+136
+00:04:25,138 --> 00:04:27,058
+But when lithium batteries fail in huge
+
+137
+00:04:27,058 --> 00:04:28,698
+numbers, in one place,
+
+138
+00:04:28,898 --> 00:04:29,998
+at forty thousand feet,
+
+139
+00:04:30,438 --> 00:04:31,678
+it is not quiet at all.
+
+140
+00:04:32,170 --> 00:04:33,590
+This is UPS Flight 6.
+
+141
+00:04:33,900 --> 00:04:35,720
+On September 3rd, 2010,
+
+142
+00:04:36,400 --> 00:04:39,160
+a Boeing 747 cargo plane took off from
+
+143
+00:04:39,160 --> 00:04:40,760
+Dubai, heading for Germany.
+
+144
+00:04:41,148 --> 00:04:43,108
+In its hold were thousands of packages.
+
+145
+00:04:43,748 --> 00:04:45,928
+And among them, a pallet carrying more
+
+146
+00:04:45,928 --> 00:04:47,988
+than 81,000 lithium batteries.
+
+147
+00:04:48,420 --> 00:04:50,100
+Just over twenty minutes into the flight,
+
+148
+00:04:50,560 --> 00:04:52,300
+a fire warning went off on the main
+
+149
+00:04:52,300 --> 00:04:53,020
+cargo deck.
+
+150
+00:04:53,296 --> 00:04:54,816
+The pilots turned back toward Dubai.
+
+151
+00:04:55,196 --> 00:04:56,676
+They had time. Or at least,
+
+152
+00:04:56,676 --> 00:04:57,716
+it seemed like they did.
+
+153
+00:04:58,310 --> 00:05:00,290
+But the fire spread incredibly fast.
+
+154
+00:05:00,890 --> 00:05:02,750
+Within minutes, the cockpit filled with
+
+155
+00:05:02,750 --> 00:05:04,950
+smoke so thick, the pilots couldn't
+
+156
+00:05:04,950 --> 00:05:06,190
+even see their own instruments.
+
+157
+00:05:06,659 --> 00:05:08,819
+The captain's oxygen mask stopped working,
+
+158
+00:05:09,219 --> 00:05:10,059
+and he left his seat.
+
+159
+00:05:10,318 --> 00:05:12,238
+The first officer was left flying a
+
+160
+00:05:12,238 --> 00:05:14,458
+burning jumbo jet almost completely
+
+161
+00:05:14,458 --> 00:05:16,318
+blind, guided by radio.
+
+162
+00:05:16,713 --> 00:05:18,713
+About 28 minutes after the first warning,
+
+163
+00:05:19,113 --> 00:05:20,513
+the plane crashed near Dubai.
+
+164
+00:05:21,193 --> 00:05:22,233
+Both pilots were killed.
+
+165
+00:05:22,939 --> 00:05:26,199
+In 2013, the UAE's investigators released
+
+166
+00:05:26,199 --> 00:05:27,299
+their final report.
+
+167
+00:05:27,610 --> 00:05:29,310
+It said the fire most likely started
+
+168
+00:05:29,310 --> 00:05:31,530
+in cargo containing lithium batteries,
+
+169
+00:05:31,930 --> 00:05:33,510
+which caught fire on their own.
+
+170
+00:05:33,757 --> 00:05:35,297
+And that's the scary thing about lithium
+
+171
+00:05:35,297 --> 00:05:35,897
+batteries.
+
+172
+00:05:36,143 --> 00:05:37,403
+When one cell overheats,
+
+173
+00:05:37,623 --> 00:05:39,243
+it can heat up the cell next to it,
+
+174
+00:05:39,363 --> 00:05:40,503
+which heats the next one,
+
+175
+00:05:40,503 --> 00:05:41,363
+and the next one.
+
+176
+00:05:41,625 --> 00:05:42,885
+It's called thermal runaway.
+
+177
+00:05:43,505 --> 00:05:45,265
+And it's almost impossible to put out
+
+178
+00:05:45,265 --> 00:05:47,045
+with a normal fire extinguisher.
+
+179
+00:05:47,318 --> 00:05:48,718
+The battery makes its own heat,
+
+180
+00:05:49,098 --> 00:05:50,938
+and some of the gases it releases can
+
+181
+00:05:50,938 --> 00:05:53,178
+burn too. So even when you think the
+
+182
+00:05:53,178 --> 00:05:55,358
+fire is out, it can flare right back
+
+183
+00:05:55,358 --> 00:05:55,958
+up.
+
+184
+00:05:55,808 --> 00:05:57,648
+After this crash, and several others,
+
+185
+00:05:58,028 --> 00:05:59,228
+the rules started to change.
+
+186
+00:05:59,563 --> 00:06:02,743
+And in 2016, the UN's aviation agency
+
+187
+00:06:02,743 --> 00:06:05,643
+banned lithium-ion batteries as cargo
+
+188
+00:06:05,643 --> 00:06:06,623
+on passenger planes.
+
+189
+00:06:07,021 --> 00:06:08,921
+Now, the batteries on that pallet were
+
+190
+00:06:08,921 --> 00:06:09,521
+at least real.
+
+191
+00:06:09,813 --> 00:06:11,433
+But this next battery was a fake.
+
+192
+00:06:11,913 --> 00:06:13,593
+And millions of people had no idea.
+
+193
+00:06:14,233 --> 00:06:16,413
+This is the counterfeit Kyocera battery.
+
+194
+00:06:16,730 --> 00:06:19,670
+In 2004, Kyocera was one of the big
+
+195
+00:06:19,670 --> 00:06:21,050
+cell phone brands in America.
+
+196
+00:06:21,478 --> 00:06:23,178
+And its batteries came from suppliers
+
+197
+00:06:23,178 --> 00:06:23,778
+it trusted.
+
+198
+00:06:24,050 --> 00:06:25,570
+But in October 2004,
+
+199
+00:06:25,570 --> 00:06:28,330
+Kyocera and the U.S.
+
+200
+00:06:28,330 --> 00:06:30,470
+Consumer Product Safety Commission announced
+
+201
+00:06:30,470 --> 00:06:32,530
+a recall of about 1 million batteries.
+
+202
+00:06:32,993 --> 00:06:34,813
+The reason? Some of them weren't really
+
+203
+00:06:34,813 --> 00:06:36,473
+Kyocera batteries at all.
+
+204
+00:06:36,684 --> 00:06:38,364
+They came from a supplier in El Paso,
+
+205
+00:06:38,844 --> 00:06:41,104
+Texas, and the cells inside them were
+
+206
+00:06:41,104 --> 00:06:41,704
+counterfeit.
+
+207
+00:06:41,955 --> 00:06:43,595
+On the outside, they looked completely
+
+208
+00:06:43,595 --> 00:06:45,355
+legit. The right logo,
+
+209
+00:06:45,655 --> 00:06:47,075
+the right label, the right shape.
+
+210
+00:06:47,388 --> 00:06:49,309
+Even the people selling them in stores
+
+211
+00:06:49,689 --> 00:06:50,489
+couldn't tell the difference.
+
+212
+00:06:50,850 --> 00:06:53,470
+But inside, the cheap cells could short-circuit
+
+213
+00:06:53,470 --> 00:06:55,630
+and overheat, and burn the person holding
+
+214
+00:06:55,630 --> 00:06:56,230
+the phone.
+
+215
+00:06:56,391 --> 00:06:58,391
+And Kyocera said it was working with
+
+216
+00:06:58,391 --> 00:07:01,091
+the FBI to track down whoever was behind
+
+217
+00:07:01,091 --> 00:07:01,691
+it.
+
+218
+00:07:01,543 --> 00:07:03,043
+That's what makes fake batteries so
+
+219
+00:07:03,043 --> 00:07:03,643
+dangerous.
+
+220
+00:07:03,932 --> 00:07:04,952
+To save a few cents,
+
+221
+00:07:05,412 --> 00:07:07,172
+counterfeiters cut corners in exactly
+
+222
+00:07:07,172 --> 00:07:08,512
+the places you can't see.
+
+223
+00:07:08,790 --> 00:07:10,830
+A real battery has protection circuits,
+
+224
+00:07:11,230 --> 00:07:13,050
+tested cells, and quality control.
+
+225
+00:07:13,347 --> 00:07:14,767
+A fake one is built to look right.
+
+226
+00:07:15,147 --> 00:07:15,867
+Not to be safe.
+
+227
+00:07:16,231 --> 00:07:17,591
+And they're still everywhere today,
+
+228
+00:07:17,931 --> 00:07:19,251
+on cheap marketplaces,
+
+229
+00:07:19,651 --> 00:07:22,031
+at street stalls, and inside sketchy
+
+230
+00:07:22,031 --> 00:07:22,631
+repair shops.
+
+231
+00:07:22,997 --> 00:07:24,717
+But sometimes, it isn't the battery
+
+232
+00:07:24,717 --> 00:07:26,657
+that's fake. It's the thing you plug
+
+233
+00:07:26,657 --> 00:07:27,257
+it into.
+
+234
+00:07:27,601 --> 00:07:29,001
+This is the fake phone charger.
+
+235
+00:07:29,330 --> 00:07:33,070
+In July 2013, a 23-year-old flight attendant
+
+236
+00:07:33,070 --> 00:07:35,750
+in China named Ma Ailun picked up her
+
+237
+00:07:35,750 --> 00:07:37,270
+iPhone to answer a call,
+
+238
+00:07:37,270 --> 00:07:38,410
+while it was charging.
+
+239
+00:07:38,803 --> 00:07:39,743
+She was electrocuted,
+
+240
+00:07:40,003 --> 00:07:40,603
+and she died.
+
+241
+00:07:41,230 --> 00:07:43,590
+Chinese media later reported that she
+
+242
+00:07:43,590 --> 00:07:45,230
+had probably been using a cheap,
+
+243
+00:07:45,590 --> 00:07:46,410
+unofficial charger.
+
+244
+00:07:46,853 --> 00:07:48,913
+Inside a charger, there's dangerous
+
+245
+00:07:48,913 --> 00:07:50,713
+wall voltage on one side,
+
+246
+00:07:50,713 --> 00:07:52,813
+and the low voltage that goes to your
+
+247
+00:07:52,813 --> 00:07:53,633
+phone on the other.
+
+248
+00:07:53,938 --> 00:07:56,298
+In a real charger, those two sides are
+
+249
+00:07:56,298 --> 00:07:57,178
+carefully separated.
+
+250
+00:07:57,490 --> 00:07:59,230
+In a bad fake, they can be just a hair
+
+251
+00:07:59,230 --> 00:08:00,930
+apart. And if they touch,
+
+252
+00:08:01,350 --> 00:08:03,170
+the full voltage from the wall can go
+
+253
+00:08:03,170 --> 00:08:04,230
+straight through the cable.
+
+254
+00:08:04,230 --> 00:08:05,350
+And into you.
+
+255
+00:08:05,640 --> 00:08:07,960
+Just weeks later, Apple launched a takeback
+
+256
+00:08:07,960 --> 00:08:10,480
+program, letting people swap fake and
+
+257
+00:08:10,480 --> 00:08:12,500
+third-party chargers for real ones at
+
+258
+00:08:12,500 --> 00:08:13,100
+a discount.
+
+259
+00:08:13,256 --> 00:08:16,016
+In 2016, Apple said that when it bought
+
+260
+00:08:16,016 --> 00:08:18,336
+its own chargers and cables off Amazon,
+
+261
+00:08:18,956 --> 00:08:20,696
+nearly 90 percent of them were counterfeit.
+
+262
+00:08:21,157 --> 00:08:23,457
+And in tests, cheap knockoff chargers
+
+263
+00:08:23,457 --> 00:08:25,117
+have failed safety checks again and
+
+264
+00:08:25,117 --> 00:08:25,717
+again.
+
+265
+00:08:25,679 --> 00:08:27,279
+Some of them cost less than a cup of
+
+266
+00:08:27,279 --> 00:08:27,879
+coffee.
+
+267
+00:08:27,856 --> 00:08:28,976
+And that's the whole problem.
+
+268
+00:08:29,536 --> 00:08:31,016
+The parts that keep you safe are the
+
+269
+00:08:31,016 --> 00:08:32,096
+parts that cost money.
+
+270
+00:08:32,423 --> 00:08:34,103
+But then there was a battery problem
+
+271
+00:08:34,103 --> 00:08:35,983
+that Apple didn't warn anyone about
+
+272
+00:08:35,983 --> 00:08:36,583
+at all.
+
+273
+00:08:36,855 --> 00:08:38,575
+This is the iPhone battery scandal.
+
+274
+00:08:39,035 --> 00:08:40,895
+Or, as the internet called it,
+
+275
+00:08:40,895 --> 00:08:41,718
+Batterygate.
+
+276
+00:08:41,845 --> 00:08:43,485
+Every lithium battery wears out.
+
+277
+00:08:43,945 --> 00:08:45,765
+The older it gets, the harder it is
+
+278
+00:08:45,765 --> 00:08:46,865
+to deliver power fast.
+
+279
+00:08:47,282 --> 00:08:49,022
+And when a phone suddenly asks for a
+
+280
+00:08:49,022 --> 00:08:51,342
+burst of power, an old battery's voltage
+
+281
+00:08:51,342 --> 00:08:52,402
+can dip too low.
+
+282
+00:08:52,701 --> 00:08:55,841
+And in 2016, older iPhones started shutting
+
+283
+00:08:55,841 --> 00:08:59,181
+down at random. Even with 30 or 40 percent
+
+284
+00:08:59,181 --> 00:08:59,901
+battery left.
+
+285
+00:09:00,234 --> 00:09:02,174
+So Apple quietly pushed out a software
+
+286
+00:09:02,174 --> 00:09:02,774
+update.
+
+287
+00:09:02,855 --> 00:09:04,535
+It slowed down the phone's processor
+
+288
+00:09:04,535 --> 00:09:06,535
+whenever an old battery couldn't keep
+
+289
+00:09:06,535 --> 00:09:07,135
+up.
+
+290
+00:09:07,000 --> 00:09:09,180
+Fewer shutdowns. But a slower phone.
+
+291
+00:09:09,560 --> 00:09:11,300
+And Apple didn't clearly explain it.
+
+292
+00:09:11,460 --> 00:09:13,320
+For a whole year, people with older
+
+293
+00:09:13,320 --> 00:09:15,140
+iPhones just thought their phones were
+
+294
+00:09:15,140 --> 00:09:16,920
+getting slow, and bought new ones.
+
+295
+00:09:17,236 --> 00:09:19,076
+Then, in December 2017,
+
+296
+00:09:19,576 --> 00:09:21,836
+a developer ran benchmarks and showed
+
+297
+00:09:21,836 --> 00:09:23,596
+the slowdown was tied to the battery.
+
+298
+00:09:23,945 --> 00:09:25,565
+Apple admitted it, and apologized.
+
+299
+00:09:26,120 --> 00:09:27,720
+It said it never meant to make people
+
+300
+00:09:27,720 --> 00:09:30,380
+upgrade, only to stop old phones from
+
+301
+00:09:30,380 --> 00:09:31,100
+suddenly dying.
+
+302
+00:09:31,471 --> 00:09:33,291
+It cut the price of a battery replacement
+
+303
+00:09:33,291 --> 00:09:35,711
+from 79 dollars to 29.
+
+304
+00:09:36,052 --> 00:09:37,572
+And it added a battery health screen
+
+305
+00:09:37,572 --> 00:09:39,992
+to the iPhone, so people could see what
+
+306
+00:09:39,992 --> 00:09:40,692
+was going on.
+
+307
+00:09:40,918 --> 00:09:42,058
+But the lawsuits came anyway.
+
+308
+00:09:42,449 --> 00:09:44,749
+Apple agreed to pay up to 500 million
+
+309
+00:09:44,749 --> 00:09:47,089
+dollars in one class action settlement.
+
+310
+00:09:47,423 --> 00:09:50,283
+And another 113 million to settle with
+
+311
+00:09:50,283 --> 00:09:52,936
+33 states and Washington D.C.
+
+312
+00:09:53,061 --> 00:09:54,401
+Apple didn't admit any wrongdoing.
+
+313
+00:09:54,826 --> 00:09:56,926
+Apple's slowdown was meant to stop surprise
+
+314
+00:09:56,926 --> 00:09:57,686
+shutdowns.
+
+315
+00:09:57,857 --> 00:09:59,537
+This next phone got slowed down for
+
+316
+00:09:59,537 --> 00:10:00,557
+a much scarier reason.
+
+317
+00:10:01,121 --> 00:10:02,881
+This is the Google Pixel 6a.
+
+318
+00:10:03,107 --> 00:10:05,607
+It came out in 2022 as Google's cheap
+
+319
+00:10:05,607 --> 00:10:07,647
+phone, and a lot of people loved it.
+
+320
+00:10:07,855 --> 00:10:08,795
+But a few years later,
+
+321
+00:10:09,335 --> 00:10:10,675
+reports started popping up of Pixel
+
+322
+00:10:10,675 --> 00:10:12,575
+6a phones overheating.
+
+323
+00:10:12,755 --> 00:10:14,275
+Some of them even catching fire.
+
+324
+00:10:14,607 --> 00:10:17,627
+In July 2025, Google rolled out something
+
+325
+00:10:17,627 --> 00:10:18,227
+unusual.
+
+326
+00:10:18,549 --> 00:10:19,569
+A mandatory update.
+
+327
+00:10:20,147 --> 00:10:22,627
+Once a battery passed 400 charge cycles,
+
+328
+00:10:23,127 --> 00:10:25,147
+the update cut its capacity and charging
+
+329
+00:10:25,147 --> 00:10:27,807
+speed, to lower the risk of it overheating.
+
+330
+00:10:28,069 --> 00:10:29,149
+Owners couldn't opt out.
+
+331
+00:10:29,569 --> 00:10:31,129
+They just woke up to a phone that died
+
+332
+00:10:31,129 --> 00:10:31,729
+sooner.
+
+333
+00:10:31,819 --> 00:10:33,079
+And a lot of them were furious,
+
+334
+00:10:33,519 --> 00:10:35,319
+because the phone they paid for suddenly
+
+335
+00:10:35,319 --> 00:10:36,519
+did less than before.
+
+336
+00:10:36,865 --> 00:10:38,085
+For the affected phones,
+
+337
+00:10:38,605 --> 00:10:40,465
+Google offered a free battery replacement,
+
+338
+00:10:40,465 --> 00:10:42,305
+100 dollars in cash,
+
+339
+00:10:42,305 --> 00:10:44,905
+or 150 dollars in store credit.
+
+340
+00:10:45,229 --> 00:10:46,409
+And it wasn't the first time.
+
+341
+00:10:47,009 --> 00:10:49,009
+Earlier that year, Google had done almost
+
+342
+00:10:49,009 --> 00:10:50,809
+the same thing to the Pixel 4a.
+
+343
+00:10:51,103 --> 00:10:52,843
+So your phone might be getting a software
+
+344
+00:10:52,843 --> 00:10:55,143
+update, to stop its own battery from
+
+345
+00:10:55,143 --> 00:10:55,903
+catching fire.
+
+346
+00:10:56,227 --> 00:10:57,767
+But at least that battery is inside
+
+347
+00:10:57,767 --> 00:11:00,087
+a phone. This next one rides in your
+
+348
+00:11:00,087 --> 00:11:01,247
+pocket, your backpack,
+
+349
+00:11:01,627 --> 00:11:02,511
+and your carry-on.
+
+350
+00:11:02,917 --> 00:11:05,063
+This is the Anker PowerCore 10000.
+
+351
+00:11:05,189 --> 00:11:07,129
+Anker is one of the most popular power
+
+352
+00:11:07,129 --> 00:11:08,309
+bank brands in the world,
+
+353
+00:11:08,769 --> 00:11:10,749
+and this one was a bestseller on Amazon
+
+354
+00:11:10,749 --> 00:11:11,449
+for years.
+
+355
+00:11:11,853 --> 00:11:14,155
+Small, cheap, about 27 dollars.
+
+356
+00:11:14,280 --> 00:11:16,600
+It was sold from 2016 all the way to
+
+357
+00:11:16,600 --> 00:11:19,300
+the end of 2022, so millions of people
+
+358
+00:11:19,300 --> 00:11:20,420
+had one in a drawer,
+
+359
+00:11:20,820 --> 00:11:21,980
+a bag, or a car.
+
+360
+00:11:22,301 --> 00:11:25,141
+But in June 2025, Anker recalled more
+
+361
+00:11:25,141 --> 00:11:28,169
+than 1.1 million of them in the U.S.
+
+362
+00:11:28,294 --> 00:11:30,274
+The lithium-ion battery inside could
+
+363
+00:11:30,274 --> 00:11:31,534
+overheat and catch fire.
+
+364
+00:11:31,853 --> 00:11:34,073
+There had been 19 reports of fires and
+
+365
+00:11:34,073 --> 00:11:36,353
+explosions, two people with burns,
+
+366
+00:11:36,773 --> 00:11:39,053
+and more than 60,000 dollars in property
+
+367
+00:11:39,053 --> 00:11:39,653
+damage.
+
+368
+00:11:39,821 --> 00:11:40,821
+And just a week later,
+
+369
+00:11:41,121 --> 00:11:44,521
+in China, Anker recalled over 710,000
+
+370
+00:11:44,521 --> 00:11:46,841
+more power banks, after one of its cell
+
+371
+00:11:46,841 --> 00:11:49,041
+suppliers changed materials without
+
+372
+00:11:49,041 --> 00:11:49,741
+telling anyone.
+
+373
+00:11:50,084 --> 00:11:51,223
+And it wasn't just Anker.
+
+374
+00:11:51,350 --> 00:11:53,550
+Over the years, power banks from all
+
+375
+00:11:53,550 --> 00:11:55,250
+kinds of brands have been recalled for
+
+376
+00:11:55,250 --> 00:11:57,810
+the same reason. Batteries that overheat.
+
+377
+00:11:58,106 --> 00:11:58,926
+Which is a problem,
+
+378
+00:11:59,326 --> 00:12:02,426
+because by 2025, almost every passenger
+
+379
+00:12:02,426 --> 00:12:03,946
+on a plane was carrying one.
+
+380
+00:12:04,526 --> 00:12:06,566
+This is Air Busan Flight 391.
+
+381
+00:12:06,788 --> 00:12:09,028
+On January 28th, 2025,
+
+382
+00:12:09,688 --> 00:12:12,128
+an Airbus A321 was getting ready to
+
+383
+00:12:12,128 --> 00:12:14,028
+leave Busan, South Korea,
+
+384
+00:12:14,388 --> 00:12:15,028
+for Hong Kong.
+
+385
+00:12:15,389 --> 00:12:17,489
+There were 176 people on board.
+
+386
+00:12:17,817 --> 00:12:19,777
+And then, smoke started pouring out
+
+387
+00:12:19,777 --> 00:12:20,517
+of an overhead bin.
+
+388
+00:12:20,817 --> 00:12:22,817
+Within minutes, the fire burned straight
+
+389
+00:12:22,817 --> 00:12:23,937
+through the roof of the plane.
+
+390
+00:12:24,292 --> 00:12:26,152
+Passengers filmed the flames from the
+
+391
+00:12:26,152 --> 00:12:28,532
+cabin, as the crew pushed everyone toward
+
+392
+00:12:28,532 --> 00:12:29,132
+the exits.
+
+393
+00:12:29,454 --> 00:12:30,954
+Everyone escaped down the slides.
+
+394
+00:12:31,814 --> 00:12:33,234
+Seven people had minor injuries.
+
+395
+00:12:33,620 --> 00:12:34,980
+If it had happened an hour later,
+
+396
+00:12:35,380 --> 00:12:37,040
+over the ocean, it could have been a
+
+397
+00:12:37,040 --> 00:12:38,260
+completely different story.
+
+398
+00:12:38,626 --> 00:12:40,086
+But the plane itself was destroyed.
+
+399
+00:12:40,805 --> 00:12:43,065
+In March, Korean investigators said
+
+400
+00:12:43,065 --> 00:12:45,045
+the fire most likely started in a power
+
+401
+00:12:45,045 --> 00:12:46,965
+bank, sitting in the overhead bin.
+
+402
+00:12:47,295 --> 00:12:49,195
+The battery's insulation had broken
+
+403
+00:12:49,195 --> 00:12:49,975
+down inside.
+
+404
+00:12:50,337 --> 00:12:52,497
+Nobody even noticed it until the smoke
+
+405
+00:12:52,497 --> 00:12:53,097
+came out.
+
+406
+00:12:53,280 --> 00:12:54,080
+And that's not rare.
+
+407
+00:12:54,760 --> 00:12:55,660
+According to the FAA,
+
+408
+00:12:56,340 --> 00:12:58,160
+lithium battery incidents on U.S.
+
+409
+00:12:58,160 --> 00:13:00,280
+flights now happen almost twice a week.
+
+410
+00:13:00,585 --> 00:13:02,485
+And that's exactly why airlines worry
+
+411
+00:13:02,485 --> 00:13:04,165
+about power banks in overhead bins.
+
+412
+00:13:04,567 --> 00:13:06,087
+If it catches fire in your hand,
+
+413
+00:13:06,387 --> 00:13:07,447
+the crew can see it.
+
+414
+00:13:07,887 --> 00:13:09,787
+Hidden in a bin, it can burn for minutes
+
+415
+00:13:09,787 --> 00:13:10,887
+before anyone notices.
+
+416
+00:13:11,371 --> 00:13:13,891
+After the fire, Air Busan banned power
+
+417
+00:13:13,891 --> 00:13:15,511
+banks from overhead bins completely.
+
+418
+00:13:15,901 --> 00:13:17,781
+And Korea made that a rule for all its
+
+419
+00:13:17,781 --> 00:13:18,381
+airlines.
+
+420
+00:13:18,590 --> 00:13:20,530
+Passengers were also told to keep their
+
+421
+00:13:20,530 --> 00:13:22,590
+power banks in clear plastic bags,
+
+422
+00:13:22,590 --> 00:13:23,970
+or tape over the ports.
+
+423
+00:13:24,377 --> 00:13:26,497
+Southwest started requiring that power
+
+424
+00:13:26,497 --> 00:13:28,597
+banks stay visible while you use them.
+
+425
+00:13:28,814 --> 00:13:30,234
+But the biggest crackdown came from
+
+426
+00:13:30,234 --> 00:13:31,934
+China. Because of one brand.
+
+427
+00:13:32,549 --> 00:13:34,069
+This is the Romoss power bank.
+
+428
+00:13:34,370 --> 00:13:36,490
+Romoss was one of China's biggest power
+
+429
+00:13:36,490 --> 00:13:38,630
+bank makers, selling millions of units
+
+430
+00:13:38,630 --> 00:13:39,230
+a year.
+
+431
+00:13:39,298 --> 00:13:41,438
+Cheap, colorful, and sold everywhere
+
+432
+00:13:41,438 --> 00:13:43,358
+from supermarkets to train stations.
+
+433
+00:13:43,739 --> 00:13:45,719
+On March 20th, 2025,
+
+434
+00:13:46,399 --> 00:13:48,779
+a Hong Kong Airlines flight caught fire
+
+435
+00:13:48,779 --> 00:13:49,799
+in the overhead bin,
+
+436
+00:13:49,799 --> 00:13:51,919
+and had to make an emergency landing.
+
+437
+00:13:52,247 --> 00:13:53,987
+Reports later linked that fire to a
+
+438
+00:13:53,987 --> 00:13:54,587
+power bank.
+
+439
+00:13:54,789 --> 00:13:58,269
+In June, Romoss recalled about 490,000
+
+440
+00:13:58,269 --> 00:14:00,469
+power banks, because cells in them could
+
+441
+00:14:00,469 --> 00:14:01,109
+catch fire.
+
+442
+00:14:01,387 --> 00:14:04,647
+Then on June 28th, China banned passengers
+
+443
+00:14:04,647 --> 00:14:06,607
+from bringing power banks onto domestic
+
+444
+00:14:06,607 --> 00:14:08,647
+flights, unless they had a national
+
+445
+00:14:08,647 --> 00:14:09,707
+safety certification.
+
+446
+00:14:10,201 --> 00:14:11,261
+At Chinese airports,
+
+447
+00:14:12,121 --> 00:14:13,281
+travelers started having their power
+
+448
+00:14:13,281 --> 00:14:14,921
+banks confiscated at security.
+
+449
+00:14:15,321 --> 00:14:17,281
+And Romoss shut down production for
+
+450
+00:14:17,281 --> 00:14:18,041
+at least six months.
+
+451
+00:14:18,422 --> 00:14:20,602
+Then in September, Chinese regulators
+
+452
+00:14:20,602 --> 00:14:22,062
+ordered even more recalls,
+
+453
+00:14:22,062 --> 00:14:23,782
+from Romoss, Anker,
+
+454
+00:14:23,962 --> 00:14:24,562
+and Xiaomi.
+
+455
+00:14:24,629 --> 00:14:26,529
+One cheap power bank had changed the
+
+456
+00:14:26,529 --> 00:14:28,789
+rules for hundreds of millions of travelers.
+
+457
+00:14:29,548 --> 00:14:31,408
+So today, the Note 7 is banned.
+
+458
+00:14:32,028 --> 00:14:34,168
+Nokia replaced 46 million batteries.
+
+459
+00:14:34,848 --> 00:14:36,208
+Apple paid hundreds of millions.
+
+460
+00:14:36,626 --> 00:14:38,706
+And every airline now asks you the same
+
+461
+00:14:38,706 --> 00:14:39,626
+question at the gate.
+
+462
+00:14:39,945 --> 00:14:41,505
+Because a phone battery is basically
+
+463
+00:14:41,505 --> 00:14:43,525
+a tiny bomb of stored energy.
+
+464
+00:14:44,105 --> 00:14:46,045
+It is safe, but only when it's built
+
+465
+00:14:46,045 --> 00:14:46,645
+right.
+
+466
+00:14:46,705 --> 00:14:48,225
+So if your phone ever gets hot,
+
+467
+00:14:48,705 --> 00:14:50,225
+swells up, or smells weird,
+
+468
+00:14:50,785 --> 00:14:52,545
+stop charging it, and put it somewhere
+
+469
+00:14:52,545 --> 00:14:53,565
+it can't burn anything.
+
+470
+00:14:53,931 --> 00:14:55,891
+And never, ever buy the cheapest battery
+
+471
+00:14:55,891 --> 00:14:56,571
+you can find.
+
+472
+00:14:56,949 --> 00:14:58,049
+If you made it this far,
+
+473
+00:14:58,469 --> 00:14:59,349
+make sure to subscribe,
+
+474
+00:14:59,709 --> 00:15:01,769
+because next time, we're digging into
+
+475
+00:15:01,769 --> 00:15:03,249
+another thing that should never have
+
+476
+00:15:03,249 --> 00:15:03,849
+been sold.
