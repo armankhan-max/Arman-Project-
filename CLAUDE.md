@@ -2,6 +2,7 @@
 
 ## OBSIDIAN FILES (YouTube channel kit): `obsidian_files/`
 When the user names the channel "OBSIDIAN FILES" and gives a topic (or asks for the next video / thumbnails):
+0. Run `bash obsidian_files/setup.sh` once if models are missing (`obsidian_files/pipeline/models/model.onnx`).
 1. Read `obsidian_files/README.md` (runbook), `obsidian_files/CHANNEL.md`, `obsidian_files/docs/STYLE_GUIDE.md`.
 2. Follow the pipeline in README.md exactly. Same voice (Kokoro am_michael @1.12), same look, same structure.
 3. Pick the title yourself: research the topic, then write a title with the channel formula

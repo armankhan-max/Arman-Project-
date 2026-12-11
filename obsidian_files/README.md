@@ -48,7 +48,7 @@ missile bases · the Strait of Hormuz playbook. Keep the title formula: *[Actor]
 ## Starting a new chat (owner's workflow)
 Open a new Claude Code chat on this repo (`armankhan-max/Arman-Project-`, branch `claude/youtube-channel-video-editing-wluabc`),
 then run: `/episode <topic>`. `CLAUDE.md` at the repo root loads the standing rules automatically.
-Setup of a fresh machine: see "Pipeline" above, then `python pipeline/setup_models.py`.
+First thing in a new chat: `bash obsidian_files/setup.sh` (installs tools, downloads the voice model and map data).
 
 ## Standing rules (owner, 2026-12)
 1. **Real products only.** Any product, device or object in an animation/3D scene must be the real thing (true shape,
