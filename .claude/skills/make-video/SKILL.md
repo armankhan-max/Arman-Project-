@@ -25,6 +25,10 @@ Copy its editing style **same to same**, only a little faster (see "Pacing" belo
 8. Push the final video to the session's branch. Keep the file under 95 MB: x264 2-pass 1080p ≈650 kbps, AAC 128k.
    The full-quality file is named `*_FULL.mp4` and is git-ignored.
 
+9. **Every video delivery also includes (user's standing rule):** one `YouTube_Upload_Pack.pdf` with the TITLE, DESCRIPTION
+   (with chapters + music credit) and TAGS, plus the `thumbnail.jpg` (1920x1080, the `thumb` scene) saved in `<topic_slug>/`.
+   Send the PDF and the thumbnail to the user in the chat (SendUserFile), and push the video to the session branch.
+
 ## Pacing — "थोड़ा सा फास्ट" (faster than the baby-products video)
 | | baby-products video | NEW default |
 |---|---|---|
