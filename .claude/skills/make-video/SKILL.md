@@ -25,6 +25,16 @@ Copy its editing style **same to same**, only a little faster (see "Pacing" belo
 8. Push the final video to the session's branch. Keep the file under 95 MB: x264 2-pass 1080p ≈650 kbps, AAC 128k.
    The full-quality file is named `*_FULL.mp4` and is git-ignored.
 
+## Saved user preferences (from the user's own messages — always apply)
+- **NO CHAT in the chat box. 😡** Chatting burns the user's credits. No status updates, no summaries, no questions.
+  The only allowed chat text: one line at the start ("✅ सेव कर दिया, काम स्टार्ट कर दिया … 😡 चैट नहीं") and one "✅" when the video is pushed.
+- Thumbnail: the user wants a **3D-looking** thumbnail (glossy 3D object, depth, glow, bold text). Optional but always try to deliver
+  one as `thumbnail.png` (1280×720) next to the video.
+- Each new video must be a step **above** the previous one: tighter, cooler editing in the same style, more motion graphics,
+  more 2D animation (`toon_*`) with real motion, real footage + real photos mixed.
+- Before delivering, go through the whole video 2–3 times as the audience / a psychologist: would I click? would I keep watching?
+  Fix weak hooks, dead moments, wrong clips.
+
 ## Pacing — "थोड़ा सा फास्ट" (faster than the baby-products video)
 | | baby-products video | NEW default |
 |---|---|---|
