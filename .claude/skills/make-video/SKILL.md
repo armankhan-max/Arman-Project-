@@ -22,6 +22,10 @@ Copy its editing style **same to same**, only a little faster (see "Pacing" belo
 5. Full text animations plus word-synced captions. Captions go only on footage shots, never on graphics.
 6. No useless SFX. Use only a music bed, ducked under the voice. The focus is on editing.
 7. If the user sends a thumbnail, recreate its look as the `thumb` scene and match the title card to it.
+9. **Delivery to chat (saved preference):** never push every frame / contact sheet into chat.
+   Send ONLY 2–3 sample frames with SendUserFile, then the final video plus ONE PDF
+   (`<topic_slug>/<topic_slug>_metadata.pdf`) containing the YouTube Title, Description and Tags.
+   Nothing else — no text, no other files, unless the user explicitly asks.
 8. Push the final video to the session's branch. Keep the file under 95 MB: x264 2-pass 1080p ≈650 kbps, AAC 128k.
    The full-quality file is named `*_FULL.mp4` and is git-ignored.
 
