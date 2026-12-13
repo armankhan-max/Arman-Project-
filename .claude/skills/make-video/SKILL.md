@@ -29,6 +29,14 @@ Copy its editing style **same to same**, only a little faster (see "Pacing" belo
 8. Push the final video to the session's branch. Keep the file under 95 MB: x264 2-pass 1080p ≈650 kbps, AAC 128k.
    The full-quality file is named `*_FULL.mp4` and is git-ignored.
 
+10. **ZERO CHAT (user is angry 😡 — chatting burns credits).** Not one status line, not one summary.
+    The only allowed outputs: the 2–3 frames, the final video, the metadata PDF, and a one-line "✅".
+11. **Thumbnail:** make a 3D-style (rendered/volumetric look, depth, glow, bold 3D text) thumbnail PNG too,
+    `<topic_slug>/thumbnail.png` 1280×720. Optional but preferred; send it together with the final video.
+12. **Editing must be ABOVE the saved style:** more motion graphics, smoother 2D animation (`toon_*`), more
+    kinetic typography, real stock footage + real images mixed with animation. Before rendering, review the
+    whole edit 2–3 times as the audience / as a psychologist: would I click? would I keep watching? Fix weak spots.
+
 ## Pacing — "थोड़ा सा फास्ट" (faster than the baby-products video)
 | | baby-products video | NEW default |
 |---|---|---|
