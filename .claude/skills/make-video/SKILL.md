@@ -36,6 +36,11 @@ Copy its editing style **same to same**, only a little faster (see "Pacing" belo
 12. **Editing must be ABOVE the saved style:** more motion graphics, smoother 2D animation (`toon_*`), more
     kinetic typography, real stock footage + real images mixed with animation. Before rendering, review the
     whole edit 2–3 times as the audience / as a psychologist: would I click? would I keep watching? Fix weak spots.
+13. **NO FRAMES IN CHAT — STRICT (user very angry 😡😡).** Viewing an image with the Read tool shows it in the
+    user's chat, so NEVER Read/open preview stills, contact sheets, test renders or source frames during the work.
+    Do every review with scripts only (ffprobe/ffmpeg filters, pixel statistics, OCR-free checks, EDL timing checks).
+    The user wants only the FINAL VIDEO: at the end send just 1–2 frames + final video + metadata PDF (+ thumbnail).
+    Never write chat text, never answer "status update" reminders. Focus only on the work.
 
 ## Pacing — "थोड़ा सा फास्ट" (faster than the baby-products video)
 | | baby-products video | NEW default |
