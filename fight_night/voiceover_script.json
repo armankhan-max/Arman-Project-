@@ -1,0 +1,100 @@
+{
+ "slots": [
+  [
+   0.1,
+   3.9
+  ],
+  [
+   4.35,
+   9.1
+  ],
+  [
+   9.3,
+   12.7
+  ],
+  [
+   12.95,
+   16.6
+  ],
+  [
+   17.35,
+   22.45
+  ],
+  [
+   22.65,
+   24.35
+  ],
+  [
+   24.55,
+   26.6
+  ],
+  [
+   26.75,
+   29.45
+  ],
+  [
+   29.55,
+   32.7
+  ]
+ ],
+ "en": [
+  "Your hands shake before a single punch even lands. Here's why.",
+  "The second your brain senses danger, it fires a signal straight down your spine.",
+  "Nerves rush it to two tiny glands sitting on your kidneys.",
+  "Your adrenal glands dump adrenaline straight into your bloodstream.",
+  "It locks onto your muscle cells and cranks up a tiny tremor you'd normally never see.",
+  "Now look at his hands.",
+  "And when the fear gets too intense...",
+  "your heart slows down, and your blood pressure crashes.",
+  "Your brain runs short on blood... and lights out."
+ ],
+ "hi": [
+  "पंच लगने से पहले ही हाथ काँपने लगते हैं... पता है क्यों?",
+  "दिमाग़ को ख़तरा दिखते ही, वो रीढ़ से नीचे एक सिग्नल दौड़ा देता है।",
+  "नसें इसे किडनी के ऊपर दो छोटी ग्लैंड्स तक ले जाती हैं।",
+  "ये ग्लैंड्स खून में एड्रेनालाईन छोड़ देती हैं।",
+  "ये मसल्स से चिपककर उस कंपकंपी को बढ़ा देता है, जो वैसे दिखती ही नहीं।",
+  "अब इसके हाथ देखो।",
+  "और जब डर हद से बढ़ जाए...",
+  "तो धड़कन धीमी, और ब्लड प्रेशर एकदम नीचे।",
+  "दिमाग़ तक खून कम पहुँचता है... और सीधा धड़ाम!"
+ ],
+ "slots_hi": [
+  [
+   0.1,
+   3.95
+  ],
+  [
+   4.3,
+   9.1
+  ],
+  [
+   9.15,
+   12.85
+  ],
+  [
+   12.95,
+   16.65
+  ],
+  [
+   16.75,
+   22.45
+  ],
+  [
+   22.55,
+   24.35
+  ],
+  [
+   24.45,
+   26.65
+  ],
+  [
+   26.75,
+   29.45
+  ],
+  [
+   29.5,
+   32.8
+  ]
+ ]
+}
