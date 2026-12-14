@@ -1,0 +1,1723 @@
+1
+00:00:00,450 --> 00:00:03,460
+In 1954, a rat pressed a lever thousands
+
+2
+00:00:03,470 --> 00:00:06,020
+of times an hour, and ignored food just
+
+3
+00:00:06,030 --> 00:00:07,180
+to keep pressing it.
+
+4
+00:00:07,085 --> 00:00:09,655
+In 1970, a man was handed a button
+
+5
+00:00:09,665 --> 00:00:12,255
+wired straight into his own brain, and he
+
+6
+00:00:12,265 --> 00:00:13,695
+did not want to give it back.
+
+7
+00:00:13,696 --> 00:00:16,246
+And in the 2000s, a pill for Parkinson's
+
+8
+00:00:16,256 --> 00:00:19,226
+turned quiet retirees into compulsive gamblers.
+
+9
+00:00:19,301 --> 00:00:22,091
+All because of one tiny molecule. This is
+
+10
+00:00:22,101 --> 00:00:24,971
+the most dangerous brain chemical ever discovered.
+
+11
+00:00:28,391 --> 00:00:30,521
+And to understand why it's so dangerous,
+
+12
+00:00:30,751 --> 00:00:32,720
+we have to go back to the very beginning.
+
+13
+00:00:32,746 --> 00:00:35,656
+In 1910, two chemists at the Wellcome laboratories
+
+14
+00:00:35,666 --> 00:00:38,836
+in London, George Barger and James Ewins,
+
+15
+00:00:38,846 --> 00:00:41,076
+made a strange little molecule for the first
+
+16
+00:00:41,086 --> 00:00:41,716
+time.
+
+17
+00:00:41,674 --> 00:00:42,984
+Today, we call it dopamine.
+
+18
+00:00:43,142 --> 00:00:45,612
+And for almost fifty years, nobody really cared
+
+19
+00:00:45,622 --> 00:00:46,312
+about it.
+
+20
+00:00:46,222 --> 00:00:48,532
+Scientists thought it was just a stepping stone.
+
+21
+00:00:48,862 --> 00:00:50,992
+Something the body used to build other chemicals,
+
+22
+00:00:51,002 --> 00:00:52,472
+like noradrenaline.
+
+23
+00:00:52,491 --> 00:00:56,121
+Then, in 1957, a Swedish scientist named Arvid
+
+24
+00:00:56,131 --> 00:00:58,501
+Carlsson tried an experiment on rabbits.
+
+25
+00:00:58,655 --> 00:01:01,125
+He gave them a drug called reserpine,
+
+26
+00:01:01,135 --> 00:01:01,985
+and they went limp.
+
+27
+00:01:02,041 --> 00:01:03,951
+They could barely move. They just sat there,
+
+28
+00:01:03,961 --> 00:01:05,271
+frozen, like statues.
+
+29
+00:01:05,438 --> 00:01:08,048
+So Carlsson injected them with L-DOPA,
+
+30
+00:01:08,058 --> 00:01:10,368
+a substance the brain turns into dopamine.
+
+31
+00:01:10,546 --> 00:01:12,516
+And the rabbits woke up. They started moving
+
+32
+00:01:12,526 --> 00:01:13,156
+again.
+
+33
+00:01:13,160 --> 00:01:15,670
+That same year, a British scientist named Kathleen
+
+34
+00:01:15,680 --> 00:01:18,850
+Montagu found dopamine inside the brain itself.
+
+35
+00:01:18,942 --> 00:01:21,312
+Dopamine wasn't a stepping stone at all.
+
+36
+00:01:21,522 --> 00:01:23,192
+It was a messenger. One of the most
+
+37
+00:01:23,202 --> 00:01:25,032
+powerful signals in the brain.
+
+38
+00:01:25,092 --> 00:01:28,342
+In 1960, Carlsson presented the idea at a
+
+39
+00:01:28,352 --> 00:01:30,602
+meeting in London, and most of the experts
+
+40
+00:01:30,612 --> 00:01:32,202
+in the room didn't buy it.
+
+41
+00:01:32,117 --> 00:01:34,487
+Doctors soon realized that Parkinson's disease
+
+42
+00:01:34,497 --> 00:01:37,367
+is exactly this. A brain running out of
+
+43
+00:01:37,377 --> 00:01:37,967
+dopamine.
+
+44
+00:01:38,115 --> 00:01:41,105
+Forty years later, in 2000, that discovery won
+
+45
+00:01:41,115 --> 00:01:42,505
+him the Nobel Prize.
+
+46
+00:01:42,685 --> 00:01:44,995
+But long before that, scientists had already
+
+47
+00:01:45,005 --> 00:01:47,155
+seen what happens when you take control of
+
+48
+00:01:47,165 --> 00:01:47,855
+this system.
+
+49
+00:01:47,844 --> 00:01:49,254
+And the first to find out were a
+
+50
+00:01:49,264 --> 00:01:50,694
+few lab rats in Canada.
+
+51
+00:01:51,066 --> 00:01:54,416
+In 1954, two researchers at McGill University
+
+52
+00:01:54,426 --> 00:01:57,476
+in Montreal, James Olds and Peter Milner,
+
+53
+00:01:57,546 --> 00:02:00,516
+were implanting tiny electrodes into rats' brains.
+
+54
+00:02:00,764 --> 00:02:02,973
+But one electrode ended up in the wrong place.
+
+55
+00:02:03,071 --> 00:02:04,821
+And every time that rat got a little
+
+56
+00:02:04,831 --> 00:02:06,821
+zap, it kept coming back to the same
+
+57
+00:02:06,831 --> 00:02:09,461
+corner of the box. As if it wanted more.
+
+58
+00:02:09,477 --> 00:02:11,367
+So they gave the rats a lever. One
+
+59
+00:02:11,377 --> 00:02:13,507
+press, one zap, straight into that part of
+
+60
+00:02:13,517 --> 00:02:14,107
+the brain.
+
+61
+00:02:14,159 --> 00:02:15,269
+And the rats went crazy.
+
+62
+00:02:15,433 --> 00:02:17,323
+Some pressed the lever thousands of times an
+
+63
+00:02:17,333 --> 00:02:17,823
+hour.
+
+64
+00:02:17,864 --> 00:02:20,034
+Hungry rats ignored food to keep pressing.
+
+65
+00:02:20,109 --> 00:02:22,759
+Imagine that. A starving animal, food right
+
+66
+00:02:22,769 --> 00:02:24,259
+there, and it chooses the button.
+
+67
+00:02:24,313 --> 00:02:26,603
+Others ran across an electrified floor that
+
+68
+00:02:26,613 --> 00:02:29,043
+shocked their feet, just to reach the lever.
+
+69
+00:02:29,110 --> 00:02:31,640
+Some kept going, hour after hour, until they
+
+70
+00:02:31,650 --> 00:02:33,020
+were completely exhausted.
+
+71
+00:02:33,149 --> 00:02:34,739
+The press called it the pleasure center of
+
+72
+00:02:34,749 --> 00:02:35,339
+the brain.
+
+73
+00:02:35,377 --> 00:02:37,607
+And later, scientists linked this reward circuit
+
+74
+00:02:37,617 --> 00:02:39,447
+to one chemical. Dopamine.
+
+75
+00:02:39,658 --> 00:02:41,628
+But here's the thing. Nobody knew if the
+
+76
+00:02:41,638 --> 00:02:43,568
+rats were actually enjoying it.
+
+77
+00:02:43,469 --> 00:02:44,459
+They just couldn't stop.
+
+78
+00:02:44,535 --> 00:02:46,565
+And soon, someone decided to try the button
+
+79
+00:02:46,575 --> 00:02:47,245
+on humans.
+
+80
+00:02:47,693 --> 00:02:50,103
+This is Tulane University in New Orleans.
+
+81
+00:02:50,218 --> 00:02:53,108
+Starting in the 1950s, its head of psychiatry,
+
+82
+00:02:53,278 --> 00:02:55,868
+Dr. Robert Heath, implanted electrodes deep
+
+83
+00:02:55,878 --> 00:02:57,808
+inside the brains of his patients.
+
+84
+00:02:57,931 --> 00:03:00,101
+Many of them were psychiatric patients,
+
+85
+00:03:00,231 --> 00:03:02,081
+some from a state mental hospital.
+
+86
+00:03:02,169 --> 00:03:04,719
+And his most infamous case was a 24-year-old
+
+87
+00:03:04,729 --> 00:03:07,693
+man, known only as Patient B-19.
+
+88
+00:03:07,569 --> 00:03:10,839
+In 1970, Heath placed electrodes in nine different
+
+89
+00:03:10,849 --> 00:03:12,059
+areas of his brain.
+
+90
+00:03:12,078 --> 00:03:13,628
+Then he gave him a box with buttons,
+
+91
+00:03:13,638 --> 00:03:15,928
+so he could stimulate his own brain.
+
+92
+00:03:15,971 --> 00:03:18,261
+According to one account, in a single three-hour
+
+93
+00:03:18,271 --> 00:03:21,261
+session, B-19 pressed the button around 1,500
+
+94
+00:03:21,271 --> 00:03:22,101
+times.
+
+95
+00:03:22,216 --> 00:03:24,526
+He felt waves of euphoria, and he protested
+
+96
+00:03:24,536 --> 00:03:26,386
+every time they unplugged him.
+
+97
+00:03:26,344 --> 00:03:28,554
+But the experiment had a much darker purpose.
+
+98
+00:03:28,657 --> 00:03:31,207
+B-19 was gay, and Heath was trying to
+
+99
+00:03:31,217 --> 00:03:33,287
+use the stimulation to change that.
+
+100
+00:03:33,198 --> 00:03:36,068
+Today, the experiment is seen as deeply unethical.
+
+101
+00:03:36,478 --> 00:03:38,308
+The patient was recruited while he was under
+
+102
+00:03:38,318 --> 00:03:39,248
+legal pressure.
+
+103
+00:03:39,314 --> 00:03:42,204
+In 1972, Heath published the case, and called
+
+104
+00:03:42,214 --> 00:03:43,024
+it a success.
+
+105
+00:03:43,133 --> 00:03:45,143
+But of course, it didn't change who he was.
+
+106
+00:03:45,222 --> 00:03:47,172
+But it showed one terrifying thing.
+
+107
+00:03:47,442 --> 00:03:49,712
+People react to the button almost exactly like
+
+108
+00:03:49,722 --> 00:03:50,292
+the rats.
+
+109
+00:03:50,439 --> 00:03:52,469
+And then scientists discovered that this same
+
+110
+00:03:52,479 --> 00:03:54,709
+chemical could do something even scarier.
+
+111
+00:03:54,702 --> 00:03:55,792
+It could break your mind.
+
+112
+00:03:56,147 --> 00:03:59,177
+In the 1950s, doctors noticed something disturbing
+
+113
+00:03:59,187 --> 00:04:01,677
+about a popular stimulant called amphetamine.
+
+114
+00:04:01,851 --> 00:04:03,481
+Take too much of it for too long,
+
+115
+00:04:03,551 --> 00:04:05,561
+and some people started hearing voices.
+
+116
+00:04:05,720 --> 00:04:08,190
+They became paranoid. Convinced someone was
+
+117
+00:04:08,200 --> 00:04:10,370
+watching them, following them, plotting against
+
+118
+00:04:10,380 --> 00:04:10,950
+them.
+
+119
+00:04:10,887 --> 00:04:13,117
+Some heavy users even picked at their skin,
+
+120
+00:04:13,327 --> 00:04:15,657
+convinced bugs were crawling underneath it.
+
+121
+00:04:15,567 --> 00:04:19,037
+In 1958, a British psychiatrist described dozens
+
+122
+00:04:19,047 --> 00:04:21,837
+of these cases. And they looked almost exactly
+
+123
+00:04:21,847 --> 00:04:22,797
+like schizophrenia.
+
+124
+00:04:23,127 --> 00:04:25,237
+Amphetamine works by flooding the brain with
+
+125
+00:04:25,247 --> 00:04:25,857
+dopamine.
+
+126
+00:04:25,937 --> 00:04:27,647
+At the same time, a new class of
+
+127
+00:04:27,657 --> 00:04:30,247
+drugs called antipsychotics was calming patients
+
+128
+00:04:30,257 --> 00:04:33,027
+with schizophrenia. But nobody knew how.
+
+129
+00:04:33,071 --> 00:04:36,301
+Then, in 1975, a lab in Toronto led
+
+130
+00:04:36,311 --> 00:04:38,321
+by Philip Seeman found the answer.
+
+131
+00:04:38,405 --> 00:04:40,515
+Those drugs all block dopamine receptors.
+
+132
+00:04:40,765 --> 00:04:42,655
+And the stronger a drug blocks them,
+
+133
+00:04:42,745 --> 00:04:44,355
+the smaller the dose that works.
+
+134
+00:04:44,400 --> 00:04:46,990
+It became known as the dopamine hypothesis.
+
+135
+00:04:47,070 --> 00:04:49,060
+Too much dopamine in the wrong place,
+
+136
+00:04:49,310 --> 00:04:51,140
+and the brain starts seeing meaning where there
+
+137
+00:04:51,150 --> 00:04:51,800
+is none.
+
+138
+00:04:51,807 --> 00:04:54,537
+A random car. A stranger's glance. A song
+
+139
+00:04:54,547 --> 00:04:56,897
+on the radio. Suddenly, it all feels like
+
+140
+00:04:56,907 --> 00:04:57,577
+a message.
+
+141
+00:04:57,757 --> 00:05:00,547
+Today, we know schizophrenia is far more complicated
+
+142
+00:05:00,557 --> 00:05:01,707
+than one chemical.
+
+143
+00:05:01,838 --> 00:05:03,888
+But dopamine is still the main target of
+
+144
+00:05:03,898 --> 00:05:06,648
+almost every antipsychotic drug on the market.
+
+145
+00:05:06,701 --> 00:05:09,111
+So too much dopamine can break your mind.
+
+146
+00:05:09,221 --> 00:05:11,211
+But what happens when you have too little?
+
+147
+00:05:11,617 --> 00:05:15,047
+In 1969, a young British doctor named Oliver
+
+148
+00:05:15,057 --> 00:05:17,667
+Sacks was working at Beth Abraham Hospital in
+
+149
+00:05:17,677 --> 00:05:18,267
+the Bronx.
+
+150
+00:05:18,445 --> 00:05:20,115
+His ward was full of patients who had
+
+151
+00:05:20,125 --> 00:05:21,495
+been frozen for decades.
+
+152
+00:05:21,699 --> 00:05:24,209
+Most of them had survived a mysterious epidemic
+
+153
+00:05:24,219 --> 00:05:26,869
+called sleeping sickness, that swept the world
+
+154
+00:05:26,879 --> 00:05:28,129
+after 1917.
+
+155
+00:05:28,516 --> 00:05:30,826
+It left them trapped inside their own bodies.
+
+156
+00:05:31,056 --> 00:05:33,526
+Awake, but barely able to move or speak.
+
+157
+00:05:33,569 --> 00:05:35,319
+Some had been like that for forty years.
+
+158
+00:05:35,419 --> 00:05:37,109
+Their brains had lost the cells that make
+
+159
+00:05:37,119 --> 00:05:37,709
+dopamine.
+
+160
+00:05:37,858 --> 00:05:39,888
+So Sacks tried the same substance that woke
+
+161
+00:05:39,898 --> 00:05:42,341
+up Carlsson's rabbits. L-DOPA.
+
+162
+00:05:42,217 --> 00:05:44,087
+And it worked. Patients who had been frozen
+
+163
+00:05:44,097 --> 00:05:46,327
+for decades suddenly stood up, walked,
+
+164
+00:05:46,437 --> 00:05:47,347
+talked, and laughed.
+
+165
+00:05:47,424 --> 00:05:48,494
+It looked like a miracle.
+
+166
+00:05:48,602 --> 00:05:50,212
+But then things started to go wrong.
+
+167
+00:05:50,245 --> 00:05:52,255
+In the book, one patient called Leonard went
+
+168
+00:05:52,265 --> 00:05:53,995
+from frozen to full of life in a
+
+169
+00:05:54,005 --> 00:05:54,895
+matter of weeks.
+
+170
+00:05:55,032 --> 00:05:56,782
+Then he became restless and obsessive,
+
+171
+00:05:56,792 --> 00:05:59,522
+and was overwhelmed by tics, until the drug
+
+172
+00:05:59,532 --> 00:06:00,522
+had to be stopped.
+
+173
+00:06:00,568 --> 00:06:02,778
+Other patients developed violent tics.
+
+174
+00:06:02,988 --> 00:06:06,218
+Some became manic, anxious, or started hallucinating.
+
+175
+00:06:06,249 --> 00:06:07,919
+The same drug that woke them up could
+
+176
+00:06:07,929 --> 00:06:09,939
+push them way too far. And for many
+
+177
+00:06:09,949 --> 00:06:11,539
+of them, the miracle faded.
+
+178
+00:06:11,631 --> 00:06:14,541
+Sacks wrote about them in his 1973 book,
+
+179
+00:06:14,811 --> 00:06:17,801
+Awakenings, which later became a Hollywood movie.
+
+180
+00:06:17,877 --> 00:06:20,487
+It showed how fragile this chemical really is.
+
+181
+00:06:20,697 --> 00:06:22,387
+Too little, and you freeze. Too much,
+
+182
+00:06:22,397 --> 00:06:23,667
+and you lose control.
+
+183
+00:06:23,726 --> 00:06:26,256
+And in 1982, a group of young people
+
+184
+00:06:26,266 --> 00:06:28,296
+found out what happens when it's wiped out
+
+185
+00:06:28,306 --> 00:06:29,336
+almost overnight.
+
+186
+00:06:29,715 --> 00:06:32,165
+In the summer of 1982, a man was
+
+187
+00:06:32,175 --> 00:06:35,165
+brought into a hospital in San Jose, California.
+
+188
+00:06:35,325 --> 00:06:37,475
+He was only 42. But he couldn't move,
+
+189
+00:06:37,485 --> 00:06:38,595
+and he couldn't speak.
+
+190
+00:06:38,636 --> 00:06:40,526
+At first, doctors thought it was a psychiatric
+
+191
+00:06:40,536 --> 00:06:41,366
+problem.
+
+192
+00:06:41,376 --> 00:06:43,766
+Then neurologist William Langston found more
+
+193
+00:06:43,776 --> 00:06:46,686
+patients, frozen in exactly the same way.
+
+194
+00:06:46,936 --> 00:06:47,946
+Most of them young.
+
+195
+00:06:47,946 --> 00:06:49,956
+They had one thing in common. They had
+
+196
+00:06:49,966 --> 00:06:52,496
+all used the same batch of synthetic heroin.
+
+197
+00:06:52,554 --> 00:06:54,764
+An underground chemist had made a mistake,
+
+198
+00:06:54,974 --> 00:06:57,164
+and the batch was contaminated with a chemical
+
+199
+00:06:57,174 --> 00:06:58,744
+called MPTP.
+
+200
+00:06:58,916 --> 00:07:02,006
+Inside the brain, MPTP turns into a poison
+
+201
+00:07:02,016 --> 00:07:04,266
+that targets the cells that make dopamine.
+
+202
+00:07:04,456 --> 00:07:06,766
+And it destroyed them. Young people developed
+
+203
+00:07:06,776 --> 00:07:09,506
+severe Parkinson's disease, almost overnight.
+
+204
+00:07:09,589 --> 00:07:12,439
+Years earlier, a 23-year-old chemistry student
+
+205
+00:07:12,449 --> 00:07:14,359
+in Maryland had done the same thing to
+
+206
+00:07:14,369 --> 00:07:17,119
+himself, by accident, while cooking his own
+
+207
+00:07:17,129 --> 00:07:18,199
+drugs at home.
+
+208
+00:07:18,201 --> 00:07:19,771
+He had found the recipe in an old
+
+209
+00:07:19,781 --> 00:07:20,891
+scientific paper.
+
+210
+00:07:21,035 --> 00:07:23,105
+Langston's team gave the patients L-DOPA,
+
+211
+00:07:23,115 --> 00:07:25,085
+and some of them could move again.
+
+212
+00:07:25,068 --> 00:07:26,378
+But the damage was permanent.
+
+213
+00:07:26,476 --> 00:07:28,646
+Some of them were later treated with experimental
+
+214
+00:07:28,656 --> 00:07:30,926
+brain tissue transplants in Sweden.
+
+215
+00:07:30,971 --> 00:07:33,381
+The tragedy became one of the biggest breakthroughs
+
+216
+00:07:33,391 --> 00:07:36,461
+in Parkinson's research. Scientists still use
+
+217
+00:07:36,471 --> 00:07:39,181
+MPTP to study the disease today.
+
+218
+00:07:39,243 --> 00:07:42,533
+But while MPTP wipes dopamine out, some drugs
+
+219
+00:07:42,543 --> 00:07:43,953
+do the exact opposite.
+
+220
+00:07:44,029 --> 00:07:45,359
+They flood the brain with it.
+
+221
+00:07:45,543 --> 00:07:48,333
+In the 1980s, scientists finally found a way
+
+222
+00:07:48,343 --> 00:07:50,853
+to measure dopamine inside a living brain.
+
+223
+00:07:50,874 --> 00:07:52,904
+They placed tiny probes into the brains of
+
+224
+00:07:52,914 --> 00:07:55,424
+rats, and watched the levels change in real
+
+225
+00:07:55,434 --> 00:07:56,084
+time.
+
+226
+00:07:56,092 --> 00:07:59,122
+In one 1988 study, when a hungry rat
+
+227
+00:07:59,132 --> 00:08:01,682
+pressed a lever for food, dopamine went up
+
+228
+00:08:01,692 --> 00:08:03,442
+by about 37 percent.
+
+229
+00:08:03,568 --> 00:08:05,618
+But when the same team gave rats cocaine
+
+230
+00:08:05,628 --> 00:08:08,818
+or amphetamine, dopamine jumped to five times
+
+231
+00:08:08,828 --> 00:08:09,958
+its normal level.
+
+232
+00:08:09,989 --> 00:08:12,139
+That same year, two Italian scientists,
+
+233
+00:08:12,149 --> 00:08:15,239
+Gaetano Di Chiara and Assunta Imperato,
+
+234
+00:08:15,469 --> 00:08:17,759
+showed that drugs people get addicted to,
+
+235
+00:08:17,829 --> 00:08:20,099
+from nicotine and alcohol to opiates,
+
+236
+00:08:20,409 --> 00:08:22,579
+all raise dopamine in the same part of
+
+237
+00:08:22,589 --> 00:08:23,179
+the brain.
+
+238
+00:08:23,213 --> 00:08:25,663
+This is the brain's reward system. It evolved
+
+239
+00:08:25,673 --> 00:08:27,283
+to make you chase the things that keep
+
+240
+00:08:27,293 --> 00:08:30,063
+you alive. Food. Water. Love.
+
+241
+00:08:30,135 --> 00:08:32,265
+But drugs hijack it. They hit harder than
+
+242
+00:08:32,275 --> 00:08:34,065
+anything in nature ever could.
+
+243
+00:08:34,095 --> 00:08:35,385
+And the brain fights back.
+
+244
+00:08:35,427 --> 00:08:37,677
+When dopamine floods in again and again,
+
+245
+00:08:37,907 --> 00:08:40,097
+the brain starts turning the volume down.
+
+246
+00:08:40,091 --> 00:08:42,661
+Brain scans of people addicted to drugs often
+
+247
+00:08:42,671 --> 00:08:45,581
+show fewer of a key type of dopamine receptor.
+
+248
+00:08:45,745 --> 00:08:47,675
+So normal pleasures start to feel flat.
+
+249
+00:08:47,925 --> 00:08:49,975
+A meal. A conversation. A sunset.
+
+250
+00:08:50,059 --> 00:08:51,789
+And the only thing that still feels like
+
+251
+00:08:51,799 --> 00:08:53,049
+anything is the drug.
+
+252
+00:08:53,093 --> 00:08:56,663
+In a 1985 study, rats given unlimited access
+
+253
+00:08:56,673 --> 00:08:59,323
+to cocaine kept taking it, day and night.
+
+254
+00:08:59,633 --> 00:09:02,023
+Within 30 days, nearly all of them were dead.
+
+255
+00:09:02,054 --> 00:09:04,224
+But the most shocking discovery about dopamine
+
+256
+00:09:04,234 --> 00:09:06,084
+wasn't about drugs at all.
+
+257
+00:09:06,035 --> 00:09:08,205
+It came from a monkey, and a sip of juice.
+
+258
+00:09:08,594 --> 00:09:11,444
+In the 1980s and 90s, a German scientist
+
+259
+00:09:11,454 --> 00:09:14,324
+named Wolfram Schultz recorded dopamine cells
+
+260
+00:09:14,334 --> 00:09:15,144
+in monkeys.
+
+261
+00:09:15,292 --> 00:09:17,662
+The setup was simple. A light comes on.
+
+262
+00:09:17,772 --> 00:09:20,242
+A moment later, the monkey gets a drop of juice.
+
+263
+00:09:20,373 --> 00:09:22,723
+At first, dopamine fired when the juice arrived.
+
+264
+00:09:22,933 --> 00:09:24,783
+Makes sense. Juice is good.
+
+265
+00:09:24,824 --> 00:09:26,434
+But once the monkey learned the pattern,
+
+266
+00:09:26,624 --> 00:09:27,894
+something strange happened.
+
+267
+00:09:27,958 --> 00:09:30,028
+Dopamine stopped firing for the juice.
+
+268
+00:09:30,278 --> 00:09:32,368
+It fired for the light instead. For the
+
+269
+00:09:32,378 --> 00:09:33,408
+promise of juice.
+
+270
+00:09:33,568 --> 00:09:34,958
+And if the light came on, but the
+
+271
+00:09:34,968 --> 00:09:38,078
+juice never came, dopamine dropped below normal.
+
+272
+00:09:38,161 --> 00:09:41,191
+In 1997, Schultz and his colleagues published
+
+273
+00:09:41,201 --> 00:09:42,631
+this in the journal Science.
+
+274
+00:09:42,806 --> 00:09:44,716
+Dopamine isn't just a pleasure signal.
+
+275
+00:09:44,946 --> 00:09:46,196
+It's a prediction signal.
+
+276
+00:09:46,202 --> 00:09:48,332
+It fires hardest when something is better than
+
+277
+00:09:48,342 --> 00:09:48,952
+expected.
+
+278
+00:09:49,060 --> 00:09:50,870
+In other words, your brain isn't hooked on
+
+279
+00:09:50,880 --> 00:09:53,010
+the reward. It's hooked on the chance of
+
+280
+00:09:53,020 --> 00:09:53,690
+a reward.
+
+281
+00:09:53,804 --> 00:09:56,634
+And in 2003, his team found something even
+
+282
+00:09:56,644 --> 00:09:59,314
+stranger. When the juice came only half the
+
+283
+00:09:59,324 --> 00:10:01,654
+time, the uncertainty itself kept the dopamine
+
+284
+00:10:01,664 --> 00:10:02,854
+cells buzzing.
+
+285
+00:10:02,962 --> 00:10:04,992
+That's the secret behind every slot machine
+
+286
+00:10:05,002 --> 00:10:05,672
+on Earth.
+
+287
+00:10:05,706 --> 00:10:08,556
+Decades earlier, psychologist B.F. Skinner had
+
+288
+00:10:08,566 --> 00:10:10,596
+found that animals worked the hardest when the
+
+289
+00:10:10,606 --> 00:10:11,916
+rewards were unpredictable.
+
+290
+00:10:12,185 --> 00:10:13,915
+You never know when you'll win. So your
+
+291
+00:10:13,925 --> 00:10:15,435
+brain never stops hoping.
+
+292
+00:10:15,531 --> 00:10:17,441
+And then, scientists found out what happens
+
+293
+00:10:17,451 --> 00:10:19,902
+to a brain with no dopamine at all.
+
+294
+00:10:20,085 --> 00:10:23,975
+In 1995, scientists at the University of Washington,
+
+295
+00:10:24,065 --> 00:10:26,755
+led by Richard Palmiter, created mice that couldn't
+
+296
+00:10:26,765 --> 00:10:27,575
+make dopamine.
+
+297
+00:10:27,823 --> 00:10:29,113
+At birth, they seemed fine.
+
+298
+00:10:29,149 --> 00:10:31,059
+But within a few weeks, they became sluggish.
+
+299
+00:10:31,289 --> 00:10:32,659
+And then they stopped eating.
+
+300
+00:10:32,744 --> 00:10:34,714
+Not because they couldn't. They just didn't
+
+301
+00:10:34,724 --> 00:10:35,694
+seem to want to.
+
+302
+00:10:35,679 --> 00:10:37,489
+Left alone, they would starve to death.
+
+303
+00:10:37,509 --> 00:10:39,379
+But give them a shot of L-DOPA, and
+
+304
+00:10:39,389 --> 00:10:41,139
+within minutes, they were moving and eating
+
+305
+00:10:41,149 --> 00:10:43,599
+again. Even more than normal mice.
+
+306
+00:10:43,760 --> 00:10:46,510
+Years earlier, a psychologist named Kent Berridge
+
+307
+00:10:46,520 --> 00:10:48,670
+had tried something similar with rats.
+
+308
+00:10:48,790 --> 00:10:50,420
+He used rats with almost all of their
+
+309
+00:10:50,430 --> 00:10:52,040
+brain dopamine destroyed.
+
+310
+00:10:52,183 --> 00:10:53,593
+They wouldn't eat on their own either.
+
+311
+00:10:53,700 --> 00:10:55,330
+But when he put sugar on their tongues,
+
+312
+00:10:55,640 --> 00:10:57,710
+their faces showed the same pleasure reactions
+
+313
+00:10:57,720 --> 00:10:58,970
+as normal rats.
+
+314
+00:10:59,069 --> 00:11:01,199
+They still liked it. They just didn't want it.
+
+315
+00:11:01,097 --> 00:11:04,107
+And in 2003, Palmiter's lab found that even
+
+316
+00:11:04,117 --> 00:11:06,687
+mice with no dopamine at all still preferred
+
+317
+00:11:06,697 --> 00:11:07,627
+sugar water.
+
+318
+00:11:07,638 --> 00:11:10,408
+That's when scientists realized. Dopamine isn't
+
+319
+00:11:10,418 --> 00:11:12,548
+really about liking. It's about wanting.
+
+320
+00:11:12,678 --> 00:11:14,748
+It doesn't make you happy. It makes you chase.
+
+321
+00:11:14,892 --> 00:11:17,062
+Which means you can end up desperately wanting
+
+322
+00:11:17,072 --> 00:11:18,842
+something you don't even enjoy.
+
+323
+00:11:18,923 --> 00:11:20,853
+And that's exactly what happened to thousands
+
+324
+00:11:20,863 --> 00:11:23,533
+of Parkinson's patients. Because of a pill.
+
+325
+00:11:23,848 --> 00:11:26,678
+In the late 1990s, doctors started prescribing
+
+326
+00:11:26,688 --> 00:11:29,438
+a new kind of Parkinson's drug, called dopamine
+
+327
+00:11:29,448 --> 00:11:30,478
+agonists.
+
+328
+00:11:30,533 --> 00:11:33,503
+Drugs like Mirapex and Requip. Instead of making
+
+329
+00:11:33,513 --> 00:11:36,283
+dopamine, they mimic it, by switching on dopamine
+
+330
+00:11:36,293 --> 00:11:37,643
+receptors directly.
+
+331
+00:11:37,791 --> 00:11:39,941
+They helped with the shaking and the stiffness.
+
+332
+00:11:40,251 --> 00:11:42,521
+But some patients started acting like completely
+
+333
+00:11:42,531 --> 00:11:43,481
+different people.
+
+334
+00:11:43,551 --> 00:11:46,201
+Retirees who had never gambled suddenly couldn't
+
+335
+00:11:46,211 --> 00:11:47,101
+leave the casino.
+
+336
+00:11:47,224 --> 00:11:50,574
+In 2005, doctors at the Mayo Clinic described
+
+337
+00:11:50,584 --> 00:11:53,414
+eleven Parkinson's patients who developed compulsive
+
+338
+00:11:53,424 --> 00:11:54,894
+gambling on these drugs.
+
+339
+00:11:55,019 --> 00:11:57,369
+Some gambled away their savings before anyone
+
+340
+00:11:57,379 --> 00:11:59,589
+realized the pill could be the cause.
+
+341
+00:11:59,687 --> 00:12:01,517
+Others developed compulsive shopping,
+
+342
+00:12:01,687 --> 00:12:03,757
+binge eating, or hypersexuality.
+
+343
+00:12:03,694 --> 00:12:06,044
+And when the medication was reduced or stopped,
+
+344
+00:12:06,254 --> 00:12:08,284
+for most of them, the urges went away.
+
+345
+00:12:08,334 --> 00:12:11,204
+In 2010, a study of more than 3,000
+
+346
+00:12:11,214 --> 00:12:14,284
+Parkinson's patients found impulse control problems
+
+347
+00:12:14,294 --> 00:12:17,064
+in about 17 percent of those taking dopamine
+
+348
+00:12:17,074 --> 00:12:18,144
+agonists.
+
+349
+00:12:18,197 --> 00:12:19,487
+That's roughly one in six.
+
+350
+00:12:19,557 --> 00:12:22,307
+In France, a father named Didier Jambart said
+
+351
+00:12:22,317 --> 00:12:24,787
+Requip turned him into a compulsive gambler.
+
+352
+00:12:25,037 --> 00:12:27,747
+He said he lost around 82,000 euros.
+
+353
+00:12:27,985 --> 00:12:30,495
+In 2012, a French appeals court ordered the
+
+354
+00:12:30,505 --> 00:12:33,855
+drug's maker, GlaxoSmithKline, to pay him almost
+
+355
+00:12:33,865 --> 00:12:37,495
+200,000 euros, ruling the leaflet hadn't properly
+
+356
+00:12:37,505 --> 00:12:39,355
+warned about these side effects.
+
+357
+00:12:39,481 --> 00:12:41,971
+Today, these drugs carry warnings about compulsive
+
+358
+00:12:41,981 --> 00:12:42,571
+behaviors.
+
+359
+00:12:42,814 --> 00:12:44,544
+These people didn't choose to gamble.
+
+360
+00:12:44,714 --> 00:12:46,284
+A pill turned up their wanting.
+
+361
+00:12:46,374 --> 00:12:48,624
+And then, a few engineers in Silicon Valley
+
+362
+00:12:48,634 --> 00:12:50,604
+figured out how to do something similar.
+
+363
+00:12:50,894 --> 00:12:51,764
+Without a pill.
+
+364
+00:12:52,065 --> 00:12:53,775
+Think about the last time you pulled down
+
+365
+00:12:53,785 --> 00:12:54,995
+to refresh your feed.
+
+366
+00:12:55,080 --> 00:12:56,750
+You don't know what's coming. A like.
+
+367
+00:12:56,780 --> 00:12:58,910
+A message. A video. Or nothing at all.
+
+368
+00:12:58,887 --> 00:13:01,357
+That's an unpredictable reward. The same trick
+
+369
+00:13:01,367 --> 00:13:02,457
+as a slot machine.
+
+370
+00:13:02,503 --> 00:13:05,693
+In November 2017, Facebook's founding president,
+
+371
+00:13:05,703 --> 00:13:08,053
+Sean Parker, said the goal was to consume
+
+372
+00:13:08,063 --> 00:13:10,653
+as much of your time and attention as possible.
+
+373
+00:13:10,806 --> 00:13:13,256
+And he explained how. Likes and comments give
+
+374
+00:13:13,266 --> 00:13:15,656
+you, in his words, a little dopamine hit.
+
+375
+00:13:15,672 --> 00:13:18,222
+He called it a social-validation feedback loop,
+
+376
+00:13:18,472 --> 00:13:21,122
+exploiting a vulnerability in human psychology.
+
+377
+00:13:21,387 --> 00:13:23,377
+And then he added, God only knows what
+
+378
+00:13:23,387 --> 00:13:25,197
+it's doing to our children's brains.
+
+379
+00:13:25,401 --> 00:13:27,931
+A few weeks later, a former Facebook executive,
+
+380
+00:13:28,061 --> 00:13:30,551
+Chamath Palihapitiya, went even further.
+
+381
+00:13:30,646 --> 00:13:33,376
+He said, the short-term, dopamine-driven feedback
+
+382
+00:13:33,386 --> 00:13:35,736
+loops that we have created are destroying how
+
+383
+00:13:35,746 --> 00:13:36,836
+society works.
+
+384
+00:13:36,955 --> 00:13:38,545
+He said he felt tremendous guilt.
+
+385
+00:13:38,612 --> 00:13:41,062
+Notifications. Red badges. Autoplay.
+
+386
+00:13:41,072 --> 00:13:41,902
+Infinite scroll.
+
+387
+00:13:41,920 --> 00:13:43,490
+Every one of them keeps you guessing what
+
+388
+00:13:43,500 --> 00:13:44,230
+comes next.
+
+389
+00:13:44,283 --> 00:13:46,793
+Scientists still debate how much social media
+
+390
+00:13:46,803 --> 00:13:50,333
+really changes dopamine. The brain is more complicated
+
+391
+00:13:50,343 --> 00:13:51,293
+than a headline.
+
+392
+00:13:51,411 --> 00:13:52,701
+But some of the people who built these
+
+393
+00:13:52,711 --> 00:13:54,141
+apps said it out loud.
+
+394
+00:13:54,238 --> 00:13:56,648
+So here's the real question. Is dopamine the
+
+395
+00:13:56,658 --> 00:13:57,028
+villain?
+
+396
+00:13:57,462 --> 00:13:59,852
+Stanford psychiatrist Anna Lembke describes
+
+397
+00:13:59,862 --> 00:14:02,232
+the brain like a balance. Pleasure on one
+
+398
+00:14:02,242 --> 00:14:03,992
+side. Pain on the other.
+
+399
+00:14:04,019 --> 00:14:05,789
+Every time you get a rush of pleasure,
+
+400
+00:14:06,039 --> 00:14:08,209
+the brain pushes back toward pain, to stay
+
+401
+00:14:08,219 --> 00:14:08,729
+level.
+
+402
+00:14:08,761 --> 00:14:10,591
+That's why the second cookie is never as
+
+403
+00:14:10,601 --> 00:14:12,851
+good as the first. Why the crash follows
+
+404
+00:14:12,861 --> 00:14:13,611
+the high.
+
+405
+00:14:13,592 --> 00:14:15,762
+Keep chasing that rush, and the balance gets
+
+406
+00:14:15,772 --> 00:14:17,202
+stuck on the pain side.
+
+407
+00:14:17,246 --> 00:14:19,096
+And today, the rush has never been cheaper
+
+408
+00:14:19,106 --> 00:14:22,296
+or closer. Food delivery. Online shopping.
+
+409
+00:14:22,446 --> 00:14:23,356
+Endless videos.
+
+410
+00:14:23,496 --> 00:14:25,746
+You feel anxious, restless, and empty without
+
+411
+00:14:25,756 --> 00:14:26,886
+the thing you're hooked on.
+
+412
+00:14:26,856 --> 00:14:29,726
+In her book, Dopamine Nation, she often suggests
+
+413
+00:14:29,736 --> 00:14:31,406
+about a month away from it, to let
+
+414
+00:14:31,416 --> 00:14:32,466
+the balance reset.
+
+415
+00:14:32,526 --> 00:14:34,376
+Because dopamine itself isn't evil.
+
+416
+00:14:34,436 --> 00:14:36,246
+Without it, you couldn't move. You wouldn't
+
+417
+00:14:36,256 --> 00:14:38,326
+eat. You wouldn't get out of bed in the morning.
+
+418
+00:14:38,431 --> 00:14:40,061
+It's the chemical that pushed our ancestors
+
+419
+00:14:40,071 --> 00:14:42,281
+to hunt, explore, and survive.
+
+420
+00:14:42,346 --> 00:14:44,316
+It's the reason you want anything at all.
+
+421
+00:14:44,315 --> 00:14:46,505
+And that's exactly what makes it so dangerous.
+
+422
+00:14:46,706 --> 00:14:48,356
+Because whoever controls what you want,
+
+423
+00:14:48,366 --> 00:14:49,456
+controls you.
+
+424
+00:14:49,680 --> 00:14:51,810
+So the next time you can't stop scrolling,
+
+425
+00:14:52,020 --> 00:14:55,150
+remember those rats in 1954, pressing a lever
+
+426
+00:14:55,160 --> 00:14:56,370
+until they were exhausted.
+
+427
+00:14:56,538 --> 00:14:58,768
+The only difference is, your lever fits in
+
+428
+00:14:58,778 --> 00:14:59,348
+your pocket.
+
+429
+00:14:59,453 --> 00:15:00,943
+And if this video gave you a little
+
+430
+00:15:00,953 --> 00:15:04,003
+dopamine hit, you know what to do. Subscribe,
+
+431
+00:15:04,013 --> 00:15:05,883
+and I'll see you in the next one.
