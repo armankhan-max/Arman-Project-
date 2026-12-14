@@ -25,7 +25,7 @@ def font(name, size, var=None):
         except Exception: pass
     return ft
 RED = (227, 24, 44); WHITE = (255, 255, 255)
-F = font('Oswald.ttf', 205, 'Bold')
+F = font('Oswald.ttf', 250, 'Bold')
 lay = Image.new('RGBA', img.size, (0, 0, 0, 0)); d = ImageDraw.Draw(lay)
 # drop shadow text
 def shadow_text(xy, s, fill):
@@ -33,17 +33,17 @@ def shadow_text(xy, s, fill):
     sd.text((xy[0] + 6, xy[1] + 8), s, font=F, fill=(0, 0, 0, 200))
     sh = sh.filter(ImageFilter.GaussianBlur(10)); lay.alpha_composite(sh)
     ImageDraw.Draw(lay).text(xy, s, font=F, fill=fill)
-shadow_text((110, 40), 'IS THE US ABOUT TO', WHITE + (255,))
+shadow_text((110, 30), 'WILL THEY', WHITE + (255,))
 # red box
 tw = d.textlength('STRIKE IRAN?', font=F)
-bx = (110, 325, 110 + tw + 90, 325 + 235)
+bx = (110, 345, 110 + tw + 90, 345 + 285)
 d.rectangle(bx, fill=RED + (255,))
-d.text((bx[0] + 45, bx[1] - 22), 'STRIKE IRAN?', font=F, fill=WHITE + (255,))
+d.text((bx[0] + 45, bx[1] - 28), 'STRIKE IRAN?', font=F, fill=WHITE + (255,))
 # ellipse around the tunnel entrances
-cx, cy, rx, ry = 1340, 810, 470, 195
+cx, cy, rx, ry = 1340, 850, 470, 180
 d.ellipse((cx - rx, cy - ry, cx + rx, cy + ry), outline=RED + (255,), width=13)
 # arrow
-ax0, ay0, ax1, ay1 = 830, 660, 1000, 765
+ax0, ay0, ax1, ay1 = 600, 700, 1010, 820
 d.line((ax0, ay0, ax1, ay1), fill=RED + (255,), width=16)
 ang = math.atan2(ay1 - ay0, ax1 - ax0); L = 70
 p = [(ax1 + 18 * math.cos(ang), ay1 + 18 * math.sin(ang)),
