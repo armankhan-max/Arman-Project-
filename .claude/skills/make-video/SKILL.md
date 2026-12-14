@@ -35,6 +35,11 @@ Copy its editing style **same to same**, only a little faster (see "Pacing" belo
 - Before delivering, go through the whole video 2–3 times as the audience / a psychologist: would I click? would I keep watching?
   Fix weak hooks, dead moments, wrong clips.
 
+## Saved user preference (2026-12): NO FRAMES
+- Never send/show stills, contact sheets or preview frames to the user. Only the final video is delivered.
+- If the user asks for 1–2 frames, send exactly 1–2. Never a batch of 15–30.
+- Keep own visual QC lean: a few combined, small contact sheets only (image reads appear in the user's app and cost credits).
+
 ## Pacing — "थोड़ा सा फास्ट" (faster than the baby-products video)
 | | baby-products video | NEW default |
 |---|---|---|
