@@ -1,0 +1,487 @@
+## cold
+On the morning of Monday, the 27th of February, 1995, the oldest merchant bank in Britain did not open its doors.
+For 233 years, Barings had financed kings, empires and entire nations.
+It had paid for the United States to double in size.
+It had lent the money that sent a defeated Napoleonic France back onto its feet.
+A French prime minister once called it the sixth great power in Europe.
+Over a single weekend, it was gone.
+Not because of a war, or a revolution, or a crash on the London Stock Exchange.
+It was brought down by one man, 28 years old, sitting at a desk in Singapore, six thousand miles from head office.
+He had hidden his losses inside a single account, number 88888, chosen because eight is a lucky number in Chinese culture.
+By the time anyone opened it, the account held a hole of 827 million pounds.
+More than the entire capital of the bank.
+And when Barings was finally sold, the price was exactly one pound.
+This is the story of how a wool merchant's family from Exeter built the most powerful bank in the world.
+How it nearly died once, and was saved.
+And how, a century later, nobody was there to save it again.
+
+## title
+The rise and fall of Barings Bank.
+
+## ch1
+To understand Barings, you have to start not in London, but in Bremen, in northern Germany.
+In 1717, a young man named Johann Baring, the son of a Lutheran pastor, arrived in the English city of Exeter.
+He was there to learn the cloth trade.
+Exeter at the time was one of the great wool towns of England.
+Serge cloth woven in the villages of Devon was shipped from its quays to Holland, to Portugal and to Spain.
+Johann learned the business quickly.
+He anglicised his name to John, became a naturalised Englishman, and married Elizabeth Vowler, the daughter of a wealthy Exeter grocer.
+Her dowry gave him capital.
+His German connections gave him markets.
+Within a few years, John Baring was one of the most successful cloth merchants in the West Country.
+He bought land outside the city, built a house, and raised a family of sons.
+When he died in 1748, his widow Elizabeth took over the business.
+She ran it for years, shrewdly and quietly, in an age when a woman running a merchant house was almost unheard of.
+And she made sure her sons were trained in commerce, not in leisure.
+Two of those sons would found the bank.
+The elder, John, stayed in Exeter and ran the family's trade there.
+The younger, Francis, was sent to London.
+Francis Baring had a problem that might have finished a lesser career.
+He was partially deaf.
+He struggled to follow conversation in crowded rooms, which in the business world of the eighteenth century was where every deal was done.
+So he compensated in the only way he could.
+He read everything.
+He studied accounts, shipping lists, exchange rates and correspondence with an intensity that unsettled the men around him.
+In 1762, at the age of 22, Francis and his brother John opened a merchant house in the City of London.
+They called it John and Francis Baring and Company.
+It was a modest firm.
+It bought and sold goods on commission, cloth, timber, dyes and grain, and it financed the voyages of the ships that carried them.
+In those early years, there was nothing about it that suggested it would one day finance nations.
+But Francis understood something that most merchants of his time did not.
+The real profit in trade was not in the goods.
+It was in the money that moved underneath them.
+Every cargo that crossed the ocean needed credit.
+Every merchant waiting months for payment needed someone to trust him in the meantime.
+A firm that could be trusted, and that could judge who else could be trusted, could earn a fee on almost every transaction in the world.
+Trust, in other words, was the product.
+It was a lesson the family would remember for two hundred years.
+And, at the very end, forget.
+And Francis Baring set out to manufacture it.
+
+## ch2
+By the 1770s, Barings was trading across Europe and into the American colonies.
+When those colonies rebelled against Britain, Francis kept his ties with American merchants open, quietly, carefully, across the lines of war.
+It was a habit that would make the family a fortune.
+Francis became a director of the East India Company in 1779, and later its chairman.
+He was consulted by prime ministers.
+William Pitt the Younger asked his advice on finance and trade.
+In 1793, King George the Third made him a baronet.
+The deaf boy from Exeter was now Sir Francis Baring, one of the most respected men in the City of London.
+But his greatest deal was still to come, and it would be made by his son.
+Alexander Baring was sent to America in the 1790s to learn the business there.
+He bought enormous tracts of land in Maine, and he married Anne Louisa Bingham, the daughter of one of the richest men in the United States.
+Through her family, the Barings were connected to the very top of American politics.
+In 1803, that connection paid off in a way nobody could have imagined.
+Napoleon Bonaparte needed money for his wars.
+The United States wanted to buy the port of New Orleans.
+Instead, Napoleon offered to sell them the entire territory of Louisiana.
+More than 800,000 square miles of land, stretching from the Mississippi River to the Rocky Mountains.
+The price was 15 million dollars.
+The young American republic did not have 15 million dollars.
+So Barings, together with Hope and Company of Amsterdam, found the money.
+They bought American government bonds, and paid France in cash.
+There was just one complication.
+Within weeks of the treaty being signed, Britain and France were at war again.
+A British bank was, in effect, sending money to Napoleon, the enemy of its own country.
+The British government looked the other way.
+Some historians believe it even approved, on the reasoning that it was better for Louisiana to be American than French.
+Either way, the deal went through.
+The United States doubled in size overnight.
+And the money that made it possible had been arranged in a counting house in the City of London.
+When the Napoleonic Wars ended in 1815, Barings found itself at the centre of the peace.
+France had been ordered to pay enormous reparations to the allies, and foreign troops would occupy French soil until they were paid.
+France could not raise the money.
+So in 1817 and 1818, Barings and Hope arranged a series of loans that allowed France to pay, and the occupying armies to go home.
+It was one of the largest financial operations the world had ever seen.
+And it led the French prime minister, the Duc de Richelieu, to make a remark that would follow the bank for the rest of its life.
+There are six great powers in Europe, he said.
+England, France, Prussia, Austria, Russia, and Baring Brothers.
+Sir Francis did not live to hear it.
+He died in 1810, leaving one of the largest private fortunes in Britain.
+But the firm, now called Baring Brothers and Company, was only just getting started.
+
+## ch3
+For most of the nineteenth century, Barings was a bank to the world.
+Its letters of credit were accepted from Boston to Calcutta.
+It financed cotton from the American South, tea from China and wheat from the Russian steppe.
+It raised loans for governments in Europe and in the Americas, and for the railways and canals that were transforming them.
+Alexander Baring became one of the most influential men in British politics.
+In 1835, he was made Lord Ashburton.
+In 1842, he was sent to Washington to settle a long and dangerous border dispute between the United States and British Canada.
+The agreement he signed, the Webster Ashburton Treaty, fixed the border between Maine and New Brunswick that still exists today.
+A banker had redrawn the map of North America, for the second time.
+The firm itself was run by a remarkable series of partners.
+One of them, Joshua Bates, was not even British.
+He was an American from Massachusetts, and he became the senior partner of the most powerful bank in London.
+Bates was cautious and meticulous.
+He kept a private diary in which he recorded his worries about every risky loan.
+Under him, and under Thomas Baring after him, the bank grew steadily, and above all, safely.
+Barings had a reputation that was almost impossible to buy.
+It did not chase every deal.
+It turned business away.
+And because it was known to turn business away, everything it did accept carried the weight of its name.
+In the second half of the century, leadership passed to a new generation.
+Edward Charles Baring, known as Ned, became senior partner in 1873.
+He was ambitious, charming and restless.
+In 1885 he was made a peer, Lord Revelstoke.
+He lived on a grand scale.
+A town house in Mayfair, a country estate in Devon, a collection of paintings and furniture fit for a duke.
+And he wanted the bank to grow as grandly as he lived.
+In 1886, Barings handled one of the most famous share issues in British history.
+The Dublin brewery of Arthur Guinness, Son and Company was being turned into a public company.
+Barings managed the offering.
+Demand was so overwhelming that crowds gathered outside the bank's door in Bishopsgate, and the police had to be called to control them.
+The shares were subscribed many times over.
+Under Lord Revelstoke, Barings seemed to be unstoppable.
+Which is exactly when it started to take on risks it did not understand.
+
+## ch4
+The risk had a name.
+Argentina.
+In the 1880s, Argentina was one of the great boom stories of the world.
+Its pampas could feed half of Europe.
+Railways were spreading across the plains.
+Immigrants were pouring in from Italy and Spain.
+And British investors, hungry for higher returns than they could earn at home, were pouring their money in after them.
+Barings had a long history with Argentina.
+It had arranged the country's first foreign loan back in 1824.
+That loan had defaulted, and it had taken decades to recover.
+But by the 1880s, that lesson had been forgotten.
+Under Lord Revelstoke, Barings became the leading issuer of Argentine securities in London.
+Government bonds, railway shares, provincial loans, mortgage bonds.
+It underwrote them, which meant it promised to buy whatever the public did not.
+For a while, the public bought everything.
+Then, in 1888, Barings agreed to underwrite a loan for a company that was going to build a water supply and drainage system for the city of Buenos Aires.
+It was a huge commitment, millions of pounds.
+And for the first time, the public would not buy.
+Investors had started to notice that the Argentine boom was built on borrowed money.
+The government was spending far more than it earned.
+Its currency was falling.
+Inflation was rising.
+Barings was left holding the bonds itself.
+And then, in July 1890, Buenos Aires exploded.
+An armed uprising, known as the Revolution of the Park, broke out in the capital.
+Hundreds were killed in the fighting.
+The revolt failed, but the president was forced to resign within weeks.
+Argentine bonds collapsed on the London market.
+And Barings, the most trusted name in the City, was suddenly sitting on a mountain of paper that nobody wanted.
+Its liabilities were more than 20 million pounds.
+It could not pay them.
+
+## ch5
+In November 1890, Lord Revelstoke went to see the Governor of the Bank of England.
+The Governor was William Lidderdale, a calm, unflashy Scot.
+What Revelstoke told him was terrifying.
+If Barings failed, it would not fail alone.
+Hundreds of firms held its bills.
+Banks across London relied on them.
+A collapse of Barings would mean a panic in the City, and quite possibly the collapse of the entire British credit system.
+Lidderdale moved quickly, and in complete secrecy.
+He made sure the Bank of England had enough gold to survive a panic, borrowing millions from the Bank of France and the Russian government.
+He went to the Chancellor of the Exchequer and to the Prime Minister.
+The government refused to put in public money, but it agreed to share any losses for a short time.
+And then, on Saturday, the 15th of November, Lidderdale did something remarkable.
+He called the heads of the great London banks and finance houses into his office and asked them to guarantee Barings' debts.
+The Bank of England put in the first million pounds itself.
+The Rothschilds, Barings' great rivals, put in theirs.
+One by one, the others followed.
+By the end of the day, the guarantee fund stood at around 10 million pounds.
+Within days it had risen to more than 17 million.
+On Monday morning, the City learned that Barings had been in trouble, and that it had already been rescued, in the same breath.
+There was no panic.
+It became one of the most famous rescues in the history of banking.
+But for the Baring family, the cost was enormous.
+The old partnership was wound up.
+A new company, Baring Brothers and Company Limited, was formed with fresh capital to carry on the business.
+Lord Revelstoke was ruined.
+His country estate was sold.
+His paintings, his furniture and his silver went to auction.
+He lived the rest of his life in comparatively modest circumstances, and died in 1897.
+And yet, within a few years, every penny guaranteed by the other banks had been repaid.
+Not one guarantor lost money.
+The lesson the City took from 1890 was simple.
+Barings was too important to fail.
+Someone would always be there to catch it.
+A hundred years later, that lesson would turn out to be wrong.
+
+## ch6
+The man who rebuilt Barings after the crisis was John Baring, the son of the ruined Lord Revelstoke.
+He inherited his father's title, and none of his father's appetite for risk.
+Under him, the bank became quieter, more cautious, and more respectable than ever.
+It returned to what it did best.
+Financing trade, raising loans for governments, and advising the most powerful people in the country.
+It counted the British royal family among its clients.
+It advised companies on their share issues and their takeovers.
+Through two world wars, through the Great Depression and through the slow end of the British Empire, Barings survived by being careful.
+It never became the biggest bank in London.
+It did not need to.
+It was the oldest, the most discreet and the most trusted.
+In 1969, the family placed ownership of the bank into a charity, the Baring Foundation.
+The profits of the bank would fund good causes across Britain.
+It seemed like the perfect arrangement.
+A bank that existed not to make a few people rich, but to serve the country.
+But by the 1980s, the City of London was changing around it.
+In 1986, the Big Bang deregulated the London markets.
+American and Japanese giants arrived with vast amounts of capital.
+Old family firms were swallowed up one after another.
+Barings did not want to be swallowed.
+So it looked for a way to grow.
+It found one in Asia.
+In 1984, Barings had hired a stockbroker named Christopher Heath and his team, who specialised in Japanese shares.
+Japan was in the middle of the greatest stock market boom of the twentieth century.
+Heath's business, Baring Securities, made money at a pace the old bank had never seen.
+For a few years, it earned more than the rest of Barings put together.
+Heath himself was, at one point, among the highest paid people in Britain.
+The traditional bankers in Bishopsgate looked at the securities people with a mixture of suspicion and envy.
+They did not really understand what they did.
+But they liked the profits.
+Then, in 1990, the Japanese bubble burst.
+The Nikkei index lost almost 40 percent of its value in a single year.
+Baring Securities started losing money, and in 1993, Heath was pushed out.
+The securities business was merged with the old bank.
+And men who had spent their careers advising on takeovers were put in charge of trading operations in markets they had never worked in.
+In 1993, the chairman of Barings, Peter Baring, told the Bank of England that it was not actually terribly difficult to make money in the securities business.
+It was a remark that would come back to haunt him.
+Because by then, in an office in Singapore, a young man was proving exactly how difficult it was.
+
+## ch7
+Nicholas Leeson was born in 1967 in Watford, just outside London.
+His father was a plasterer.
+His family was working class, and money was always tight.
+He did well enough at school, but he failed his final mathematics exam.
+University was never on the cards.
+At 18, he got a job as a clerk at Coutts, the private bank.
+Later, he moved to the American bank Morgan Stanley, working in the back office, the department that processes and settles trades after they have been made.
+It was not glamorous work.
+But it taught him how the plumbing of a bank worked.
+How trades were recorded, how money moved, and where nobody ever looked.
+In 1989, he joined Barings.
+His first big assignment was in Jakarta, Indonesia, where the bank had a mess on its hands.
+A huge pile of share certificates had gone unprocessed, worth around 100 million pounds.
+Leeson sorted it out.
+His bosses were impressed.
+He was hard working, confident, and willing to go anywhere.
+In Jakarta, he also met a Barings colleague named Lisa Sims.
+They married in 1991.
+The following year, Barings sent Leeson to Singapore.
+His job was to set up and run a new operation trading futures on the Singapore International Monetary Exchange, known as SIMEX.
+Futures are contracts to buy or sell something at a fixed price on a future date.
+On SIMEX, the most popular contracts were tied to the Nikkei 225, the main index of the Japanese stock market.
+Barings wanted to use them for a strategy called arbitrage.
+The same Nikkei contracts traded in both Singapore and Osaka.
+Occasionally, their prices drifted slightly apart.
+A trader could buy in one market and sell in the other, and pocket the tiny difference.
+It was supposed to be almost risk free.
+The profits on each trade were small.
+But done thousands of times, with the bank's capital behind it, they could add up to a steady income.
+Crucially, the strategy never required a trader to bet on which way the market was going.
+If Leeson had stuck to it, Barings would have earned modest, boring profits for years.
+Leeson arrived in Singapore in the spring of 1992.
+He was 25 years old.
+And because the operation was small, Barings gave him two jobs at once.
+He was the head trader on the floor of the exchange.
+And he was also in charge of the back office, the department that recorded and checked his own trades.
+In any bank, those two jobs are kept apart for a reason.
+The person who makes the bets should never be the person who checks them.
+At Barings Singapore, they were the same person.
+
+## ch8
+The trading floor of SIMEX was loud, crowded and fast.
+Traders in brightly coloured jackets shouted orders and signalled with their hands.
+Mistakes happened every day.
+In July 1992, one of them happened on Leeson's team.
+A young trader sold contracts when she should have bought them.
+The loss was around 20,000 pounds.
+Under the rules, the mistake should have been reported to London.
+Instead, Leeson hid it.
+He put the loss into an error account, a special account normally used to hold small mistakes until they could be corrected.
+The account number was 88888.
+Then he did something far more dangerous.
+He told the computer system not to include that account in the reports that went to London.
+Account 88888 had become invisible.
+And Leeson had discovered that he could make losses disappear.
+He began trading on his own account, well beyond anything he was authorised to do.
+When his bets lost, the losses went into 88888.
+When they won, he used the profits to make his official trading look brilliant.
+At the end of 1992, the hidden losses in 88888 were around two million pounds.
+By the end of 1993, they were more than 20 million.
+And yet, on paper, Leeson was one of the most profitable traders in the entire bank.
+His reported profits were so large that he was celebrated in London.
+He was described inside the bank as a star.
+In 1993, his desk in Singapore appeared to earn a significant share of Barings' total profits.
+He was expecting a bonus worth hundreds of thousands of pounds.
+Nobody asked how a strategy that was supposed to be almost risk free could produce such enormous returns.
+Futures exchanges require traders to put up money as a deposit against their positions, known as margin.
+As Leeson's hidden positions grew, so did the margin SIMEX demanded.
+And that money had to come from London.
+Week after week, Barings head office wired funds to Singapore to cover the deposits.
+Eventually, the total ran to hundreds of millions of pounds.
+Leeson explained it away as money owed by clients.
+London accepted the explanations.
+They did not understand the business well enough to question them.
+In August 1994, an internal audit of the Singapore office was carried out.
+It warned that Leeson had too much power, and that the front office and the back office should be separated.
+The recommendation was never put into practice.
+By the end of 1994, the hidden losses in 88888 had reached around 200 million pounds.
+Leeson was now desperate.
+He needed a way to win it all back.
+So he made the biggest bet of his life.
+
+## ch9
+In late 1994, Leeson began selling huge numbers of options on the Nikkei index.
+The strategy he used is known as a straddle.
+In simple terms, he was betting that the Japanese stock market would stay calm.
+If the Nikkei stayed close to 19,000 points, the options would expire worthless, and he would keep the premiums he had collected.
+If the market moved sharply, in either direction, the losses could be almost unlimited.
+It was like selling insurance against an earthquake.
+As long as nothing happened, you collected the money.
+If something did happen, you paid for everything.
+For a few weeks, the market did stay calm.
+Then, at 5:46 in the morning on the 17th of January, 1995, the ground beneath the Japanese city of Kobe began to shake.
+The Great Hanshin earthquake had a magnitude of 6.9.
+It lasted only around 20 seconds.
+Entire neighbourhoods collapsed.
+Elevated highways toppled onto their sides.
+Fires burned across the city for days.
+More than 6,000 people were killed, and hundreds of thousands were left homeless.
+It was the worst disaster to strike Japan in half a century.
+In the days that followed, the Tokyo stock market began to fall.
+Within a week, the Nikkei had dropped below 18,000.
+Every point it fell was money pouring out of account 88888.
+A rational trader would have cut his losses.
+Leeson did the opposite.
+He started buying Nikkei futures, in enormous quantities.
+He seemed to believe that his buying alone could push the market back up.
+That if he bought enough, the Nikkei would recover, and his options would be safe again.
+By February, Barings held tens of thousands of Nikkei contracts in Singapore, a position worth billions of dollars.
+The scale was so large that other traders on the exchange noticed.
+Rumours spread that someone at Barings was making colossal bets.
+Some assumed Barings had a giant secret client.
+In London, senior managers were pleased.
+They thought the profits were real.
+In January, SIMEX itself sent letters asking questions about account 88888.
+In early February, Barings' auditors discovered a gap of 50 million pounds in the Singapore accounts.
+Leeson produced a forged document to explain it.
+For a few more weeks, the lie held.
+But the market kept falling.
+And each day, the hole got deeper.
+
+## ch10
+On Thursday, the 23rd of February, 1995, Nick Leeson walked out of the Barings office in Singapore and did not come back.
+Together with his wife Lisa, he boarded a flight to Kuala Lumpur, and from there to Kota Kinabalu, on the island of Borneo.
+He left behind a short note of apology.
+Two days later, on Saturday, the 25th of February, he turned 28 years old, in a beach hotel, waiting for the world to find out.
+In Singapore, Barings staff opened the books.
+What they found was beyond anything they had imagined.
+Account 88888 held losses that were growing by the hour.
+The total was far larger than the entire capital of the bank.
+And because the positions were still open, nobody could say how large the final loss would be.
+If the Nikkei fell further on Monday morning, it would get worse.
+On Friday night, the chairman, Peter Baring, went to the Bank of England.
+The Governor, Eddie George, called in the heads of Britain's biggest banks for a weekend of emergency talks.
+It was 1890 all over again.
+Except this time, it was not.
+In 1890, Barings had been holding bonds that were worth something, eventually.
+In 1995, it was holding open bets in a falling market, with no limit to the losses.
+The banks were willing to contribute money.
+But nobody could tell them how much would be needed.
+Potential buyers were approached.
+The Sultan of Brunei, one of the richest men in the world, was reportedly asked if he would step in.
+The talks went on through Saturday and all of Sunday.
+By Sunday night, it was over.
+On the 26th of February, 1995, the Bank of England announced that Barings had been placed into administration.
+The bank that had financed the Louisiana Purchase, rescued France and floated Guinness had collapsed.
+On Monday morning, its doors stayed closed.
+Television crews gathered outside the headquarters in Bishopsgate.
+Staff arrived to find reporters waiting for them on the pavement.
+Many of them learned that their bank had collapsed from the morning news.
+Around the world, the story led every bulletin.
+The bank of kings and empires had been broken by a 28-year-old from Watford.
+In Tokyo, the Nikkei fell again.
+The final losses from Leeson's trading would come to 827 million pounds, around 1.3 billion dollars.
+It was twice the bank's available capital.
+A single trader, in a single office, had destroyed a 233-year-old institution.
+
+## ch11
+Within a week, a buyer was found.
+The Dutch bank ING agreed to take over Barings, and all of its debts.
+It paid exactly one pound.
+It then had to put in around 660 million pounds of its own money to keep the business alive.
+Most of the staff kept their jobs.
+The bank was renamed ING Barings.
+But the owners lost everything.
+The shareholders were wiped out, and so were many investors who had bought Barings bonds.
+The Baring Foundation lost the bank that had funded it for a quarter of a century.
+And members of the Baring family, who had worked at the bank for generations, lost their positions overnight.
+Meanwhile, Leeson was on the run.
+On the 2nd of March, 1995, he landed at Frankfurt airport, on his way back to Britain.
+German police were waiting for him.
+He spent almost nine months in a German prison, fighting extradition.
+He wanted to be tried in England.
+He lost.
+In November 1995, he was sent back to Singapore.
+He pleaded guilty to two charges of fraud, including deceiving the bank's auditors and cheating the exchange.
+On the 2nd of December, 1995, he was sentenced to six and a half years in prison.
+He served his time in Tanah Merah prison in Singapore.
+While he was there, his wife divorced him.
+And he was diagnosed with colon cancer.
+He was released in July 1999, after serving around four years.
+In London, the post mortems began.
+The Bank of England's own investigation found that the collapse was caused by unauthorised trading, and made possible by a failure of management and controls at every level.
+Barings' managers did not understand what Leeson was doing.
+They did not ask.
+They sent him hundreds of millions of pounds without checking where it was going.
+They were warned that he controlled his own back office, and they did nothing about it.
+Several former Barings executives were later banned from serving as company directors.
+The Bank of England itself was criticised for failing to spot the danger.
+And around the world, regulators rewrote their rules.
+The separation of trading and settlement, the very control that was missing in Singapore, became a basic requirement in banks everywhere.
+Leeson's story became a book, and then a film.
+In 1999, the actor Ewan McGregor played him in the movie Rogue Trader.
+The phrase rogue trader entered everyday language.
+And Barings became the example that every banking textbook would use for decades.
+A case study in how a single point of failure can bring down an entire institution.
+
+## ch12
+So what is left of Barings today?
+More than you might expect.
+The collapse of 1995 did not erase the name.
+It simply changed who owned it.
+ING kept the business for several years, then gradually sold it off in pieces.
+The asset management arm was sold in 2005 to the American insurer MassMutual.
+And in 2016, MassMutual merged its investment businesses under one name.
+They chose Barings.
+Today, Barings is a global investment firm, managing hundreds of billions of dollars for clients around the world.
+The name that was supposedly destroyed in 1995 survives, on the door of a company that has almost nothing to do with the family that founded it.
+The Baring Foundation survives too, still funding charities across Britain, with its own independent endowment.
+The archive of the old bank, more than two centuries of letters, ledgers and loan agreements, is preserved in London.
+In it you can still read the correspondence about Louisiana, the French reparations and the Argentine crisis.
+Nick Leeson eventually moved to Ireland.
+For a time, he was the chief executive of a football club, Galway United.
+Today, he gives talks to banks and businesses, about risk, and about what he did.
+He has said many times that he was not trying to steal money.
+He was trying to hide a mistake.
+And every time he tried to fix it, he made it bigger.
+Each new lie required a bigger trade.
+Each bigger trade created a bigger hole.
+That is perhaps the most disturbing part of the story.
+Barings was not brought down by a criminal genius.
+It was brought down by an ordinary young man who made a small error, lied about it, and was never stopped.
+The bank survived wars, revolutions and an empire's end.
+It survived the Argentine crisis of 1890 because it held assets that had real value, and because the City believed it was too important to lose.
+In 1995, it held nothing but bets.
+And the City decided that no bank, however old, was too important to fail.
+Sir Francis Baring built his firm on a single idea.
+That trust was the product.
+Every letter of credit, every loan, every bond carried the weight of the Baring name, because people believed that somebody at Barings had checked.
+For 233 years, somebody had.
+And then, for three years in Singapore, nobody did.
+The old building in Bishopsgate is gone now.
+The trading floor of SIMEX has gone silent, replaced by screens.
+But account 88888 is still remembered in every bank in the world.
+Not as a number.
+As a warning.
+
+## outro
+If you enjoyed this story, subscribe to the channel, and tap the bell, so you don't miss the next one.
+Thank you for watching.

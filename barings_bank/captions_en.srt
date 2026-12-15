@@ -1,0 +1,1831 @@
+1
+00:00:01,000 --> 00:00:09,901
+On the morning of Monday, the 27th of February, 1995, the oldest merchant bank in Britain did not open its doors.
+
+2
+00:00:10,451 --> 00:00:17,162
+For 233 years, Barings had financed kings, empires and entire nations.
+
+3
+00:00:17,712 --> 00:00:21,392
+It had paid for the United States to double in size.
+
+4
+00:00:21,942 --> 00:00:27,406
+It had lent the money that sent a defeated Napoleonic France back onto its feet.
+
+5
+00:00:27,956 --> 00:00:32,645
+A French prime minister once called it the sixth great power in Europe.
+
+6
+00:00:33,195 --> 00:00:35,959
+Over a single weekend, it was gone.
+
+7
+00:00:36,509 --> 00:00:42,247
+Not because of a war, or a revolution, or a crash on the London Stock Exchange.
+
+8
+00:00:42,797 --> 00:00:50,846
+It was brought down by one man, 28 years old, sitting at a desk in Singapore, six thousand miles from head office.
+
+9
+00:00:51,396 --> 00:01:00,735
+He had hidden his losses inside a single account, number 88888, chosen because eight is a lucky number in Chinese culture.
+
+10
+00:01:01,285 --> 00:01:07,957
+By the time anyone opened it, the account held a hole of 827 million pounds.
+
+11
+00:01:08,507 --> 00:01:11,495
+More than the entire capital of the bank.
+
+12
+00:01:12,045 --> 00:01:17,059
+And when Barings was finally sold, the price was exactly one pound.
+
+13
+00:01:17,609 --> 00:01:24,411
+This is the story of how a wool merchant's family from Exeter built the most powerful bank in the world.
+
+14
+00:01:24,961 --> 00:01:27,626
+How it nearly died once, and was saved.
+
+15
+00:01:28,176 --> 00:01:32,365
+And how, a century later, nobody was there to save it again.
+
+16
+00:01:33,315 --> 00:01:36,089
+The rise and fall of Barings Bank.
+
+17
+00:01:42,589 --> 00:01:48,720
+To understand Barings, you have to start not in London, but in Bremen, in northern Germany.
+
+18
+00:01:49,270 --> 00:01:58,328
+In 1717, a young man named Johann Baring, the son of a Lutheran pastor, arrived in the English city of Exeter.
+
+19
+00:01:58,878 --> 00:02:01,563
+He was there to learn the cloth trade.
+
+20
+00:02:02,113 --> 00:02:06,458
+Exeter at the time was one of the great wool towns of England.
+
+21
+00:02:07,008 --> 00:02:14,247
+Serge cloth woven in the villages of Devon was shipped from its quays to Holland, to Portugal and to Spain.
+
+22
+00:02:14,797 --> 00:02:16,991
+Johann learned the business quickly.
+
+23
+00:02:17,541 --> 00:02:27,122
+He anglicised his name to John, became a naturalised Englishman, and married Elizabeth Vowler, the daughter of a wealthy Exeter grocer.
+
+24
+00:02:27,672 --> 00:02:29,796
+Her dowry gave him capital.
+
+25
+00:02:30,346 --> 00:02:33,391
+His German connections gave him markets.
+
+26
+00:02:33,941 --> 00:02:40,027
+Within a few years, John Baring was one of the most successful cloth merchants in the West Country.
+
+27
+00:02:40,577 --> 00:02:45,852
+He bought land outside the city, built a house, and raised a family of sons.
+
+28
+00:02:46,402 --> 00:02:51,608
+When he died in 1748, his widow Elizabeth took over the business.
+
+29
+00:02:52,158 --> 00:02:59,820
+She ran it for years, shrewdly and quietly, in an age when a woman running a merchant house was almost unheard of.
+
+30
+00:03:00,370 --> 00:03:04,754
+And she made sure her sons were trained in commerce, not in leisure.
+
+31
+00:03:05,304 --> 00:03:07,804
+Two of those sons would found the bank.
+
+32
+00:03:08,354 --> 00:03:12,843
+The elder, John, stayed in Exeter and ran the family's trade there.
+
+33
+00:03:13,394 --> 00:03:16,416
+The younger, Francis, was sent to London.
+
+34
+00:03:16,966 --> 00:03:21,364
+Francis Baring had a problem that might have finished a lesser career.
+
+35
+00:03:21,914 --> 00:03:23,764
+He was partially deaf.
+
+36
+00:03:24,314 --> 00:03:33,092
+He struggled to follow conversation in crowded rooms, which in the business world of the eighteenth century was where every deal was done.
+
+37
+00:03:33,642 --> 00:03:36,748
+So he compensated in the only way he could.
+
+38
+00:03:37,298 --> 00:03:38,925
+He read everything.
+
+39
+00:03:39,475 --> 00:03:47,354
+He studied accounts, shipping lists, exchange rates and correspondence with an intensity that unsettled the men around him.
+
+40
+00:03:47,904 --> 00:03:56,394
+In 1762, at the age of 22, Francis and his brother John opened a merchant house in the City of London.
+
+41
+00:03:56,944 --> 00:04:00,576
+They called it John and Francis Baring and Company.
+
+42
+00:04:01,126 --> 00:04:02,936
+It was a modest firm.
+
+43
+00:04:03,486 --> 00:04:12,072
+It bought and sold goods on commission, cloth, timber, dyes and grain, and it financed the voyages of the ships that carried them.
+
+44
+00:04:12,622 --> 00:04:18,986
+In those early years, there was nothing about it that suggested it would one day finance nations.
+
+45
+00:04:19,536 --> 00:04:24,586
+But Francis understood something that most merchants of his time did not.
+
+46
+00:04:25,136 --> 00:04:28,486
+The real profit in trade was not in the goods.
+
+47
+00:04:29,036 --> 00:04:32,029
+It was in the money that moved underneath them.
+
+48
+00:04:32,579 --> 00:04:35,943
+Every cargo that crossed the ocean needed credit.
+
+49
+00:04:36,493 --> 00:04:41,972
+Every merchant waiting months for payment needed someone to trust him in the meantime.
+
+50
+00:04:42,522 --> 00:04:50,984
+A firm that could be trusted, and that could judge who else could be trusted, could earn a fee on almost every transaction in the world.
+
+51
+00:04:51,534 --> 00:04:54,282
+Trust, in other words, was the product.
+
+52
+00:04:54,832 --> 00:04:58,921
+It was a lesson the family would remember for two hundred years.
+
+53
+00:04:59,471 --> 00:05:01,792
+And, at the very end, forget.
+
+54
+00:05:02,342 --> 00:05:05,554
+And Francis Baring set out to manufacture it.
+
+55
+00:05:10,454 --> 00:05:16,663
+By the 1770s, Barings was trading across Europe and into the American colonies.
+
+56
+00:05:17,213 --> 00:05:27,214
+When those colonies rebelled against Britain, Francis kept his ties with American merchants open, quietly, carefully, across the lines of war.
+
+57
+00:05:27,764 --> 00:05:31,178
+It was a habit that would make the family a fortune.
+
+58
+00:05:31,728 --> 00:05:39,138
+Francis became a director of the East India Company in 1779, and later its chairman.
+
+59
+00:05:39,688 --> 00:05:42,482
+He was consulted by prime ministers.
+
+60
+00:05:43,032 --> 00:05:47,586
+William Pitt the Younger asked his advice on finance and trade.
+
+61
+00:05:48,136 --> 00:05:52,654
+In 1793, King George the Third made him a baronet.
+
+62
+00:05:53,204 --> 00:06:00,637
+The deaf boy from Exeter was now Sir Francis Baring, one of the most respected men in the City of London.
+
+63
+00:06:01,187 --> 00:06:05,545
+But his greatest deal was still to come, and it would be made by his son.
+
+64
+00:06:06,095 --> 00:06:12,130
+Alexander Baring was sent to America in the 1790s to learn the business there.
+
+65
+00:06:12,680 --> 00:06:21,942
+He bought enormous tracts of land in Maine, and he married Anne Louisa Bingham, the daughter of one of the richest men in the United States.
+
+66
+00:06:22,492 --> 00:06:27,881
+Through her family, the Barings were connected to the very top of American politics.
+
+67
+00:06:28,431 --> 00:06:33,459
+In 1803, that connection paid off in a way nobody could have imagined.
+
+68
+00:06:34,009 --> 00:06:37,578
+Napoleon Bonaparte needed money for his wars.
+
+69
+00:06:38,128 --> 00:06:42,326
+The United States wanted to buy the port of New Orleans.
+
+70
+00:06:42,876 --> 00:06:48,287
+Instead, Napoleon offered to sell them the entire territory of Louisiana.
+
+71
+00:06:48,837 --> 00:06:56,151
+More than 800,000 square miles of land, stretching from the Mississippi River to the Rocky Mountains.
+
+72
+00:06:56,701 --> 00:06:59,381
+The price was 15 million dollars.
+
+73
+00:06:59,931 --> 00:07:04,211
+The young American republic did not have 15 million dollars.
+
+74
+00:07:04,761 --> 00:07:09,557
+So Barings, together with Hope and Company of Amsterdam, found the money.
+
+75
+00:07:10,107 --> 00:07:14,126
+They bought American government bonds, and paid France in cash.
+
+76
+00:07:14,676 --> 00:07:17,054
+There was just one complication.
+
+77
+00:07:17,604 --> 00:07:22,417
+Within weeks of the treaty being signed, Britain and France were at war again.
+
+78
+00:07:22,967 --> 00:07:29,285
+A British bank was, in effect, sending money to Napoleon, the enemy of its own country.
+
+79
+00:07:29,835 --> 00:07:32,493
+The British government looked the other way.
+
+80
+00:07:33,043 --> 00:07:41,014
+Some historians believe it even approved, on the reasoning that it was better for Louisiana to be American than French.
+
+81
+00:07:41,564 --> 00:07:43,759
+Either way, the deal went through.
+
+82
+00:07:44,309 --> 00:07:47,681
+The United States doubled in size overnight.
+
+83
+00:07:48,231 --> 00:07:54,211
+And the money that made it possible had been arranged in a counting house in the City of London.
+
+84
+00:07:54,761 --> 00:08:01,292
+When the Napoleonic Wars ended in 1815, Barings found itself at the centre of the peace.
+
+85
+00:08:01,842 --> 00:08:10,301
+France had been ordered to pay enormous reparations to the allies, and foreign troops would occupy French soil until they were paid.
+
+86
+00:08:10,851 --> 00:08:13,084
+France could not raise the money.
+
+87
+00:08:13,634 --> 00:08:24,539
+So in 1817 and 1818, Barings and Hope arranged a series of loans that allowed France to pay, and the occupying armies to go home.
+
+88
+00:08:25,089 --> 00:08:29,914
+It was one of the largest financial operations the world had ever seen.
+
+89
+00:08:30,464 --> 00:08:38,465
+And it led the French prime minister, the Duc de Richelieu, to make a remark that would follow the bank for the rest of its life.
+
+90
+00:08:39,015 --> 00:08:42,099
+There are six great powers in Europe, he said.
+
+91
+00:08:42,649 --> 00:08:46,922
+England, France, Prussia, Austria, Russia, and Baring Brothers.
+
+92
+00:08:47,472 --> 00:08:50,188
+Sir Francis did not live to hear it.
+
+93
+00:08:50,738 --> 00:08:56,204
+He died in 1810, leaving one of the largest private fortunes in Britain.
+
+94
+00:08:56,754 --> 00:09:02,190
+But the firm, now called Baring Brothers and Company, was only just getting started.
+
+95
+00:09:07,090 --> 00:09:11,422
+For most of the nineteenth century, Barings was a bank to the world.
+
+96
+00:09:11,972 --> 00:09:16,271
+Its letters of credit were accepted from Boston to Calcutta.
+
+97
+00:09:16,821 --> 00:09:22,831
+It financed cotton from the American South, tea from China and wheat from the Russian steppe.
+
+98
+00:09:23,381 --> 00:09:31,135
+It raised loans for governments in Europe and in the Americas, and for the railways and canals that were transforming them.
+
+99
+00:09:31,685 --> 00:09:37,179
+Alexander Baring became one of the most influential men in British politics.
+
+100
+00:09:37,729 --> 00:09:41,344
+In 1835, he was made Lord Ashburton.
+
+101
+00:09:41,894 --> 00:09:51,291
+In 1842, he was sent to Washington to settle a long and dangerous border dispute between the United States and British Canada.
+
+102
+00:09:51,841 --> 00:09:59,898
+The agreement he signed, the Webster Ashburton Treaty, fixed the border between Maine and New Brunswick that still exists today.
+
+103
+00:10:00,448 --> 00:10:04,960
+A banker had redrawn the map of North America, for the second time.
+
+104
+00:10:05,510 --> 00:10:10,136
+The firm itself was run by a remarkable series of partners.
+
+105
+00:10:10,686 --> 00:10:13,978
+One of them, Joshua Bates, was not even British.
+
+106
+00:10:14,528 --> 00:10:21,483
+He was an American from Massachusetts, and he became the senior partner of the most powerful bank in London.
+
+107
+00:10:22,033 --> 00:10:24,748
+Bates was cautious and meticulous.
+
+108
+00:10:25,298 --> 00:10:30,874
+He kept a private diary in which he recorded his worries about every risky loan.
+
+109
+00:10:31,424 --> 00:10:37,634
+Under him, and under Thomas Baring after him, the bank grew steadily, and above all, safely.
+
+110
+00:10:38,184 --> 00:10:42,557
+Barings had a reputation that was almost impossible to buy.
+
+111
+00:10:43,107 --> 00:10:45,411
+It did not chase every deal.
+
+112
+00:10:45,961 --> 00:10:47,865
+It turned business away.
+
+113
+00:10:48,415 --> 00:10:54,510
+And because it was known to turn business away, everything it did accept carried the weight of its name.
+
+114
+00:10:55,060 --> 00:10:59,723
+In the second half of the century, leadership passed to a new generation.
+
+115
+00:11:00,273 --> 00:11:06,145
+Edward Charles Baring, known as Ned, became senior partner in 1873.
+
+116
+00:11:06,695 --> 00:11:09,528
+He was ambitious, charming and restless.
+
+117
+00:11:10,078 --> 00:11:14,401
+In 1885 he was made a peer, Lord Revelstoke.
+
+118
+00:11:14,951 --> 00:11:16,920
+He lived on a grand scale.
+
+119
+00:11:17,470 --> 00:11:24,769
+A town house in Mayfair, a country estate in Devon, a collection of paintings and furniture fit for a duke.
+
+120
+00:11:25,319 --> 00:11:28,788
+And he wanted the bank to grow as grandly as he lived.
+
+121
+00:11:29,338 --> 00:11:35,509
+In 1886, Barings handled one of the most famous share issues in British history.
+
+122
+00:11:36,059 --> 00:11:42,434
+The Dublin brewery of Arthur Guinness, Son and Company was being turned into a public company.
+
+123
+00:11:42,984 --> 00:11:45,258
+Barings managed the offering.
+
+124
+00:11:45,808 --> 00:11:54,678
+Demand was so overwhelming that crowds gathered outside the bank's door in Bishopsgate, and the police had to be called to control them.
+
+125
+00:11:55,228 --> 00:11:58,458
+The shares were subscribed many times over.
+
+126
+00:11:59,008 --> 00:12:02,941
+Under Lord Revelstoke, Barings seemed to be unstoppable.
+
+127
+00:12:03,491 --> 00:12:08,319
+Which is exactly when it started to take on risks it did not understand.
+
+128
+00:12:13,219 --> 00:12:14,951
+The risk had a name.
+
+129
+00:12:15,501 --> 00:12:16,879
+Argentina.
+
+130
+00:12:17,429 --> 00:12:22,766
+In the 1880s, Argentina was one of the great boom stories of the world.
+
+131
+00:12:23,316 --> 00:12:26,114
+Its pampas could feed half of Europe.
+
+132
+00:12:26,664 --> 00:12:29,408
+Railways were spreading across the plains.
+
+133
+00:12:29,958 --> 00:12:32,952
+Immigrants were pouring in from Italy and Spain.
+
+134
+00:12:33,502 --> 00:12:40,696
+And British investors, hungry for higher returns than they could earn at home, were pouring their money in after them.
+
+135
+00:12:41,246 --> 00:12:44,515
+Barings had a long history with Argentina.
+
+136
+00:12:45,065 --> 00:12:50,151
+It had arranged the country's first foreign loan back in 1824.
+
+137
+00:12:50,701 --> 00:12:54,990
+That loan had defaulted, and it had taken decades to recover.
+
+138
+00:12:55,540 --> 00:12:59,285
+But by the 1880s, that lesson had been forgotten.
+
+139
+00:12:59,835 --> 00:13:06,527
+Under Lord Revelstoke, Barings became the leading issuer of Argentine securities in London.
+
+140
+00:13:07,077 --> 00:13:11,728
+Government bonds, railway shares, provincial loans, mortgage bonds.
+
+141
+00:13:12,278 --> 00:13:17,150
+It underwrote them, which meant it promised to buy whatever the public did not.
+
+142
+00:13:17,700 --> 00:13:20,366
+For a while, the public bought everything.
+
+143
+00:13:20,916 --> 00:13:32,661
+Then, in 1888, Barings agreed to underwrite a loan for a company that was going to build a water supply and drainage system for the city of Buenos Aires.
+
+144
+00:13:33,211 --> 00:13:36,384
+It was a huge commitment, millions of pounds.
+
+145
+00:13:36,934 --> 00:13:40,027
+And for the first time, the public would not buy.
+
+146
+00:13:40,577 --> 00:13:46,713
+Investors had started to notice that the Argentine boom was built on borrowed money.
+
+147
+00:13:47,263 --> 00:13:50,306
+The government was spending far more than it earned.
+
+148
+00:13:50,856 --> 00:13:52,919
+Its currency was falling.
+
+149
+00:13:53,469 --> 00:13:55,525
+Inflation was rising.
+
+150
+00:13:56,075 --> 00:13:59,152
+Barings was left holding the bonds itself.
+
+151
+00:13:59,702 --> 00:14:04,239
+And then, in July 1890, Buenos Aires exploded.
+
+152
+00:14:04,789 --> 00:14:10,359
+An armed uprising, known as the Revolution of the Park, broke out in the capital.
+
+153
+00:14:10,909 --> 00:14:13,409
+Hundreds were killed in the fighting.
+
+154
+00:14:13,959 --> 00:14:18,509
+The revolt failed, but the president was forced to resign within weeks.
+
+155
+00:14:19,059 --> 00:14:22,749
+Argentine bonds collapsed on the London market.
+
+156
+00:14:23,299 --> 00:14:30,562
+And Barings, the most trusted name in the City, was suddenly sitting on a mountain of paper that nobody wanted.
+
+157
+00:14:31,112 --> 00:14:34,620
+Its liabilities were more than 20 million pounds.
+
+158
+00:14:35,170 --> 00:14:36,775
+It could not pay them.
+
+159
+00:14:41,675 --> 00:14:47,721
+In November 1890, Lord Revelstoke went to see the Governor of the Bank of England.
+
+160
+00:14:48,271 --> 00:14:52,702
+The Governor was William Lidderdale, a calm, unflashy Scot.
+
+161
+00:14:53,252 --> 00:14:56,243
+What Revelstoke told him was terrifying.
+
+162
+00:14:56,793 --> 00:14:59,895
+If Barings failed, it would not fail alone.
+
+163
+00:15:00,445 --> 00:15:03,021
+Hundreds of firms held its bills.
+
+164
+00:15:03,571 --> 00:15:06,409
+Banks across London relied on them.
+
+165
+00:15:06,959 --> 00:15:14,943
+A collapse of Barings would mean a panic in the City, and quite possibly the collapse of the entire British credit system.
+
+166
+00:15:15,493 --> 00:15:19,126
+Lidderdale moved quickly, and in complete secrecy.
+
+167
+00:15:19,676 --> 00:15:28,482
+He made sure the Bank of England had enough gold to survive a panic, borrowing millions from the Bank of France and the Russian government.
+
+168
+00:15:29,032 --> 00:15:33,436
+He went to the Chancellor of the Exchequer and to the Prime Minister.
+
+169
+00:15:33,986 --> 00:15:40,267
+The government refused to put in public money, but it agreed to share any losses for a short time.
+
+170
+00:15:40,817 --> 00:15:46,501
+And then, on Saturday, the 15th of November, Lidderdale did something remarkable.
+
+171
+00:15:47,051 --> 00:15:55,403
+He called the heads of the great London banks and finance houses into his office and asked them to guarantee Barings' debts.
+
+172
+00:15:55,953 --> 00:16:00,117
+The Bank of England put in the first million pounds itself.
+
+173
+00:16:00,667 --> 00:16:04,574
+The Rothschilds, Barings' great rivals, put in theirs.
+
+174
+00:16:05,124 --> 00:16:07,526
+One by one, the others followed.
+
+175
+00:16:08,076 --> 00:16:13,071
+By the end of the day, the guarantee fund stood at around 10 million pounds.
+
+176
+00:16:13,621 --> 00:16:17,351
+Within days it had risen to more than 17 million.
+
+177
+00:16:17,901 --> 00:16:25,471
+On Monday morning, the City learned that Barings had been in trouble, and that it had already been rescued, in the same breath.
+
+178
+00:16:26,021 --> 00:16:27,598
+There was no panic.
+
+179
+00:16:28,148 --> 00:16:32,391
+It became one of the most famous rescues in the history of banking.
+
+180
+00:16:32,941 --> 00:16:36,288
+But for the Baring family, the cost was enormous.
+
+181
+00:16:36,838 --> 00:16:39,193
+The old partnership was wound up.
+
+182
+00:16:39,743 --> 00:16:46,947
+A new company, Baring Brothers and Company Limited, was formed with fresh capital to carry on the business.
+
+183
+00:16:47,497 --> 00:16:49,909
+Lord Revelstoke was ruined.
+
+184
+00:16:50,459 --> 00:16:52,801
+His country estate was sold.
+
+185
+00:16:53,351 --> 00:16:57,493
+His paintings, his furniture and his silver went to auction.
+
+186
+00:16:58,043 --> 00:17:05,522
+He lived the rest of his life in comparatively modest circumstances, and died in 1897.
+
+187
+00:17:06,072 --> 00:17:11,708
+And yet, within a few years, every penny guaranteed by the other banks had been repaid.
+
+188
+00:17:12,258 --> 00:17:14,641
+Not one guarantor lost money.
+
+189
+00:17:15,191 --> 00:17:19,037
+The lesson the City took from 1890 was simple.
+
+190
+00:17:19,587 --> 00:17:22,108
+Barings was too important to fail.
+
+191
+00:17:22,658 --> 00:17:25,286
+Someone would always be there to catch it.
+
+192
+00:17:25,836 --> 00:17:29,629
+A hundred years later, that lesson would turn out to be wrong.
+
+193
+00:17:34,529 --> 00:17:41,828
+The man who rebuilt Barings after the crisis was John Baring, the son of the ruined Lord Revelstoke.
+
+194
+00:17:42,378 --> 00:17:47,267
+He inherited his father's title, and none of his father's appetite for risk.
+
+195
+00:17:47,817 --> 00:17:53,234
+Under him, the bank became quieter, more cautious, and more respectable than ever.
+
+196
+00:17:53,784 --> 00:17:56,135
+It returned to what it did best.
+
+197
+00:17:56,685 --> 00:18:03,263
+Financing trade, raising loans for governments, and advising the most powerful people in the country.
+
+198
+00:18:03,813 --> 00:18:07,540
+It counted the British royal family among its clients.
+
+199
+00:18:08,090 --> 00:18:12,401
+It advised companies on their share issues and their takeovers.
+
+200
+00:18:12,951 --> 00:18:21,411
+Through two world wars, through the Great Depression and through the slow end of the British Empire, Barings survived by being careful.
+
+201
+00:18:21,961 --> 00:18:24,905
+It never became the biggest bank in London.
+
+202
+00:18:25,455 --> 00:18:27,039
+It did not need to.
+
+203
+00:18:27,589 --> 00:18:31,402
+It was the oldest, the most discreet and the most trusted.
+
+204
+00:18:31,952 --> 00:18:38,853
+In 1969, the family placed ownership of the bank into a charity, the Baring Foundation.
+
+205
+00:18:39,403 --> 00:18:43,513
+The profits of the bank would fund good causes across Britain.
+
+206
+00:18:44,063 --> 00:18:46,535
+It seemed like the perfect arrangement.
+
+207
+00:18:47,085 --> 00:18:52,007
+A bank that existed not to make a few people rich, but to serve the country.
+
+208
+00:18:52,557 --> 00:18:57,125
+But by the 1980s, the City of London was changing around it.
+
+209
+00:18:57,675 --> 00:19:02,446
+In 1986, the Big Bang deregulated the London markets.
+
+210
+00:19:02,996 --> 00:19:07,910
+American and Japanese giants arrived with vast amounts of capital.
+
+211
+00:19:08,460 --> 00:19:12,131
+Old family firms were swallowed up one after another.
+
+212
+00:19:12,681 --> 00:19:15,295
+Barings did not want to be swallowed.
+
+213
+00:19:15,845 --> 00:19:17,756
+So it looked for a way to grow.
+
+214
+00:19:18,306 --> 00:19:20,305
+It found one in Asia.
+
+215
+00:19:20,855 --> 00:19:29,337
+In 1984, Barings had hired a stockbroker named Christopher Heath and his team, who specialised in Japanese shares.
+
+216
+00:19:29,887 --> 00:19:35,395
+Japan was in the middle of the greatest stock market boom of the twentieth century.
+
+217
+00:19:35,945 --> 00:19:41,861
+Heath's business, Baring Securities, made money at a pace the old bank had never seen.
+
+218
+00:19:42,411 --> 00:19:46,530
+For a few years, it earned more than the rest of Barings put together.
+
+219
+00:19:47,080 --> 00:19:52,259
+Heath himself was, at one point, among the highest paid people in Britain.
+
+220
+00:19:52,809 --> 00:20:00,121
+The traditional bankers in Bishopsgate looked at the securities people with a mixture of suspicion and envy.
+
+221
+00:20:00,671 --> 00:20:03,674
+They did not really understand what they did.
+
+222
+00:20:04,224 --> 00:20:06,134
+But they liked the profits.
+
+223
+00:20:06,684 --> 00:20:10,500
+Then, in 1990, the Japanese bubble burst.
+
+224
+00:20:11,050 --> 00:20:16,275
+The Nikkei index lost almost 40 percent of its value in a single year.
+
+225
+00:20:16,825 --> 00:20:22,874
+Baring Securities started losing money, and in 1993, Heath was pushed out.
+
+226
+00:20:23,424 --> 00:20:27,326
+The securities business was merged with the old bank.
+
+227
+00:20:27,876 --> 00:20:36,709
+And men who had spent their careers advising on takeovers were put in charge of trading operations in markets they had never worked in.
+
+228
+00:20:37,259 --> 00:20:48,290
+In 1993, the chairman of Barings, Peter Baring, told the Bank of England that it was not actually terribly difficult to make money in the securities business.
+
+229
+00:20:48,840 --> 00:20:51,788
+It was a remark that would come back to haunt him.
+
+230
+00:20:52,338 --> 00:20:59,163
+Because by then, in an office in Singapore, a young man was proving exactly how difficult it was.
+
+231
+00:21:04,063 --> 00:21:09,885
+Nicholas Leeson was born in 1967 in Watford, just outside London.
+
+232
+00:21:10,435 --> 00:21:12,612
+His father was a plasterer.
+
+233
+00:21:13,162 --> 00:21:17,096
+His family was working class, and money was always tight.
+
+234
+00:21:17,646 --> 00:21:22,397
+He did well enough at school, but he failed his final mathematics exam.
+
+235
+00:21:22,947 --> 00:21:25,813
+University was never on the cards.
+
+236
+00:21:26,363 --> 00:21:30,772
+At 18, he got a job as a clerk at Coutts, the private bank.
+
+237
+00:21:31,322 --> 00:21:41,862
+Later, he moved to the American bank Morgan Stanley, working in the back office, the department that processes and settles trades after they have been made.
+
+238
+00:21:42,412 --> 00:21:44,365
+It was not glamorous work.
+
+239
+00:21:44,915 --> 00:21:48,114
+But it taught him how the plumbing of a bank worked.
+
+240
+00:21:48,664 --> 00:21:53,637
+How trades were recorded, how money moved, and where nobody ever looked.
+
+241
+00:21:54,187 --> 00:21:57,406
+In 1989, he joined Barings.
+
+242
+00:21:57,956 --> 00:22:04,338
+His first big assignment was in Jakarta, Indonesia, where the bank had a mess on its hands.
+
+243
+00:22:04,888 --> 00:22:11,470
+A huge pile of share certificates had gone unprocessed, worth around 100 million pounds.
+
+244
+00:22:12,020 --> 00:22:13,844
+Leeson sorted it out.
+
+245
+00:22:14,394 --> 00:22:16,357
+His bosses were impressed.
+
+246
+00:22:16,907 --> 00:22:21,101
+He was hard working, confident, and willing to go anywhere.
+
+247
+00:22:21,651 --> 00:22:26,444
+In Jakarta, he also met a Barings colleague named Lisa Sims.
+
+248
+00:22:26,994 --> 00:22:29,554
+They married in 1991.
+
+249
+00:22:30,104 --> 00:22:33,708
+The following year, Barings sent Leeson to Singapore.
+
+250
+00:22:34,258 --> 00:22:43,680
+His job was to set up and run a new operation trading futures on the Singapore International Monetary Exchange, known as SIMEX.
+
+251
+00:22:44,230 --> 00:22:49,843
+Futures are contracts to buy or sell something at a fixed price on a future date.
+
+252
+00:22:50,393 --> 00:22:59,640
+On SIMEX, the most popular contracts were tied to the Nikkei 225, the main index of the Japanese stock market.
+
+253
+00:23:00,190 --> 00:23:04,366
+Barings wanted to use them for a strategy called arbitrage.
+
+254
+00:23:04,916 --> 00:23:09,588
+The same Nikkei contracts traded in both Singapore and Osaka.
+
+255
+00:23:10,138 --> 00:23:13,739
+Occasionally, their prices drifted slightly apart.
+
+256
+00:23:14,289 --> 00:23:19,758
+A trader could buy in one market and sell in the other, and pocket the tiny difference.
+
+257
+00:23:20,308 --> 00:23:22,896
+It was supposed to be almost risk free.
+
+258
+00:23:23,446 --> 00:23:26,097
+The profits on each trade were small.
+
+259
+00:23:26,647 --> 00:23:32,995
+But done thousands of times, with the bank's capital behind it, they could add up to a steady income.
+
+260
+00:23:33,545 --> 00:23:39,393
+Crucially, the strategy never required a trader to bet on which way the market was going.
+
+261
+00:23:39,943 --> 00:23:45,210
+If Leeson had stuck to it, Barings would have earned modest, boring profits for years.
+
+262
+00:23:45,760 --> 00:23:50,529
+Leeson arrived in Singapore in the spring of 1992.
+
+263
+00:23:51,079 --> 00:23:53,098
+He was 25 years old.
+
+264
+00:23:53,648 --> 00:23:58,444
+And because the operation was small, Barings gave him two jobs at once.
+
+265
+00:23:58,994 --> 00:24:02,443
+He was the head trader on the floor of the exchange.
+
+266
+00:24:02,993 --> 00:24:09,434
+And he was also in charge of the back office, the department that recorded and checked his own trades.
+
+267
+00:24:09,984 --> 00:24:13,902
+In any bank, those two jobs are kept apart for a reason.
+
+268
+00:24:14,452 --> 00:24:18,705
+The person who makes the bets should never be the person who checks them.
+
+269
+00:24:19,255 --> 00:24:22,543
+At Barings Singapore, they were the same person.
+
+270
+00:24:27,443 --> 00:24:31,497
+The trading floor of SIMEX was loud, crowded and fast.
+
+271
+00:24:32,047 --> 00:24:37,539
+Traders in brightly coloured jackets shouted orders and signalled with their hands.
+
+272
+00:24:38,089 --> 00:24:40,429
+Mistakes happened every day.
+
+273
+00:24:40,979 --> 00:24:45,869
+In July 1992, one of them happened on Leeson's team.
+
+274
+00:24:46,419 --> 00:24:50,161
+A young trader sold contracts when she should have bought them.
+
+275
+00:24:50,711 --> 00:24:53,777
+The loss was around 20,000 pounds.
+
+276
+00:24:54,327 --> 00:24:58,089
+Under the rules, the mistake should have been reported to London.
+
+277
+00:24:58,639 --> 00:25:00,619
+Instead, Leeson hid it.
+
+278
+00:25:01,169 --> 00:25:09,413
+He put the loss into an error account, a special account normally used to hold small mistakes until they could be corrected.
+
+279
+00:25:09,963 --> 00:25:13,051
+The account number was 88888.
+
+280
+00:25:13,601 --> 00:25:16,374
+Then he did something far more dangerous.
+
+281
+00:25:16,924 --> 00:25:22,944
+He told the computer system not to include that account in the reports that went to London.
+
+282
+00:25:23,494 --> 00:25:27,378
+Account 88888 had become invisible.
+
+283
+00:25:27,928 --> 00:25:32,239
+And Leeson had discovered that he could make losses disappear.
+
+284
+00:25:32,789 --> 00:25:38,465
+He began trading on his own account, well beyond anything he was authorised to do.
+
+285
+00:25:39,015 --> 00:25:42,980
+When his bets lost, the losses went into 88888.
+
+286
+00:25:43,530 --> 00:25:48,393
+When they won, he used the profits to make his official trading look brilliant.
+
+287
+00:25:48,943 --> 00:25:56,032
+At the end of 1992, the hidden losses in 88888 were around two million pounds.
+
+288
+00:25:56,582 --> 00:26:00,544
+By the end of 1993, they were more than 20 million.
+
+289
+00:26:01,094 --> 00:26:07,038
+And yet, on paper, Leeson was one of the most profitable traders in the entire bank.
+
+290
+00:26:07,588 --> 00:26:12,416
+His reported profits were so large that he was celebrated in London.
+
+291
+00:26:12,966 --> 00:26:16,207
+He was described inside the bank as a star.
+
+292
+00:26:16,757 --> 00:26:24,492
+In 1993, his desk in Singapore appeared to earn a significant share of Barings' total profits.
+
+293
+00:26:25,042 --> 00:26:29,448
+He was expecting a bonus worth hundreds of thousands of pounds.
+
+294
+00:26:29,998 --> 00:26:37,350
+Nobody asked how a strategy that was supposed to be almost risk free could produce such enormous returns.
+
+295
+00:26:37,900 --> 00:26:45,883
+Futures exchanges require traders to put up money as a deposit against their positions, known as margin.
+
+296
+00:26:46,433 --> 00:26:51,342
+As Leeson's hidden positions grew, so did the margin SIMEX demanded.
+
+297
+00:26:51,892 --> 00:26:54,679
+And that money had to come from London.
+
+298
+00:26:55,229 --> 00:27:01,262
+Week after week, Barings head office wired funds to Singapore to cover the deposits.
+
+299
+00:27:01,812 --> 00:27:05,954
+Eventually, the total ran to hundreds of millions of pounds.
+
+300
+00:27:06,504 --> 00:27:10,377
+Leeson explained it away as money owed by clients.
+
+301
+00:27:10,927 --> 00:27:13,580
+London accepted the explanations.
+
+302
+00:27:14,130 --> 00:27:17,766
+They did not understand the business well enough to question them.
+
+303
+00:27:18,316 --> 00:27:24,538
+In August 1994, an internal audit of the Singapore office was carried out.
+
+304
+00:27:25,088 --> 00:27:31,612
+It warned that Leeson had too much power, and that the front office and the back office should be separated.
+
+305
+00:27:32,162 --> 00:27:35,372
+The recommendation was never put into practice.
+
+306
+00:27:35,922 --> 00:27:43,712
+By the end of 1994, the hidden losses in 88888 had reached around 200 million pounds.
+
+307
+00:27:44,262 --> 00:27:46,399
+Leeson was now desperate.
+
+308
+00:27:46,949 --> 00:27:49,237
+He needed a way to win it all back.
+
+309
+00:27:49,787 --> 00:27:52,237
+So he made the biggest bet of his life.
+
+310
+00:27:57,137 --> 00:28:03,863
+In late 1994, Leeson began selling huge numbers of options on the Nikkei index.
+
+311
+00:28:04,413 --> 00:28:07,883
+The strategy he used is known as a straddle.
+
+312
+00:28:08,433 --> 00:28:13,674
+In simple terms, he was betting that the Japanese stock market would stay calm.
+
+313
+00:28:14,224 --> 00:28:22,757
+If the Nikkei stayed close to 19,000 points, the options would expire worthless, and he would keep the premiums he had collected.
+
+314
+00:28:23,307 --> 00:28:29,226
+If the market moved sharply, in either direction, the losses could be almost unlimited.
+
+315
+00:28:29,776 --> 00:28:33,150
+It was like selling insurance against an earthquake.
+
+316
+00:28:33,700 --> 00:28:36,986
+As long as nothing happened, you collected the money.
+
+317
+00:28:37,536 --> 00:28:40,585
+If something did happen, you paid for everything.
+
+318
+00:28:41,135 --> 00:28:44,138
+For a few weeks, the market did stay calm.
+
+319
+00:28:44,688 --> 00:28:55,246
+Then, at 5:46 in the morning on the 17th of January, 1995, the ground beneath the Japanese city of Kobe began to shake.
+
+320
+00:28:55,796 --> 00:29:00,317
+The Great Hanshin earthquake had a magnitude of 6.9.
+
+321
+00:29:00,867 --> 00:29:03,639
+It lasted only around 20 seconds.
+
+322
+00:29:04,189 --> 00:29:06,603
+Entire neighbourhoods collapsed.
+
+323
+00:29:07,153 --> 00:29:10,337
+Elevated highways toppled onto their sides.
+
+324
+00:29:10,887 --> 00:29:13,616
+Fires burned across the city for days.
+
+325
+00:29:14,166 --> 00:29:19,421
+More than 6,000 people were killed, and hundreds of thousands were left homeless.
+
+326
+00:29:19,971 --> 00:29:24,369
+It was the worst disaster to strike Japan in half a century.
+
+327
+00:29:24,919 --> 00:29:29,313
+In the days that followed, the Tokyo stock market began to fall.
+
+328
+00:29:29,863 --> 00:29:33,822
+Within a week, the Nikkei had dropped below 18,000.
+
+329
+00:29:34,372 --> 00:29:39,402
+Every point it fell was money pouring out of account 88888.
+
+330
+00:29:39,952 --> 00:29:42,902
+A rational trader would have cut his losses.
+
+331
+00:29:43,452 --> 00:29:45,381
+Leeson did the opposite.
+
+332
+00:29:45,931 --> 00:29:49,949
+He started buying Nikkei futures, in enormous quantities.
+
+333
+00:29:50,499 --> 00:29:55,141
+He seemed to believe that his buying alone could push the market back up.
+
+334
+00:29:55,691 --> 00:30:00,997
+That if he bought enough, the Nikkei would recover, and his options would be safe again.
+
+335
+00:30:01,547 --> 00:30:09,691
+By February, Barings held tens of thousands of Nikkei contracts in Singapore, a position worth billions of dollars.
+
+336
+00:30:10,241 --> 00:30:15,087
+The scale was so large that other traders on the exchange noticed.
+
+337
+00:30:15,637 --> 00:30:20,060
+Rumours spread that someone at Barings was making colossal bets.
+
+338
+00:30:20,610 --> 00:30:24,153
+Some assumed Barings had a giant secret client.
+
+339
+00:30:24,703 --> 00:30:27,654
+In London, senior managers were pleased.
+
+340
+00:30:28,204 --> 00:30:30,458
+They thought the profits were real.
+
+341
+00:30:31,008 --> 00:30:37,699
+In January, SIMEX itself sent letters asking questions about account 88888.
+
+342
+00:30:38,249 --> 00:30:45,440
+In early February, Barings' auditors discovered a gap of 50 million pounds in the Singapore accounts.
+
+343
+00:30:45,990 --> 00:30:49,628
+Leeson produced a forged document to explain it.
+
+344
+00:30:50,178 --> 00:30:52,620
+For a few more weeks, the lie held.
+
+345
+00:30:53,170 --> 00:30:55,173
+But the market kept falling.
+
+346
+00:30:55,723 --> 00:30:58,162
+And each day, the hole got deeper.
+
+347
+00:31:03,062 --> 00:31:12,505
+On Thursday, the 23rd of February, 1995, Nick Leeson walked out of the Barings office in Singapore and did not come back.
+
+348
+00:31:13,055 --> 00:31:21,232
+Together with his wife Lisa, he boarded a flight to Kuala Lumpur, and from there to Kota Kinabalu, on the island of Borneo.
+
+349
+00:31:21,782 --> 00:31:24,686
+He left behind a short note of apology.
+
+350
+00:31:25,236 --> 00:31:34,764
+Two days later, on Saturday, the 25th of February, he turned 28 years old, in a beach hotel, waiting for the world to find out.
+
+351
+00:31:35,314 --> 00:31:38,491
+In Singapore, Barings staff opened the books.
+
+352
+00:31:39,041 --> 00:31:42,725
+What they found was beyond anything they had imagined.
+
+353
+00:31:43,275 --> 00:31:48,140
+Account 88888 held losses that were growing by the hour.
+
+354
+00:31:48,690 --> 00:31:53,057
+The total was far larger than the entire capital of the bank.
+
+355
+00:31:53,607 --> 00:31:59,713
+And because the positions were still open, nobody could say how large the final loss would be.
+
+356
+00:32:00,263 --> 00:32:04,312
+If the Nikkei fell further on Monday morning, it would get worse.
+
+357
+00:32:04,862 --> 00:32:09,805
+On Friday night, the chairman, Peter Baring, went to the Bank of England.
+
+358
+00:32:10,355 --> 00:32:17,564
+The Governor, Eddie George, called in the heads of Britain's biggest banks for a weekend of emergency talks.
+
+359
+00:32:18,114 --> 00:32:20,797
+It was 1890 all over again.
+
+360
+00:32:21,347 --> 00:32:23,660
+Except this time, it was not.
+
+361
+00:32:24,210 --> 00:32:29,734
+In 1890, Barings had been holding bonds that were worth something, eventually.
+
+362
+00:32:30,284 --> 00:32:37,209
+In 1995, it was holding open bets in a falling market, with no limit to the losses.
+
+363
+00:32:37,759 --> 00:32:40,459
+The banks were willing to contribute money.
+
+364
+00:32:41,009 --> 00:32:44,327
+But nobody could tell them how much would be needed.
+
+365
+00:32:44,877 --> 00:32:47,260
+Potential buyers were approached.
+
+366
+00:32:47,810 --> 00:32:54,430
+The Sultan of Brunei, one of the richest men in the world, was reportedly asked if he would step in.
+
+367
+00:32:54,980 --> 00:32:58,306
+The talks went on through Saturday and all of Sunday.
+
+368
+00:32:58,856 --> 00:33:01,208
+By Sunday night, it was over.
+
+369
+00:33:01,758 --> 00:33:10,295
+On the 26th of February, 1995, the Bank of England announced that Barings had been placed into administration.
+
+370
+00:33:10,845 --> 00:33:17,545
+The bank that had financed the Louisiana Purchase, rescued France and floated Guinness had collapsed.
+
+371
+00:33:18,095 --> 00:33:21,131
+On Monday morning, its doors stayed closed.
+
+372
+00:33:21,681 --> 00:33:26,447
+Television crews gathered outside the headquarters in Bishopsgate.
+
+373
+00:33:26,997 --> 00:33:31,511
+Staff arrived to find reporters waiting for them on the pavement.
+
+374
+00:33:32,061 --> 00:33:36,455
+Many of them learned that their bank had collapsed from the morning news.
+
+375
+00:33:37,005 --> 00:33:40,196
+Around the world, the story led every bulletin.
+
+376
+00:33:40,746 --> 00:33:46,671
+The bank of kings and empires had been broken by a 28-year-old from Watford.
+
+377
+00:33:47,221 --> 00:33:49,828
+In Tokyo, the Nikkei fell again.
+
+378
+00:33:50,378 --> 00:33:59,355
+The final losses from Leeson's trading would come to 827 million pounds, around 1.3 billion dollars.
+
+379
+00:33:59,905 --> 00:34:02,903
+It was twice the bank's available capital.
+
+380
+00:34:03,453 --> 00:34:10,450
+A single trader, in a single office, had destroyed a 233-year-old institution.
+
+381
+00:34:15,350 --> 00:34:17,801
+Within a week, a buyer was found.
+
+382
+00:34:18,351 --> 00:34:23,574
+The Dutch bank ING agreed to take over Barings, and all of its debts.
+
+383
+00:34:24,124 --> 00:34:26,372
+It paid exactly one pound.
+
+384
+00:34:26,922 --> 00:34:34,042
+It then had to put in around 660 million pounds of its own money to keep the business alive.
+
+385
+00:34:34,592 --> 00:34:37,074
+Most of the staff kept their jobs.
+
+386
+00:34:37,624 --> 00:34:40,872
+The bank was renamed ING Barings.
+
+387
+00:34:41,422 --> 00:34:43,808
+But the owners lost everything.
+
+388
+00:34:44,358 --> 00:34:49,986
+The shareholders were wiped out, and so were many investors who had bought Barings bonds.
+
+389
+00:34:50,536 --> 00:34:55,742
+The Baring Foundation lost the bank that had funded it for a quarter of a century.
+
+390
+00:34:56,292 --> 00:35:03,194
+And members of the Baring family, who had worked at the bank for generations, lost their positions overnight.
+
+391
+00:35:03,744 --> 00:35:06,305
+Meanwhile, Leeson was on the run.
+
+392
+00:35:06,855 --> 00:35:13,907
+On the 2nd of March, 1995, he landed at Frankfurt airport, on his way back to Britain.
+
+393
+00:35:14,457 --> 00:35:17,024
+German police were waiting for him.
+
+394
+00:35:17,574 --> 00:35:22,395
+He spent almost nine months in a German prison, fighting extradition.
+
+395
+00:35:22,945 --> 00:35:25,309
+He wanted to be tried in England.
+
+396
+00:35:25,859 --> 00:35:26,823
+He lost.
+
+397
+00:35:27,373 --> 00:35:31,573
+In November 1995, he was sent back to Singapore.
+
+398
+00:35:32,123 --> 00:35:39,418
+He pleaded guilty to two charges of fraud, including deceiving the bank's auditors and cheating the exchange.
+
+399
+00:35:39,968 --> 00:35:46,534
+On the 2nd of December, 1995, he was sentenced to six and a half years in prison.
+
+400
+00:35:47,084 --> 00:35:51,303
+He served his time in Tanah Merah prison in Singapore.
+
+401
+00:35:51,853 --> 00:35:54,540
+While he was there, his wife divorced him.
+
+402
+00:35:55,090 --> 00:35:58,100
+And he was diagnosed with colon cancer.
+
+403
+00:35:58,650 --> 00:36:04,189
+He was released in July 1999, after serving around four years.
+
+404
+00:36:04,739 --> 00:36:07,484
+In London, the post mortems began.
+
+405
+00:36:08,034 --> 00:36:20,037
+The Bank of England's own investigation found that the collapse was caused by unauthorised trading, and made possible by a failure of management and controls at every level.
+
+406
+00:36:20,587 --> 00:36:24,940
+Barings' managers did not understand what Leeson was doing.
+
+407
+00:36:25,490 --> 00:36:26,945
+They did not ask.
+
+408
+00:36:27,495 --> 00:36:32,582
+They sent him hundreds of millions of pounds without checking where it was going.
+
+409
+00:36:33,132 --> 00:36:38,025
+They were warned that he controlled his own back office, and they did nothing about it.
+
+410
+00:36:38,575 --> 00:36:44,702
+Several former Barings executives were later banned from serving as company directors.
+
+411
+00:36:45,252 --> 00:36:50,357
+The Bank of England itself was criticised for failing to spot the danger.
+
+412
+00:36:50,907 --> 00:36:54,542
+And around the world, regulators rewrote their rules.
+
+413
+00:36:55,092 --> 00:37:04,203
+The separation of trading and settlement, the very control that was missing in Singapore, became a basic requirement in banks everywhere.
+
+414
+00:37:04,753 --> 00:37:08,013
+Leeson's story became a book, and then a film.
+
+415
+00:37:08,563 --> 00:37:14,415
+In 1999, the actor Ewan McGregor played him in the movie Rogue Trader.
+
+416
+00:37:14,965 --> 00:37:18,563
+The phrase rogue trader entered everyday language.
+
+417
+00:37:19,113 --> 00:37:24,723
+And Barings became the example that every banking textbook would use for decades.
+
+418
+00:37:25,273 --> 00:37:31,405
+A case study in how a single point of failure can bring down an entire institution.
+
+419
+00:37:36,305 --> 00:37:38,787
+So what is left of Barings today?
+
+420
+00:37:39,337 --> 00:37:41,169
+More than you might expect.
+
+421
+00:37:41,719 --> 00:37:46,001
+The collapse of 1995 did not erase the name.
+
+422
+00:37:46,551 --> 00:37:48,979
+It simply changed who owned it.
+
+423
+00:37:49,529 --> 00:37:55,227
+ING kept the business for several years, then gradually sold it off in pieces.
+
+424
+00:37:55,777 --> 00:38:02,723
+The asset management arm was sold in 2005 to the American insurer MassMutual.
+
+425
+00:38:03,273 --> 00:38:09,234
+And in 2016, MassMutual merged its investment businesses under one name.
+
+426
+00:38:09,784 --> 00:38:11,460
+They chose Barings.
+
+427
+00:38:12,010 --> 00:38:19,901
+Today, Barings is a global investment firm, managing hundreds of billions of dollars for clients around the world.
+
+428
+00:38:20,451 --> 00:38:30,690
+The name that was supposedly destroyed in 1995 survives, on the door of a company that has almost nothing to do with the family that founded it.
+
+429
+00:38:31,240 --> 00:38:38,935
+The Baring Foundation survives too, still funding charities across Britain, with its own independent endowment.
+
+430
+00:38:39,485 --> 00:38:47,088
+The archive of the old bank, more than two centuries of letters, ledgers and loan agreements, is preserved in London.
+
+431
+00:38:47,638 --> 00:38:55,183
+In it you can still read the correspondence about Louisiana, the French reparations and the Argentine crisis.
+
+432
+00:38:55,733 --> 00:38:58,702
+Nick Leeson eventually moved to Ireland.
+
+433
+00:38:59,252 --> 00:39:04,253
+For a time, he was the chief executive of a football club, Galway United.
+
+434
+00:39:04,803 --> 00:39:10,184
+Today, he gives talks to banks and businesses, about risk, and about what he did.
+
+435
+00:39:10,734 --> 00:39:14,411
+He has said many times that he was not trying to steal money.
+
+436
+00:39:14,961 --> 00:39:17,069
+He was trying to hide a mistake.
+
+437
+00:39:17,619 --> 00:39:20,974
+And every time he tried to fix it, he made it bigger.
+
+438
+00:39:21,524 --> 00:39:24,348
+Each new lie required a bigger trade.
+
+439
+00:39:24,898 --> 00:39:27,767
+Each bigger trade created a bigger hole.
+
+440
+00:39:28,317 --> 00:39:31,856
+That is perhaps the most disturbing part of the story.
+
+441
+00:39:32,406 --> 00:39:35,915
+Barings was not brought down by a criminal genius.
+
+442
+00:39:36,465 --> 00:39:42,942
+It was brought down by an ordinary young man who made a small error, lied about it, and was never stopped.
+
+443
+00:39:43,492 --> 00:39:47,693
+The bank survived wars, revolutions and an empire's end.
+
+444
+00:39:48,243 --> 00:39:58,865
+It survived the Argentine crisis of 1890 because it held assets that had real value, and because the City believed it was too important to lose.
+
+445
+00:39:59,415 --> 00:40:03,088
+In 1995, it held nothing but bets.
+
+446
+00:40:03,638 --> 00:40:08,856
+And the City decided that no bank, however old, was too important to fail.
+
+447
+00:40:09,406 --> 00:40:13,131
+Sir Francis Baring built his firm on a single idea.
+
+448
+00:40:13,681 --> 00:40:15,814
+That trust was the product.
+
+449
+00:40:16,364 --> 00:40:25,557
+Every letter of credit, every loan, every bond carried the weight of the Baring name, because people believed that somebody at Barings had checked.
+
+450
+00:40:26,107 --> 00:40:29,637
+For 233 years, somebody had.
+
+451
+00:40:30,187 --> 00:40:34,026
+And then, for three years in Singapore, nobody did.
+
+452
+00:40:34,576 --> 00:40:37,664
+The old building in Bishopsgate is gone now.
+
+453
+00:40:38,214 --> 00:40:42,711
+The trading floor of SIMEX has gone silent, replaced by screens.
+
+454
+00:40:43,261 --> 00:40:48,622
+But account 88888 is still remembered in every bank in the world.
+
+455
+00:40:49,172 --> 00:40:50,655
+Not as a number.
+
+456
+00:40:51,205 --> 00:40:52,438
+As a warning.
+
+457
+00:40:52,988 --> 00:40:59,105
+If you enjoyed this story, subscribe to the channel, and tap the bell, so you don't miss the next one.
+
+458
+00:40:59,655 --> 00:41:01,359
+Thank you for watching.
