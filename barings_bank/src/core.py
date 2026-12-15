@@ -131,7 +131,10 @@ def load(path, kind='none', crop=None, maxw=2700):
             im = im[int(y * h0):int((y + hh) * h0), int(x * w0):int((x + w) * w0)]
         h0, w0 = im.shape[:2]
         s = maxw / max(w0, h0 * 16 / 9)
-        im = cv2.resize(im, (max(2, int(w0 * s)), max(2, int(h0 * s))), interpolation=cv2.INTER_AREA if s < 1 else cv2.INTER_CUBIC)
+        im = cv2.resize(im, (max(2, int(w0 * s)), max(2, int(h0 * s))), interpolation=cv2.INTER_AREA if s < 1 else cv2.INTER_LANCZOS4)
+        if s > 1.25:  # restore some crispness on upscaled sources
+            bl = cv2.GaussianBlur(im, (0, 0), 1.2 * min(s, 3))
+            im = cv2.addWeighted(im, 1.6, bl, -0.6, 0)
         im = cv2.cvtColor(im, cv2.COLOR_BGR2RGB).astype(np.float32) / 255
         if kind != 'none': im = grade(im, kind)
         im = (im * 255).astype(np.uint8)

@@ -58,29 +58,93 @@ def framed(sh, u):
 
 
 # ------------------------------------------------------------- overlays (drawn with skia over base)
+def glyph_reveal(c, s, x, y, f, color, lt, t0, stag=0.045, dur=0.55, rise=34, align='c', grad=None, shadow=True, spacing=0):
+    """per-character staggered fade + rise (kinetic type)"""
+    full = f.measureText(s) if not spacing else sum(f.measureText(ch) + spacing for ch in s) - spacing
+    x0 = x - full / 2 if align == 'c' else (x - full if align == 'r' else x)
+    xx = x0
+    for i, ch in enumerate(s):
+        k = e_out(prog(lt, t0 + i * stag, dur))
+        if spacing:
+            cx = xx; xx += f.measureText(ch) + spacing
+        else:
+            cx = x0 + f.measureText(s[:i])
+        if k <= 0 or ch == ' ': continue
+        text(c, ch, cx, y + (1 - k) * rise, f, color, 'l', a=255 * k, shadow=shadow, grad=grad)
+    return full
+
+
+def word_reveal(c, s, x, y, f, color, lt, t0, stag=0.07, dur=0.5, rise=14, align='c', shadow=True):
+    words = s.split(' ')
+    full = f.measureText(s)
+    x0 = x - full / 2 if align == 'c' else (x - full if align == 'r' else x)
+    pos = 0
+    for i, w_ in enumerate(words):
+        k = e_out(prog(lt, t0 + i * stag, dur))
+        cx = x0 + f.measureText(' '.join(words[:i]) + (' ' if i else ''))
+        if k > 0: text(c, w_, cx, y + (1 - k) * rise, f, color, 'l', a=255 * k, shadow=shadow)
+    return full
+
+
+def radial_dim(c, cx, cy, r, a):
+    p = skia.Paint(AntiAlias=True)
+    p.setShader(skia.GradientShader.MakeRadial((cx, cy), r, [C('#000000', a), C('#000000', a * 0.35)]))
+    c.drawRect(skia.Rect.MakeWH(W, H), p)
+
+
+def motes(c, lt, n=22, seed=1, a=1.0):
+    """slow drifting gold dust / bokeh"""
+    rng = np.random.default_rng(seed)
+    for i in range(n):
+        x0, y0 = rng.uniform(0, W), rng.uniform(0, H)
+        sp, r, ph = rng.uniform(12, 40), rng.uniform(2, 7), rng.uniform(0, 6.28)
+        x = (x0 + math.sin(lt * 0.6 + ph) * 30) % W
+        y = (y0 - lt * sp) % H
+        al = (0.35 + 0.65 * (0.5 + 0.5 * math.sin(lt * 1.3 + ph))) * 120 * a
+        c.drawCircle(x, y, r, paint(GOLD2, al, blur=r * 0.9))
+
+
 def ov_number(c, sh, lt, dur):
-    """big number + caption centred (reference: '$300M / Taylor Sheridan purchase…')"""
-    c.drawRect(skia.Rect.MakeWH(W, H), paint('#000000', 95))
-    a = e_out(prog(lt, 0.15, 0.6)) * 255
+    """big number + caption centred, kinetic per-glyph reveal, gold rule, drifting motes"""
+    y = H / 2 + sh.get('dy', 0)
+    k0 = e_out(prog(lt, 0.0, 0.5))
+    radial_dim(c, W / 2, y - 40, 1100, 150 * k0)
+    motes(c, lt, a=k0)
     num = sh['num']
-    # count-up for plain numbers
     if sh.get('count'):
         k = e_out(prog(lt, 0.15, min(1.6, dur * 0.45)))
         pre, val, suf = sh['count']
         v = val * k
         num = pre + (f'{v:,.0f}' if val >= 100 else f'{v:.0f}') + suf
     f = font('play', sh.get('size', 190), 800)
-    y = H / 2 + sh.get('dy', 0)
-    sc = 0.92 + 0.08 * e_out(prog(lt, 0.15, 0.7))
+    gold = sh.get('gold')
+    sc = 1.06 - 0.06 * e_out(prog(lt, 0.1, 1.2))
     c.save(); c.translate(W / 2, y); c.scale(sc, sc)
-    text(c, num, 0, 0, f, WHITE if not sh.get('gold') else GOLD2, a=a, grad=(GOLD2, GOLD) if sh.get('gold') else None)
+    # soft glow behind the figure
+    kg = e_out(prog(lt, 0.3, 0.8))
+    if kg > 0:
+        gp = paint(GOLD if gold else '#FFFFFF', 60 * kg, blur=f.getSize() * 0.22)
+        c.drawString(num, -f.measureText(num) / 2, 0, f, gp)
+    if sh.get('count'):
+        a = e_out(prog(lt, 0.1, 0.5)) * 255
+        text(c, num, 0, 0, f, GOLD2 if gold else WHITE, a=a, grad=(GOLD2, GOLD) if gold else None)
+        tw = f.measureText(num)
+    else:
+        tw = glyph_reveal(c, num, 0, 0, f, GOLD2 if gold else WHITE, lt, 0.12, stag=0.06, dur=0.6, rise=40,
+                          grad=(GOLD2, GOLD) if gold else None)
     c.restore()
+    # gold rule drawing out from centre
+    kr = e_io(prog(lt, 0.45, 0.8))
+    half = (tw * sc / 2 + 40) * kr
+    ry = y + 34
+    c.drawLine(W / 2 - half, ry, W / 2 + half, ry, paint(GOLD, 230, stroke=2.5))
+    if kr > 0:
+        c.drawCircle(W / 2 - half, ry, 4, paint(GOLD2, 255 * kr)); c.drawCircle(W / 2 + half, ry, 4, paint(GOLD2, 255 * kr))
     if sh.get('cap'):
         fc = font('gar', 46, 500)
         lines = wrap(sh['cap'], fc, 1100)
-        a2 = e_out(prog(lt, 0.55, 0.6)) * 255
         for i, l in enumerate(lines):
-            text(c, l, W / 2, y + 78 + i * 54, fc, '#F2ECE0', a=a2)
+            word_reveal(c, l, W / 2, y + 96 + i * 54, fc, '#F2ECE0', lt, 0.7 + i * 0.25)
 
 
 def ov_chapter(c, sh, lt, dur):
@@ -106,23 +170,35 @@ def ov_chapter(c, sh, lt, dur):
     for (x0, y0, x1, y1) in ((-40, 40, 380, 330), (W + 40, H - 40, W - 380, H - 330), (W - 120, -20, W - 300, 220), (120, H + 20, 300, H - 220)):
         c.drawLine(x0, y0, x0 + (x1 - x0) * kk, y0 + (y1 - y0) * kk, paint(GOLD, 230, stroke=3))
     a = e_out(prog(lt, 0.35, 0.7)) * 255
-    text(c, sh['title'], cx, cy + 22, f, WHITE, a=a)
+    motes(c, lt, n=26, seed=7, a=a / 255)
+    glyph_reveal(c, sh['title'], cx, cy + 22, f, WHITE, lt, 0.35, stag=0.03, dur=0.5, rise=22)
+    # light glint sweeping across the title
+    g = prog(lt, 1.3, 0.9)
+    if 0 < g < 1:
+        gx = cx - tw / 2 - 200 + (tw + 400) * g
+        gp = skia.Paint(AntiAlias=True)
+        gp.setShader(skia.GradientShader.MakeLinear([(gx - 90, 0), (gx + 90, 0)], [C('#FFF6DA', 0), C('#FFF6DA', 230), C('#FFF6DA', 0)]))
+        c.drawString(sh['title'], cx - tw / 2, cy + 22, f, gp)
     if sh.get('num'):
         fn = font('cinzel', 30, 700)
         text(c, sh['num'], cx, cy - ry - 34, fn, GOLD2, a=a, spacing=6)
 
 
 def ov_date(c, sh, lt, dur):
-    """'January 1 / 1849' bottom-left like the reference"""
-    a = e_out(prog(lt, 0.2, 0.7)) * 255
+    """'January 1 / 1849' bottom-left: gold bar grows, glyphs rise, subtitle slides"""
+    k = e_out(prog(lt, 0.15, 0.7))
     y = H - 150
-    x = 110 - 30 * (1 - e_out(prog(lt, 0.2, 0.8)))
-    f1 = font('gar', 92, 600); f2 = font('gar', 46, 500)
-    sh_ = skia.Rect.MakeXYWH(0, H - 330, 1100, 330)
-    p = paint('#000000', 120 * a / 255); p.setShader(skia.GradientShader.MakeLinear([(0, H - 330), (0, H)], [C('#000000', 0), C('#000000', int(150 * a / 255))]))
+    x = 132
+    sh_ = skia.Rect.MakeXYWH(0, H - 360, 1200, 360)
+    p = paint('#000000', 1); p.setShader(skia.GradientShader.MakeLinear([(0, H - 360), (0, H)], [C('#000000', 0), C('#000000', int(170 * k))]))
     c.drawRect(sh_, p)
-    text(c, sh['d1'], x, y, f1, WHITE, 'l', a=a)
-    if sh.get('d2'): text(c, sh['d2'], x + 4, y + 58, f2, GOLD2, 'l', a=a)
+    kb_ = e_out(prog(lt, 0.15, 0.6))
+    c.drawRect(skia.Rect.MakeXYWH(104, y + 66 - 150 * kb_, 5, 150 * kb_), paint(GOLD, 240))
+    f1 = font('gar', 92, 600); f2 = font('gar', 46, 500)
+    glyph_reveal(c, sh['d1'], x, y, f1, WHITE, lt, 0.3, stag=0.035, dur=0.5, rise=26, align='l')
+    if sh.get('d2'):
+        k2 = e_out(prog(lt, 0.75, 0.7))
+        text(c, sh['d2'], x + 4 - 40 * (1 - k2), y + 58, f2, GOLD2, 'l', a=255 * k2)
 
 
 def ov_label(c, sh, lt, dur):
@@ -133,6 +209,8 @@ def ov_label(c, sh, lt, dur):
     a = e_out(prog(lt, 0.5, 0.4)) * 255
     c.drawCircle(px, py, 9 * k, paint(WHITE, 255 * k))
     c.drawCircle(px, py, 18 * k, paint(WHITE, 90 * k, stroke=3))
+    pu = (lt * 0.8) % 1.0
+    if k >= 1: c.drawCircle(px, py, 18 + 46 * pu, paint(WHITE, 160 * (1 - pu), stroke=2.5))
     mx, my = px + (lx - px) * k, py + (ly - py) * k
     c.drawLine(px, py, mx, my, paint(WHITE, 240, stroke=3))
     f = font('sans', 34, 700)
@@ -145,27 +223,43 @@ def ov_label(c, sh, lt, dur):
 
 
 def ov_caption(c, sh, lt, dur):
-    """lower-left place caption in serif (reference: 'Guthrie, TX')"""
-    a = e_out(prog(lt, 0.3, 0.6)) * 255 * (1 - prog(lt, dur - 0.4, 0.4))
+    """lower-left place caption in serif with a gold rule that draws in"""
+    fade = (1 - prog(lt, dur - 0.4, 0.4))
+    k = e_out(prog(lt, 0.3, 0.6)) * fade
     f = font('gar', 44, 500)
     p = paint('#000000', 1)
-    p.setShader(skia.GradientShader.MakeLinear([(0, H - 260), (0, H)], [C('#000000', 0), C('#000000', int(140 * a / 255))]))
+    p.setShader(skia.GradientShader.MakeLinear([(0, H - 260), (0, H)], [C('#000000', 0), C('#000000', int(150 * k))]))
     c.drawRect(skia.Rect.MakeXYWH(0, H - 260, W, 260), p)
-    text(c, sh['cap'], 80, H - 70, f, WHITE, 'l', a=a)
+    tw = f.measureText(sh['cap'])
+    kl = e_io(prog(lt, 0.25, 0.7)) * fade
+    c.drawLine(80, H - 52, 80 + (tw + 30) * kl, H - 52, paint(GOLD, 220 * fade, stroke=2))
+    if fade > 0:
+        c.saveLayerAlpha(None, int(255 * fade))
+        word_reveal(c, sh['cap'], 80, H - 70, f, WHITE, lt, 0.35, stag=0.08, align='l')
+        c.restore()
 
 
 def ov_quote(c, sh, lt, dur):
-    """centred serif sentence over darkened picture (reference: 'Burnett quietly entrusted…')"""
-    c.drawRect(skia.Rect.MakeWH(W, H), paint('#000000', 120))
+    """centred serif sentence, word-by-word, with gold quotation marks"""
+    k0 = e_out(prog(lt, 0.0, 0.5))
+    radial_dim(c, W / 2, H / 2, 1200, 160 * k0)
     f = font('gar', 58, 500) if not sh.get('ital') else font('gari', 60, 500)
     lines = wrap(sh['q'], f, 1250)
     y0 = H / 2 - (len(lines) - 1) * 40 + 10
+    kq = e_out(prog(lt, 0.05, 0.6))
+    fq = font('play', 220, 800)
+    text(c, '\u201c', W / 2, y0 - 70 + (1 - kq) * 30, fq, GOLD, a=150 * kq, shadow=False)
+    nw = 0
     for i, l in enumerate(lines):
-        a = e_out(prog(lt, 0.2 + i * 0.25, 0.6)) * 255
-        text(c, l, W / 2, y0 + i * 80, f, '#F4EEE2', a=a)
+        word_reveal(c, l, W / 2, y0 + i * 80, f, '#F4EEE2', lt, 0.25 + nw * 0.06, stag=0.06)
+        nw += len(l.split())
     if sh.get('by'):
-        a = e_out(prog(lt, 0.4 + len(lines) * 0.25, 0.6)) * 255
-        text(c, sh['by'], W / 2, y0 + len(lines) * 80 + 20, font('cinzel', 34, 700), GOLD2, a=a, spacing=3)
+        t1 = 0.35 + nw * 0.06
+        a = e_out(prog(lt, t1, 0.6)) * 255
+        yb = y0 + len(lines) * 80 + 20
+        kl = e_io(prog(lt, t1, 0.7))
+        c.drawLine(W / 2 - 60 * kl, yb - 44, W / 2 + 60 * kl, yb - 44, paint(GOLD, 220, stroke=2))
+        text(c, sh['by'], W / 2, yb, font('cinzel', 34, 700), GOLD2, a=a, spacing=3)
 
 
 OVERLAYS = {'number': ov_number, 'chapter': ov_chapter, 'date': ov_date, 'label': ov_label,
@@ -187,8 +281,8 @@ def sc_panel(sh, u, lt, dur):
         lines = wrap(sh['title'], ft, pw - 160)
         y = 300 if len(sh['items']) > 2 else 380
         a = e_out(prog(lt, 0.4, 0.5)) * 255
-        for l in lines:
-            text(c, l, x0 + 80, y, ft, '#231C14', 'l', a=a, shadow=False); y += 78
+        for li, l in enumerate(lines):
+            word_reveal(c, l, x0 + 80, y, ft, '#231C14', lt, 0.4 + li * 0.2, stag=0.08, rise=18, align='l', shadow=False); y += 78
         c.drawLine(x0 + 82, y - 30, x0 + 82 + 140 * e_out(prog(lt, 0.6, 0.6)), y - 30, paint('#A27A2C', 255, stroke=4))
         y += 40
         fb = font('gar', 40, 500)
@@ -198,7 +292,7 @@ def sc_panel(sh, u, lt, dur):
             ai = e_out(prog(lt, 0.9 + i * step, 0.45)) * 255
             for j, l in enumerate(wrap(it, fb, pw - 190)):
                 if j == 0: c.drawCircle(x0 + 92, y - 13, 6, paint('#A27A2C', ai))
-                text(c, l, x0 + 116, y, fb, '#3B3127', 'l', a=ai, shadow=False); y += 50
+                text(c, l, x0 + 116 + 30 * (1 - ai / 255), y, fb, '#3B3127', 'l', a=ai, shadow=False); y += 50
             y += 14
     return draw_over(full, d)
 
@@ -447,8 +541,17 @@ def sc_title(sh, u, lt, dur):
         k = e_out(prog(lt, 0.6, 1.0))
         f2 = font('cinzel', 170, 900)
         c.save(); c.translate(W / 2, H / 2 + 150); sc = 1.15 - 0.15 * k; c.scale(sc, sc)
-        text(c, sh['h2'], 0, 0, f2, GOLD, a=k * 255, grad=(GOLD2, '#B8862E'), spacing=8)
+        tw2 = glyph_reveal(c, sh['h2'], 0, 0, f2, GOLD, lt, 0.6, stag=0.09, dur=0.8, rise=60, grad=(GOLD2, '#B8862E'), spacing=8)
+        g = prog(lt, 2.1, 1.1)
+        if 0 < g < 1:
+            gx = -tw2 / 2 - 250 + (tw2 + 500) * g
+            gp = skia.Paint(AntiAlias=True)
+            gp.setShader(skia.GradientShader.MakeLinear([(gx - 120, -150), (gx + 120, 0)], [C('#FFF8E2', 0), C('#FFF8E2', 210), C('#FFF8E2', 0)]))
+            xx = -tw2 / 2
+            for ch in sh['h2']:
+                c.drawString(ch, xx, 0, f2, gp); xx += f2.measureText(ch) + 8
         c.restore()
+        motes(c, lt, n=30, seed=11, a=e_out(prog(lt, 0.3, 1.0)))
         lw = 700 * e_out(prog(lt, 1.0, 0.9))
         c.drawLine(W / 2 - lw, H / 2 + 5, W / 2 + lw, H / 2 + 5, paint(GOLD, 200, stroke=2))
         if sh.get('h3'):
