@@ -1,0 +1,214 @@
+## intro
+From a fake iPhone charger linked to a young woman's death,
+to a power bank suspected of setting a passenger jet on fire,
+to a charging cable that can secretly hack your computer.
+These are the most dangerous phone chargers ever sold.
+And before we plug in, hit like and subscribe, because some of these might still be in your house right now.
+## title
+## i1
+And we're starting with the one that turned a simple phone call into a tragedy.
+In July 2013, a 23-year-old woman named Ma Ailun was at home in Xinjiang, in western China.
+She was a former flight attendant for China Southern Airlines.
+Her iPhone was plugged into the wall, charging. It rang. And she picked it up to answer.
+She was hit by an electric shock, and she died.
+At first, the internet blamed the phone. But Chinese state media pointed to something else.
+The charger. It was reportedly an unauthorized, knock-off iPhone charger.
+And just days later, a 30-year-old man in Beijing was left in a coma, after a shock from his charging iPhone 4.
+Again, reports pointed to a third-party charger.
+So why can a cheap charger be so deadly?
+Inside every charger, there's a barrier that keeps two worlds apart.
+On one side, the power from your wall. Up to 240 volts. On the other side, the tiny 5 volts that goes into your phone.
+A real charger keeps those two sides separated. A fake one often cuts corners right there.
+Thinner insulation. Parts squeezed millimeters apart. Sometimes, almost nothing at all.
+So if it fails, wall voltage can travel straight down the cable. Into the phone. Into your hand.
+Apple expressed its condolences, and promised to investigate.
+Then in August 2013, it launched something unusual. A takeback program.
+Bring in any third-party USB charger, and Apple would sell you a genuine one for just 10 dollars.
+But the knock-offs never went away. And as we'll see later, they only got harder to spot.
+But sometimes, the dangerous charger wasn't a fake at all.
+It came straight from the biggest phone maker on the planet.
+## i2
+In 2009, the biggest phone maker in the world was Nokia.
+And if you owned a Nokia back then, you probably had one of these. A small, simple plug-in charger.
+But in November 2009, Nokia announced it was replacing around 14 million of them.
+The models were the AC-3E, AC-3U and AC-4U.
+They'd been made by a subcontractor, a Chinese company called BYD, between April and October 2009.
+And the problem was the plastic shell.
+On some units, the plastic cover could come loose and separate.
+Which exposed the live electrical parts inside, while the charger was still plugged into the wall.
+Touch them, and you could get an electric shock.
+Nokia said it had received no reports of injuries, and set up a website so customers could swap their charger for free.
+Fourteen million chargers. One loose cover.
+And that subcontractor, BYD? Today, it's one of the biggest electric car makers on the planet.
+Nokia's chargers could come apart in your hand.
+But the next one could break apart in the wall. And it was made by Apple.
+## i3
+This is Apple's two-prong wall plug adapter.
+It's the little detachable plug that slides onto Apple's power bricks.
+From 2003 to 2015, Apple shipped them with Macs and some iOS devices, in Continental Europe, Australia, New Zealand, Brazil, Argentina and South Korea.
+Then, in January 2016, Apple announced a recall.
+In very rare cases, it said, the plug could break, and create a risk of electric shock if touched.
+Apple said it knew of 12 incidents worldwide.
+In the U.S., where the plugs were sold in Apple's World Travel Adapter Kit, the CPSC said around 814,000 had been sold.
+And it wasn't Apple's first charger problem.
+In June 2014, Apple had launched a free replacement program for a European iPhone charger. Model A1300.
+The one that came in the box with the iPhone 3GS, the iPhone 4, and the iPhone 4S.
+In rare cases, Apple said, it could overheat and pose a safety risk.
+That program covered 37 countries.
+So even the most expensive charger in the store wasn't always safe.
+But at least those were chargers.
+The next danger was hiding inside something even more boring. A cable.
+## i4
+In 2015, a new kind of plug started showing up everywhere. USB-C.
+It was faster, it was reversible, and it could carry a lot more power.
+And that's exactly what made cheap USB-C cables risky.
+A Google engineer named Benson Leung decided to do something about it.
+He started buying USB-C cables on Amazon, testing them, and posting brutally honest reviews.
+In one early batch, only three of the ten cables he tested were up to spec.
+Some were wired to tell your phone it could pull more power than the charger on the other end could safely give.
+Then, in February 2016, he plugged in a cable from a brand called Surjtech.
+And it fried his laptop.
+His Chromebook Pixel. Plus two USB testing devices he was using to check the cable.
+When he looked closer, he wrote that it appeared they had completely miswired the cable.
+The listing disappeared from Amazon soon after.
+And Benson's warning stuck. A cable isn't just a wire. Get it wrong, and it can destroy whatever is plugged into it.
+A bad cable can kill a laptop.
+But the next product could start a fire. And it had Amazon's own name on it.
+## i5
+This is the AmazonBasics portable power bank.
+Amazon's own house brand. Cheap, simple, and one click away.
+They were sold from December 2014 to July 2017.
+Inside each one was a lithium-ion battery. The same kind of battery that's inside your phone.
+And lithium-ion batteries have a dark side.
+If one is damaged or badly made, it can overheat and trigger something called thermal runaway.
+The battery heats itself up, faster and faster, until it vents, catches fire, or even explodes.
+In March 2018, Amazon recalled about 260,000 of these power banks in the U.S.
+Reports at the time said Amazon had received 53 complaints of them overheating.
+The CPSC warned the batteries could overheat and ignite, posing fire and burn hazards.
+And this wasn't some sketchy seller. This was Amazon itself.
+Then in 2020, a CNN investigation found around 1,500 reviews, across more than 70 AmazonBasics products, describing items that exploded, melted, caught fire or smoked.
+Among them, USB cables and phone chargers.
+Amazon said its products meet its safety standards, and that concerns are thoroughly investigated.
+So Amazon's own chargers were risky.
+But the chargers sold by strangers on Amazon? That's where it got really scary.
+## i6
+In October 2016, Apple sued a company called Mobile Star.
+Apple said it had been quietly buying Apple chargers and cables on Amazon, products sold as genuine.
+And according to the lawsuit, nearly 90 percent of them were counterfeit.
+Apple said the fakes posed an immediate threat to consumer safety.
+Then in December 2016, the U.K.'s Trading Standards ran a test.
+Investigators bought 400 counterfeit Apple chargers online, from sellers in 8 countries.
+And the safety company UL tested every single one.
+397 failed.
+That's more than 99 percent.
+They didn't keep enough separation between the wall power and the phone, so there was a risk of electric shock.
+And 12 of them were so badly built, UL said they posed a risk of lethal electrocution.
+And sadly, we already knew what that can look like.
+In April 2014, a 28-year-old mother of two was found dead at a home in Gosford, north of Sydney, Australia.
+She was wearing headphones, with her laptop on her lap, and burns on her chest and ears.
+Investigators from New South Wales Fair Trading believed a faulty, unapproved phone charger was to blame.
+It had reportedly cost just 4.95 dollars.
+Fair Trading raided the market stall that sold it, and seized chargers, adapters and power boards.
+The official cause was left to the coroner. But the warning was clear.
+A cheap charger might save you 20 dollars. Or it might cost you everything.
+Quick favor. If this list is making you look at the charger next to your bed a little differently, hit that like button and subscribe. It really helps the channel.
+Because next up is a phone so dangerous, it was banned from every plane in America.
+## i7
+This is the Samsung Galaxy Note 7.
+It launched in August 2016, and reviewers loved it. A giant curved screen, a stylus, and an iris scanner.
+But within days, owners started posting photos of burned and melted phones.
+Some caught fire while charging. Some, while just sitting there.
+On September 2nd, Samsung stopped sales and announced a global recall of about 2.5 million phones.
+In the U.S., the CPSC made it official. About one million phones, and 97 percent of them had the bad battery.
+Then Samsung tried a strange fix.
+In South Korea and Australia, it pushed out a software update that stopped the phones from charging past 60 percent.
+Less charge, less chance of fire.
+Samsung handed out replacement phones with a different battery, and said they were safe.
+And then, the replacements started smoking too.
+On October 5th, a Southwest Airlines plane in Louisville was evacuated at the gate, after a replacement Note 7 started smoking in the cabin.
+Six days later, Samsung killed the Note 7 for good.
+Then, on October 14th, the U.S. Department of Transportation banned it from every flight to, from, or within the United States. Even switched off. Even in checked bags.
+And for the phones people refused to give back, Samsung went one step further.
+In December, it pushed an update in the U.S. that stopped the Note 7 from charging at all.
+In January 2017, Samsung finally revealed the cause, after 700 researchers tested more than 200,000 phones and 30,000 batteries.
+Two different battery defects, from two different suppliers.
+The original batteries were squeezed too tight inside their casing, which could cause a short circuit. The replacements had welding defects.
+The Note 7 turned charging into a fire risk.
+But our next cable doesn't want to burn your phone. It wants to take control of your computer.
+## i8
+This looks like an ordinary Lightning cable. The kind you've probably borrowed a hundred times.
+It's called the O.MG Cable.
+In 2019, a security researcher known as MG brought hand-made versions to DEF CON, one of the biggest hacking conferences in the world.
+Each one took him about four hours to build.
+Hidden inside the plug is a tiny implant, with its own Wi-Fi.
+Plug it into a computer, and an attacker nearby can connect to it from their phone, and run commands, as if they were sitting at your keyboard.
+Later versions could even log what you type.
+Later that year, it went into mass production, sold by a security company called Hak5.
+Its maker says it's a tool for security testing, so companies can see how easy they are to hack.
+But it proved a scary point.
+You can't tell a dangerous cable just by looking at it.
+And that brings us to a charger you've definitely used. At an airport.
+## i9
+These are public USB charging stations.
+You find them in airports, hotels and shopping malls. Free power, right when your battery is dying.
+But on April 6th, 2023, the FBI's Denver office posted a warning. Avoid free charging stations.
+It said bad actors had figured out ways to use public USB ports to put malware and monitoring software onto devices.
+Five days later, the FCC issued its own warning. Think twice before using public charging stations.
+The trick even has a name. Juice jacking.
+Because a USB port doesn't just carry power. It can also carry data.
+So a hacked port, or a cable left behind on purpose, could in theory talk to your phone while it charges.
+Now, to be fair, publicly confirmed cases of juice jacking in the real world are extremely rare.
+And the FBI said its post was a routine reminder, not a response to any specific attack.
+But the advice is cheap and simple. Use your own charger and a wall outlet, or a charge-only cable that blocks data.
+Public ports might steal your data.
+But our next charger came from a store famous for flat-pack furniture.
+## i10
+This is the IKEA ÅSKSTORM. A 40-watt USB charger.
+IKEA sold it from 2020 to 2023, for about 30 dollars.
+The kind of thing you grab at checkout, right before the meatballs.
+But in January 2024, IKEA recalled it around the world.
+The problem was the cable. Over time, it could wear out.
+And once a cable wears through, the live wires inside can be exposed.
+IKEA said it had received 17 incident reports globally, including 5 burns and 4 electric shocks.
+In the U.S., about 22,600 had been sold. And another 10,000 in Canada.
+Australia's recall notice was even more blunt. It warned of burns, or death from electric shock, if someone touched a damaged cable.
+IKEA asked everyone to stop using it, and offered a full refund.
+IKEA recalled thousands.
+Our next company had to recall more than a million.
+## i11
+This is the Anker PowerCore 10000.
+Anker is one of the best-known charger brands in the world, and this was one of its most popular power banks.
+It sold online for about 27 dollars, from 2016 all the way to 2022.
+But in June 2025, Anker recalled about 1.16 million of them in the U.S.
+The lithium-ion battery inside could overheat. And Anker had received 19 reports of fires and explosions.
+Including two minor burns, and more than 60,000 dollars in property damage.
+And the recall came with an unusual rule.
+To get a replacement, owners had to write the word recalled on the power bank, take a photo, and then dispose of it at a special battery recycling facility. Not in the trash.
+Because a damaged lithium battery in a garbage truck can start a fire.
+And it wasn't over.
+In September 2025, the CPSC announced another Anker recall. About 481,000 more power banks, across five more models.
+This time, there were 33 reports of fires and explosions.
+And Anker was far from the only brand pulling power banks off the market that year.
+But a power bank catching fire at home is one thing.
+The scariest place for one to catch fire is inside a passenger jet.
+## i12
+On January 28th, 2025, Air Busan Flight 391 was getting ready to leave Busan, South Korea, for Hong Kong.
+170 passengers and 6 crew members were on board.
+Then, a fire broke out in an overhead bin near the back of the plane.
+Smoke filled the cabin, and everyone was evacuated down the emergency slides.
+Seven people had minor injuries. But all 176 got out alive.
+The plane didn't. The fire destroyed the aircraft.
+In March, investigators named the most likely cause. A power bank, in that overhead bin.
+They said the insulation inside its battery had broken down, and its remains showed burn marks.
+And this wasn't a one-off. Around the world, power banks had been catching fire on planes more and more often.
+So the rules started changing. Fast.
+Air Busan banned power banks from overhead bins. Then South Korea did the same, across its airlines.
+In June 2025, China banned power banks without a safety certification, called 3C, from its domestic flights.
+And in October 2025, Emirates banned passengers from using power banks on board at all.
+So the next time a flight attendant asks about the battery in your bag, now you know why.
+## outro
+Today, almost every product on this list has been recalled, banned, or pulled from shelves.
+But here's the uncomfortable part. Millions of them were never returned.
+They're still sitting in drawers, in cars, and plugged in right next to beds.
+So take ten seconds today. Look at the charger you're using right now. Is it genuine? Has it been recalled? Is the cable falling apart?
+And if you want more stories like this, make sure you subscribe, because there are plenty more where these came from.
