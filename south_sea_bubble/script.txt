@@ -1,0 +1,542 @@
+## cold
+In the autumn of 1720, a narrow lane in the City of London became the most dangerous place in England.
+It was called Exchange Alley.
+For months, it had been packed from dawn to midnight with dukes and duchesses, clergymen and shopkeepers, soldiers, widows and servants.
+They had all come for the same thing.
+Shares in the South Sea Company.
+In January of that year, a single share had cost around 128 pounds.
+By the end of June, the same share was changing hands for more than one thousand pounds.
+Fortunes were made in an afternoon.
+Footmen became richer than their masters.
+And then, in a few short weeks, it all fell apart.
+By the end of September, the price had collapsed to below 200 pounds.
+Banks failed.
+Families were ruined.
+Some of the most powerful men in the kingdom were exposed as having taken bribes.
+Even Isaac Newton, the greatest scientific mind of his age, lost a fortune.
+The company at the centre of it all had barely traded anything at all.
+Its real business was something much darker, and much stranger.
+This is the story of how a nation drowning in debt invented a company to save itself.
+How that company became a machine for madness.
+And how the bubble it created nearly brought down the British state.
+
+## title
+The dark story of the South Sea Bubble.
+
+## ch1
+To understand the South Sea Bubble, you have to begin with a problem that every government in history has faced.
+How do you pay for a war?
+In 1688, England went through what came to be called the Glorious Revolution.
+The Catholic King James the Second was pushed off the throne, and the Dutch prince William of Orange took the crown, together with his wife Mary.
+William brought something else with him.
+A long and ruinous war with France.
+Wars in the age of sail were staggeringly expensive.
+Armies had to be paid, fed and clothed.
+Fleets had to be built, armed and sent across the oceans.
+And the English state, for most of its history, had simply borrowed whatever it could, wherever it could, and hoped for the best.
+In 1694, a group of London merchants came up with a new idea.
+They would lend the government one million, two hundred thousand pounds.
+In return, they would be allowed to form a company with the right to act as a bank.
+That company was the Bank of England.
+It worked.
+For the first time, the British government had a reliable way to borrow huge sums of money, and to pay them back slowly, year after year, with interest.
+It was the beginning of what we now call the national debt.
+It was a revolution in its own right.
+Historians would later call it the Financial Revolution.
+Instead of borrowing from a handful of rich bankers, the state now borrowed from the public.
+Merchants, widows, lawyers and country gentlemen could all lend their savings to the government, and live on the interest.
+Owning a piece of the national debt became a respectable way to be rich.
+And London, slowly, began to replace Amsterdam as the money capital of Europe.
+But the wars did not stop.
+In 1701, the War of the Spanish Succession broke out.
+For more than a decade, Britain and its allies fought France and Spain across Europe, at sea, and in the colonies.
+The cost was enormous.
+By 1710, the government owed tens of millions of pounds to thousands of creditors.
+Some of that debt was well organised.
+Much of it was a mess.
+There were unpaid bills to army suppliers, short-term notes issued by the navy, lottery tickets and annuities sold at different rates, in different forms, to different people.
+Some of these debts were trading at a deep discount, because nobody believed they would ever be paid in full.
+In 1710, Queen Anne brought a new government to power.
+Its leading figure was a clever, secretive politician named Robert Harley.
+Harley was made Chancellor of the Exchequer, and he inherited the mess.
+He also inherited a political problem.
+The Bank of England was closely linked to Harley's rivals, the Whigs.
+Harley and his Tory allies needed a financial institution of their own.
+Something that could take the chaotic short-term debt off the government's hands.
+Something that could compete with the Bank.
+And something that could make the Tories, and their friends, rich.
+The answer he found would carry a beautiful, exotic name.
+It would promise unimaginable treasure.
+And it would be built, from the very beginning, on a fantasy.
+
+## ch2
+In the spring of 1711, Robert Harley presented his plan to Parliament.
+A new company would be created.
+Its official name was The Governor and Company of the merchants of Great Britain, trading to the South Seas and other parts of America, and for the encouragement of the fishery.
+Everyone simply called it the South Sea Company.
+The deal was simple on paper.
+The people who held around nine million pounds of the government's messy short-term debt would hand it over to the company.
+In exchange, they would receive shares in the new company, of the same face value.
+The government would then pay the company interest on that debt, at six percent a year.
+Around half a million pounds, every year, guaranteed by the state.
+For the creditors, it was an attractive swap.
+Paper that might never be repaid was turned into shares in a company with a steady income from the Treasury.
+For the government, it was a relief.
+Hundreds of scattered debts became a single, orderly payment.
+But Harley added one more ingredient.
+The magic ingredient.
+The company was given a monopoly on British trade with the whole of South America, from the Orinoco River all the way down to Tierra del Fuego.
+In the minds of the British public, the South Seas meant one thing.
+Silver and gold.
+For two hundred years, Spanish galleons had carried the treasure of the Americas across the Atlantic.
+The mines of Potosi in the Andes had produced so much silver that they had reshaped the economy of the entire world.
+Pirates and privateers had become legends by robbing those ships.
+Now, people were told, Britain would have its own share of that wealth, legally and peacefully, through trade.
+There was just one problem.
+South America belonged to Spain.
+And Spain had absolutely no intention of letting British merchants trade there.
+The two countries were, at that very moment, still at war.
+The monopoly the company had been given was a monopoly on something that did not yet exist.
+The men behind the company knew this.
+One of the most important of them was not a merchant or a sailor at all.
+His name was John Blunt.
+Blunt was the son of a shoemaker from Kent who had become a scrivener, a kind of legal clerk and money broker.
+He was ambitious, persuasive, and utterly fearless with other people's money.
+Blunt was a leading figure in an odd little firm called the Sword Blade Company.
+It had been founded to make swords.
+It had quietly turned itself into a bank.
+And it would become the South Sea Company's own banker.
+Harley himself became the first Governor of the company.
+The directors were bankers, politicians and financiers, many of them with close links to the new government.
+Very few of them had any real experience of trade with the Americas.
+They did not need it.
+The real business of the South Sea Company was never going to be in the South Seas.
+It was going to be in London, in the trading of its own shares.
+
+## ch3
+In 1713, the war finally ended with the Treaty of Utrecht.
+Among the prizes that Britain won from Spain was a contract known as the Asiento.
+It was a licence to supply the Spanish colonies in the Americas with enslaved Africans.
+The treaty allowed Britain to deliver four thousand eight hundred enslaved people every year, for thirty years.
+Alongside it came a small extra privilege.
+One British ship a year, of five hundred tons, would be allowed to sell ordinary goods at the great trade fairs of Spanish America.
+The British government handed the Asiento to the South Sea Company.
+This is the part of the story that is often left out.
+Behind the dream of silver and gold, the main trade of the South Sea Company was in human beings.
+The company bought enslaved men, women and children on the coast of West Africa, often through the Royal African Company.
+It shipped them across the Atlantic in crowded, filthy holds.
+Many died on the voyage.
+Those who survived were sold in ports like Cartagena, Portobelo, Veracruz, Buenos Aires and Havana.
+The records of the company's voyages still survive.
+They list ships sailing from Jamaica and Barbados to the Spanish mainland, with their cargoes counted like barrels of sugar.
+Behind every number in those ledgers was a human life.
+Over the years that the company held the Asiento, it transported tens of thousands of people into slavery.
+The company's directors in London rarely saw any of this.
+To them, it appeared in ledgers as cargo, prices and losses.
+And the losses were real.
+The slave trade was brutal, but it was not reliably profitable for the company.
+Disease, delays, Spanish officials, smuggling and war all cut into the returns.
+The first annual trading ship did not sail until 1717.
+When it did, the great trade fair at Portobelo turned out to be a disappointment.
+Spanish officials delayed the sales, demanded bribes and inspected every crate.
+British smugglers, meanwhile, were already selling the same goods more cheaply along the coast.
+And the company's own captains were often smuggling extra goods on their own account.
+In 1718, Britain and Spain went to war again.
+Spanish authorities seized the company's ships, goods and stations in the Americas.
+Trade collapsed.
+By any normal measure, the South Sea Company was a failing business.
+And yet, in London, its reputation was growing.
+In 1718, King George the First himself became the company's Governor.
+The new king had arrived from Hanover only four years earlier.
+He spoke little English, but he understood the value of a well-connected company.
+With the king at its head, the South Sea Company looked less like a trading venture, and more like an arm of the state.
+The directors understood something important.
+It did not matter much whether the company made money from trade.
+What mattered was whether people believed that it would.
+And across the Channel, in Paris, a Scottish gambler was about to show the whole of Europe just how much money could be made from belief alone.
+
+## ch4
+His name was John Law.
+Law was born in Edinburgh in 1671, the son of a goldsmith and banker.
+As a young man in London, he was a gambler and a dandy.
+In 1694, he killed a man in a duel, was sentenced to death, and escaped from prison.
+He spent the next twenty years wandering across Europe, making a living at the card tables and developing a theory about money.
+Law believed that gold and silver were not wealth in themselves.
+Trade was wealth.
+And trade needed money to flow.
+If a country had more money in circulation, he argued, it would grow richer.
+And the best kind of money was paper, backed by the land, the trade and the credit of the nation.
+France in 1715 was desperate enough to listen.
+King Louis the Fourteenth had died, leaving behind a bankrupt treasury and a five-year-old heir.
+The Regent, the Duke of Orleans, was a friend of Law's from the gaming tables.
+In 1716, Law was allowed to open a bank in Paris that issued paper notes.
+In 1717, he took control of a trading company with rights to the vast French territory of Louisiana, along the Mississippi River.
+It became known as the Mississippi Company.
+Law merged it with other trading companies, took over the collection of taxes, and finally offered to take over the entire national debt of France.
+Shares in the company were offered to the public.
+And the public went mad.
+In 1719, the shares rose from around five hundred livres to more than ten thousand livres.
+The narrow Rue Quincampoix in Paris, where the shares were traded, became the most famous street in Europe.
+People rented out windows, doorways and even their own backs as writing desks.
+A hunchback was said to have earned a fortune by letting traders lean on his hump to sign their contracts.
+Servants made fortunes and bought the carriages of their former masters.
+It was in these months that a new word began to spread through the salons of Paris.
+Millionaire.
+Law himself became the most powerful man in France.
+He was made Controller General of Finances, in charge of the entire economy of the kingdom.
+Dukes and princesses waited for hours in his antechamber, hoping for a chance to buy shares.
+One aristocratic lady is said to have ordered her coachman to overturn her carriage outside his house, so that he would come out to help her, and she could ask him for stock.
+In London, the directors of the South Sea Company watched all of this with fascination, and with fear.
+If France could wipe out its national debt by turning it into shares, so could Britain.
+And if they did not act quickly, money would flow out of London and into Paris.
+John Blunt and his colleagues began to work on a scheme.
+It would be bigger, bolder and far more dangerous than anything the company had tried before.
+
+## ch5
+In January 1720, the South Sea Company made an astonishing offer to the British government.
+It proposed to take over almost the entire national debt.
+Around thirty one million pounds of it.
+The holders of government annuities and loans would be invited to exchange them for South Sea shares.
+The government would pay the company a lower rate of interest than before.
+And on top of that, the company would pay the government millions of pounds for the privilege.
+The Bank of England heard about the plan and made a rival offer.
+A bidding war broke out in Parliament.
+In the end, the South Sea Company offered to pay up to seven and a half million pounds.
+The Bank was beaten.
+To many observers, it looked like a miracle.
+The government would save money.
+The creditors would hold shares in a booming company.
+The company would grow enormous.
+But there was a trick at the heart of the scheme.
+The terms of the exchange were never fixed.
+The company could decide how many of its shares to give to each debt holder.
+And the higher the share price, the fewer shares it needed to hand over.
+Every share it did not hand over could be sold to the public for cash.
+In other words, the company had every reason in the world to push its own share price as high as it possibly could.
+The more the price rose, the more money the company made.
+And the more money it made, the higher the price would rise.
+It was a machine that fed on itself.
+To get the scheme through Parliament, the directors needed friends.
+They found them by handing out shares.
+Not real shares, paid for with real money.
+Fictitious shares, held for the benefit of powerful men, who would simply collect the profit if the price went up.
+Among those said to have received them were John Aislabie, the Chancellor of the Exchequer.
+James Craggs, the Postmaster General.
+His son, also named James Craggs, the Secretary of State.
+Charles Stanhope, a senior Treasury official.
+And the Earl of Sunderland, the First Lord of the Treasury.
+Even the king's German mistress, the Duchess of Kendal, and two young women presented as her nieces, were given stock.
+The total value of these gifts ran into hundreds of thousands of pounds.
+On the seventh of April, 1720, the South Sea Act received royal assent.
+The company now had the legal right to absorb the national debt of Great Britain.
+The share price had already climbed from around 128 pounds in January to over 300.
+And it had barely started.
+
+## ch6
+The South Sea Company did not wait for the debt holders to make up their minds.
+It began to sell new shares to the public, for cash.
+These were called money subscriptions.
+The first came on the fourteenth of April, at three hundred pounds a share.
+It sold out almost at once.
+Two weeks later, a second subscription was offered at four hundred pounds.
+It sold out too.
+The company made buying easy.
+You did not have to pay the full price up front.
+You could pay a small first instalment, and the rest later, over months or even years.
+Then the company went further.
+It began to lend money to the public, so that they could buy its own shares.
+And it accepted its own shares as security for those loans.
+Money flowed out of the company and straight back in again, pushing the price higher with every turn.
+The centre of it all was Exchange Alley, a tangle of lanes beside the Royal Exchange.
+Here, in the coffee houses of Jonathan's and Garraway's, brokers and jobbers bought and sold shares all day long.
+The crowds became so thick that the lanes were almost impossible to pass.
+Pickpockets worked the crowds.
+Sellers of ribbons, pies and wine did a roaring trade.
+It seemed as if the whole of London had become a single market.
+And it was not only the London rich.
+Country squires sold their land and rode into the city to buy shares.
+Clergymen invested the savings of their parishes.
+Widows and spinsters put in their entire inheritances.
+Footmen, coachmen and maids pooled their wages.
+Poets and playwrights joined in.
+The poet Alexander Pope wrote to his friends urging them to buy.
+The playwright John Gay was given shares worth a small fortune.
+Friends advised him to sell, at least enough to give himself a comfortable income for life.
+He refused.
+He was certain the price would go higher.
+In May, the price rose past five hundred pounds.
+On the seventeenth of June, the company launched a third money subscription.
+This time, the price was one thousand pounds a share.
+And it still sold out.
+By late June, South Sea stock was trading at around one thousand and fifty pounds.
+Somewhere in the crowd, there was a very unusual investor.
+Sir Isaac Newton.
+Newton was the most famous scientist in the world, the man who had explained gravity and the motion of the planets.
+He was also Master of the Royal Mint, responsible for the coinage of the kingdom.
+He had bought South Sea shares early.
+In the spring, he sold them for a handsome profit.
+Then he watched, as the price kept climbing.
+And climbing.
+Newton could not bear it.
+He bought back in, at a much higher price, and in a much larger amount.
+He is said to have lost around twenty thousand pounds.
+A fortune equal to many millions today.
+Later, a famous line would be attributed to him.
+I can calculate the motions of the heavenly bodies, but not the madness of people.
+Whether he really said it or not, the madness was very real.
+Not everyone was fooled.
+A London bookseller named Thomas Guy had made a fortune printing Bibles.
+He had held South Sea stock for years, ever since the company was founded.
+In the spring and early summer of 1720, as the price soared, he sold.
+Steadily, calmly, in small amounts, all the way up.
+By the time the crash came, he was out, with a profit of well over two hundred thousand pounds.
+He used much of it to found a hospital for the poor, across the river in Southwark.
+It still stands today.
+It is called Guy's Hospital.
+
+## ch7
+When one company makes everyone rich, everyone wants to start a company.
+Through the spring and summer of 1720, London was flooded with new schemes.
+People called them bubbles.
+Some of them were real businesses.
+Companies for insurance, for fishing, for mining copper and lead, for building houses, for draining marshes.
+Others were wild.
+Later writers recorded schemes for a wheel of perpetual motion.
+For importing large jackasses from Spain.
+For trading in human hair.
+For making salt water fresh.
+For improving the gardens of Great Britain.
+The most famous of them all may never have existed.
+It was said that one promoter advertised a company for carrying on an undertaking of great advantage, but nobody to know what it is.
+According to the story, he collected two thousand pounds in deposits in a single morning, and was never seen again.
+Historians suspect the tale was improved in the telling.
+But it captured the spirit of the summer perfectly.
+People were not investing in businesses.
+They were investing in the rising price itself.
+There was even a name for the people who made a living from all this.
+Stock jobbers.
+To many respectable Englishmen, they were little better than thieves.
+Writers like Daniel Defoe had attacked them for years, accusing them of spreading rumours, rigging prices and preying on the ignorant.
+Now, it seemed, the whole country had become a nation of stock jobbers.
+To the directors of the South Sea Company, all of these bubbles were a threat.
+Every pound spent on a copper mine or a fishing scheme was a pound not spent on South Sea stock.
+So they turned to their friends in government.
+In June 1720, Parliament passed a new law.
+It became known as the Bubble Act.
+It banned any company from acting as a joint stock company, selling shares to the public, without a charter from Parliament or the Crown.
+It was presented as a law to protect the public from fraud.
+In reality, it was a law to protect the South Sea Company from competition.
+On the twenty fourth of June, the company closed its books for the summer.
+It was the moment of its greatest triumph.
+The price stood at around one thousand pounds.
+The directors were heroes.
+John Blunt was given a baronetcy, and became Sir John Blunt.
+He talked openly of the company making Britain the richest nation in Europe.
+The king left London for a visit to Hanover, apparently untroubled.
+In the summer houses and country estates of England, people counted their paper fortunes.
+But in the coffee houses of Exchange Alley, some of the sharpest traders had already begun, very quietly, to sell.
+
+## ch8
+The first cracks appeared in August.
+On the twenty fourth of August, the company opened a fourth money subscription, again at one thousand pounds a share.
+It sold, but the price in the market began to slip.
+The directors were worried.
+They decided to use the Bubble Act against their rivals.
+They asked the government to take legal action against several other companies that were operating outside their charters.
+It was meant to crush the competition, and send money flooding back into South Sea stock.
+It did the opposite.
+The shares of those rival companies crashed.
+Many of the people who owned them had bought with borrowed money.
+To pay their debts, they had to sell whatever else they owned.
+And the thing that most of them owned was South Sea stock.
+The selling began to feed on itself.
+At the start of September, the price fell below eight hundred pounds.
+Then seven hundred.
+Then six hundred.
+The directors called a general meeting of shareholders, and promised huge dividends for years to come.
+Nobody believed them.
+At the same time, the news from Paris was terrible.
+John Law's system had already begun to collapse.
+His paper notes were losing their value.
+Crowds stormed his bank, demanding gold and silver.
+People were crushed to death in the rush.
+Foreign investors who had poured money into London began to pull it out again, sending it home to Amsterdam, Geneva and Hamburg.
+Credit across Europe was drying up.
+In France, the end was humiliating.
+By the end of 1720, John Law was forced to flee the country he had tried to save, almost penniless.
+He died in Venice nine years later, still convinced that his system had been right.
+In London, the company's own banker was in deep trouble.
+The Sword Blade Bank had lent huge sums against South Sea stock.
+As the price collapsed, those loans became worthless.
+On the twenty fourth of September, 1720, the Sword Blade Bank stopped payment.
+Panic swept through the City.
+People rushed to banks and goldsmiths to withdraw their money.
+Several goldsmith bankers failed.
+By the end of September, South Sea stock was trading below two hundred pounds.
+In just three months, it had lost more than eighty percent of its value.
+The bubble had burst.
+
+## ch9
+The human cost was staggering.
+Tens of thousands of people had bought South Sea stock, or lent money against it, or sold land to buy it.
+Many had bought at the very top, in June and August, paying instalments they could no longer afford.
+Now they owed money on shares that were worth a fraction of what they had paid.
+Landed families lost estates that had been in their hands for generations.
+Merchants went bankrupt.
+Clergymen lost the savings of their parishes.
+Servants lost everything they had.
+Lady Mary Wortley Montagu, one of the most famous women in London, had secretly speculated on behalf of a French admirer, and was left terrified that her losses would be exposed.
+The Duke of Chandos, one of the richest men in England, was said to have lost a vast fortune.
+Newspapers and letters of the time recorded people fleeing abroad to escape their creditors.
+There were reports of ruined investors taking their own lives.
+John Gay, who had refused to sell, saw his fortune vanish.
+He fell into a deep depression and became seriously ill.
+The writer Jonathan Swift, the future author of Gulliver's Travels, wrote a bitter poem about the disaster.
+He called it The Bubble.
+In it, he compared the company to a treacherous sea, swallowing everyone who had trusted it.
+The young engraver William Hogarth produced one of his first satirical prints.
+It was called The South Sea Scheme.
+It showed a crowd of Londoners riding a merry-go-round of greed, while Self-Interest broke Honesty on a wheel, and Villainy whipped Honour in the street.
+In the background, a monument recorded the destruction of the city.
+In Amsterdam, publishers produced a huge illustrated book mocking the bubbles of London, Paris and Holland.
+It was called The Great Mirror of Folly.
+The anger in Britain turned quickly from the market to the men who had run it.
+Who had invented the scheme?
+Who had profited from it?
+And how much had the king's ministers known?
+The king hurried back from Hanover.
+Parliament was called back to London.
+When it met in December 1720, the mood in the House of Commons was murderous.
+One member, Lord Molesworth, rose to propose an ancient Roman punishment.
+In Rome, he reminded the house, a person who murdered their own parent was sewn into a sack and thrown into the river.
+The directors of the South Sea Company, he said, deserved exactly the same fate.
+They should be sewn into sacks, and thrown into the Thames.
+
+## ch10
+In January 1721, the House of Commons appointed a Committee of Secrecy to investigate the company.
+Its members began to examine the company's books.
+They soon found that something was very wrong.
+Pages had been torn out.
+Entries had been altered.
+Names had been left blank.
+The answers they needed lay with one man.
+Robert Knight, the company's chief cashier.
+Knight had handled the secret distribution of stock to ministers and courtiers.
+He had kept a private record of every payment.
+People called it the green book.
+Before the committee could question him, Robert Knight vanished.
+On the night of the twenty first of January, 1721, he slipped out of London and crossed the Channel, taking the green book with him.
+The news caused an uproar.
+Many suspected that powerful people had helped him to escape, to protect themselves.
+A large reward was offered for his capture.
+Knight was eventually arrested in the Austrian Netherlands, in what is now Belgium.
+But the authorities there refused to send him back to Britain.
+Some historians believe that the British government did not push very hard.
+Robert Knight would spend more than twenty years in exile, living comfortably in France.
+Eventually, he was pardoned, and quietly came home to England.
+The green book itself was never produced.
+Without Knight, the committee had to piece the story together from the directors themselves.
+One by one, they were called in and questioned.
+John Blunt, the man who had designed the scheme, decided to talk.
+He revealed the fictitious stock.
+He named the ministers who had received it.
+He explained how the company had paid them, and how the price had been pushed up.
+In February 1721, the committee published its findings.
+They were devastating.
+The report described a system of bribery that reached into the heart of the government.
+Fictitious stock had been given to ministers, members of Parliament and royal favourites, to buy their support for the South Sea Act.
+The directors had manipulated the price, lent the company's money to themselves and their friends, and quietly sold their own shares as the price peaked.
+For the British public, it was proof of what they had long suspected.
+The bubble had not just been madness.
+It had been a fraud.
+
+## ch11
+The punishment began at the top.
+John Aislabie, the Chancellor of the Exchequer, had been one of the chief promoters of the scheme in Parliament.
+He was found guilty of the most notorious, dangerous and infamous corruption.
+He was expelled from the House of Commons and sent to the Tower of London.
+Most of the fortune he had made during the bubble was taken from him.
+James Craggs the younger, the Secretary of State, never had to answer for his part.
+He died of smallpox in February 1721, before the investigation was complete.
+A month later, his father, James Craggs the elder, was also dead.
+Many believed he had taken his own life.
+The Earl of Stanhope, the chief minister in charge of foreign affairs, was not accused of taking bribes.
+But during a furious debate in the House of Lords, he collapsed, and died the following day.
+The Earl of Sunderland, the First Lord of the Treasury, was tried by the Commons and acquitted.
+But his reputation was ruined, and he was forced out of office.
+Charles Stanhope, of the Treasury, escaped by just three votes.
+The directors of the company were treated harshly.
+Parliament passed an act to seize their estates.
+Their property was inventoried down to the last horse and silver spoon.
+Each was allowed to keep only a small sum to live on, depending on how guilty he was judged to be.
+John Blunt, who had built the scheme, had owned an estate worth more than one hundred and eighty thousand pounds.
+He was allowed to keep five thousand.
+In total, around two million pounds was taken from the directors and used to compensate the victims.
+But somebody still had to clean up the wreckage.
+That job fell to a stout, shrewd Norfolk politician named Robert Walpole.
+Walpole had warned against the scheme in its early days, although he had quietly bought shares himself.
+Now, he became the man who would save the system.
+He arranged for the Bank of England and the East India Company to help stabilise the South Sea Company.
+He restructured its debts, and protected the government's credit.
+Walpole's great talent was calm.
+He did not try to punish everybody.
+He did not try to tear down the system that had produced the bubble.
+He tried to restore confidence, slowly and quietly, until people were once again willing to lend money to the British state.
+It worked.
+And he did something else.
+In the House of Commons, he worked tirelessly to protect the king, the court and the surviving ministers from further disgrace.
+His enemies gave him a nickname for it.
+The Skreen-Master General.
+In April 1721, Walpole became First Lord of the Treasury and Chancellor of the Exchequer.
+He would hold power for the next twenty one years.
+He is remembered today as Britain's first Prime Minister.
+
+## ch12
+The South Sea Company did not disappear.
+After the crash, it survived as a strange, half-dead institution.
+It went on managing a large part of the national debt, and paying interest to its stockholders.
+It even tried new ventures.
+In the 1720s and 1730s, it sent fleets of ships to hunt whales in the Arctic, off Greenland.
+The whaling business lost money year after year, and was eventually abandoned.
+And it continued its trade in enslaved Africans to the Spanish colonies.
+That trade was finally destroyed by war.
+In 1739, Britain went to war with Spain again.
+It became known as the War of Jenkins' Ear, after a British sea captain, Robert Jenkins, who claimed that a Spanish coastguard had cut off his ear.
+He is said to have shown the ear to members of Parliament, preserved in a jar.
+After the war, the Asiento was formally given up in 1750, in return for a payment from Spain.
+For another century, the company lived on, as little more than an office handling government debt.
+Its headquarters, South Sea House, stood on Threadneedle Street, a few steps from the Bank of England.
+One of the clerks who worked there was the young writer Charles Lamb.
+Decades later, he wrote an essay about the building.
+He described it as a melancholy-looking, handsome, brick and stone edifice, full of silent, empty rooms and dusty ledgers.
+A house of ghosts, still haunted by the memory of 1720.
+Today, the site is surrounded by the glass towers of the modern City, where the same kinds of trades go on every day, at the speed of light.
+In the middle of the nineteenth century, the company's remaining business was finally wound up, and the South Sea Company ceased to exist.
+But its legacy never went away.
+The Bubble Act, passed to protect the company in 1720, stayed on the statute books for more than a hundred years.
+It made it far harder to start a company in Britain, until it was finally repealed in 1825.
+Some historians believe it held back British business for generations.
+Others argue that the crash taught Britain a painful but useful lesson.
+Under Walpole, the government learned to manage its debt carefully, and to protect its credit above everything else.
+That reputation for paying its debts would allow Britain to borrow cheaply, fight and win its wars, and build the largest empire in history.
+The dark side of the story was harder to face.
+For a long time, the South Sea Company was remembered as a tale of greed and folly in Exchange Alley.
+The enslaved people it carried across the Atlantic were left out of the story almost entirely.
+Only in recent years have historians, and institutions in the City of London, begun to acknowledge how much of the wealth of that era was built on their suffering.
+And the bubble itself has never really ended.
+It has simply changed its name.
+Railway mania in the 1840s.
+The Wall Street crash of 1929.
+The internet bubble of the late 1990s.
+The financial crisis of 2008.
+Every time, the same story.
+A brilliant new idea.
+A rising price.
+A crowd that believes it can only go up.
+And at the end, the same lesson that Isaac Newton learned in the summer of 1720.
+It is easy to calculate the motion of the stars.
+It is much harder to calculate the madness of people.
+
+## outro
+If you enjoyed this story, subscribe to the channel, and tap the bell, so you don't miss the next one.
+Thank you for watching.
