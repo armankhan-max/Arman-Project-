@@ -4,8 +4,8 @@ These two reels copy the style of the reference reel about d/dx and e^x. The bac
 
 | File | Story | Voice |
 |---|---|---|
-| `output/integral_reel_Hindi.mp4` | The Integral and the **+C** | Hindi, deep male (`hm_omega`) |
-| `output/integral_reel_English.mp4` | same | English, deep male narrator (blend `am_michael` + `am_onyx`) |
+| `output/integral_reel_Hindi.mp4` | The Integral and the **+C** | Hindi, realistic male narrator (Chatterbox) |
+| `output/integral_reel_English.mp4` | same | English, realistic male narrator (Chatterbox) |
 | `output/matrix_reel_Hindi.mp4` | The Matrix and the **Eigenvector** | Hindi |
 | `output/matrix_reel_English.mp4` | same | English |
 
@@ -28,8 +28,8 @@ Hidden lesson: *the world will apply itself to you every day. What matters is no
 
 ## Rebuild
 ```
-python3 tts.py story_integral hi en      # voiceover + timeline (Kokoro-82M ONNX, offline)
-python3 tts.py story_matrix hi en
+python3 tts_real.py story_integral hi en  # realistic voiceover (Chatterbox Multilingual) + timeline
+python3 tts_real.py story_matrix hi en
 ./run_all.sh                             # renders frames, music, SFX and mux into output/
 python3 render.py story_matrix scene_matrix hi --preview 10,40   # still frames
 ```
