@@ -42,17 +42,17 @@ f += plume[..., None] * col * 0.75 + glow2[..., None] * col * 0.55 + glow[..., N
 img = Image.fromarray((np.clip(f, 0, 1) * 255).astype(np.uint8)[:, :, ::-1]).convert('RGB')
 def font(sz):
     ft = ImageFont.truetype(f'{S}/fonts/Oswald.ttf', sz)
-    try: ft.set_variation_by_name('Bold')
+    try: ft.set_variation_by_name('Medium')
     except Exception: pass
     return ft
-F = font(185); RED = (227, 24, 44)
+F = font(165); RED = (227, 24, 44)
 lay = Image.new('RGBA', img.size, (0, 0, 0, 0)); d = ImageDraw.Draw(lay)
-sh = Image.new('RGBA', img.size, (0, 0, 0, 0)); ImageDraw.Draw(sh).text((106, 526), 'IRAN PREPARES', font=F, fill=(0, 0, 0, 220))
+sh = Image.new('RGBA', img.size, (0, 0, 0, 0)); ImageDraw.Draw(sh).text((106, 535), 'IRAN PREPARES', font=F, fill=(0, 0, 0, 220))
 lay.alpha_composite(sh.filter(ImageFilter.GaussianBlur(10)))
-d.text((100, 515), 'IRAN PREPARES', font=F, fill=(255, 255, 255, 255))
+d.text((100, 525), 'IRAN PREPARES', font=F, fill=(255, 255, 255, 255))
 tw = d.textlength('FOR RADIATION', font=F)
-bx = (100, 760, 100 + tw + 80, 760 + 215)
-d.rectangle(bx, fill=RED + (255,)); d.text((bx[0] + 40, bx[1] - 40), 'FOR RADIATION', font=F, fill=(255, 255, 255, 255))
+bx = (100, 745, 100 + tw + 70, 745 + 195)
+d.rectangle(bx, fill=RED + (255,)); d.text((bx[0] + 35, bx[1] - 30), 'FOR RADIATION', font=F, fill=(255, 255, 255, 255))
 # arrow to the glow
 ang = math.atan2(-1, -1.6)
 ax1, ay1 = gx + 55 * math.cos(ang + math.pi) * -1 + 0, gy + 55 * 0.0
