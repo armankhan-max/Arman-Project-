@@ -836,15 +836,20 @@ def toon_thumb(c, t, d, p, X):
     grid_bg(c, t, glow=(W / 2, H * 0.60, '#FF4E12'), glow_r=lerp(200, 700, e_out(prog(t, 0.1, 0.7))) if not still else 700)
     float_tags(c, t, THUMB_TAGS, t0=0.9 if not still else -5, size=40)
     # objects
+    books = p.get('layout') == 'books'
     k1 = prog(t, 0.0, 0.45) if not still else 1
-    if k1 > 0:
+    if books:
+        # two side boxes, tilted outward, behind the centre box
+        game_case(c, 455, 735, 0.80, 'VICE CITY', 'SUED', accent='#E8458B', rot=-12, art='palm')
+        game_case(c, W - 455, 735, 0.80, 'SAN ANDREAS', 'HOT COFFEE?', accent='#F08A24', rot=12, art='palm')
+    elif k1 > 0:
         s1 = lerp(0.5, 1.0, e_back(k1, 1.5))
         controller(c, 400, 760, 0.92 * s1, t, press=None)
     k2 = prog(t, 0.2, 0.45) if not still else 1
     if k2 > 0:
         game_case(c, W / 2, 690, 0.92 * lerp(0.5, 1.0, e_back(k2, 1.5)), 'GRAND THEFT AUTO', '', accent=RED, rot=-4)
     k3 = prog(t, 0.4, 0.45) if not still else 1
-    if k3 > 0:
+    if k3 > 0 and not books:
         car_side(c, 1530, 790, 0.82 * lerp(0.5, 1.0, e_back(k3, 1.5)), '#F4F6FA', '#141414', True, t if not still else 0.0)
     kt = prog(t, 0.35, 0.35) if not still else 1
     if kt > 0:
@@ -854,4 +859,7 @@ def toon_thumb(c, t, d, p, X):
         text(c, 'BANNED', 0, 0, f, RED, 'c', a=255 * clamp(kt * 2), stroke=WHITE, sw=22, shadow=(0, 16, 26, 220))
         text(c, 'BANNED', 0, 0, f, RED, 'c', a=255 * clamp(kt * 2))
         c.restore()
-    arrow(c, 1420, 500, 1150, 600, e_out(prog(t, 1.1, 0.4)) if not still else 1, YEL, sw=13, curve=-0.35, head=40)
+    if books:
+        arrow(c, 1330, 470, 1175, 560, 1, YEL, sw=13, curve=-0.35, head=40)
+    else:
+        arrow(c, 1420, 500, 1150, 600, e_out(prog(t, 1.1, 0.4)) if not still else 1, YEL, sw=13, curve=-0.35, head=40)
