@@ -181,11 +181,11 @@ LINES = [
 ]
 
 VOICES = {
-    "N": ("de-DE-TanjaNeural", "+6%", "+0Hz"),
-    "L": ("de-DE-TanjaNeural", "+10%", "+28Hz"),
-    "M": ("de-AT-IngridNeural", "+6%", "-14Hz"),
-    "B": ("de-DE-ChristophNeural", "+8%", "-8Hz"),
-    "O": ("de-CH-LeniNeural", "-6%", "-26Hz"),
-    "T": ("de-CH-LeniNeural", "+2%", "+0Hz"),
-    "E": ("de-CH-LeniNeural", "+10%", "+22Hz"),
+    "N": ("de-DE-TanjaNeural", "+20%", "+0Hz"),
+    "L": ("de-DE-TanjaNeural", "+24%", "+28Hz"),
+    "M": ("de-AT-IngridNeural", "+20%", "-14Hz"),
+    "B": ("de-DE-ChristophNeural", "+22%", "-8Hz"),
+    "O": ("de-CH-LeniNeural", "+8%", "-26Hz"),
+    "T": ("de-CH-LeniNeural", "+16%", "+0Hz"),
+    "E": ("de-CH-LeniNeural", "+24%", "+22Hz"),
 }

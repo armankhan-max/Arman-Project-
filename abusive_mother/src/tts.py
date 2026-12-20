@@ -9,7 +9,7 @@ sys.path.insert(0, os.path.dirname(os.path.abspath(__file__)))
 from script import LINES, VOICES
 
 WORK = os.environ.get("VIDEO_WORK", "/tmp/claude-0/s/431173109263/scratchpad/work")
-OUT = os.path.join(WORK, "build", "vo")
+OUT = os.path.join(WORK, "build", "vo2")
 os.makedirs(OUT, exist_ok=True)
 SR = 48000
 
@@ -57,19 +57,67 @@ def trim(x, thr=0.006):
     return x[a:b], a / SR
 
 
+def squeeze(x, wb, max_gap=0.2, thr=0.006):
+    """Shorten silences inside a line (edge-tts leaves long gaps at full stops) and remap word times."""
+    hop = int(0.01 * SR)
+    n = len(x) // hop
+    loud = np.array([np.max(np.abs(x[k * hop:(k + 1) * hop])) > thr for k in range(n)])
+    cuts = []  # (start_sample, removed_samples)
+    k = 0
+    while k < n:
+        if not loud[k]:
+            j = k
+            while j < n and not loud[j]:
+                j += 1
+            gap = (j - k) * hop
+            keep = int(max_gap * SR)
+            if gap > keep and k > 0 and j < n:
+                a = k * hop + keep // 2
+                cuts.append((a, gap - keep))
+            k = j
+        else:
+            k += 1
+    if not cuts:
+        return x, wb
+    out, pos = [], 0
+    for a, r in cuts:
+        out.append(x[pos:a])
+        pos = a + r
+    out.append(x[pos:])
+    y = np.concatenate(out)
+
+    def mp(tsec):
+        s_ = tsec * SR
+        removed = 0
+        for a, r in cuts:
+            if s_ >= a + r:
+                removed += r
+            elif s_ > a:
+                removed += s_ - a
+        return (s_ - removed) / SR
+    wb2 = []
+    for w in wb:
+        st = mp(w[0])
+        en = mp(w[0] + w[1])
+        wb2.append([st, max(0.02, en - st), w[2]])
+    return y, wb2
+
+
 def timeline():
-    t = 0.35
+    t = 0.3
     pieces, meta = [], []
     prev_scene = None
     for i, (sc, sp, tx, pause) in enumerate(LINES):
         if prev_scene is not None and sc != prev_scene:
-            t += 0.35
+            t += 0.15
         prev_scene = sc
         x = load(os.path.join(OUT, f"{i:03d}.mp3"))
         x, off = trim(x)
         wb = json.load(open(os.path.join(OUT, f"{i:03d}.json")))
+        wb = [[w[0] - off, w[1], w[2]] for w in wb]
+        x, wb = squeeze(x, wb, 0.45 if tx.startswith(("Eins.", "Einmal.")) else 0.2)
         dur = len(x) / SR
-        words = [[round(t + w[0] - off, 3), round(t + w[0] - off + w[1], 3), w[2]] for w in wb]
+        words = [[round(t + w[0], 3), round(t + w[0] + w[1], 3), w[2]] for w in wb]
         # lip-sync envelope at 30 fps
         hop = SR // 30
         env = [float(np.sqrt(np.mean(x[k:k + hop] ** 2))) for k in range(0, len(x), hop)]
@@ -78,7 +126,7 @@ def timeline():
         meta.append({"i": i, "scene": sc, "sp": sp, "text": tx, "s": round(t, 3), "e": round(t + dur, 3),
                      "words": words, "env": env})
         pieces.append((t, x))
-        t += dur + pause
+        t += dur + (pause * 0.45 if pause < 0.8 else pause * 0.6)
     total = t + 1.0
     buf = np.zeros(int(total * SR), dtype=np.float32)
     for st, x in pieces:

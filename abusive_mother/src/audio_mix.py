@@ -496,67 +496,90 @@ LEVEL = {
 
 
 # ------------------------------------------------------------------ score
+def make_remap():
+    """Map a time on the original (v1, slower) timeline to the current timeline, via line start/end knots."""
+    import json
+    bd = os.path.join(WORK, "build")
+    old = json.load(open(os.path.join(bd, "lines_v1.json")))
+    new = json.load(open(os.path.join(bd, "lines.json")))
+    xo, xn = [0.0], [0.0]
+    for lo, ln in zip(old["lines"], new["lines"]):
+        for ko in ("s", "e"):
+            if lo[ko] > xo[-1] + 1e-3:
+                xo.append(lo[ko])
+                xn.append(ln[ko])
+    xo.append(old["dur"])
+    xn.append(new["dur"])
+    return lambda t: float(np.interp(t, xo, xn))
+
+
 def build_music(dur, S, E):
+    T = make_remap()
     m = Track(dur)
-    cue_tense(m, 0.0, 22.4, 0.85, bpm=64)
-    cue_tension(m, 27.6, 46.3, bpm=96, gain=0.8)
-    cue_night(m, 46.3, 103.2)
-    cue_tense(m, 103.2, 109.8, 0.9, bpm=76)
-    cue_curious(m, 112.4, 139.2, bpm=90, gain=0.75)
-    cue_tension(m, 139.2, 158.1, bpm=112, gain=0.9)
-    cue_curious(m, 158.1, 207.8, bpm=100, gain=0.85)
-    cue_roadtrip(m, 207.8, 214.7, bpm=112, gain=0.75)
-    cue_tension(m, 214.7, 242.1, bpm=92, gain=0.8)
-    cue_night(m, 242.1, 249.0)
-    cue_curious(m, 249.0, 263.5, bpm=104, gain=0.8)
-    cue_tension(m, 263.5, 305.4, bpm=96, gain=0.8)
-    cue_roadtrip(m, 305.4, 318.0, key_shift=2, bpm=118, gain=0.85)
-    cue_hope(m, 319.5, 329.5, build=0.6)
-    cue_curious(m, 329.5, 349.6, bpm=96, gain=0.7)
-    cue_tense(m, 349.6, 387.0, 0.75, bpm=60)
-    cue_tense(m, 387.0, 412.4, 1.0, bpm=66)
-    cue_night(m, 412.4, 470.7)
-    cue_curious(m, 470.7, 480.8, bpm=88, gain=0.55)
-    cue_tension(m, 483.0, 498.4, bpm=112, gain=1.0)
-    cue_warm(m, 508.6, 527.8, bpm=72)
-    cue_hope(m, 527.8, 562.4, build=0.0)
-    cue_tense(m, 562.4, 566.7, 0.6, bpm=70)
-    cue_hope(m, 566.7, 577.2, build=0.3)
-    cue_warm(m, 580.5, 610.0, bpm=84)
-    cue_tense(m, 610.0, 613.0, 0.7, bpm=72)
-    cue_hope(m, 613.0, 655.0, build=0.35)
-    final_chord(m, 655.2, ["D3", "F#3", "A3", "D4"], 0.5, 4.0)
-    cue_night(m, 659.0, dur)
+    cue_tense(m, T(0.0), T(22.4), 0.85, bpm=64)
+    cue_tension(m, T(27.6), T(46.3), bpm=96, gain=0.8)
+    cue_night(m, T(46.3), T(103.2))
+    cue_tense(m, T(103.2), T(109.8), 0.9, bpm=76)
+    cue_curious(m, T(112.4), T(139.2), bpm=90, gain=0.75)
+    cue_tension(m, T(139.2), T(158.1), bpm=112, gain=0.9)
+    cue_curious(m, T(158.1), T(207.8), bpm=100, gain=0.85)
+    cue_roadtrip(m, T(207.8), T(214.7), bpm=112, gain=0.75)
+    cue_tension(m, T(214.7), T(242.1), bpm=92, gain=0.8)
+    cue_night(m, T(242.1), T(249.0))
+    cue_curious(m, T(249.0), T(263.5), bpm=104, gain=0.8)
+    cue_tension(m, T(263.5), T(305.4), bpm=96, gain=0.8)
+    cue_roadtrip(m, T(305.4), T(318.0), key_shift=2, bpm=118, gain=0.85)
+    cue_hope(m, T(319.5), T(329.5), build=0.6)
+    cue_curious(m, T(329.5), T(349.6), bpm=96, gain=0.7)
+    cue_tense(m, T(349.6), T(387.0), 0.75, bpm=60)
+    cue_tense(m, T(387.0), T(412.4), 1.0, bpm=66)
+    cue_night(m, T(412.4), T(470.7))
+    cue_curious(m, T(470.7), T(480.8), bpm=88, gain=0.55)
+    cue_tension(m, T(483.0), T(498.4), bpm=112, gain=1.0)
+    cue_warm(m, T(508.6), T(527.8), bpm=72)
+    cue_hope(m, T(527.8), T(562.4), build=0.0)
+    cue_tense(m, T(562.4), T(566.7), 0.6, bpm=70)
+    cue_hope(m, T(566.7), T(577.2), build=0.3)
+    cue_warm(m, T(580.5), T(610.0), bpm=84)
+    cue_tense(m, T(610.0), T(613.0), 0.7, bpm=72)
+    cue_hope(m, T(613.0), T(655.0), build=0.35)
+    final_chord(m, T(655.2), ["D3", "F#3", "A3", "D4"], 0.5, 4.0)
+    cue_night(m, T(659.0), dur)
     x = m.stereo(int(dur * SR))
     # hard silences for impact
-    x = fade_region(x, 22.4, 27.5, 0.4)       # counting the steps: only footsteps
-    x = fade_region(x, 109.8, 112.4, 0.3)     # 'dann wird alles schwarz'
-    x = fade_region(x, 318.0, 319.5, 0.2)     # 'dann wird er still'
-    x = fade_region(x, 498.5, 508.5, 0.25)    # she stops herself
-    x = fade_region(x, 577.2, 580.5, 0.3)     # counting steps again
+    x = fade_region(x, T(22.4), T(27.5), 0.4)       # counting the steps: only footsteps
+    x = fade_region(x, T(109.8), T(112.4), 0.3)     # 'dann wird alles schwarz'
+    x = fade_region(x, T(318.0), T(319.5), 0.2)     # 'dann wird er still'
+    x = fade_region(x, T(498.5), T(508.5), 0.25)    # she stops herself
+    x = fade_region(x, T(577.2), T(580.5), 0.3)     # counting steps again
     return x
 
 
 def build_ambience(dur):
+    T = make_remap()
     a = Track(dur)
 
     def bed(s0, s1, x, g, pan=0.0):
         n = int((s1 - s0) * SR)
         x = x[:n]
-        e = np.clip(np.minimum(tt(len(x) / SR) / 1.0, ((len(x) / SR) - tt(len(x) / SR)) / 1.0), 0, 1)
+        tx = np.arange(len(x)) / SR
+        e = np.clip(np.minimum(tx / 1.0, (len(x) / SR - tx) / 1.0), 0, 1)
         a.add(x * e, s0, g, pan)
 
     for s0, s1 in ((72.7, 112.4), (403.2, 470.7), (562.4, 566.8)):
+        s0, s1 = T(s0), T(s1)
         bed(s0, s1, crickets(s1 - s0 + 0.1), 0.05, 0.3)
     # office hum / murmur
-    d = 329.6 - 254.6
+    o0, o1 = T(254.6), T(329.6)
+    d = o1 - o0
     murmur = bp(noise(d), 250, 1400) * (0.6 + 0.4 * np.sin(2 * np.pi * 0.3 * tt(d)))
-    bed(254.6, 329.6, lp(noise(d), 180) * 0.6 + murmur * 0.25, 0.07)
+    bed(o0, o1, lp(noise(d), 180) * 0.6 + murmur * 0.25, 0.07)
     # school corridor murmur
-    d = 387.0 - 329.6
+    q0, q1 = T(329.6), T(387.0)
+    d = q1 - q0
     t = tt(d)
     mur = bp(noise(d), 300, 1800) * (0.5 + 0.5 * np.abs(np.sin(2 * np.pi * 2.7 * t) * np.sin(2 * np.pi * 0.9 * t)))
-    bed(329.6, 387.0, mur, 0.08)
+    bed(q0, q1, mur, 0.08)
     # room tone everywhere else (very low)
     rt = lp(noise(dur), 300) * 0.5
     a.add(rt, 0.0, 0.015)
