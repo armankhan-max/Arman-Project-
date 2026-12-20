@@ -1,0 +1,103 @@
+In dieser Stadt verschwindet jede Nacht ein Mensch
+==================================================
+
+CAST:
+  N       Erzählerin                   WEIBLICH / FEMALE      narrator, speaks to you as 'du/tú' (Mia's inner voice)  [de-DE-TanjaNeural]
+  MIA     Mia Lorenz                   WEIBLICH / FEMALE      main character, 17, brave  [de-CH-LeniNeural]
+  LEO     Leo Hartmann                 MÄNNLICH / MALE        Mia's best friend, 17, sarcastic  [de-AT-JonasNeural]
+  KRALL   Bürgermeister Krall          MÄNNLICH / MALE        the smiling, cold mayor (villain)  [de-DE-ChristophNeural]
+  ODILE   Frau Odile                   WEIBLICH / FEMALE      old, creepy neighbour; her husband vanished  [de-AT-IngridNeural]
+  BRANDT  Polizist Brandt              MÄNNLICH / MALE        police officer with a secret  [de-CH-JanNeural]
+
+DIALOG:
+[00:00:00] Erzählerin (n): Jede Nacht um Mitternacht heult in deiner Stadt eine Sirene. Und am nächsten Morgen fehlt ein Mensch.
+[00:00:06] Erzählerin (n): Nicht irgendwer. Genau einer. Seit dreihundertzwölf Nächten.
+[00:00:10] Erzählerin (cold): Und heute Nacht... steht dein Name auf der Liste.
+[00:00:14] Erzählerin (n): Aber fangen wir von vorne an.
+[00:00:16] Erzählerin (n): Deine Stadt heißt Nachtweil. Vierzigtausend Einwohner. Und eine einzige Regel.
+[00:00:21] Bürgermeister Krall (radio): Liebe Bürger von Nachtweil. Ab Mitternacht bleiben alle Türen geschlossen. Alle Lichter aus. Wer sich daran hält, ist sicher. Gute Nacht.
+[00:00:30] Erzählerin (n): Das sagt Bürgermeister Krall jeden Abend im Radio. Mit seiner warmen Opa-Stimme.
+[00:00:35] Erzählerin (n): Und jeden Morgen klebt er ein neues Foto an die Wand im Rathaus. Darüber steht: Vermisst.
+[00:00:41] Erzählerin (cold): Niemand fragt nach. Weil die, die nachfragen... als Nächstes verschwinden.
+[00:00:47] Leo Hartmann (sarc): Super Stadt. Fünf Sterne. Würde jederzeit wieder verschwinden.
+[00:00:51] Erzählerin (n): Das ist Leo. Dein bester Freund. Er macht über alles Witze. Sogar darüber.
+[00:00:56] Mia Lorenz (n): Leo, das ist nicht lustig! Gestern war es Frau Becker. Die Bäckerin!
+[00:01:00] Leo Hartmann (sarc): Ja, und jetzt gibt's keine Brezeln mehr. Das ist das eigentliche Verbrechen.
+[00:01:05] Erzählerin (n): Aber dir fällt etwas auf. Etwas, das sonst niemand sieht.
+[00:01:09] Erzählerin (n): Frau Becker hat sich letzte Woche beschwert. Über den Strompreis. Laut. Im Rathaus.
+[00:01:15] Erzählerin (n): Und der Mann davor? Herr Yilmaz. Er hat einen Leserbrief geschrieben. Gegen Krall.
+[00:01:20] Erzählerin (n): Du gehst die Fotos durch. Alle dreihundertzwölf. Und bei jedem findest du dasselbe.
+[00:01:26] Erzählerin (cold): Jeder Einzelne hat sich beschwert.
+[00:01:28] Mia Lorenz (whisper): Das ist keine Lotterie... Er sucht sie aus.
+[00:01:32] Erzählerin (n): Leo glaubt dir nicht. Leo glaubt nie irgendwas. Also macht er das Dümmste, was man in Nachtweil machen kann.
+[00:01:38] Leo Hartmann (shout): Hey, Herr Bürgermeister! Ihre Stadt ist ein Witz! Und Ihre Frisur auch!
+[00:01:42] Erzählerin (n): Er postet es. Online. Mit Gesicht. Zweitausend Likes in einer Stunde.
+[00:01:48] Mia Lorenz (shout): Leo! Lösch das! Sofort!
+[00:01:51] Leo Hartmann (sarc): Entspann dich. Was soll er denn machen? Mich verschwinden lassen?
+[00:01:54] Erzählerin (n): Um dreiundzwanzig Uhr neunundfünfzig schreibt er dir noch: Sirene in einer Minute. Wetten, mir passiert nichts?
+[00:02:01] Erzählerin (cold): Um Mitternacht heult die Sirene.
+[00:02:04] Erzählerin (cold): Eine Minute später ist er offline.
+[00:02:06] Erzählerin (sad): Und am Morgen... hängt sein Foto an der Wand.
+[00:02:10] Mia Lorenz (sad): Nein... nein, nein, nein. Leo...
+[00:02:13] Erzählerin (n): An diesem Tag klopft jemand an deine Tür. Frau Odile. Die alte Nachbarin, mit der seit Jahren niemand mehr redet.
+[00:02:20] Frau Odile (whisper): Du suchst den Jungen, nicht wahr? Dann hör auf zu weinen. Und hör mir zu.
+[00:02:26] Frau Odile (n): Sie sind nicht tot, Kind. Keiner von ihnen.
+[00:02:29] Mia Lorenz (scared): Was? Wo sind sie dann?
+[00:02:31] Frau Odile (n): Unter uns. Hast du dich nie gefragt, warum in Nachtweil nie das Licht ausgeht? Kein einziger Stromausfall. In vierzig Jahren.
+[00:02:40] Frau Odile (sad): Mein Mann war Nummer siebzehn. Manchmal höre ich ihn. Nachts. Durch die Heizungsrohre.
+[00:02:47] Erzählerin (n): Dann drückt sie dir einen alten, rostigen Schlüssel in die Hand. Darauf steht: Kanal sieben.
+[00:02:53] Erzählerin (n): Du brauchst Beweise. Also schleichst du dich ins Rathaus. Mitten am Tag.
+[00:02:58] Erzählerin (n): Im Büro des Bürgermeisters liegt eine Liste. Mit Namen. Und Daten.
+[00:03:02] Erzählerin (n): Gestern: Leo Hartmann. Heute Nacht...
+[00:03:05] Erzählerin (cold): Mia Lorenz.
+[00:03:07] Erzählerin (cold): Das bist du.
+[00:03:08] Bürgermeister Krall (sarc): Suchst du etwas, junge Dame?
+[00:03:10] Erzählerin (n): Er steht direkt hinter dir. Er lächelt. Er lächelt immer.
+[00:03:14] Bürgermeister Krall (sarc): Weißt du, Mia... Neugier ist eine wunderbare Eigenschaft. Sie hält nur nicht besonders lange.
+[00:03:21] Mia Lorenz (shout): Wo ist Leo?! Was haben Sie mit ihnen gemacht?!
+[00:03:24] Bürgermeister Krall (cold): Wachtmeister! Bringen Sie das Mädchen nach Hause. Und sorgen Sie dafür, dass sie heute Nacht... zu Hause bleibt.
+[00:03:31] Polizist Brandt (n): Jawohl, Herr Bürgermeister. Komm mit.
+[00:03:34] Erzählerin (n): Der Polizist heißt Brandt. Im Auto sagt er kein einziges Wort. Erst vor deiner Tür flüstert er:
+[00:03:40] Polizist Brandt (whisper): Meine Schwester war Nummer zweihundertvier. Kanal sieben. Um Mitternacht ist das Gitter offen. Du hast drei Minuten.
+[00:03:48] Erzählerin (n): Dreiundzwanzig Uhr siebenundfünfzig. Du sitzt im Dunkeln. Den Schlüssel in der Hand.
+[00:03:53] Erzählerin (n): Achtundfünfzig. Schritte auf der Straße. Schwere Stiefel. Mehrere.
+[00:03:58] Erzählerin (scared): Neunundfünfzig. Sie bleiben vor deinem Haus stehen.
+[00:04:02] Erzählerin (cold): Mitternacht. Die Sirene heult.
+[00:04:04] Erzählerin (n): Und du springst aus dem Fenster.
+[00:04:07] Erzählerin (n): Kanal sieben ist ein alter Gully hinter der Kirche. Der Schlüssel passt.
+[00:04:11] Erzählerin (n): Du kletterst nach unten. Zwanzig Meter. Dreißig. Es wird warm. Und laut.
+[00:04:17] Erzählerin (n): Und dann siehst du es.
+[00:04:19] Erzählerin (n): Eine zweite Stadt. Unter der Stadt. Riesige Maschinen. Kabel, dick wie Baumstämme.
+[00:04:24] Erzählerin (n): Und darin: Menschen. Hunderte. Sie laufen. In riesigen Rädern. Wie Hamster.
+[00:04:30] Erzählerin (cold): Sie machen den Strom für Nachtweil.
+[00:04:33] Leo Hartmann (sarc): Mia?! Na toll. Jetzt bist du auch noch hier. Ich hab doch gesagt, mir passiert nichts.
+[00:04:38] Mia Lorenz (shout): Leo! Du lebst!
+[00:04:40] Leo Hartmann (sarc): Ja. Meine Beine eher nicht. Ich laufe hier seit drei Tagen.
+[00:04:44] Erzählerin (n): Leo erklärt dir alles. Das Kraftwerk ist vor vierzig Jahren kaputtgegangen. Die Reparatur hätte Millionen gekostet.
+[00:04:51] Erzählerin (n): Krall hatte eine billigere Idee.
+[00:04:53] Erzählerin (cold): Menschen sind billiger als Strom. Und wer sich beschwert... wird recycelt.
+[00:04:59] Erzählerin (n): Dann siehst du den großen Hebel in der Mitte. Darauf steht: Hauptleitung.
+[00:05:03] Erzählerin (n): Du hast einen Plan. Einen dummen Plan. Leos Lieblingssorte.
+[00:05:08] Mia Lorenz (n): Leo. Wenn alle gleichzeitig aufhören zu laufen... was passiert dann oben?
+[00:05:12] Leo Hartmann (sarc): Dann geht in Nachtweil zum ersten Mal seit vierzig Jahren das Licht aus. Ich liebe es.
+[00:05:17] Mia Lorenz (shout): Hört alle auf zu laufen! Jetzt!
+[00:05:20] Erzählerin (n): Erst bleibt einer stehen. Dann zehn. Dann alle dreihundertzwölf.
+[00:05:24] Erzählerin (n): Die Räder werden langsamer. Die Maschinen stöhnen. Und oben in Nachtweil...
+[00:05:29] Erzählerin (cold): ...geht jedes einzelne Licht aus.
+[00:05:32] Erzählerin (n): Die ganze Stadt wacht auf. Und weil es dunkel ist, kommen alle raus. Zum ersten Mal nach Mitternacht.
+[00:05:38] Erzählerin (n): Sie folgen dem einzigen Licht, das es noch gibt. Einer Taschenlampe. Aus einem Gully hinter der Kirche.
+[00:05:45] Erzählerin (n): Deiner.
+[00:05:46] Erzählerin (n): Einer nach dem anderen klettern sie nach oben. Frau Becker. Herr Yilmaz. Brandts Schwester. Und Nummer siebzehn.
+[00:05:53] Frau Odile (sad): Herbert...? Herbert! Du bist es wirklich!
+[00:05:57] Erzählerin (n): Und ganz am Ende: Krall. Auf dem Rathausplatz. Im Schlafanzug. Mit einer Taschenlampe.
+[00:06:04] Bürgermeister Krall (shout): Zurück! Alle zurück in die Häuser! Das ist eine Anweisung!
+[00:06:07] Polizist Brandt (cold): Nein, Herr Bürgermeister. Das ist eine Festnahme.
+[00:06:11] Leo Hartmann (sarc): Sie haben das Recht zu schweigen. Bitte nutzen Sie es. Wir haben Ihre Stimme vierzig Jahre lang gehört.
+[00:06:17] Erzählerin (n): In der nächsten Nacht heult in Nachtweil keine Sirene.
+[00:06:20] Erzählerin (n): Es gibt auch keinen Strom. Drei Wochen lang. Die ganze Stadt sitzt im Dunkeln. Mit Kerzen. Zusammen.
+[00:06:27] Erzählerin (n): Und weißt du was? Es ist die schönste Zeit, die Nachtweil je hatte.
+[00:06:31] Erzählerin (n): Doch eines Morgens hängt im Rathaus noch ein letztes Foto. Wieder steht darüber: Vermisst.
+[00:06:37] Erzählerin (cold): Bürgermeister Krall. Aus dem Gefängnis... verschwunden.
+[00:06:41] Erzählerin (n): Und auf seinem leeren Bett liegt ein Zettel.
+[00:06:44] Bürgermeister Krall (whisper): Jede Stadt braucht Strom, Mia. Wir sehen uns... in der nächsten.
+[00:06:49] Erzählerin (n): Und du? Wärst du zu Hause geblieben? Schreib es in die Kommentare.

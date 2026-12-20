@@ -1,0 +1,103 @@
+En esta ciudad, alguien desaparece cada noche
+=============================================
+
+CAST:
+  N       Narradora                    FEMENINA / FEMALE      narrator, speaks to you as 'du/tú' (Mia's inner voice)  [es-MX-DaliaNeural]
+  MIA     Mia Lorenz                   FEMENINA / FEMALE      main character, 17, brave  [es-US-PalomaNeural]
+  LEO     Leo Hartmann                 MASCULINA / MALE       Mia's best friend, 17, sarcastic  [es-MX-JorgeNeural]
+  KRALL   Alcalde Krall                MASCULINA / MALE       the smiling, cold mayor (villain)  [es-ES-AlvaroNeural]
+  ODILE   Doña Odile                   FEMENINA / FEMALE      old, creepy neighbour; her husband vanished  [es-ES-ElviraNeural]
+  BRANDT  Agente Brandt                MASCULINA / MALE       police officer with a secret  [es-CO-GonzaloNeural]
+
+DIALOG:
+[00:00:00] Narradora (n): Cada noche, a medianoche, suena una sirena en tu ciudad. Y a la mañana siguiente, falta una persona.
+[00:00:06] Narradora (n): No cualquiera. Exactamente una. Desde hace trescientas doce noches.
+[00:00:11] Narradora (cold): Y esta noche... tu nombre está en la lista.
+[00:00:14] Narradora (n): Pero empecemos desde el principio.
+[00:00:16] Narradora (n): Tu ciudad se llama Villanoche. Cuarenta mil habitantes. Y una sola regla.
+[00:00:21] Alcalde Krall (radio): Queridos ciudadanos de Villanoche. A partir de medianoche, todas las puertas cerradas. Todas las luces apagadas. Quien obedece, está a salvo. Buenas noches.
+[00:00:30] Narradora (n): Eso dice el alcalde Krall cada noche en la radio. Con su voz cálida de abuelito.
+[00:00:35] Narradora (n): Y cada mañana pega una foto nueva en la pared del ayuntamiento. Encima dice: Desaparecido.
+[00:00:40] Narradora (cold): Nadie pregunta. Porque los que preguntan... son los siguientes en desaparecer.
+[00:00:45] Leo Hartmann (sarc): Gran ciudad. Cinco estrellas. Desaparecería otra vez sin dudarlo.
+[00:00:50] Narradora (n): Este es Leo. Tu mejor amigo. Bromea sobre todo. Incluso sobre esto.
+[00:00:55] Mia Lorenz (n): ¡Leo, no tiene gracia! Ayer fue la señora Becker. ¡La panadera!
+[00:00:59] Leo Hartmann (sarc): Sí, y ahora ya no hay pan dulce. Ese es el verdadero crimen.
+[00:01:04] Narradora (n): Pero tú notas algo. Algo que nadie más ve.
+[00:01:06] Narradora (n): La señora Becker se quejó la semana pasada. Por el precio de la luz. En voz alta. En el ayuntamiento.
+[00:01:13] Narradora (n): ¿Y el hombre de antes? El señor Yilmaz. Escribió una carta al periódico. Contra Krall.
+[00:01:18] Narradora (n): Revisas las fotos. Las trescientas doce. Y en todas encuentras lo mismo.
+[00:01:23] Narradora (cold): Cada uno de ellos se había quejado.
+[00:01:25] Mia Lorenz (whisper): No es una lotería... Él los elige.
+[00:01:28] Narradora (n): Leo no te cree. Leo nunca cree nada. Así que hace lo más estúpido que se puede hacer en Villanoche.
+[00:01:34] Leo Hartmann (shout): ¡Oiga, señor alcalde! ¡Su ciudad es un chiste! ¡Y su peinado también!
+[00:01:38] Narradora (n): Lo publica. En internet. Con su cara. Dos mil likes en una hora.
+[00:01:43] Mia Lorenz (shout): ¡Leo! ¡Bórralo! ¡Ahora mismo!
+[00:01:45] Leo Hartmann (sarc): Relájate. ¿Qué va a hacer? ¿Hacerme desaparecer?
+[00:01:49] Narradora (n): A las once y cincuenta y nueve te escribe: Sirena en un minuto. ¿Apostamos a que no me pasa nada?
+[00:01:54] Narradora (cold): A medianoche suena la sirena.
+[00:01:56] Narradora (cold): Un minuto después, está desconectado.
+[00:01:59] Narradora (sad): Y por la mañana... su foto está en la pared.
+[00:02:02] Mia Lorenz (sad): No... no, no, no. Leo...
+[00:02:06] Narradora (n): Ese día alguien llama a tu puerta. Doña Odile. La vecina anciana con la que nadie habla desde hace años.
+[00:02:12] Doña Odile (whisper): Buscas al chico, ¿verdad? Entonces deja de llorar. Y escúchame.
+[00:02:17] Doña Odile (n): No están muertos, niña. Ninguno de ellos.
+[00:02:21] Mia Lorenz (scared): ¿Qué? ¿Entonces dónde están?
+[00:02:23] Doña Odile (n): Debajo de nosotros. ¿Nunca te has preguntado por qué en Villanoche nunca se va la luz? Ni un solo apagón. En cuarenta años.
+[00:02:31] Doña Odile (sad): Mi marido fue el número diecisiete. A veces lo oigo. De noche. A través de las tuberías.
+[00:02:39] Narradora (n): Luego te pone en la mano una llave vieja y oxidada. Dice: Canal siete.
+[00:02:44] Narradora (n): Necesitas pruebas. Así que te cuelas en el ayuntamiento. En pleno día.
+[00:02:49] Narradora (n): En el despacho del alcalde hay una lista. Con nombres. Y fechas.
+[00:02:53] Narradora (n): Ayer: Leo Hartmann. Esta noche...
+[00:02:56] Narradora (cold): Mia Lorenz.
+[00:02:57] Narradora (cold): Esa eres tú.
+[00:02:59] Alcalde Krall (sarc): ¿Buscas algo, jovencita?
+[00:03:01] Narradora (n): Está justo detrás de ti. Sonríe. Siempre sonríe.
+[00:03:04] Alcalde Krall (sarc): Verás, Mia... La curiosidad es una cualidad maravillosa. Lo malo es que no dura mucho.
+[00:03:10] Mia Lorenz (shout): ¡¿Dónde está Leo?! ¡¿Qué les ha hecho?!
+[00:03:12] Alcalde Krall (cold): ¡Agente! Lleve a la chica a casa. Y asegúrese de que esta noche... se quede en casa.
+[00:03:18] Agente Brandt (n): Sí, señor alcalde. Ven conmigo.
+[00:03:21] Narradora (n): El policía se llama Brandt. En el coche no dice ni una palabra. Solo frente a tu puerta susurra:
+[00:03:27] Agente Brandt (whisper): Mi hermana fue la número doscientos cuatro. Canal siete. A medianoche la reja se abre. Tienes tres minutos.
+[00:03:34] Narradora (n): Once y cincuenta y siete. Estás sentada en la oscuridad. Con la llave en la mano.
+[00:03:39] Narradora (n): Cincuenta y ocho. Pasos en la calle. Botas pesadas. Varias.
+[00:03:43] Narradora (scared): Cincuenta y nueve. Se detienen frente a tu casa.
+[00:03:46] Narradora (cold): Medianoche. Suena la sirena.
+[00:03:49] Narradora (n): Y tú saltas por la ventana.
+[00:03:51] Narradora (n): El Canal siete es una vieja alcantarilla detrás de la iglesia. La llave encaja.
+[00:03:55] Narradora (n): Bajas. Veinte metros. Treinta. Hace calor. Y hay ruido.
+[00:04:00] Narradora (n): Y entonces lo ves.
+[00:04:02] Narradora (n): Una segunda ciudad. Debajo de la ciudad. Máquinas gigantes. Cables gruesos como troncos.
+[00:04:08] Narradora (n): Y dentro: personas. Cientos. Corren. En ruedas gigantes. Como hámsters.
+[00:04:14] Narradora (cold): Ellos producen la luz de Villanoche.
+[00:04:16] Leo Hartmann (sarc): ¡¿Mia?! Genial. Ahora tú también estás aquí. Te dije que no me pasaría nada.
+[00:04:21] Mia Lorenz (shout): ¡Leo! ¡Estás vivo!
+[00:04:23] Leo Hartmann (sarc): Sí. Mis piernas, no tanto. Llevo tres días corriendo aquí.
+[00:04:27] Narradora (n): Leo te lo explica todo. La central eléctrica se rompió hace cuarenta años. Repararla habría costado millones.
+[00:04:34] Narradora (n): Krall tuvo una idea más barata.
+[00:04:36] Narradora (cold): Las personas son más baratas que la electricidad. Y quien se queja... es reciclado.
+[00:04:41] Narradora (n): Entonces ves la gran palanca en el centro. Dice: Línea principal.
+[00:04:45] Narradora (n): Tienes un plan. Un plan tonto. El tipo favorito de Leo.
+[00:04:49] Mia Lorenz (n): Leo. Si todos dejan de correr al mismo tiempo... ¿qué pasa arriba?
+[00:04:53] Leo Hartmann (sarc): Entonces, por primera vez en cuarenta años, se apaga la luz en Villanoche. Me encanta.
+[00:04:59] Mia Lorenz (shout): ¡Todos, dejen de correr! ¡Ahora!
+[00:05:01] Narradora (n): Primero se detiene uno. Luego diez. Luego los trescientos doce.
+[00:05:05] Narradora (n): Las ruedas van más lento. Las máquinas gimen. Y arriba, en Villanoche...
+[00:05:10] Narradora (cold): ...se apagan todas las luces.
+[00:05:13] Narradora (n): Toda la ciudad se despierta. Y como está oscuro, todos salen. Por primera vez después de medianoche.
+[00:05:18] Narradora (n): Siguen la única luz que queda. Una linterna. Saliendo de una alcantarilla detrás de la iglesia.
+[00:05:24] Narradora (n): La tuya.
+[00:05:25] Narradora (n): Uno tras otro, suben. La señora Becker. El señor Yilmaz. La hermana de Brandt. Y el número diecisiete.
+[00:05:32] Doña Odile (sad): ¿Herbert...? ¡Herbert! ¡De verdad eres tú!
+[00:05:37] Narradora (n): Y al final: Krall. En la plaza del ayuntamiento. En pijama. Con una linterna.
+[00:05:42] Alcalde Krall (shout): ¡Atrás! ¡Todos de vuelta a sus casas! ¡Es una orden!
+[00:05:45] Agente Brandt (cold): No, señor alcalde. Esto es un arresto.
+[00:05:48] Leo Hartmann (sarc): Tiene derecho a guardar silencio. Por favor, úselo. Llevamos cuarenta años escuchando su voz.
+[00:05:54] Narradora (n): La noche siguiente, en Villanoche no suena ninguna sirena.
+[00:05:58] Narradora (n): Tampoco hay luz. Durante tres semanas. Toda la ciudad a oscuras. Con velas. Juntos.
+[00:06:04] Narradora (n): ¿Y sabes qué? Es la mejor época que Villanoche ha tenido jamás.
+[00:06:08] Narradora (n): Pero una mañana aparece una última foto en el ayuntamiento. Otra vez dice: Desaparecido.
+[00:06:13] Narradora (cold): El alcalde Krall. Desaparecido... de la cárcel.
+[00:06:17] Narradora (n): Y sobre su cama vacía hay una nota.
+[00:06:19] Alcalde Krall (whisper): Toda ciudad necesita luz, Mia. Nos vemos... en la próxima.
+[00:06:24] Narradora (n): ¿Y tú? ¿Te habrías quedado en casa? Escríbelo en los comentarios.
