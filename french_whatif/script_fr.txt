@@ -1,0 +1,140 @@
+# Et si tu échangeais ton corps avec ta mère ?
+# Format: SPEAKER|text   (+ prefix = said at the same time as the previous line)
+# N narrateur, M maman (voix du corps de maman), T toi (voix de ton corps), L Lila,
+# S Sami, P prof de maths, B M. Garnier, D Sandrine, O Mamie Odette
+## HOOK
+N|Et si tu échangeais ton corps avec ta mère ?
+N|Réunion parents-profs. Ton prof de maths pose ton bulletin sur la table.
+P|Madame, votre fils a eu quatre sur vingt.
+N|Petit problème : la « madame » en face de lui… c'est toi.
+M|Quatre ? Franchement, pour un contrôle surprise, c'est énorme !
+N|Le prof enlève ses lunettes.
+P|Madame… c'est la première fois que vous le défendez.
+N|Derrière la porte vitrée, ton propre corps te fusille du regard. Et dedans, il y a ta mère.
+N|Revenons à ce matin. Six heures cinquante-huit.
+## MATIN
+N|Ton réveil est réglé sur sept heures. Ta mère, elle, est réglée sur six heures cinquante-huit.
+M|Debout ! Ton cousin Hugo, lui, est déjà à son cours de violon !
+N|Hugo a onze ans. Il fait du violon, du chinois, et il a déjà un compte épargne.
+N|Dans la cuisine, sur le frigo, il y a la liste. Les règles de la maison. Il y en a vingt-sept.
+N|Règle quatorze : pas de téléphone à table.
+N|Règle quinze : répondre aux messages de maman en moins de deux minutes.
+N|Ta petite sœur Lila te glisse un post-it sous la table.
+L|Elle a ajouté une règle cette nuit.
+N|Règle vingt-huit : ne pas soupirer.
+N|Et toi… tu soupires.
+M|Je t'ai entendu !
+N|Ta mère vérifie ton sac, ton agenda, ton téléphone… et la météo dans ta tête.
+M|Et ce contrôle de maths, alors ?
+T|Ça s'est bien passé.
+M|Bien comment ? Bien comme Hugo, ou bien comme toi ?
+N|Là, c'est la phrase de trop.
+T|Tu sais même pas ce que c'est, d'être moi !
+M|Parce que toi, tu crois que c'est facile, d'être moi ?
+N|Vous attrapez en même temps la boule à neige de Mamie Odette, posée au milieu de la table. Et vous criez en même temps :
+M|J'aimerais bien te voir à ma place !
++T|J'aimerais bien te voir à ma place !
+N|La neige se met à tourner. Les lumières clignotent. Le grille-pain éjecte ses tartines.
+N|Pouf.
+## DECOUVERTE
+N|Tu clignes des yeux. Ta main est plus grande. Il y a du vernis rouge sur tes ongles.
+N|Tu baisses la tête. Un tailleur. Des collants. Et des chaussures qui font mal rien qu'à les regarder.
+N|En face de toi, ton corps tient la boule à neige. Avec les sourcils de ta mère. Exactement les mêmes.
+T|Qu'est-ce que tu as fait ?
+N|C'est ta voix. Mais c'est elle qui parle.
+M|C'est pas moi !
+N|Et toi, c'est sa voix à elle qui sort. Lila lâche sa cuillère.
+L|Maman, pourquoi tu fais la tête de quelqu'un qui a gagné au loto ?
+N|Sous la boule à neige, il y a une étiquette. L'écriture de Mamie Odette.
+N|« Pour revenir, dites la même phrase, au même moment. Et pensez-la vraiment. »
+T|Facile. On dit « bonjour ». Un, deux, trois…
+N|Vous dites « bonjour » en même temps. Rien. Évidemment. Personne ne pense vraiment « bonjour ».
+N|Le téléphone de ta mère vibre dans ta main. Réunion avec le directeur à neuf heures. Et ce soir : réunion parents-profs.
+T|Tu vas à mon bureau. Je vais à ton collège. Et tu ne touches à rien !
+N|Tu fais oui de la tête. Avec la tête de ta mère. Lila trouve ça très inquiétant.
+## BUREAU1
+N|Quand tu entres dans le bureau de ta mère, tout l'open space arrête de respirer.
+N|Sandrine, sa collègue, cache son paquet de chips dans un tiroir.
+N|Tu poses une boîte de croissants sur la photocopieuse.
+M|Bonjour tout le monde ! Servez-vous, c'est cadeau !
+N|Personne ne bouge. Sandrine lève la main.
+D|C'est… un test ?
+N|Le directeur, monsieur Garnier, sort de son bureau.
+B|Nathalie ! Le tableau Excel, pour neuf heures !
+N|Tu allumes l'ordinateur de ta mère. Mot de passe.
+N|Tu tapes « Hugo ». Faux. Tu tapes « règle vingt-sept ». Faux.
+N|Tu tapes ton prénom. Ça s'ouvre.
+N|Tu sais pas trop quoi faire de cette information.
+## COLLEGE1
+N|Pendant ce temps, au collège, ta mère découvre ta vie.
+N|En maths, elle lève la main à chaque question. Même quand ce n'est pas une question.
+P|Bon… qui veut passer au tableau ?
+N|Le prof n'a pas fini sa phrase qu'elle est déjà debout, la craie à la main.
+N|Ton pote Sami la regarde comme si on t'avait remplacé par un robot.
+S|Frère… t'as mangé quoi ce matin ?
+N|À la cantine, Sami lui raconte tout. Que tu révises en cachette. Que tu fais semblant de t'en ficher.
+N|Et que t'as rendu ton contrôle en retard parce que t'as aidé Inès.
+T|C'est qui, Inès ?
+S|Frère. Tu me parles d'Inès depuis trois mois.
+N|Ta mère sort ton téléphone. Quarante-sept messages non lus.
+N|Quarante-six viennent d'elle.
+## BUREAU2
+N|Au bureau, la réunion commence. Monsieur Garnier projette un graphique qui descend.
+B|Nathalie, vos chiffres sont en baisse !
+N|Tout le monde attend que ta mère explose. Toi, tu fais ce que t'aurais aimé qu'on fasse avec toi.
+M|D'accord. Qu'est-ce qui vous aiderait à faire mieux ?
+N|Silence. Monsieur Garnier cligne des yeux. Puis il avoue que son chien est malade depuis trois semaines.
+N|Sandrine pleure dans un croissant.
+N|Ton téléphone vibre. Un message de ta mère. Enfin… de ton numéro.
+T|Pourquoi ton prof de sport veut que je grimpe à une corde ?
+N|Tu réponds en moins de deux minutes. Règle quinze.
+## GYM
+N|Au gymnase, ta mère monte trois mètres. Puis elle reste là-haut. Avec ton corps. Et un vertige.
+S|Tu descends quand ?
+T|Quand quelqu'un aura inventé la règle vingt-neuf !
+## EMOTION
+N|À la récré, ta mère ouvre ton cahier de brouillon.
+N|Entre deux équations, il y a une liste. Ton écriture.
+N|« Choses que j'aimerais que maman me dise. »
+N|Un : « Bravo. » Deux : « Bravo. » Trois : « Je sais que t'as essayé. »
+N|Ta mère referme le cahier. Ton corps a les yeux qui piquent. Mais c'est elle qui pleure.
+N|Au même moment, au bureau, tu ouvres le tiroir de ta mère pour chercher un stylo.
+N|Une pile de lettres. Que des refus. « Madame, nous ne pouvons pas donner suite. »
+N|Et tout au fond, une vieille photo. Ta mère, à ton âge. Avec un bulletin : quatre sur vingt en maths.
+N|Au dos, au feutre : « Plus jamais ça pour mon fils. »
+N|D'un coup, tu comprends pourquoi il y a vingt-sept règles sur le frigo.
+## REUNION
+N|Le soir, réunion parents-profs. Tu t'assois à la place des parents.
+P|Madame, votre fils a eu quatre sur vingt.
+M|Quatre ? Franchement, pour un contrôle surprise, c'est énorme !
+P|Madame… c'est la première fois que vous le défendez.
+N|Derrière la porte vitrée, ton corps te fusille du regard. Puis la porte s'ouvre. Ta mère entre, et s'assoit à côté de toi.
+T|Monsieur, j'ai rendu ma copie en retard parce que j'aidais une camarade. Et ma mère a raison. Je vais remonter.
+N|Le prof regarde le fils. Puis la mère. Puis encore le fils.
+P|Vous êtes… sûrs que tout va bien, chez vous ?
+## ESCALIER
+N|En rentrant, vous vous asseyez dans l'escalier de l'immeuble. Elle a tes baskets aux pieds. Toi, ses talons à la main.
+T|J'ai lu ta liste.
+M|J'ai trouvé ta photo.
+N|Long silence. L'ascenseur passe deux fois.
+N|Vous prenez une inspiration en même temps. Et vous dites, en même temps :
+M|Je suis fier de toi.
++T|Je suis fière de toi.
+N|Dans ta poche, la boule à neige se met à tourner toute seule.
+N|Pouf.
+## FIN
+N|Le lendemain. Six heures cinquante-huit. La porte s'ouvre. Tu te prépares au pire.
+M|Bravo.
+T|Euh… pour quoi ?
+M|Je sais pas encore. J'anticipe.
+N|Sur le frigo, il n'y a plus vingt-sept règles. Il n'en reste qu'une. Règle numéro un : on se parle.
+N|Et en dessous, en tout petit : règle deux, Hugo, on s'en fiche.
+N|Le téléphone de ta mère sonne. Mamie Odette, en appel vidéo.
+O|Alors, ma chérie ? Elle a marché, ma boule à neige ?
+N|Ta mère devient toute blanche.
+M|Maman… le jour de mon quatre sur vingt, en quatre-vingt-quatorze… c'était toi ?
+O|Pourquoi tu crois que je ne t'ai jamais crié dessus ?
+N|Derrière vous, Lila tient la boule à neige. Face au chat.
+L|J'aimerais bien te voir à ma place !
+N|Pouf.
+N|Ce matin-là, le chat a rangé sa chambre. Et Lila a mangé dans la gamelle.
