@@ -1,0 +1,262 @@
+In dieser Stadt verschwindet jede Nacht ein Mensch
+==================================================
+
+CAST:
+  N       Erzählerin                   WEIBLICH / FEMALE              narrator, talks to you as 'du/tú' (Mia's inner voice)  [de-DE-TanjaNeural]
+  MIA     Mia Lorenz                   WEIBLICH / FEMALE              main character, 17  [de-CH-LeniNeural]
+  LEO     Leo Hartmann                 MÄNNLICH / MALE                Mia's best friend, 17, sarcastic  [de-AT-JonasNeural]
+  EMIL    Emil Lorenz                  MÄNNLICH / MALE (child)        Mia's little brother, 8  [de-CH-LeniNeural]
+  MAMA    Mama Clara                   WEIBLICH / FEMALE              Mia's mother, scared of everything  [de-AT-IngridNeural]
+  PAPA    Papa Thomas                  MÄNNLICH / MALE                Mia's father, engineer, vanished 9 years ago  [en-US-AndrewMultilingualNeural]
+  KRALL   Bürgermeister Krall          MÄNNLICH / MALE                the smiling mayor (villain)  [de-DE-ChristophNeural]
+  VOGT    Frau Vogt                    WEIBLICH / FEMALE              Krall's cold secretary  [en-US-EmmaMultilingualNeural]
+  ODILE   Frau Odile                   WEIBLICH / FEMALE              old neighbour, husband vanished (no. 17)  [de-AT-IngridNeural]
+  BRANDT  Polizist Brandt              MÄNNLICH / MALE                police officer, sister vanished (no. 204)  [de-CH-JanNeural]
+  LINDE   Die alte Linde               MÄNNLICH / MALE (tree)         400-year-old talking tree on the town square  [en-US-BrianMultilingualNeural]
+  BECKER  Frau Becker                  WEIBLICH / FEMALE              the baker, prisoner underground  [en-US-AvaMultilingualNeural]
+  WAECHTER Der Wächter                  MÄNNLICH / MALE                tunnel guard, Krall's man  [de-CH-JanNeural]
+  HERBERT Herbert                      MÄNNLICH / MALE (old)          Odile's husband, no. 17  [en-US-BrianMultilingualNeural]
+
+DIALOG:
+[00:00:00] Erzählerin (n): Jede Nacht um Mitternacht heult in deiner Stadt eine Sirene. Und am nächsten Morgen fehlt ein Mensch.
+[00:00:06] Erzählerin (n): Nicht irgendwer. Genau einer. Seit dreihundertzwölf Nächten.
+[00:00:10] Erzählerin (n): Du kennst die Regeln. Du hältst dich an alle. Du bist ein braves Mädchen.
+[00:00:15] Erzählerin (cold): Und trotzdem... steht heute Nacht dein Name auf der Liste.
+[00:00:19] Erzählerin (n): Und das Einzige, das dir helfen kann, ist ein Baum. Ein sprechender Baum.
+[00:00:24] Erzählerin (n): Klingt verrückt? Warte ab. Fangen wir von vorne an.
+[00:00:28] Erzählerin (n): Deine Stadt heißt Nachtweil. Vierzigtausend Einwohner. Eine Kirche, ein Rathaus, eine Bäckerei.
+[00:00:35] Erzählerin (n): Und mitten auf dem Marktplatz: eine riesige, uralte Linde. Vierhundert Jahre alt.
+[00:00:40] Erzählerin (n): Und es gibt nur eine einzige Regel.
+[00:00:43] Bürgermeister Krall (radio): Liebe Bürgerinnen und Bürger von Nachtweil. Ab Mitternacht bleiben alle Türen geschlossen. Alle Lichter aus. Wer sich an die Regel hält, ist sicher. Ich wünsche Ihnen eine gute Nacht.
+[00:00:54] Erzählerin (n): Das ist Bürgermeister Krall. Jeden Abend um zweiundzwanzig Uhr im Radio. Mit seiner warmen Opa-Stimme.
+[00:01:00] Erzählerin (n): Und jeden Morgen klebt er ein neues Foto an die Wand im Rathaus. Darüber steht in roten Buchstaben: Vermisst.
+[00:01:08] Erzählerin (cold): Niemand fragt nach. Weil die, die nachfragen... als Nächstes verschwinden.
+[00:01:13] Erzählerin (n): Einundzwanzig Uhr dreißig. Abendessen bei euch zu Hause.
+[00:01:17] Erzählerin (n): Deine Mutter hat die Rollläden schon um acht runtergelassen. Wie immer. Zweimal geprüft. Dreimal.
+[00:01:24] Mama Clara (scared): Mia, hast du die Hintertür abgeschlossen? Und das Kellerfenster?
+[00:01:27] Mia Lorenz (sarc): Ja, Mama. Zweimal. Und den Kühlschrank auch, falls die Milch abhauen will.
+[00:01:33] Mama Clara (n): Das ist nicht lustig, Mia.
+[00:01:34] Emil Lorenz (kid): Mama, wohin gehen die Leute, wenn sie verschwinden?
+[00:01:37] Erzählerin (n): Das ist Emil. Dein kleiner Bruder. Acht Jahre alt. Er stellt immer genau die Frage, die keiner stellen darf.
+[00:01:44] Mama Clara (n): Sie gehen weg, Schatz. Weit weg. Iss deine Suppe.
+[00:01:48] Emil Lorenz (kid): So wie Papa?
+[00:01:49] Erzählerin (sad): Es wird ganz still am Tisch.
+[00:01:51] Erzählerin (n): Dein Vater ist vor neun Jahren gegangen. Einfach so. Mitten in der Nacht. Mama sagt, er hat eine andere Familie.
+[00:01:59] Erzählerin (n): Du warst acht. So alt wie Emil jetzt. Und du hast ihr geglaubt.
+[00:02:04] Mama Clara (shout): Esst jetzt! Und dann ab ins Bett! Es ist gleich Mitternacht!
+[00:02:08] Erzählerin (n): Am nächsten Morgen fehlt wieder jemand. Frau Becker. Die Bäckerin.
+[00:02:12] Erzählerin (n): Vor der Bäckerei stehen zwanzig Leute. Mit leeren Händen. Und keiner sagt ein Wort.
+[00:02:18] Leo Hartmann (sarc): Super Stadt. Fünf Sterne. Würde jederzeit wieder verschwinden.
+[00:02:22] Erzählerin (n): Das ist Leo. Dein bester Freund seit dem Kindergarten. Er macht über alles Witze. Sogar darüber.
+[00:02:28] Mia Lorenz (n): Leo, das ist nicht lustig. Frau Becker hat uns jeden Morgen eine Brezel geschenkt!
+[00:02:33] Leo Hartmann (sarc): Ich weiß. Und jetzt muss ich für mein Frühstück bezahlen. Das ist das eigentliche Verbrechen.
+[00:02:38] Leo Hartmann (n): Ernsthaft, Mia. Es ist eine Lotterie. Jede Nacht zieht das Schicksal einen Namen. Pech gehabt.
+[00:02:44] Mia Lorenz (n): Und wenn es keine Lotterie ist?
+[00:02:46] Erzählerin (n): Nach der Schule gehst du ins Rathaus. In den langen Flur. Zur Wand.
+[00:02:50] Erzählerin (n): Dreihundertzwölf Fotos. Reihe für Reihe. Lächelnde Gesichter. Und alle sind weg.
+[00:02:56] Frau Vogt (cold): Kann ich dir helfen? Die Sprechstunde ist vorbei.
+[00:03:00] Erzählerin (n): Frau Vogt. Krall's Sekretärin. Sie trägt immer Grau. Und sie blinzelt nie.
+[00:03:05] Mia Lorenz (n): Ich... ich schaue nur. Mein Vater ist auch weggegangen. Vor neun Jahren.
+[00:03:10] Frau Vogt (cold): Leute gehen weg, Fräulein Lorenz. Das ist ganz normal. Geh nach Hause. Bevor es dunkel wird.
+[00:03:17] Erzählerin (n): Sie kennt deinen Namen. Du hast ihn ihr nie gesagt.
+[00:03:21] Erzählerin (n): Aber bevor du gehst, machst du mit dem Handy ein Foto von der ganzen Wand. Alle dreihundertzwölf.
+[00:03:28] Erzählerin (n): Die ganze Nacht sitzt du unter der Bettdecke. Mit der Taschenlampe. Und dem Internet.
+[00:03:33] Erzählerin (n): Du suchst jeden Namen. Einen nach dem anderen.
+[00:03:36] Erzählerin (n): Frau Becker. Hat sich letzte Woche über den Strompreis beschwert. Laut. Im Rathaus.
+[00:03:42] Erzählerin (n): Herr Yilmaz. Hat einen Leserbrief geschrieben. Gegen Krall.
+[00:03:46] Erzählerin (n): Die Lehrerin Frau Schuster. Hat eine Unterschriftenliste gesammelt. Für ein neues Kraftwerk.
+[00:03:52] Erzählerin (n): Nummer eins, zwei, drei... dreihundertzwölf. Bei jedem findest du dasselbe.
+[00:03:57] Erzählerin (cold): Jeder Einzelne hat sich beschwert. Über Krall. Oder über den Strom.
+[00:04:03] Mia Lorenz (whisper): Das ist keine Lotterie... Er sucht sie aus.
+[00:04:06] Erzählerin (n): Und dann findest du Nummer eins. Das allererste Foto. Vor neun Jahren.
+[00:04:11] Erzählerin (cold): Thomas Lorenz. Ingenieur. Kraftwerk Nachtweil.
+[00:04:15] Erzählerin (sad): Dein Vater. Er ist nie zu einer anderen Familie gegangen.
+[00:04:20] Mia Lorenz (sad): Papa...
+[00:04:21] Erzählerin (n): Am nächsten Tag willst du es Mama sagen. Aber Emil zieht dich am Ärmel.
+[00:04:25] Emil Lorenz (kid): Mia! Die Linde auf dem Marktplatz hat mit mir geredet!
+[00:04:28] Mia Lorenz (sarc): Klar. Und der Brunnen singt Opernarien.
+[00:04:31] Emil Lorenz (kid): Doch! Sie hat gesagt: Sag deiner Schwester, sie soll bei Sonnenuntergang kommen. Allein.
+[00:04:36] Erzählerin (n): Du glaubst ihm nicht. Natürlich nicht. Aber um neunzehn Uhr stehst du trotzdem auf dem Marktplatz.
+[00:04:42] Erzählerin (n): Der Platz ist leer. Der Wind rauscht durch die Blätter. Und dann bewegt sich die Rinde.
+[00:04:48] Die alte Linde (tree): Mia Lorenz. Du hast die Augen deines Vaters.
+[00:04:53] Mia Lorenz (scared): Was... Bäume können nicht reden!
+[00:04:55] Die alte Linde (tree): Doch, Kind. Wir reden die ganze Zeit. Ihr Menschen hört nur nie zu.
+[00:05:02] Die alte Linde (tree): Vierhundert Jahre stehe ich hier. Ich habe Kriege gesehen. Feuer. Hochzeiten. Und dreihundertzwölf Nächte, in denen Menschen verschwunden sind.
+[00:05:14] Mia Lorenz (n): Dann weißt du, wohin sie gehen?
+[00:05:15] Die alte Linde (tree): Meine Wurzeln reichen tief. Sehr tief. Sie gehen nicht weg, Mia. Sie gehen nach unten.
+[00:05:24] Die alte Linde (tree): Jede Nacht spüre ich sie. Unter der Erde. Schritte. Tausende Schritte. Immer im Kreis.
+[00:05:32] Mia Lorenz (whisper): Sie leben?
+[00:05:32] Die alte Linde (tree): Alle. Auch der Mann, der mich vor neun Jahren gegossen hat. Jeden Sonntag. Mit einem kleinen Mädchen an der Hand.
+[00:05:42] Erzählerin (sad): Dir laufen Tränen über das Gesicht. Du erinnerst dich. Die gelbe Gießkanne. Papas Hand.
+[00:05:49] Die alte Linde (tree): Aber sei vorsichtig, Kind. Der Mann mit der warmen Stimme hört alles. Und er mag keine Fragen.
+[00:05:58] Erzählerin (n): Du erzählst Leo alles. Die Liste. Das Muster. Deinen Vater. Sogar den Baum.
+[00:06:04] Leo Hartmann (sarc): Okay. Lass mich zusammenfassen. Ein Baum hat dir gesagt, dass der Bürgermeister ein Verbrecher ist.
+[00:06:09] Leo Hartmann (sarc): Mia, ich mach mir Sorgen. Nicht um die Stadt. Um dich.
+[00:06:13] Mia Lorenz (shout): Ich bilde mir das nicht ein! Mein Vater ist Nummer eins, Leo!
+[00:06:17] Erzählerin (n): Leo glaubt dir nicht. Leo glaubt nie irgendwas. Also will er es beweisen. Auf die dümmste Art, die es in Nachtweil gibt.
+[00:06:25] Erzählerin (n): Er stellt sich vor das Rathaus. Mit dem Handy. Und filmt sich selbst.
+[00:06:29] Leo Hartmann (shout): Hey, Herr Bürgermeister! Ihre Stadt ist ein Witz! Ihre Regeln sind ein Witz! Und Ihre Frisur auch!
+[00:06:35] Leo Hartmann (sarc): Wenn ich morgen weg bin, hatte meine Freundin Recht. Wenn nicht, schuldet sie mir eine Pizza.
+[00:06:40] Erzählerin (n): Er postet es. Mit Gesicht. Zweitausend Likes in einer Stunde. Zehntausend am Abend.
+[00:06:46] Mia Lorenz (shout): Leo! Lösch das! Sofort!
+[00:06:49] Leo Hartmann (sarc): Entspann dich. Was soll er denn machen? Mich verschwinden lassen?
+[00:06:53] Erzählerin (n): Um dreiundzwanzig Uhr neunundfünfzig bekommst du noch eine Nachricht.
+[00:06:56] Leo Hartmann (sarc): Sirene in einer Minute. Ich bestell schon mal die Pizza. Salami, bitte.
+[00:07:01] Erzählerin (cold): Um Mitternacht heult die Sirene.
+[00:07:03] Erzählerin (cold): Eine Minute später ist er offline.
+[00:07:06] Erzählerin (sad): Und am Morgen... hängt sein Foto an der Wand. Nummer dreihundertdreizehn.
+[00:07:12] Mia Lorenz (sad): Nein... nein, nein, nein. Leo...
+[00:07:15] Mama Clara (scared): Mia, hör auf zu weinen und komm vom Fenster weg! Willst du die Nächste sein?
+[00:07:19] Mia Lorenz (shout): Du hast es gewusst, oder? Das mit Papa! Du hast es die ganze Zeit gewusst!
+[00:07:24] Erzählerin (n): Deine Mutter sagt nichts. Sie setzt sich auf den Boden. Und zum ersten Mal in neun Jahren weint sie.
+[00:07:30] Mama Clara (sad): Ich hatte Angst, Mia. Er hat gesagt, wenn ich rede, holen sie euch. Dich und Emil.
+[00:07:36] Mama Clara (sad): Also habe ich gelogen. Neun Jahre lang. Jeden einzelnen Tag.
+[00:07:41] Erzählerin (n): Am Nachmittag klopft es an der Tür. Frau Odile. Die alte Nachbarin, mit der seit Jahren niemand mehr redet.
+[00:07:48] Frau Odile (whisper): Du suchst den Jungen, nicht wahr? Dann hör auf zu weinen. Und hör mir zu.
+[00:07:53] Frau Odile (n): Die Linde hat mir gesagt, dass du kommst. Sie redet mit mir seit siebzehn Jahren.
+[00:07:58] Mia Lorenz (n): Seit siebzehn... Ihr Mann?
+[00:08:00] Frau Odile (sad): Herbert. Nummer siebzehn. Er hat sich über die Straßenlaternen beschwert. Zu hell, hat er gesagt. Man sieht keine Sterne mehr.
+[00:08:10] Frau Odile (n): Manchmal höre ich ihn. Nachts. Durch die Heizungsrohre. Er summt unser Hochzeitslied.
+[00:08:16] Erzählerin (n): Dann drückt sie dir etwas in die Hand. Einen alten, rostigen Schlüssel. Darauf eingraviert: Kanal sieben.
+[00:08:23] Frau Odile (whisper): Den hat Herbert mir gegeben. Eine Woche bevor sie ihn geholt haben. Ich war zu feige, Kind. Sei du es nicht.
+[00:08:32] Erzählerin (n): Du brauchst Beweise. Etwas, das niemand mehr wegreden kann.
+[00:08:36] Erzählerin (n): Also schleichst du dich ins Rathaus. Mitten am Tag. Während Frau Vogt Mittagspause macht.
+[00:08:42] Erzählerin (n): Die Tür zum Büro des Bürgermeisters ist offen. Auf dem Schreibtisch: ein schwarzer Ordner.
+[00:08:47] Erzählerin (n): Darin: eine Liste. Mit Namen. Mit Daten. Und mit einer Spalte, die du nicht verstehst. Kilowatt.
+[00:08:55] Erzählerin (n): Gestern: Leo Hartmann. Heute Nacht...
+[00:08:58] Erzählerin (cold): Mia Lorenz.
+[00:08:59] Erzählerin (cold): Das bist du.
+[00:09:01] Bürgermeister Krall (sarc): Suchst du etwas, junge Dame?
+[00:09:03] Erzählerin (n): Er steht direkt hinter dir. Du hast ihn nicht kommen hören. Er lächelt. Er lächelt immer.
+[00:09:09] Bürgermeister Krall (sarc): Weißt du, Mia, du erinnerst mich an deinen Vater. Er hat auch immer zu viele Fragen gestellt.
+[00:09:15] Bürgermeister Krall (sarc): Neugier ist eine wunderbare Eigenschaft. Sie hält nur nicht besonders lange.
+[00:09:20] Mia Lorenz (shout): Wo ist Leo?! Wo ist mein Vater?! Was haben Sie mit ihnen gemacht?!
+[00:09:24] Bürgermeister Krall (n): Ich? Ich habe dieser Stadt Licht gegeben, Mia. Vierzig Jahre Licht. Ohne einen einzigen Stromausfall.
+[00:09:30] Bürgermeister Krall (cold): Und Licht hat seinen Preis.
+[00:09:32] Bürgermeister Krall (shout): Wachtmeister Brandt! Bringen Sie das Mädchen nach Hause. Und sorgen Sie dafür, dass sie heute Nacht... zu Hause bleibt.
+[00:09:39] Polizist Brandt (n): Jawohl, Herr Bürgermeister. Komm mit, Mädchen.
+[00:09:42] Erzählerin (n): Im Polizeiauto sagt Brandt kein einziges Wort. Fünf Minuten. Zehn. Er fährt einen Umweg.
+[00:09:48] Erzählerin (n): Vor deiner Haustür hält er an. Und schaut in den Rückspiegel.
+[00:09:53] Polizist Brandt (whisper): Meine Schwester war Nummer zweihundertvier. Sie hat beim Elektrizitätswerk gearbeitet.
+[00:09:58] Polizist Brandt (whisper): Kanal sieben. Hinter der Kirche. Um Mitternacht wechseln die Wächter. Dann ist das Gitter offen. Drei Minuten. Nicht mehr.
+[00:10:06] Mia Lorenz (whisper): Warum helfen Sie mir?
+[00:10:07] Polizist Brandt (sad): Weil ich seit sechs Jahren jeden Abend Krall die Tür aufhalte. Und mich jeden Morgen dafür hasse.
+[00:10:13] Polizist Brandt (n): Um Mitternacht kommen sie dich holen, Mia. Sei dann nicht mehr zu Hause.
+[00:10:17] Erzählerin (n): Dreiundzwanzig Uhr fünfzig. Du packst deinen Rucksack. Taschenlampe. Seil. Odiles Schlüssel.
+[00:10:24] Emil Lorenz (kid): Mia? Wo gehst du hin?
+[00:10:25] Erzählerin (n): Emil steht im Türrahmen. Im Dino-Schlafanzug. Mit seinem Kuscheltier.
+[00:10:30] Mia Lorenz (whisper): Ich hole Papa zurück, Emil. Versprochen.
+[00:10:34] Emil Lorenz (kid): Dann nimm Herrn Brummel mit. Er beschützt dich. Er hat keine Angst im Dunkeln.
+[00:10:38] Erzählerin (sad): Er drückt dir seinen Teddy in die Hand. Den, ohne den er seit vier Jahren nicht schlafen kann.
+[00:10:45] Erzählerin (n): Dreiundzwanzig Uhr siebenundfünfzig. Du sitzt im Dunkeln.
+[00:10:49] Erzählerin (n): Achtundfünfzig. Schritte auf der Straße. Schwere Stiefel. Mehrere.
+[00:10:54] Erzählerin (scared): Neunundfünfzig. Sie bleiben vor eurem Haus stehen.
+[00:10:57] Erzählerin (cold): Mitternacht. Die Sirene heult. Und es klopft an der Tür.
+[00:11:02] Erzählerin (n): Und du springst aus dem Fenster.
+[00:11:04] Erzählerin (n): Du rennst. Durch die dunklen Gassen. Hinter dir Taschenlampen. Hunde.
+[00:11:09] Der Wächter (shout): Da drüben! Sie läuft zum Marktplatz!
+[00:11:11] Erzählerin (n): Du rennst auf den Marktplatz. Direkt auf die Linde zu. Sackgasse.
+[00:11:16] Die alte Linde (tree): Halt dich fest, Kind.
+[00:11:19] Erzählerin (n): Die Äste senken sich. Sie greifen dich. Und ziehen dich nach oben. In die Krone. Zwischen tausend Blätter.
+[00:11:26] Der Wächter (n): Wo ist sie hin? Sie war doch gerade noch hier!
+[00:11:28] Der Wächter (sarc): Super. Ich erkläre dem Bürgermeister, dass uns ein Baum ausgetrickst hat.
+[00:11:34] Erzählerin (n): Die Männer ziehen weiter. Die Linde setzt dich ab. Ganz sanft. Hinter der Kirche.
+[00:11:39] Die alte Linde (tree): Kanal sieben. Meine Wurzeln haben das Gitter gelockert. Geh. Und bring sie nach Hause.
+[00:11:47] Erzählerin (n): Kanal sieben ist ein alter Gully. Der Schlüssel passt. Du kletterst nach unten.
+[00:11:52] Erzählerin (n): Zehn Meter. Zwanzig. Dreißig. Es wird warm. Und laut. Ein Brummen, das du in den Zähnen spürst.
+[00:12:00] Erzählerin (n): Und dann siehst du es.
+[00:12:01] Erzählerin (n): Eine zweite Stadt. Unter der Stadt. Riesige Maschinen. Kabel, dick wie Baumstämme.
+[00:12:07] Erzählerin (n): Und darin: Menschen. Hunderte. Sie laufen. In riesigen Holzrädern. Wie Hamster.
+[00:12:14] Erzählerin (cold): Sie machen den Strom für Nachtweil.
+[00:12:16] Erzählerin (n): An einem Rad hängt ein Schild. Nummer dreihundertdreizehn.
+[00:12:20] Leo Hartmann (sarc): Mia?! Na toll. Jetzt bist du auch noch hier. Wer bezahlt denn jetzt meine Pizza?
+[00:12:25] Mia Lorenz (happy): Leo! Du lebst!
+[00:12:27] Leo Hartmann (sarc): Ja. Meine Beine eher nicht. Drei Tage. Ohne Pause. Ich hasse Sport, Mia. Das weißt du.
+[00:12:33] Leo Hartmann (n): Und... es tut mir leid. Du hattest Recht. Mit allem. Sogar mit dem Baum.
+[00:12:38] Frau Becker (n): Kind, versteck dich! Wenn der Wächter dich sieht, landest du im nächsten Rad!
+[00:12:43] Erzählerin (n): Frau Becker. Die Bäckerin. Mehlstaub im Haar. Und Blasen an den Füßen.
+[00:12:48] Frau Becker (sarc): Und falls du rausgehst: Sag den Leuten, die Brezeln kosten ab jetzt das Doppelte. Gefahrenzulage.
+[00:12:54] Erzählerin (n): Du gehst weiter. Rad für Rad. Gesicht für Gesicht. Herr Yilmaz. Frau Schuster. Brandts Schwester.
+[00:13:01] Erzählerin (n): Und ganz hinten, am größten Rad, an einem Schaltpult voller Hebel: ein Mann mit grauem Bart.
+[00:13:07] Erzählerin (n): Er dreht sich um.
+[00:13:09] Papa Thomas (sad): Mia...? Das... das kann nicht sein. Mia?
+[00:13:12] Mia Lorenz (sad): Papa!
+[00:13:13] Erzählerin (sad): Neun Jahre. Neun Geburtstage ohne ihn. Neun Weihnachten. Und jetzt hält er dich fest. Und lässt nicht mehr los.
+[00:13:22] Papa Thomas (sad): Du bist so groß geworden. Du warst so klein, als sie mich geholt haben. Du hast noch mit der gelben Gießkanne gespielt.
+[00:13:30] Mia Lorenz (n): Mama hat gesagt, du hast eine andere Familie.
+[00:13:33] Papa Thomas (sad): Das musste sie sagen. Sonst hätte Krall euch auch geholt.
+[00:13:36] Papa Thomas (n): Hör zu, Mia. Das alte Kraftwerk ist vor vierzig Jahren kaputtgegangen. Die Reparatur hätte zwanzig Millionen gekostet.
+[00:13:44] Papa Thomas (n): Krall hatte eine billigere Idee. Menschen. Menschen kosten nichts. Und wer sich beschwert... wird zu Strom.
+[00:13:51] Papa Thomas (n): Ich wollte das Kraftwerk reparieren. Ich hatte die Pläne schon fertig. Am nächsten Tag war ich Nummer eins.
+[00:13:57] Der Wächter (shout): He! Du da! Stehen bleiben!
+[00:14:00] Erzählerin (n): Lichter gehen an. Ein Aufzug fährt herunter. Und heraus treten: Frau Vogt. Und Bürgermeister Krall.
+[00:14:07] Bürgermeister Krall (sarc): Familienzusammenführung. Wie rührend. Ich muss gleich weinen.
+[00:14:11] Frau Vogt (cold): Rad dreihundertvierzehn ist bereit, Herr Bürgermeister. Ihre Größe.
+[00:14:16] Bürgermeister Krall (n): Weißt du, Mia, ich bin kein Monster. Ich bin Realist. Diese Stadt will Licht. Aber sie will nicht dafür bezahlen.
+[00:14:23] Bürgermeister Krall (sarc): Also bezahlen die, die sich beschweren. Ist doch eigentlich fair, oder?
+[00:14:28] Mia Lorenz (shout): Fair?! Sie haben neun Jahre meines Lebens gestohlen!
+[00:14:31] Bürgermeister Krall (cold): Und du wirst die nächsten neun hier unten verbringen. Wächter!
+[00:14:35] Erzählerin (n): Der Wächter packt dich am Arm. Und in diesem Moment siehst du ihn. Den großen roten Hebel neben Papa. Darauf steht: Hauptleitung.
+[00:14:43] Erzählerin (n): Du hast einen Plan. Einen dummen Plan. Leos Lieblingssorte.
+[00:14:48] Mia Lorenz (n): Papa. Wenn alle gleichzeitig aufhören zu laufen, und du die Hauptleitung kappst... was passiert dann oben?
+[00:14:54] Papa Thomas (n): Dann geht in Nachtweil zum ersten Mal seit vierzig Jahren das Licht aus. In jedem Haus. In jeder Straße.
+[00:15:00] Leo Hartmann (sarc): Und alle wachen auf. Ich liebe es. Endlich mal ein Plan, bei dem ich sitzen darf.
+[00:15:05] Mia Lorenz (shout): Hört alle auf zu laufen! Jetzt! Alle zusammen!
+[00:15:08] Erzählerin (n): Erst bleibt Leo stehen. Dann Frau Becker. Dann zehn. Dann hundert.
+[00:15:13] Bürgermeister Krall (shout): Weiterlaufen! Sofort weiterlaufen! Das ist ein Befehl!
+[00:15:17] Frau Becker (shout): Laufen Sie doch selbst, Sie Brezeldieb!
+[00:15:19] Erzählerin (n): Dann alle dreihundertdreizehn. Die Räder werden langsamer. Die Maschinen stöhnen.
+[00:15:24] Erzählerin (n): Und Papa legt beide Hände an den roten Hebel. Er schaut dich an. Und lächelt.
+[00:15:30] Papa Thomas (n): Neun Jahre habe ich auf diesen Moment gewartet.
+[00:15:32] Erzählerin (cold): Klack.
+[00:15:33] Erzählerin (n): Und oben in Nachtweil... geht jedes einzelne Licht aus.
+[00:15:37] Erzählerin (n): Kühlschränke verstummen. Fernseher gehen aus. Straßenlaternen. Ampeln. Das Radio. Alles.
+[00:15:44] Erzählerin (n): Die ganze Stadt wacht auf. Und weil es dunkel ist, kommen alle raus. Zum ersten Mal nach Mitternacht.
+[00:15:51] Mama Clara (scared): Emil! Bleib hier! Emil!
+[00:15:53] Emil Lorenz (kid): Mama, guck! Die Linde leuchtet!
+[00:15:55] Erzählerin (n): Auf dem Marktplatz glühen die Blätter der Linde. Grün und golden. Das einzige Licht in der ganzen Stadt.
+[00:16:01] Die alte Linde (tree): Kommt, Leute von Nachtweil. Kommt alle. Folgt meinen Wurzeln.
+[00:16:08] Erzählerin (n): Und dann bricht der Boden auf. Die Wurzeln der Linde reißen den Marktplatz auf. Wie eine Treppe. Nach unten.
+[00:16:15] Erzählerin (n): Und durch diesen Riss klettern sie nach oben. Einer nach dem anderen.
+[00:16:19] Erzählerin (n): Frau Becker. Herr Yilmaz. Frau Schuster. Brandts Schwester. Leo.
+[00:16:24] Herbert (sad): Odile? Odile, bist du das?
+[00:16:27] Frau Odile (sad): Herbert...? Herbert! Du alter Dummkopf! Du hast siebzehn Jahre zu spät zum Abendessen!
+[00:16:35] Herbert (n): Ich weiß, Liebling. Aber guck mal nach oben. Man sieht die Sterne wieder.
+[00:16:40] Erzählerin (n): Und ganz zum Schluss: ein Mann mit grauem Bart. Und einem Teddybären in der Hand.
+[00:16:46] Emil Lorenz (kid): Herr Brummel! Und... Papa? Bist du Papa?
+[00:16:49] Papa Thomas (sad): Ja, Emil. Ich bin Papa. Du warst noch ein Baby. Und jetzt hast du schon einen Dino-Schlafanzug.
+[00:16:56] Mama Clara (sad): Thomas...
+[00:16:57] Papa Thomas (n): Hallo, Clara. Tut mir leid. Ich bin ein bisschen spät.
+[00:17:01] Erzählerin (sad): Deine Mutter sagt nichts. Sie läuft einfach los. Und zum ersten Mal seit neun Jahren lacht und weint sie gleichzeitig.
+[00:17:10] Erzählerin (n): Und auf dem Marktplatz, im Schein der leuchtenden Linde: Bürgermeister Krall. Im Schlafanzug. Mit einer Taschenlampe.
+[00:17:18] Bürgermeister Krall (shout): Zurück! Alle zurück in die Häuser! Es ist nach Mitternacht! Das ist gegen die Regeln!
+[00:17:23] Erzählerin (n): Aber niemand geht zurück. Vierzigtausend Menschen. Und keiner hat mehr Angst.
+[00:17:28] Frau Vogt (scared): Herr Bürgermeister... ich glaube, ich kündige.
+[00:17:31] Polizist Brandt (cold): Herr Bürgermeister Krall. Sie sind festgenommen. Wegen dreihundertdreizehnfacher Entführung.
+[00:17:36] Polizist Brandt (n): Und das hier, Herr Bürgermeister, mache ich sehr gern.
+[00:17:39] Leo Hartmann (sarc): Sie haben das Recht zu schweigen. Bitte nutzen Sie es. Wir haben vierzig Jahre lang Ihre Stimme im Radio gehört.
+[00:17:45] Bürgermeister Krall (cold): Ihr werdet frieren. Ihr werdet im Dunkeln sitzen. Ohne mich habt ihr nichts!
+[00:17:50] Mia Lorenz (n): Doch. Wir haben uns.
+[00:17:52] Erzählerin (n): Als die Sonne aufgeht, ist es plötzlich still auf dem Marktplatz.
+[00:17:56] Erzählerin (sad): Die Linde leuchtet nicht mehr. Ihre Blätter fallen. Alle auf einmal. Wie goldener Schnee.
+[00:18:03] Mia Lorenz (scared): Nein. Nein, nicht du auch noch. Was ist mit dir?
+[00:18:06] Die alte Linde (tree): Ich bin alt, Kind. Vierhundert Jahre. Die Wurzeln aufzureißen... hat meine ganze Kraft gekostet.
+[00:18:15] Mia Lorenz (sad): Aber du hast uns alle gerettet.
+[00:18:17] Die alte Linde (tree): Nein, Mia. Du hast zugehört. Das ist alles, was ich mir je gewünscht habe. Dass einer zuhört.
+[00:18:27] Die alte Linde (tree): Pflanz meinen Samen genau hier. Und gieß ihn jeden Sonntag. Mit der gelben Gießkanne.
+[00:18:35] Erzählerin (sad): Eine einzige Frucht fällt in deine Hand. Und dann ist die alte Linde still. Für immer.
+[00:18:41] Erzählerin (n): In der nächsten Nacht heult in Nachtweil keine Sirene.
+[00:18:44] Erzählerin (n): Es gibt auch keinen Strom. Drei Wochen lang. Die ganze Stadt sitzt im Dunkeln. Mit Kerzen. Zusammen.
+[00:18:51] Erzählerin (n): Die Leute reden wieder. Auf der Straße. Nach Mitternacht. Sie lachen. Sie singen. Sie beschweren sich. Laut.
+[00:18:59] Erzählerin (n): Und niemand verschwindet.
+[00:19:01] Erzählerin (n): Dann repariert dein Vater das alte Kraftwerk. Mit den Plänen von vor neun Jahren. Und mit dreihundert Helfern, die ziemlich gut im Laufen sind.
+[00:19:10] Frau Becker (happy): Brezeln! Frische Brezeln! Heute für alle umsonst!
+[00:19:13] Leo Hartmann (sarc): Umsonst. Das ist das Schönste, was ich seit Wochen gehört habe. Mia, du schuldest mir trotzdem eine Pizza.
+[00:19:19] Erzählerin (n): Und am Sonntag stehst du auf dem Marktplatz. Mit Emil. Mit Papa. Mit der gelben Gießkanne.
+[00:19:26] Erzählerin (n): Und aus der Erde wächst ein kleines, grünes Blatt.
+[00:19:29] Emil Lorenz (kid): Mia! Mia! Ich glaube, es hat gerade Hallo gesagt!
+[00:19:33] Erzählerin (n): Doch eines Morgens hängt im Rathaus noch ein letztes Foto an der Wand. Wieder steht darüber: Vermisst.
+[00:19:39] Erzählerin (cold): Bürgermeister Krall. Aus dem Gefängnis... verschwunden.
+[00:19:43] Erzählerin (n): Auf seinem leeren Bett liegt ein Zettel. Und eine Landkarte. Mit einer anderen Stadt. Rot eingekreist.
+[00:19:50] Bürgermeister Krall (whisper): Jede Stadt braucht Strom, Mia. Wir sehen uns... in der nächsten.
+[00:19:55] Erzählerin (n): Und du? Wärst du in dieser Nacht zu Hause geblieben? Oder hättest du mit dem Baum geredet? Schreib es in die Kommentare.

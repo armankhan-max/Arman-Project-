@@ -1,0 +1,967 @@
+1
+00:00:00,400 --> 00:00:06,631
+Cada noche, a medianoche, suena una sirena en tu ciudad. Y a la mañana siguiente, falta una persona.
+
+2
+00:00:06,660 --> 00:00:11,376
+No cualquiera. Exactamente una. Desde hace trescientas doce noches.
+
+3
+00:00:11,406 --> 00:00:15,943
+Conoces las reglas. Las cumples todas. Eres una chica obediente.
+
+4
+00:00:15,973 --> 00:00:19,003
+Y aun así... esta noche tu nombre está en la lista.
+
+5
+00:00:19,153 --> 00:00:22,642
+Y lo único que puede ayudarte es un árbol. Un árbol que habla.
+
+6
+00:00:22,672 --> 00:00:26,339
+¿Suena a locura? Espera. Empecemos desde el principio.
+
+7
+00:00:26,549 --> 00:00:32,961
+Tu ciudad se llama Villanoche. Cuarenta mil habitantes. Una iglesia, un ayuntamiento, una panadería.
+
+8
+00:00:32,931 --> 00:00:37,649
+Y en medio de la plaza: un tilo enorme y antiquísimo. De cuatrocientos años.
+
+9
+00:00:37,619 --> 00:00:39,002
+Y solo hay una regla.
+
+10
+00:00:39,032 --> 00:00:49,571
+[Alcalde Krall] Queridos ciudadanos de Villanoche. A partir de medianoche, todas las puertas cerradas. Todas las luces apagadas. Quien cumple la regla, está a salvo. Les deseo buenas noches.
+
+11
+00:00:49,601 --> 00:00:54,932
+Ese es el alcalde Krall. Cada noche a las diez en la radio. Con su cálida voz de abuelito.
+
+12
+00:00:54,902 --> 00:01:01,275
+Y cada mañana pega una foto nueva en la pared del ayuntamiento. Encima, en letras rojas: Desaparecido.
+
+13
+00:01:01,305 --> 00:01:05,975
+Nadie pregunta. Porque los que preguntan... son los siguientes en desaparecer.
+
+14
+00:01:06,125 --> 00:01:09,058
+Nueve y media de la noche. Cena en tu casa.
+
+15
+00:01:09,028 --> 00:01:14,502
+Tu madre bajó las persianas a las ocho. Como siempre. Las revisó dos veces. Tres.
+
+16
+00:01:14,472 --> 00:01:17,707
+[Mamá Clara] Mia, ¿cerraste la puerta de atrás? ¿Y la ventana del sótano?
+
+17
+00:01:17,677 --> 00:01:23,344
+[Mia Lorenz] Sí, mamá. Dos veces. Y la nevera también, por si la leche intenta escaparse.
+
+18
+00:01:23,314 --> 00:01:24,844
+[Mamá Clara] No tiene gracia, Mia.
+
+19
+00:01:24,874 --> 00:01:27,861
+[Emil Lorenz] Mamá, ¿a dónde van las personas cuando desaparecen?
+
+20
+00:01:27,951 --> 00:01:34,358
+Este es Emil. Tu hermano pequeño. Ocho años. Siempre hace justo la pregunta que nadie puede hacer.
+
+21
+00:01:34,328 --> 00:01:38,010
+[Mamá Clara] Se van lejos, cariño. Muy lejos. Cómete la sopa.
+
+22
+00:01:38,040 --> 00:01:38,880
+[Emil Lorenz] ¿Como papá?
+
+23
+00:01:39,090 --> 00:01:41,384
+En la mesa se hace un silencio total.
+
+24
+00:01:41,414 --> 00:01:48,070
+Tu padre se fue hace nueve años. Así sin más. En mitad de la noche. Mamá dice que tiene otra familia.
+
+25
+00:01:48,040 --> 00:01:52,190
+Tenías ocho años. La edad de Emil ahora. Y le creíste.
+
+26
+00:01:52,220 --> 00:01:55,574
+[Mamá Clara] ¡A comer! ¡Y luego a la cama! ¡Ya casi es medianoche!
+
+27
+00:01:55,784 --> 00:02:00,973
+A la mañana siguiente, falta alguien otra vez. La señora Becker. La panadera.
+
+28
+00:02:00,943 --> 00:02:06,297
+Frente a la panadería hay veinte personas. Con las manos vacías. Y nadie dice nada.
+
+29
+00:02:06,327 --> 00:02:11,050
+[Leo Hartmann] Gran ciudad. Cinco estrellas. Desaparecería otra vez sin dudarlo.
+
+30
+00:02:11,080 --> 00:02:17,481
+Este es Leo. Tu mejor amigo desde el jardín de infancia. Bromea sobre todo. Incluso sobre esto.
+
+31
+00:02:17,451 --> 00:02:21,645
+[Mia Lorenz] Leo, no tiene gracia. ¡La señora Becker nos regalaba pan cada mañana!
+
+32
+00:02:21,615 --> 00:02:26,372
+[Leo Hartmann] Lo sé. Y ahora tengo que pagar mi desayuno. Ese es el verdadero crimen.
+
+33
+00:02:26,402 --> 00:02:32,030
+[Leo Hartmann] En serio, Mia. Es una lotería. Cada noche el destino saca un nombre. Mala suerte.
+
+34
+00:02:32,060 --> 00:02:33,556
+[Mia Lorenz] ¿Y si no es una lotería?
+
+35
+00:02:33,766 --> 00:02:38,121
+Después de clase vas al ayuntamiento. Al pasillo largo. A la pared.
+
+36
+00:02:38,091 --> 00:02:44,098
+Trescientas doce fotos. Fila tras fila. Caras sonrientes. Y todos desaparecidos.
+
+37
+00:02:44,128 --> 00:02:47,393
+[Señora Vogt] ¿Puedo ayudarte? El horario de atención ha terminado.
+
+38
+00:02:47,363 --> 00:02:52,894
+La señora Vogt. La secretaria de Krall. Siempre viste de gris. Y nunca parpadea.
+
+39
+00:02:52,864 --> 00:02:57,519
+[Mia Lorenz] Yo... solo estoy mirando. Mi padre también se fue. Hace nueve años.
+
+40
+00:02:57,549 --> 00:03:04,856
+[Señora Vogt] La gente se va, señorita Lorenz. Es completamente normal. Vete a casa. Antes de que oscurezca.
+
+41
+00:03:04,946 --> 00:03:07,674
+Sabe tu apellido. Nunca se lo dijiste.
+
+42
+00:03:07,824 --> 00:03:12,863
+Pero antes de irte, haces con el móvil una foto de toda la pared. Las trescientas doce.
+
+43
+00:03:13,073 --> 00:03:17,282
+Pasas toda la noche bajo la manta. Con la linterna. Y con internet.
+
+44
+00:03:17,252 --> 00:03:19,639
+Buscas cada nombre. Uno por uno.
+
+45
+00:03:19,609 --> 00:03:25,922
+La señora Becker. Se quejó la semana pasada del precio de la luz. En voz alta. En el ayuntamiento.
+
+46
+00:03:25,892 --> 00:03:30,333
+El señor Yilmaz. Escribió una carta al periódico. Contra Krall.
+
+47
+00:03:30,303 --> 00:03:35,943
+La profesora, la señora Schuster. Recogió firmas. Para una nueva central eléctrica.
+
+48
+00:03:35,913 --> 00:03:41,011
+Número uno, dos, tres... trescientos doce. En todos encuentras lo mismo.
+
+49
+00:03:41,041 --> 00:03:45,759
+Cada uno de ellos se había quejado. De Krall. O de la electricidad.
+
+50
+00:03:45,849 --> 00:03:48,341
+[Mia Lorenz] No es una lotería... Él los elige.
+
+51
+00:03:48,491 --> 00:03:53,840
+Y entonces encuentras el número uno. La primera foto de todas. Hace nueve años.
+
+52
+00:03:53,930 --> 00:03:58,514
+Tomás Lorenz. Ingeniero. Central eléctrica de Villanoche.
+
+53
+00:03:58,664 --> 00:04:01,617
+Tu padre. Nunca se fue con otra familia.
+
+54
+00:04:01,647 --> 00:04:02,339
+[Mia Lorenz] Papá...
+
+55
+00:04:02,669 --> 00:04:06,643
+Al día siguiente quieres contárselo a mamá. Pero Emil te tira de la manga.
+
+56
+00:04:06,613 --> 00:04:09,118
+[Emil Lorenz] ¡Mia! ¡El tilo de la plaza me ha hablado!
+
+57
+00:04:09,088 --> 00:04:11,431
+[Mia Lorenz] Claro. Y la fuente canta ópera.
+
+58
+00:04:11,401 --> 00:04:15,743
+[Emil Lorenz] ¡Que sí! Me dijo: Dile a tu hermana que venga al atardecer. Sola.
+
+59
+00:04:15,893 --> 00:04:20,927
+No le crees. Claro que no. Pero a las siete de la tarde estás en la plaza de todos modos.
+
+60
+00:04:20,897 --> 00:04:26,369
+La plaza está vacía. El viento sopla entre las hojas. Y entonces la corteza se mueve.
+
+61
+00:04:26,459 --> 00:04:30,811
+[El viejo Tilo] Mia Lorenz. Tienes los ojos de tu padre.
+
+62
+00:04:30,901 --> 00:04:32,610
+[Mia Lorenz] ¿Qué...? ¡Los árboles no hablan!
+
+63
+00:04:32,580 --> 00:04:39,100
+[El viejo Tilo] Sí, niña. Hablamos todo el tiempo. Pero los humanos nunca escuchan.
+
+64
+00:04:39,130 --> 00:04:50,027
+[El viejo Tilo] Llevo cuatrocientos años aquí. He visto guerras. Incendios. Bodas. Y trescientas doce noches en las que desapareció gente.
+
+65
+00:04:50,057 --> 00:04:51,761
+[Mia Lorenz] ¿Entonces sabes a dónde van?
+
+66
+00:04:51,791 --> 00:04:59,586
+[El viejo Tilo] Mis raíces llegan hondo. Muy hondo. No se van lejos, Mia. Se van hacia abajo.
+
+67
+00:04:59,616 --> 00:05:07,506
+[El viejo Tilo] Cada noche los siento. Bajo la tierra. Pasos. Miles de pasos. Siempre en círculo.
+
+68
+00:05:07,536 --> 00:05:08,611
+[Mia Lorenz] ¿Están vivos?
+
+69
+00:05:08,641 --> 00:05:17,344
+[El viejo Tilo] Todos. También el hombre que me regaba hace nueve años. Cada domingo. Con una niña pequeña de la mano.
+
+70
+00:05:17,494 --> 00:05:24,213
+Las lágrimas te corren por la cara. Lo recuerdas. La regadera amarilla. La mano de papá.
+
+71
+00:05:24,243 --> 00:05:32,497
+[El viejo Tilo] Pero ten cuidado, niña. El hombre de la voz cálida lo oye todo. Y no le gustan las preguntas.
+
+72
+00:05:32,707 --> 00:05:38,162
+Le cuentas todo a Leo. La lista. El patrón. Tu padre. Incluso el árbol.
+
+73
+00:05:38,132 --> 00:05:43,134
+[Leo Hartmann] Vale. Déjame resumir. Un árbol te ha dicho que el alcalde es un criminal.
+
+74
+00:05:43,104 --> 00:05:46,958
+[Leo Hartmann] Mia, estoy preocupado. No por la ciudad. Por ti.
+
+75
+00:05:46,928 --> 00:05:50,177
+[Mia Lorenz] ¡No me lo estoy imaginando! ¡Mi padre es el número uno, Leo!
+
+76
+00:05:50,267 --> 00:05:57,399
+Leo no te cree. Leo nunca cree nada. Así que quiere demostrarlo. De la forma más estúpida posible en Villanoche.
+
+77
+00:05:57,369 --> 00:06:01,762
+Se planta frente al ayuntamiento. Con el móvil. Y se graba a sí mismo.
+
+78
+00:06:01,732 --> 00:06:07,458
+[Leo Hartmann] ¡Oiga, señor alcalde! ¡Su ciudad es un chiste! ¡Sus reglas son un chiste! ¡Y su peinado también!
+
+79
+00:06:07,428 --> 00:06:12,767
+[Leo Hartmann] Si mañana desaparezco, mi amiga tenía razón. Si no, me debe una pizza.
+
+80
+00:06:12,737 --> 00:06:17,802
+Lo publica. Con su cara. Dos mil likes en una hora. Diez mil por la noche.
+
+81
+00:06:17,772 --> 00:06:20,042
+[Mia Lorenz] ¡Leo! ¡Bórralo! ¡Ahora mismo!
+
+82
+00:06:20,012 --> 00:06:23,509
+[Leo Hartmann] Relájate. ¿Qué va a hacer? ¿Hacerme desaparecer?
+
+83
+00:06:23,659 --> 00:06:26,486
+A las once y cincuenta y nueve te llega un mensaje.
+
+84
+00:06:26,456 --> 00:06:31,461
+[Leo Hartmann] Sirena en un minuto. Ya voy pidiendo la pizza. De pepperoni, por favor.
+
+85
+00:06:31,491 --> 00:06:33,387
+A medianoche suena la sirena.
+
+86
+00:06:33,417 --> 00:06:36,046
+Un minuto después, está desconectado.
+
+87
+00:06:36,136 --> 00:06:40,746
+Y por la mañana... su foto está en la pared. Número trescientos trece.
+
+88
+00:06:40,836 --> 00:06:44,078
+[Mia Lorenz] No... no, no, no. Leo...
+
+89
+00:06:44,288 --> 00:06:47,990
+[Mamá Clara] ¡Mia, deja de llorar y apártate de la ventana! ¿Quieres ser la siguiente?
+
+90
+00:06:47,960 --> 00:06:51,800
+[Mia Lorenz] Lo sabías, ¿verdad? ¡Lo de papá! ¡Lo has sabido todo este tiempo!
+
+91
+00:06:51,950 --> 00:06:57,369
+Tu madre no dice nada. Se sienta en el suelo. Y por primera vez en nueve años, llora.
+
+92
+00:06:57,399 --> 00:07:03,751
+[Mamá Clara] Tenía miedo, Mia. Me dijo que si hablaba, vendrían a por vosotros. A por ti y a por Emil.
+
+93
+00:07:03,781 --> 00:07:07,530
+[Mamá Clara] Así que mentí. Durante nueve años. Cada día.
+
+94
+00:07:07,740 --> 00:07:13,769
+Por la tarde llaman a la puerta. Doña Odile. La vecina anciana con la que nadie habla desde hace años.
+
+95
+00:07:13,799 --> 00:07:19,165
+[Doña Odile] Buscas al chico, ¿verdad? Entonces deja de llorar. Y escúchame.
+
+96
+00:07:19,195 --> 00:07:24,277
+[Doña Odile] El tilo me dijo que vendrías. Habla conmigo desde hace diecisiete años.
+
+97
+00:07:24,247 --> 00:07:26,474
+[Mia Lorenz] Desde hace diecisiete... ¿Su marido?
+
+98
+00:07:26,504 --> 00:07:36,227
+[Doña Odile] Herbert. El número diecisiete. Se quejó de las farolas. Demasiada luz, decía. Ya no se ven las estrellas.
+
+99
+00:07:36,257 --> 00:07:42,690
+[Doña Odile] A veces lo oigo. De noche. A través de las tuberías. Tararea nuestra canción de boda.
+
+100
+00:07:42,720 --> 00:07:48,410
+Luego te pone algo en la mano. Una llave vieja y oxidada. Grabado en ella: Canal siete.
+
+101
+00:07:48,440 --> 00:07:56,810
+[Doña Odile] Me la dio Herbert. Una semana antes de que se lo llevaran. Yo fui demasiado cobarde, niña. No lo seas tú.
+
+102
+00:07:57,020 --> 00:08:00,232
+Necesitas pruebas. Algo que nadie pueda negar.
+
+103
+00:08:00,202 --> 00:08:06,057
+Así que te cuelas en el ayuntamiento. En pleno día. Mientras la señora Vogt está en su pausa de comida.
+
+104
+00:08:06,027 --> 00:08:11,069
+La puerta del despacho del alcalde está abierta. Sobre la mesa: una carpeta negra.
+
+105
+00:08:11,039 --> 00:08:17,853
+Dentro: una lista. Con nombres. Con fechas. Y con una columna que no entiendes. Kilovatios.
+
+106
+00:08:17,883 --> 00:08:20,670
+Ayer: Leo Hartmann. Esta noche...
+
+107
+00:08:20,880 --> 00:08:22,104
+Mia Lorenz.
+
+108
+00:08:22,194 --> 00:08:23,443
+Esa eres tú.
+
+109
+00:08:23,593 --> 00:08:25,594
+[Alcalde Krall] ¿Buscas algo, jovencita?
+
+110
+00:08:25,624 --> 00:08:30,829
+Está justo detrás de ti. No le has oído llegar. Sonríe. Siempre sonríe.
+
+111
+00:08:30,799 --> 00:08:36,084
+[Alcalde Krall] ¿Sabes, Mia? Me recuerdas a tu padre. Él también hacía demasiadas preguntas.
+
+112
+00:08:36,114 --> 00:08:40,565
+[Alcalde Krall] La curiosidad es una cualidad maravillosa. Lo malo es que no dura mucho.
+
+113
+00:08:40,595 --> 00:08:43,886
+[Mia Lorenz] ¡¿Dónde está Leo?! ¡¿Dónde está mi padre?! ¡¿Qué les ha hecho?!
+
+114
+00:08:43,916 --> 00:08:49,740
+[Alcalde Krall] ¿Yo? Yo le he dado luz a esta ciudad, Mia. Cuarenta años de luz. Sin un solo apagón.
+
+115
+00:08:49,710 --> 00:08:51,325
+[Alcalde Krall] Y la luz tiene un precio.
+
+116
+00:08:51,415 --> 00:08:56,410
+[Alcalde Krall] ¡Agente Brandt! Lleve a la chica a casa. Y asegúrese de que esta noche... se quede en casa.
+
+117
+00:08:56,440 --> 00:08:59,502
+[Agente Brandt] Sí, señor alcalde. Ven conmigo, chica.
+
+118
+00:08:59,592 --> 00:09:06,069
+En el coche patrulla, Brandt no dice ni una palabra. Cinco minutos. Diez. Da un rodeo.
+
+119
+00:09:06,039 --> 00:09:09,211
+Frente a tu casa se detiene. Y mira por el retrovisor.
+
+120
+00:09:09,241 --> 00:09:13,416
+[Agente Brandt] Mi hermana fue la número doscientos cuatro. Trabajaba en la compañía eléctrica.
+
+121
+00:09:13,446 --> 00:09:22,091
+[Agente Brandt] Canal siete. Detrás de la iglesia. A medianoche cambian los guardias. Entonces la reja está abierta. Tres minutos. Ni uno más.
+
+122
+00:09:22,121 --> 00:09:23,205
+[Mia Lorenz] ¿Por qué me ayuda?
+
+123
+00:09:23,235 --> 00:09:28,445
+[Agente Brandt] Porque desde hace seis años le abro la puerta a Krall cada noche. Y me odio por ello cada mañana.
+
+124
+00:09:28,475 --> 00:09:32,063
+[Agente Brandt] A medianoche vendrán a por ti, Mia. Que no te encuentren en casa.
+
+125
+00:09:32,273 --> 00:09:37,824
+Once y cincuenta. Preparas la mochila. Linterna. Cuerda. La llave de Odile.
+
+126
+00:09:37,794 --> 00:09:39,466
+[Emil Lorenz] ¿Mia? ¿A dónde vas?
+
+127
+00:09:39,496 --> 00:09:43,873
+Emil está en la puerta. Con su pijama de dinosaurios. Y su peluche.
+
+128
+00:09:43,843 --> 00:09:47,233
+[Mia Lorenz] Voy a traer a papá de vuelta, Emil. Te lo prometo.
+
+129
+00:09:47,263 --> 00:09:51,863
+[Emil Lorenz] Entonces llévate al Señor Gruñón. Él te protegerá. No le da miedo la oscuridad.
+
+130
+00:09:51,893 --> 00:09:57,105
+Te pone su osito en la mano. Ese sin el que no puede dormir desde hace cuatro años.
+
+131
+00:09:57,255 --> 00:10:00,618
+Once y cincuenta y siete. Estás sentada en la oscuridad.
+
+132
+00:10:00,648 --> 00:10:05,423
+Cincuenta y ocho. Pasos en la calle. Botas pesadas. Varias.
+
+133
+00:10:05,453 --> 00:10:08,152
+Cincuenta y nueve. Se detienen frente a tu casa.
+
+134
+00:10:08,242 --> 00:10:12,263
+Medianoche. Suena la sirena. Y llaman a la puerta.
+
+135
+00:10:12,293 --> 00:10:13,989
+Y tú saltas por la ventana.
+
+136
+00:10:14,199 --> 00:10:19,519
+Corres. Por los callejones oscuros. Detrás de ti, linternas. Perros.
+
+137
+00:10:19,489 --> 00:10:21,374
+[El Guardia] ¡Allí! ¡Corre hacia la plaza!
+
+138
+00:10:21,344 --> 00:10:25,924
+Llegas corriendo a la plaza. Directo hacia el tilo. Callejón sin salida.
+
+139
+00:10:25,954 --> 00:10:28,637
+[El viejo Tilo] Agárrate, niña.
+
+140
+00:10:28,667 --> 00:10:34,160
+Las ramas bajan. Te agarran. Y te suben. A la copa. Entre mil hojas.
+
+141
+00:10:34,190 --> 00:10:37,148
+[El Guardia] ¿A dónde se ha ido? ¡Estaba aquí ahora mismo!
+
+142
+00:10:37,118 --> 00:10:41,939
+[El Guardia] Genial. Ahora tengo que explicarle al alcalde que nos ha engañado un árbol.
+
+143
+00:10:42,029 --> 00:10:47,657
+Los hombres se van. El tilo te deja en el suelo. Con mucha suavidad. Detrás de la iglesia.
+
+144
+00:10:47,687 --> 00:10:54,851
+[El viejo Tilo] Canal siete. Mis raíces han aflojado la reja. Ve. Y tráelos a casa.
+
+145
+00:10:55,061 --> 00:10:59,738
+El Canal siete es una vieja alcantarilla. La llave encaja. Bajas.
+
+146
+00:10:59,708 --> 00:11:06,474
+Diez metros. Veinte. Treinta. Hace calor. Y hay ruido. Un zumbido que sientes en los dientes.
+
+147
+00:11:06,504 --> 00:11:07,886
+Y entonces lo ves.
+
+148
+00:11:08,036 --> 00:11:14,148
+Una segunda ciudad. Debajo de la ciudad. Máquinas gigantes. Cables gruesos como troncos.
+
+149
+00:11:14,118 --> 00:11:20,496
+Y dentro: personas. Cientos. Corren. En ruedas gigantes de madera. Como hámsters.
+
+150
+00:11:20,526 --> 00:11:22,694
+Ellos producen la luz de Villanoche.
+
+151
+00:11:22,844 --> 00:11:26,352
+En una rueda cuelga un cartel. Número trescientos trece.
+
+152
+00:11:26,382 --> 00:11:31,201
+[Leo Hartmann] ¡¿Mia?! Genial. Ahora tú también estás aquí. ¿Y quién me paga la pizza?
+
+153
+00:11:31,171 --> 00:11:32,706
+[Mia Lorenz] ¡Leo! ¡Estás vivo!
+
+154
+00:11:32,676 --> 00:11:39,781
+[Leo Hartmann] Sí. Mis piernas, no tanto. Tres días. Sin parar. Odio el deporte, Mia. Lo sabes.
+
+155
+00:11:39,811 --> 00:11:44,412
+[Leo Hartmann] Y... lo siento. Tenías razón. En todo. Incluso con lo del árbol.
+
+156
+00:11:44,502 --> 00:11:48,991
+[Señora Becker] ¡Niña, escóndete! ¡Si el guardia te ve, acabarás en la siguiente rueda!
+
+157
+00:11:48,961 --> 00:11:54,136
+La señora Becker. La panadera. Harina en el pelo. Y ampollas en los pies.
+
+158
+00:11:54,106 --> 00:11:59,815
+[Señora Becker] Y si sales de aquí: diles a todos que el pan cuesta el doble a partir de ahora. Plus de peligrosidad.
+
+159
+00:12:00,025 --> 00:12:07,959
+Sigues avanzando. Rueda tras rueda. Cara tras cara. El señor Yilmaz. La señora Schuster. La hermana de Brandt.
+
+160
+00:12:07,929 --> 00:12:13,539
+Y al fondo, junto a la rueda más grande, ante un panel lleno de palancas: un hombre de barba gris.
+
+161
+00:12:13,569 --> 00:12:14,755
+Se da la vuelta.
+
+162
+00:12:14,965 --> 00:12:18,259
+[Papá Tomás] ¿Mia...? Eso... no puede ser. ¿Mia?
+
+163
+00:12:18,349 --> 00:12:19,001
+[Mia Lorenz] ¡Papá!
+
+164
+00:12:19,091 --> 00:12:26,749
+Nueve años. Nueve cumpleaños sin él. Nueve Navidades. Y ahora te abraza. Y no te suelta.
+
+165
+00:12:26,839 --> 00:12:33,211
+[Papá Tomás] Qué mayor estás. Eras tan pequeña cuando me llevaron. Todavía jugabas con la regadera amarilla.
+
+166
+00:12:33,241 --> 00:12:35,295
+[Mia Lorenz] Mamá dijo que tenías otra familia.
+
+167
+00:12:35,325 --> 00:12:39,958
+[Papá Tomás] Tenía que decirlo. Si no, Krall también os habría llevado a vosotros.
+
+168
+00:12:40,048 --> 00:12:46,823
+[Papá Tomás] Escúchame, Mia. La vieja central se rompió hace cuarenta años. Repararla habría costado veinte millones.
+
+169
+00:12:46,793 --> 00:12:54,075
+[Papá Tomás] Krall tuvo una idea más barata. Personas. Las personas no cuestan nada. Y quien se queja... se convierte en electricidad.
+
+170
+00:12:54,105 --> 00:12:59,661
+[Papá Tomás] Yo quería reparar la central. Ya tenía los planos listos. Al día siguiente fui el número uno.
+
+171
+00:12:59,871 --> 00:13:01,614
+[El Guardia] ¡Eh! ¡Tú! ¡Quieta!
+
+172
+00:13:01,584 --> 00:13:08,010
+Se encienden las luces. Baja un ascensor. Y de él salen: la señora Vogt. Y el alcalde Krall.
+
+173
+00:13:08,040 --> 00:13:11,475
+[Alcalde Krall] Reunión familiar. Qué conmovedor. Voy a llorar.
+
+174
+00:13:11,445 --> 00:13:16,357
+[Señora Vogt] La rueda trescientos catorce está lista, señor alcalde. A su medida.
+
+175
+00:13:16,387 --> 00:13:23,293
+[Alcalde Krall] ¿Sabes, Mia? No soy un monstruo. Soy realista. Esta ciudad quiere luz. Pero no quiere pagar por ella.
+
+176
+00:13:23,263 --> 00:13:27,135
+[Alcalde Krall] Así que pagan los que se quejan. En realidad es justo, ¿no?
+
+177
+00:13:27,165 --> 00:13:29,795
+[Mia Lorenz] ¡¿Justo?! ¡Me ha robado nueve años de mi vida!
+
+178
+00:13:29,825 --> 00:13:33,442
+[Alcalde Krall] Y tú pasarás aquí abajo los próximos nueve. ¡Guardia!
+
+179
+00:13:33,652 --> 00:13:40,952
+El guardia te agarra del brazo. Y en ese momento la ves. La gran palanca roja junto a papá. Dice: Línea principal.
+
+180
+00:13:40,982 --> 00:13:44,808
+Tienes un plan. Un plan tonto. El tipo favorito de Leo.
+
+181
+00:13:44,838 --> 00:13:49,997
+[Mia Lorenz] Papá. Si todos dejan de correr a la vez, y tú cortas la línea principal... ¿qué pasa arriba?
+
+182
+00:13:50,027 --> 00:13:56,863
+[Papá Tomás] Entonces, por primera vez en cuarenta años, se apaga la luz en Villanoche. En cada casa. En cada calle.
+
+183
+00:13:56,833 --> 00:14:01,593
+[Leo Hartmann] Y todos se despiertan. Me encanta. Por fin un plan en el que puedo sentarme.
+
+184
+00:14:01,623 --> 00:14:04,891
+[Mia Lorenz] ¡Todos, dejen de correr! ¡Ahora! ¡Todos juntos!
+
+185
+00:14:04,981 --> 00:14:10,104
+Primero se detiene Leo. Luego la señora Becker. Luego diez. Luego cien.
+
+186
+00:14:10,074 --> 00:14:13,847
+[Alcalde Krall] ¡Sigan corriendo! ¡Sigan corriendo ahora mismo! ¡Es una orden!
+
+187
+00:14:13,817 --> 00:14:15,637
+[Señora Becker] ¡Corra usted, ladrón de pan!
+
+188
+00:14:15,667 --> 00:14:20,361
+Luego los trescientos trece. Las ruedas van más lento. Las máquinas gimen.
+
+189
+00:14:20,331 --> 00:14:24,758
+Y papá pone las dos manos en la palanca roja. Te mira. Y sonríe.
+
+190
+00:14:24,788 --> 00:14:27,102
+[Papá Tomás] Nueve años he esperado este momento.
+
+191
+00:14:27,132 --> 00:14:27,820
+Clac.
+
+192
+00:14:27,970 --> 00:14:31,291
+Y arriba, en Villanoche... se apagan todas las luces.
+
+193
+00:14:31,561 --> 00:14:38,433
+Las neveras se callan. Los televisores se apagan. Las farolas. Los semáforos. La radio. Todo.
+
+194
+00:14:38,403 --> 00:14:44,261
+Toda la ciudad se despierta. Y como está oscuro, todos salen. Por primera vez después de medianoche.
+
+195
+00:14:44,231 --> 00:14:46,504
+[Mamá Clara] ¡Emil! ¡Quédate aquí! ¡Emil!
+
+196
+00:14:46,474 --> 00:14:49,187
+[Emil Lorenz] ¡Mamá, mira! ¡El tilo está brillando!
+
+197
+00:14:49,217 --> 00:14:55,059
+En la plaza, las hojas del tilo brillan. Verdes y doradas. La única luz de toda la ciudad.
+
+198
+00:14:55,029 --> 00:15:01,617
+[El viejo Tilo] Venid, gente de Villanoche. Venid todos. Seguid mis raíces.
+
+199
+00:15:01,647 --> 00:15:07,946
+Y entonces el suelo se abre. Las raíces del tilo rompen la plaza. Como una escalera. Hacia abajo.
+
+200
+00:15:07,976 --> 00:15:10,623
+Y por esa grieta suben. Uno tras otro.
+
+201
+00:15:10,593 --> 00:15:16,752
+La señora Becker. El señor Yilmaz. La señora Schuster. La hermana de Brandt. Leo.
+
+202
+00:15:16,782 --> 00:15:19,605
+[Herbert] ¿Odile? Odile, ¿eres tú?
+
+203
+00:15:19,635 --> 00:15:26,330
+[Doña Odile] ¿Herbert...? ¡Herbert! ¡Viejo tonto! ¡Llegas diecisiete años tarde a cenar!
+
+204
+00:15:26,360 --> 00:15:32,086
+[Herbert] Lo sé, cariño. Pero mira hacia arriba. Se vuelven a ver las estrellas.
+
+205
+00:15:32,236 --> 00:15:37,033
+Y al final del todo: un hombre de barba gris. Con un osito de peluche en la mano.
+
+206
+00:15:37,063 --> 00:15:40,202
+[Emil Lorenz] ¡El Señor Gruñón! Y... ¿papá? ¿Eres papá?
+
+207
+00:15:40,232 --> 00:15:46,599
+[Papá Tomás] Sí, Emil. Soy papá. Eras un bebé. Y ahora ya tienes un pijama de dinosaurios.
+
+208
+00:15:46,629 --> 00:15:47,378
+[Mamá Clara] Tomás...
+
+209
+00:15:47,408 --> 00:15:50,624
+[Papá Tomás] Hola, Clara. Lo siento. Llego un poco tarde.
+
+210
+00:15:50,774 --> 00:15:58,312
+Tu madre no dice nada. Simplemente corre hacia él. Y por primera vez en nueve años, ríe y llora a la vez.
+
+211
+00:15:58,522 --> 00:16:04,189
+Y en la plaza, a la luz del tilo brillante: el alcalde Krall. En pijama. Con una linterna.
+
+212
+00:16:04,159 --> 00:16:08,681
+[Alcalde Krall] ¡Atrás! ¡Todos a sus casas! ¡Es más de medianoche! ¡Va contra las reglas!
+
+213
+00:16:08,711 --> 00:16:13,199
+Pero nadie vuelve. Cuarenta mil personas. Y ninguna tiene ya miedo.
+
+214
+00:16:13,229 --> 00:16:15,273
+[Señora Vogt] Señor alcalde... creo que dimito.
+
+215
+00:16:15,303 --> 00:16:19,576
+[Agente Brandt] Alcalde Krall. Queda detenido. Por trescientos trece secuestros.
+
+216
+00:16:19,546 --> 00:16:22,731
+[Agente Brandt] Y esto, señor alcalde, lo hago con mucho gusto.
+
+217
+00:16:22,761 --> 00:16:29,212
+[Leo Hartmann] Tiene derecho a guardar silencio. Por favor, úselo. Llevamos cuarenta años escuchando su voz en la radio.
+
+218
+00:16:29,242 --> 00:16:33,594
+[Alcalde Krall] ¡Pasaréis frío! ¡Estaréis a oscuras! ¡Sin mí no tenéis nada!
+
+219
+00:16:33,624 --> 00:16:36,387
+[Mia Lorenz] Sí que tenemos. Nos tenemos a nosotros.
+
+220
+00:16:36,657 --> 00:16:39,925
+Cuando sale el sol, de repente la plaza queda en silencio.
+
+221
+00:16:39,895 --> 00:16:46,022
+El tilo ya no brilla. Sus hojas caen. Todas a la vez. Como nieve dorada.
+
+222
+00:16:46,052 --> 00:16:48,819
+[Mia Lorenz] No. No, tú también no. ¿Qué te pasa?
+
+223
+00:16:48,849 --> 00:16:58,444
+[El viejo Tilo] Soy viejo, niña. Cuatrocientos años. Abrir la tierra con mis raíces... me ha costado todas mis fuerzas.
+
+224
+00:16:58,474 --> 00:17:00,335
+[Mia Lorenz] Pero nos has salvado a todos.
+
+225
+00:17:00,365 --> 00:17:08,129
+[El viejo Tilo] No, Mia. Tú escuchaste. Es lo único que he deseado siempre. Que alguien escuchara.
+
+226
+00:17:08,159 --> 00:17:15,070
+[El viejo Tilo] Planta mi semilla justo aquí. Y riégala cada domingo. Con la regadera amarilla.
+
+227
+00:17:15,160 --> 00:17:21,206
+Un único fruto cae en tu mano. Y entonces el viejo tilo se queda en silencio. Para siempre.
+
+228
+00:17:21,536 --> 00:17:24,996
+La noche siguiente, en Villanoche no suena ninguna sirena.
+
+229
+00:17:24,966 --> 00:17:31,408
+Tampoco hay luz. Durante tres semanas. Toda la ciudad a oscuras. Con velas. Juntos.
+
+230
+00:17:31,378 --> 00:17:38,910
+La gente vuelve a hablar. En la calle. Después de medianoche. Ríen. Cantan. Se quejan. En voz alta.
+
+231
+00:17:38,880 --> 00:17:40,343
+Y nadie desaparece.
+
+232
+00:17:40,373 --> 00:17:47,888
+Luego tu padre repara la vieja central. Con los planos de hace nueve años. Y con trescientos ayudantes que son bastante buenos corriendo.
+
+233
+00:17:47,858 --> 00:17:51,096
+[Señora Becker] ¡Pan! ¡Pan recién hecho! ¡Hoy gratis para todos!
+
+234
+00:17:51,066 --> 00:17:57,057
+[Leo Hartmann] Gratis. Es lo más bonito que he oído en semanas. Mia, aun así me debes una pizza.
+
+235
+00:17:57,087 --> 00:18:02,013
+Y el domingo estás en la plaza. Con Emil. Con papá. Con la regadera amarilla.
+
+236
+00:18:01,983 --> 00:18:04,489
+Y de la tierra brota una pequeña hoja verde.
+
+237
+00:18:04,519 --> 00:18:07,499
+[Emil Lorenz] ¡Mia! ¡Mia! ¡Creo que acaba de decir hola!
+
+238
+00:18:07,769 --> 00:18:13,541
+Pero una mañana aparece una última foto en la pared del ayuntamiento. Otra vez dice: Desaparecido.
+
+239
+00:18:13,571 --> 00:18:17,009
+El alcalde Krall. Desaparecido... de la cárcel.
+
+240
+00:18:17,039 --> 00:18:22,500
+Sobre su cama vacía hay una nota. Y un mapa. Con otra ciudad. Marcada en rojo.
+
+241
+00:18:22,530 --> 00:18:26,701
+[Alcalde Krall] Toda ciudad necesita luz, Mia. Nos vemos... en la próxima.
+
+242
+00:18:27,031 --> 00:18:33,385
+¿Y tú? ¿Te habrías quedado en casa esa noche? ¿O habrías hablado con el árbol? Escríbelo en los comentarios.

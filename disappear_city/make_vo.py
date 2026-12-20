@@ -19,7 +19,9 @@ import soundfile as sf  # noqa: E402
 from scipy import signal  # noqa: E402
 
 sys.path.insert(0, os.path.dirname(os.path.abspath(__file__)))
-from script import CAST, L, TITLE  # noqa: E402
+import importlib  # noqa: E402
+_mod = importlib.import_module(sys.argv[3] if len(sys.argv) > 3 else "script")
+CAST, L, TITLE = _mod.CAST, _mod.L, _mod.TITLE
 
 SR = 48000
 STYLE = {  # rate delta %, pitch delta Hz, volume %, gain dB after normalising
@@ -31,6 +33,9 @@ STYLE = {  # rate delta %, pitch delta Hz, volume %, gain dB after normalising
     "sad": (-10, -6, 0, -1.5),
     "cold": (-6, -6, 0, 0.0),
     "radio": (0, 0, 0, -1.0),
+    "tree": (0, -4, 0, 0.0),
+    "kid": (4, 0, 0, 0.0),
+    "happy": (6, 8, 0, 1.0),
 }
 
 
@@ -104,6 +109,16 @@ def fx(x, style):
     elif style == "scared":
         t = np.arange(len(x)) / SR
         x = x * (1 - 0.14 * (0.5 + 0.5 * np.sin(2 * np.pi * 7.5 * t)))
+    elif style == "tree":
+        # big hollow wood resonance: low-passed multi-tap echo
+        b, a = signal.butter(2, 3200 / (SR / 2), "low")
+        dry = signal.lfilter(b, a, x)
+        out = np.zeros(len(x) + int(0.9 * SR))
+        for d, g in ((0.0, 1.0), (0.031, 0.45), (0.067, 0.35), (0.113, 0.28), (0.19, 0.2), (0.29, 0.14),
+                     (0.41, 0.09), (0.57, 0.06)):
+            j = int(d * SR)
+            out[j:j + len(dry)] += dry * g
+        x = out
     elif style == "radio":
         x = bpf(x, 320, 3400)
         x = x / (np.max(np.abs(x)) + 1e-9)
@@ -192,7 +207,7 @@ def main():
                      "words": [[round(t + w[0], 3), round(t + w[0] + w[1], 3), w[2]] for w in wb],
                      "mouth_30fps": [round(min(1.0, e / (0.55 * mx)), 3) for e in env]})
         pieces.append((sp, t, x))
-        t += dur + pause * 0.85
+        t += dur + pause * 0.6
     total = t + 0.8
     n = int(total * SR)
     full = np.zeros(n)
@@ -207,7 +222,7 @@ def main():
     sf.write(os.path.join(outdir, f"{base}_FULL.wav"), (full * g).astype(np.float32), SR, subtype="PCM_16")
     for sp, x in stems.items():
         nm = CAST[sp][0].split(" / ")[0 if lang == "de" else -1].replace(" ", "_")
-        sf.write(os.path.join(outdir, "stems", f"{sp}_{nm}_{CAST[sp][1]}.wav"), (x * g).astype(np.float32), SR,
+        sf.write(os.path.join(outdir, "stems", f"{sp}_{nm}_{CAST[sp][1].split()[0]}.wav"), (x * g).astype(np.float32), SR,
                  subtype="PCM_16")
     # loudness-normalised mp3 for listening/uploading
     wav = os.path.join(outdir, f"{base}_FULL.wav")
@@ -233,7 +248,7 @@ def main():
     txt = [TITLE[lang], "=" * len(TITLE[lang]), "", "CAST:"]
     for sp, c in CAST.items():
         v = c[3 if lang == "de" else 4]
-        txt.append(f"  {sp:7s} {c[0].split(' / ')[0 if lang == 'de' else -1]:28s} {G[c[1]]:22s} {c[2]}  [{v[0]}]")
+        txt.append(f"  {sp:7s} {c[0].split(' / ')[0 if lang == 'de' else -1]:28s} {G[c[1].split()[0]] + (' ' + c[1].split(' ', 1)[1] if ' ' in c[1] else ''):30s} {c[2]}  [{v[0]}]")
     txt += ["", "DIALOG:"]
     for m in meta:
         lab = CAST[m["speaker"]][0].split(" / ")[0 if lang == "de" else -1]

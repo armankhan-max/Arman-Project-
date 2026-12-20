@@ -1,0 +1,262 @@
+En esta ciudad, alguien desaparece cada noche
+=============================================
+
+CAST:
+  N       Narradora                    FEMENINA / FEMALE              narrator, talks to you as 'du/tú' (Mia's inner voice)  [es-MX-DaliaNeural]
+  MIA     Mia Lorenz                   FEMENINA / FEMALE              main character, 17  [es-US-PalomaNeural]
+  LEO     Leo Hartmann                 MASCULINA / MALE               Mia's best friend, 17, sarcastic  [es-MX-JorgeNeural]
+  EMIL    Emil Lorenz                  MASCULINA / MALE (child)       Mia's little brother, 8  [es-AR-ElenaNeural]
+  MAMA    Mamá Clara                   FEMENINA / FEMALE              Mia's mother, scared of everything  [es-ES-XimenaNeural]
+  PAPA    Papá Tomás                   MASCULINA / MALE               Mia's father, engineer, vanished 9 years ago  [es-AR-TomasNeural]
+  KRALL   Alcalde Krall                MASCULINA / MALE               the smiling mayor (villain)  [es-ES-AlvaroNeural]
+  VOGT    Señora Vogt                  FEMENINA / FEMALE              Krall's cold secretary  [es-CO-SalomeNeural]
+  ODILE   Doña Odile                   FEMENINA / FEMALE              old neighbour, husband vanished (no. 17)  [es-ES-ElviraNeural]
+  BRANDT  Agente Brandt                MASCULINA / MALE               police officer, sister vanished (no. 204)  [es-CO-GonzaloNeural]
+  LINDE   El viejo Tilo                MASCULINA / MALE (tree)        400-year-old talking tree on the town square  [es-US-AlonsoNeural]
+  BECKER  Señora Becker                FEMENINA / FEMALE              the baker, prisoner underground  [en-US-AvaMultilingualNeural]
+  WAECHTER El Guardia                   MASCULINA / MALE               tunnel guard, Krall's man  [en-US-AndrewMultilingualNeural]
+  HERBERT Herbert                      MASCULINA / MALE (old)         Odile's husband, no. 17  [en-US-BrianMultilingualNeural]
+
+DIALOG:
+[00:00:00] Narradora (n): Cada noche, a medianoche, suena una sirena en tu ciudad. Y a la mañana siguiente, falta una persona.
+[00:00:06] Narradora (n): No cualquiera. Exactamente una. Desde hace trescientas doce noches.
+[00:00:11] Narradora (n): Conoces las reglas. Las cumples todas. Eres una chica obediente.
+[00:00:15] Narradora (cold): Y aun así... esta noche tu nombre está en la lista.
+[00:00:19] Narradora (n): Y lo único que puede ayudarte es un árbol. Un árbol que habla.
+[00:00:22] Narradora (n): ¿Suena a locura? Espera. Empecemos desde el principio.
+[00:00:26] Narradora (n): Tu ciudad se llama Villanoche. Cuarenta mil habitantes. Una iglesia, un ayuntamiento, una panadería.
+[00:00:32] Narradora (n): Y en medio de la plaza: un tilo enorme y antiquísimo. De cuatrocientos años.
+[00:00:37] Narradora (n): Y solo hay una regla.
+[00:00:39] Alcalde Krall (radio): Queridos ciudadanos de Villanoche. A partir de medianoche, todas las puertas cerradas. Todas las luces apagadas. Quien cumple la regla, está a salvo. Les deseo buenas noches.
+[00:00:49] Narradora (n): Ese es el alcalde Krall. Cada noche a las diez en la radio. Con su cálida voz de abuelito.
+[00:00:54] Narradora (n): Y cada mañana pega una foto nueva en la pared del ayuntamiento. Encima, en letras rojas: Desaparecido.
+[00:01:01] Narradora (cold): Nadie pregunta. Porque los que preguntan... son los siguientes en desaparecer.
+[00:01:06] Narradora (n): Nueve y media de la noche. Cena en tu casa.
+[00:01:09] Narradora (n): Tu madre bajó las persianas a las ocho. Como siempre. Las revisó dos veces. Tres.
+[00:01:14] Mamá Clara (scared): Mia, ¿cerraste la puerta de atrás? ¿Y la ventana del sótano?
+[00:01:17] Mia Lorenz (sarc): Sí, mamá. Dos veces. Y la nevera también, por si la leche intenta escaparse.
+[00:01:23] Mamá Clara (n): No tiene gracia, Mia.
+[00:01:24] Emil Lorenz (kid): Mamá, ¿a dónde van las personas cuando desaparecen?
+[00:01:27] Narradora (n): Este es Emil. Tu hermano pequeño. Ocho años. Siempre hace justo la pregunta que nadie puede hacer.
+[00:01:34] Mamá Clara (n): Se van lejos, cariño. Muy lejos. Cómete la sopa.
+[00:01:38] Emil Lorenz (kid): ¿Como papá?
+[00:01:39] Narradora (sad): En la mesa se hace un silencio total.
+[00:01:41] Narradora (n): Tu padre se fue hace nueve años. Así sin más. En mitad de la noche. Mamá dice que tiene otra familia.
+[00:01:48] Narradora (n): Tenías ocho años. La edad de Emil ahora. Y le creíste.
+[00:01:52] Mamá Clara (shout): ¡A comer! ¡Y luego a la cama! ¡Ya casi es medianoche!
+[00:01:55] Narradora (n): A la mañana siguiente, falta alguien otra vez. La señora Becker. La panadera.
+[00:02:00] Narradora (n): Frente a la panadería hay veinte personas. Con las manos vacías. Y nadie dice nada.
+[00:02:06] Leo Hartmann (sarc): Gran ciudad. Cinco estrellas. Desaparecería otra vez sin dudarlo.
+[00:02:11] Narradora (n): Este es Leo. Tu mejor amigo desde el jardín de infancia. Bromea sobre todo. Incluso sobre esto.
+[00:02:17] Mia Lorenz (n): Leo, no tiene gracia. ¡La señora Becker nos regalaba pan cada mañana!
+[00:02:21] Leo Hartmann (sarc): Lo sé. Y ahora tengo que pagar mi desayuno. Ese es el verdadero crimen.
+[00:02:26] Leo Hartmann (n): En serio, Mia. Es una lotería. Cada noche el destino saca un nombre. Mala suerte.
+[00:02:32] Mia Lorenz (n): ¿Y si no es una lotería?
+[00:02:33] Narradora (n): Después de clase vas al ayuntamiento. Al pasillo largo. A la pared.
+[00:02:38] Narradora (n): Trescientas doce fotos. Fila tras fila. Caras sonrientes. Y todos desaparecidos.
+[00:02:44] Señora Vogt (cold): ¿Puedo ayudarte? El horario de atención ha terminado.
+[00:02:47] Narradora (n): La señora Vogt. La secretaria de Krall. Siempre viste de gris. Y nunca parpadea.
+[00:02:52] Mia Lorenz (n): Yo... solo estoy mirando. Mi padre también se fue. Hace nueve años.
+[00:02:57] Señora Vogt (cold): La gente se va, señorita Lorenz. Es completamente normal. Vete a casa. Antes de que oscurezca.
+[00:03:04] Narradora (n): Sabe tu apellido. Nunca se lo dijiste.
+[00:03:07] Narradora (n): Pero antes de irte, haces con el móvil una foto de toda la pared. Las trescientas doce.
+[00:03:13] Narradora (n): Pasas toda la noche bajo la manta. Con la linterna. Y con internet.
+[00:03:17] Narradora (n): Buscas cada nombre. Uno por uno.
+[00:03:19] Narradora (n): La señora Becker. Se quejó la semana pasada del precio de la luz. En voz alta. En el ayuntamiento.
+[00:03:25] Narradora (n): El señor Yilmaz. Escribió una carta al periódico. Contra Krall.
+[00:03:30] Narradora (n): La profesora, la señora Schuster. Recogió firmas. Para una nueva central eléctrica.
+[00:03:35] Narradora (n): Número uno, dos, tres... trescientos doce. En todos encuentras lo mismo.
+[00:03:41] Narradora (cold): Cada uno de ellos se había quejado. De Krall. O de la electricidad.
+[00:03:45] Mia Lorenz (whisper): No es una lotería... Él los elige.
+[00:03:48] Narradora (n): Y entonces encuentras el número uno. La primera foto de todas. Hace nueve años.
+[00:03:53] Narradora (cold): Tomás Lorenz. Ingeniero. Central eléctrica de Villanoche.
+[00:03:58] Narradora (sad): Tu padre. Nunca se fue con otra familia.
+[00:04:01] Mia Lorenz (sad): Papá...
+[00:04:02] Narradora (n): Al día siguiente quieres contárselo a mamá. Pero Emil te tira de la manga.
+[00:04:06] Emil Lorenz (kid): ¡Mia! ¡El tilo de la plaza me ha hablado!
+[00:04:09] Mia Lorenz (sarc): Claro. Y la fuente canta ópera.
+[00:04:11] Emil Lorenz (kid): ¡Que sí! Me dijo: Dile a tu hermana que venga al atardecer. Sola.
+[00:04:15] Narradora (n): No le crees. Claro que no. Pero a las siete de la tarde estás en la plaza de todos modos.
+[00:04:20] Narradora (n): La plaza está vacía. El viento sopla entre las hojas. Y entonces la corteza se mueve.
+[00:04:26] El viejo Tilo (tree): Mia Lorenz. Tienes los ojos de tu padre.
+[00:04:30] Mia Lorenz (scared): ¿Qué...? ¡Los árboles no hablan!
+[00:04:32] El viejo Tilo (tree): Sí, niña. Hablamos todo el tiempo. Pero los humanos nunca escuchan.
+[00:04:39] El viejo Tilo (tree): Llevo cuatrocientos años aquí. He visto guerras. Incendios. Bodas. Y trescientas doce noches en las que desapareció gente.
+[00:04:50] Mia Lorenz (n): ¿Entonces sabes a dónde van?
+[00:04:51] El viejo Tilo (tree): Mis raíces llegan hondo. Muy hondo. No se van lejos, Mia. Se van hacia abajo.
+[00:04:59] El viejo Tilo (tree): Cada noche los siento. Bajo la tierra. Pasos. Miles de pasos. Siempre en círculo.
+[00:05:07] Mia Lorenz (whisper): ¿Están vivos?
+[00:05:08] El viejo Tilo (tree): Todos. También el hombre que me regaba hace nueve años. Cada domingo. Con una niña pequeña de la mano.
+[00:05:17] Narradora (sad): Las lágrimas te corren por la cara. Lo recuerdas. La regadera amarilla. La mano de papá.
+[00:05:24] El viejo Tilo (tree): Pero ten cuidado, niña. El hombre de la voz cálida lo oye todo. Y no le gustan las preguntas.
+[00:05:32] Narradora (n): Le cuentas todo a Leo. La lista. El patrón. Tu padre. Incluso el árbol.
+[00:05:38] Leo Hartmann (sarc): Vale. Déjame resumir. Un árbol te ha dicho que el alcalde es un criminal.
+[00:05:43] Leo Hartmann (sarc): Mia, estoy preocupado. No por la ciudad. Por ti.
+[00:05:46] Mia Lorenz (shout): ¡No me lo estoy imaginando! ¡Mi padre es el número uno, Leo!
+[00:05:50] Narradora (n): Leo no te cree. Leo nunca cree nada. Así que quiere demostrarlo. De la forma más estúpida posible en Villanoche.
+[00:05:57] Narradora (n): Se planta frente al ayuntamiento. Con el móvil. Y se graba a sí mismo.
+[00:06:01] Leo Hartmann (shout): ¡Oiga, señor alcalde! ¡Su ciudad es un chiste! ¡Sus reglas son un chiste! ¡Y su peinado también!
+[00:06:07] Leo Hartmann (sarc): Si mañana desaparezco, mi amiga tenía razón. Si no, me debe una pizza.
+[00:06:12] Narradora (n): Lo publica. Con su cara. Dos mil likes en una hora. Diez mil por la noche.
+[00:06:17] Mia Lorenz (shout): ¡Leo! ¡Bórralo! ¡Ahora mismo!
+[00:06:20] Leo Hartmann (sarc): Relájate. ¿Qué va a hacer? ¿Hacerme desaparecer?
+[00:06:23] Narradora (n): A las once y cincuenta y nueve te llega un mensaje.
+[00:06:26] Leo Hartmann (sarc): Sirena en un minuto. Ya voy pidiendo la pizza. De pepperoni, por favor.
+[00:06:31] Narradora (cold): A medianoche suena la sirena.
+[00:06:33] Narradora (cold): Un minuto después, está desconectado.
+[00:06:36] Narradora (sad): Y por la mañana... su foto está en la pared. Número trescientos trece.
+[00:06:40] Mia Lorenz (sad): No... no, no, no. Leo...
+[00:06:44] Mamá Clara (scared): ¡Mia, deja de llorar y apártate de la ventana! ¿Quieres ser la siguiente?
+[00:06:47] Mia Lorenz (shout): Lo sabías, ¿verdad? ¡Lo de papá! ¡Lo has sabido todo este tiempo!
+[00:06:51] Narradora (n): Tu madre no dice nada. Se sienta en el suelo. Y por primera vez en nueve años, llora.
+[00:06:57] Mamá Clara (sad): Tenía miedo, Mia. Me dijo que si hablaba, vendrían a por vosotros. A por ti y a por Emil.
+[00:07:03] Mamá Clara (sad): Así que mentí. Durante nueve años. Cada día.
+[00:07:07] Narradora (n): Por la tarde llaman a la puerta. Doña Odile. La vecina anciana con la que nadie habla desde hace años.
+[00:07:13] Doña Odile (whisper): Buscas al chico, ¿verdad? Entonces deja de llorar. Y escúchame.
+[00:07:19] Doña Odile (n): El tilo me dijo que vendrías. Habla conmigo desde hace diecisiete años.
+[00:07:24] Mia Lorenz (n): Desde hace diecisiete... ¿Su marido?
+[00:07:26] Doña Odile (sad): Herbert. El número diecisiete. Se quejó de las farolas. Demasiada luz, decía. Ya no se ven las estrellas.
+[00:07:36] Doña Odile (n): A veces lo oigo. De noche. A través de las tuberías. Tararea nuestra canción de boda.
+[00:07:42] Narradora (n): Luego te pone algo en la mano. Una llave vieja y oxidada. Grabado en ella: Canal siete.
+[00:07:48] Doña Odile (whisper): Me la dio Herbert. Una semana antes de que se lo llevaran. Yo fui demasiado cobarde, niña. No lo seas tú.
+[00:07:57] Narradora (n): Necesitas pruebas. Algo que nadie pueda negar.
+[00:08:00] Narradora (n): Así que te cuelas en el ayuntamiento. En pleno día. Mientras la señora Vogt está en su pausa de comida.
+[00:08:06] Narradora (n): La puerta del despacho del alcalde está abierta. Sobre la mesa: una carpeta negra.
+[00:08:11] Narradora (n): Dentro: una lista. Con nombres. Con fechas. Y con una columna que no entiendes. Kilovatios.
+[00:08:17] Narradora (n): Ayer: Leo Hartmann. Esta noche...
+[00:08:20] Narradora (cold): Mia Lorenz.
+[00:08:22] Narradora (cold): Esa eres tú.
+[00:08:23] Alcalde Krall (sarc): ¿Buscas algo, jovencita?
+[00:08:25] Narradora (n): Está justo detrás de ti. No le has oído llegar. Sonríe. Siempre sonríe.
+[00:08:30] Alcalde Krall (sarc): ¿Sabes, Mia? Me recuerdas a tu padre. Él también hacía demasiadas preguntas.
+[00:08:36] Alcalde Krall (sarc): La curiosidad es una cualidad maravillosa. Lo malo es que no dura mucho.
+[00:08:40] Mia Lorenz (shout): ¡¿Dónde está Leo?! ¡¿Dónde está mi padre?! ¡¿Qué les ha hecho?!
+[00:08:43] Alcalde Krall (n): ¿Yo? Yo le he dado luz a esta ciudad, Mia. Cuarenta años de luz. Sin un solo apagón.
+[00:08:49] Alcalde Krall (cold): Y la luz tiene un precio.
+[00:08:51] Alcalde Krall (shout): ¡Agente Brandt! Lleve a la chica a casa. Y asegúrese de que esta noche... se quede en casa.
+[00:08:56] Agente Brandt (n): Sí, señor alcalde. Ven conmigo, chica.
+[00:08:59] Narradora (n): En el coche patrulla, Brandt no dice ni una palabra. Cinco minutos. Diez. Da un rodeo.
+[00:09:06] Narradora (n): Frente a tu casa se detiene. Y mira por el retrovisor.
+[00:09:09] Agente Brandt (whisper): Mi hermana fue la número doscientos cuatro. Trabajaba en la compañía eléctrica.
+[00:09:13] Agente Brandt (whisper): Canal siete. Detrás de la iglesia. A medianoche cambian los guardias. Entonces la reja está abierta. Tres minutos. Ni uno más.
+[00:09:22] Mia Lorenz (whisper): ¿Por qué me ayuda?
+[00:09:23] Agente Brandt (sad): Porque desde hace seis años le abro la puerta a Krall cada noche. Y me odio por ello cada mañana.
+[00:09:28] Agente Brandt (n): A medianoche vendrán a por ti, Mia. Que no te encuentren en casa.
+[00:09:32] Narradora (n): Once y cincuenta. Preparas la mochila. Linterna. Cuerda. La llave de Odile.
+[00:09:37] Emil Lorenz (kid): ¿Mia? ¿A dónde vas?
+[00:09:39] Narradora (n): Emil está en la puerta. Con su pijama de dinosaurios. Y su peluche.
+[00:09:43] Mia Lorenz (whisper): Voy a traer a papá de vuelta, Emil. Te lo prometo.
+[00:09:47] Emil Lorenz (kid): Entonces llévate al Señor Gruñón. Él te protegerá. No le da miedo la oscuridad.
+[00:09:51] Narradora (sad): Te pone su osito en la mano. Ese sin el que no puede dormir desde hace cuatro años.
+[00:09:57] Narradora (n): Once y cincuenta y siete. Estás sentada en la oscuridad.
+[00:10:00] Narradora (n): Cincuenta y ocho. Pasos en la calle. Botas pesadas. Varias.
+[00:10:05] Narradora (scared): Cincuenta y nueve. Se detienen frente a tu casa.
+[00:10:08] Narradora (cold): Medianoche. Suena la sirena. Y llaman a la puerta.
+[00:10:12] Narradora (n): Y tú saltas por la ventana.
+[00:10:14] Narradora (n): Corres. Por los callejones oscuros. Detrás de ti, linternas. Perros.
+[00:10:19] El Guardia (shout): ¡Allí! ¡Corre hacia la plaza!
+[00:10:21] Narradora (n): Llegas corriendo a la plaza. Directo hacia el tilo. Callejón sin salida.
+[00:10:25] El viejo Tilo (tree): Agárrate, niña.
+[00:10:28] Narradora (n): Las ramas bajan. Te agarran. Y te suben. A la copa. Entre mil hojas.
+[00:10:34] El Guardia (n): ¿A dónde se ha ido? ¡Estaba aquí ahora mismo!
+[00:10:37] El Guardia (sarc): Genial. Ahora tengo que explicarle al alcalde que nos ha engañado un árbol.
+[00:10:42] Narradora (n): Los hombres se van. El tilo te deja en el suelo. Con mucha suavidad. Detrás de la iglesia.
+[00:10:47] El viejo Tilo (tree): Canal siete. Mis raíces han aflojado la reja. Ve. Y tráelos a casa.
+[00:10:55] Narradora (n): El Canal siete es una vieja alcantarilla. La llave encaja. Bajas.
+[00:10:59] Narradora (n): Diez metros. Veinte. Treinta. Hace calor. Y hay ruido. Un zumbido que sientes en los dientes.
+[00:11:06] Narradora (n): Y entonces lo ves.
+[00:11:08] Narradora (n): Una segunda ciudad. Debajo de la ciudad. Máquinas gigantes. Cables gruesos como troncos.
+[00:11:14] Narradora (n): Y dentro: personas. Cientos. Corren. En ruedas gigantes de madera. Como hámsters.
+[00:11:20] Narradora (cold): Ellos producen la luz de Villanoche.
+[00:11:22] Narradora (n): En una rueda cuelga un cartel. Número trescientos trece.
+[00:11:26] Leo Hartmann (sarc): ¡¿Mia?! Genial. Ahora tú también estás aquí. ¿Y quién me paga la pizza?
+[00:11:31] Mia Lorenz (happy): ¡Leo! ¡Estás vivo!
+[00:11:32] Leo Hartmann (sarc): Sí. Mis piernas, no tanto. Tres días. Sin parar. Odio el deporte, Mia. Lo sabes.
+[00:11:39] Leo Hartmann (n): Y... lo siento. Tenías razón. En todo. Incluso con lo del árbol.
+[00:11:44] Señora Becker (n): ¡Niña, escóndete! ¡Si el guardia te ve, acabarás en la siguiente rueda!
+[00:11:48] Narradora (n): La señora Becker. La panadera. Harina en el pelo. Y ampollas en los pies.
+[00:11:54] Señora Becker (sarc): Y si sales de aquí: diles a todos que el pan cuesta el doble a partir de ahora. Plus de peligrosidad.
+[00:12:00] Narradora (n): Sigues avanzando. Rueda tras rueda. Cara tras cara. El señor Yilmaz. La señora Schuster. La hermana de Brandt.
+[00:12:07] Narradora (n): Y al fondo, junto a la rueda más grande, ante un panel lleno de palancas: un hombre de barba gris.
+[00:12:13] Narradora (n): Se da la vuelta.
+[00:12:14] Papá Tomás (sad): ¿Mia...? Eso... no puede ser. ¿Mia?
+[00:12:18] Mia Lorenz (sad): ¡Papá!
+[00:12:19] Narradora (sad): Nueve años. Nueve cumpleaños sin él. Nueve Navidades. Y ahora te abraza. Y no te suelta.
+[00:12:26] Papá Tomás (sad): Qué mayor estás. Eras tan pequeña cuando me llevaron. Todavía jugabas con la regadera amarilla.
+[00:12:33] Mia Lorenz (n): Mamá dijo que tenías otra familia.
+[00:12:35] Papá Tomás (sad): Tenía que decirlo. Si no, Krall también os habría llevado a vosotros.
+[00:12:40] Papá Tomás (n): Escúchame, Mia. La vieja central se rompió hace cuarenta años. Repararla habría costado veinte millones.
+[00:12:46] Papá Tomás (n): Krall tuvo una idea más barata. Personas. Las personas no cuestan nada. Y quien se queja... se convierte en electricidad.
+[00:12:54] Papá Tomás (n): Yo quería reparar la central. Ya tenía los planos listos. Al día siguiente fui el número uno.
+[00:12:59] El Guardia (shout): ¡Eh! ¡Tú! ¡Quieta!
+[00:13:01] Narradora (n): Se encienden las luces. Baja un ascensor. Y de él salen: la señora Vogt. Y el alcalde Krall.
+[00:13:08] Alcalde Krall (sarc): Reunión familiar. Qué conmovedor. Voy a llorar.
+[00:13:11] Señora Vogt (cold): La rueda trescientos catorce está lista, señor alcalde. A su medida.
+[00:13:16] Alcalde Krall (n): ¿Sabes, Mia? No soy un monstruo. Soy realista. Esta ciudad quiere luz. Pero no quiere pagar por ella.
+[00:13:23] Alcalde Krall (sarc): Así que pagan los que se quejan. En realidad es justo, ¿no?
+[00:13:27] Mia Lorenz (shout): ¡¿Justo?! ¡Me ha robado nueve años de mi vida!
+[00:13:29] Alcalde Krall (cold): Y tú pasarás aquí abajo los próximos nueve. ¡Guardia!
+[00:13:33] Narradora (n): El guardia te agarra del brazo. Y en ese momento la ves. La gran palanca roja junto a papá. Dice: Línea principal.
+[00:13:40] Narradora (n): Tienes un plan. Un plan tonto. El tipo favorito de Leo.
+[00:13:44] Mia Lorenz (n): Papá. Si todos dejan de correr a la vez, y tú cortas la línea principal... ¿qué pasa arriba?
+[00:13:50] Papá Tomás (n): Entonces, por primera vez en cuarenta años, se apaga la luz en Villanoche. En cada casa. En cada calle.
+[00:13:56] Leo Hartmann (sarc): Y todos se despiertan. Me encanta. Por fin un plan en el que puedo sentarme.
+[00:14:01] Mia Lorenz (shout): ¡Todos, dejen de correr! ¡Ahora! ¡Todos juntos!
+[00:14:04] Narradora (n): Primero se detiene Leo. Luego la señora Becker. Luego diez. Luego cien.
+[00:14:10] Alcalde Krall (shout): ¡Sigan corriendo! ¡Sigan corriendo ahora mismo! ¡Es una orden!
+[00:14:13] Señora Becker (shout): ¡Corra usted, ladrón de pan!
+[00:14:15] Narradora (n): Luego los trescientos trece. Las ruedas van más lento. Las máquinas gimen.
+[00:14:20] Narradora (n): Y papá pone las dos manos en la palanca roja. Te mira. Y sonríe.
+[00:14:24] Papá Tomás (n): Nueve años he esperado este momento.
+[00:14:27] Narradora (cold): Clac.
+[00:14:27] Narradora (n): Y arriba, en Villanoche... se apagan todas las luces.
+[00:14:31] Narradora (n): Las neveras se callan. Los televisores se apagan. Las farolas. Los semáforos. La radio. Todo.
+[00:14:38] Narradora (n): Toda la ciudad se despierta. Y como está oscuro, todos salen. Por primera vez después de medianoche.
+[00:14:44] Mamá Clara (scared): ¡Emil! ¡Quédate aquí! ¡Emil!
+[00:14:46] Emil Lorenz (kid): ¡Mamá, mira! ¡El tilo está brillando!
+[00:14:49] Narradora (n): En la plaza, las hojas del tilo brillan. Verdes y doradas. La única luz de toda la ciudad.
+[00:14:55] El viejo Tilo (tree): Venid, gente de Villanoche. Venid todos. Seguid mis raíces.
+[00:15:01] Narradora (n): Y entonces el suelo se abre. Las raíces del tilo rompen la plaza. Como una escalera. Hacia abajo.
+[00:15:07] Narradora (n): Y por esa grieta suben. Uno tras otro.
+[00:15:10] Narradora (n): La señora Becker. El señor Yilmaz. La señora Schuster. La hermana de Brandt. Leo.
+[00:15:16] Herbert (sad): ¿Odile? Odile, ¿eres tú?
+[00:15:19] Doña Odile (sad): ¿Herbert...? ¡Herbert! ¡Viejo tonto! ¡Llegas diecisiete años tarde a cenar!
+[00:15:26] Herbert (n): Lo sé, cariño. Pero mira hacia arriba. Se vuelven a ver las estrellas.
+[00:15:32] Narradora (n): Y al final del todo: un hombre de barba gris. Con un osito de peluche en la mano.
+[00:15:37] Emil Lorenz (kid): ¡El Señor Gruñón! Y... ¿papá? ¿Eres papá?
+[00:15:40] Papá Tomás (sad): Sí, Emil. Soy papá. Eras un bebé. Y ahora ya tienes un pijama de dinosaurios.
+[00:15:46] Mamá Clara (sad): Tomás...
+[00:15:47] Papá Tomás (n): Hola, Clara. Lo siento. Llego un poco tarde.
+[00:15:50] Narradora (sad): Tu madre no dice nada. Simplemente corre hacia él. Y por primera vez en nueve años, ríe y llora a la vez.
+[00:15:58] Narradora (n): Y en la plaza, a la luz del tilo brillante: el alcalde Krall. En pijama. Con una linterna.
+[00:16:04] Alcalde Krall (shout): ¡Atrás! ¡Todos a sus casas! ¡Es más de medianoche! ¡Va contra las reglas!
+[00:16:08] Narradora (n): Pero nadie vuelve. Cuarenta mil personas. Y ninguna tiene ya miedo.
+[00:16:13] Señora Vogt (scared): Señor alcalde... creo que dimito.
+[00:16:15] Agente Brandt (cold): Alcalde Krall. Queda detenido. Por trescientos trece secuestros.
+[00:16:19] Agente Brandt (n): Y esto, señor alcalde, lo hago con mucho gusto.
+[00:16:22] Leo Hartmann (sarc): Tiene derecho a guardar silencio. Por favor, úselo. Llevamos cuarenta años escuchando su voz en la radio.
+[00:16:29] Alcalde Krall (cold): ¡Pasaréis frío! ¡Estaréis a oscuras! ¡Sin mí no tenéis nada!
+[00:16:33] Mia Lorenz (n): Sí que tenemos. Nos tenemos a nosotros.
+[00:16:36] Narradora (n): Cuando sale el sol, de repente la plaza queda en silencio.
+[00:16:39] Narradora (sad): El tilo ya no brilla. Sus hojas caen. Todas a la vez. Como nieve dorada.
+[00:16:46] Mia Lorenz (scared): No. No, tú también no. ¿Qué te pasa?
+[00:16:48] El viejo Tilo (tree): Soy viejo, niña. Cuatrocientos años. Abrir la tierra con mis raíces... me ha costado todas mis fuerzas.
+[00:16:58] Mia Lorenz (sad): Pero nos has salvado a todos.
+[00:17:00] El viejo Tilo (tree): No, Mia. Tú escuchaste. Es lo único que he deseado siempre. Que alguien escuchara.
+[00:17:08] El viejo Tilo (tree): Planta mi semilla justo aquí. Y riégala cada domingo. Con la regadera amarilla.
+[00:17:15] Narradora (sad): Un único fruto cae en tu mano. Y entonces el viejo tilo se queda en silencio. Para siempre.
+[00:17:21] Narradora (n): La noche siguiente, en Villanoche no suena ninguna sirena.
+[00:17:24] Narradora (n): Tampoco hay luz. Durante tres semanas. Toda la ciudad a oscuras. Con velas. Juntos.
+[00:17:31] Narradora (n): La gente vuelve a hablar. En la calle. Después de medianoche. Ríen. Cantan. Se quejan. En voz alta.
+[00:17:38] Narradora (n): Y nadie desaparece.
+[00:17:40] Narradora (n): Luego tu padre repara la vieja central. Con los planos de hace nueve años. Y con trescientos ayudantes que son bastante buenos corriendo.
+[00:17:47] Señora Becker (happy): ¡Pan! ¡Pan recién hecho! ¡Hoy gratis para todos!
+[00:17:51] Leo Hartmann (sarc): Gratis. Es lo más bonito que he oído en semanas. Mia, aun así me debes una pizza.
+[00:17:57] Narradora (n): Y el domingo estás en la plaza. Con Emil. Con papá. Con la regadera amarilla.
+[00:18:01] Narradora (n): Y de la tierra brota una pequeña hoja verde.
+[00:18:04] Emil Lorenz (kid): ¡Mia! ¡Mia! ¡Creo que acaba de decir hola!
+[00:18:07] Narradora (n): Pero una mañana aparece una última foto en la pared del ayuntamiento. Otra vez dice: Desaparecido.
+[00:18:13] Narradora (cold): El alcalde Krall. Desaparecido... de la cárcel.
+[00:18:17] Narradora (n): Sobre su cama vacía hay una nota. Y un mapa. Con otra ciudad. Marcada en rojo.
+[00:18:22] Alcalde Krall (whisper): Toda ciudad necesita luz, Mia. Nos vemos... en la próxima.
+[00:18:27] Narradora (n): ¿Y tú? ¿Te habrías quedado en casa esa noche? ¿O habrías hablado con el árbol? Escríbelo en los comentarios.
