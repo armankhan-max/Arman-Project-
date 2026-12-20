@@ -50,16 +50,19 @@ lay.alpha_composite(sh.filter(ImageFilter.GaussianBlur(14)))
 lay.paste(ph.convert('RGBA'), (ccx - R, ccy - R), mask)
 d = ImageDraw.Draw(lay); d.ellipse((ccx - R, ccy - R, ccx + R, ccy + R), outline=RED, width=16)
 # text
+VAR = os.environ.get('TEXTVAR', 'Regular')
 def font(sz):
     ft = ImageFont.truetype(f'{S}/fonts/Oswald.ttf', sz)
-    try: ft.set_variation_by_name('Medium')
+    try: ft.set_variation_by_name(VAR)
     except Exception: pass
     return ft
 F = font(190)
 s2 = Image.new('RGBA', (W, H), (0, 0, 0, 0)); ImageDraw.Draw(s2).text((106, 66), 'AIRCRAFT', font=F, fill=(0, 0, 0, 220))
 lay.alpha_composite(s2.filter(ImageFilter.GaussianBlur(10)))
 d = ImageDraw.Draw(lay); d.text((100, 56), 'AIRCRAFT', font=F, fill=WHITE)
-tw = d.textlength('DESTROYED', font=F); bx = (100, 285, 100 + tw + 70, 485)
-d.rectangle(bx, fill=RED); d.text((bx[0] + 35, bx[1] - 32), 'DESTROYED', font=F, fill=WHITE)
+_m = ImageFont.truetype(f'{S}/fonts/Oswald.ttf', 190); _m.set_variation_by_name('Medium')
+bw = d.textlength('DESTROYED', font=_m) + 70; tw = d.textlength('DESTROYED', font=F)
+bx = (100, 285, 100 + bw, 485)
+d.rectangle(bx, fill=RED); d.text((bx[0] + (bw - tw) / 2, bx[1] - 32), 'DESTROYED', font=F, fill=WHITE)
 img = Image.alpha_composite(img, lay).convert('RGB')
 img.resize((1280, 720), Image.LANCZOS).save(sys.argv[1], quality=94)
