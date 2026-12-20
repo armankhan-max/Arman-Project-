@@ -11,7 +11,7 @@ M|Quatre ? Franchement, pour un contrôle surprise, c'est énorme !
 N|Le prof enlève ses lunettes.
 P|Madame… c'est la première fois que vous le défendez.
 N|Derrière la porte vitrée, ton propre corps te fusille du regard. Et dedans, il y a ta mère.
-N|Revenons à ce matin. Six heures cinquante-huit.
+N|Revenons à hier matin. Six heures cinquante-huit.
 ## MATIN
 N|Ton réveil est réglé sur sept heures. Ta mère, elle, est réglée sur six heures cinquante-huit.
 M|Debout ! Ton cousin Hugo, lui, est déjà à son cours de violon !
@@ -49,9 +49,33 @@ N|Sous la boule à neige, il y a une étiquette. L'écriture de Mamie Odette.
 N|« Pour revenir, dites la même phrase, au même moment. Et pensez-la vraiment. »
 T|Facile. On dit « bonjour ». Un, deux, trois…
 N|Vous dites « bonjour » en même temps. Rien. Évidemment. Personne ne pense vraiment « bonjour ».
-N|Le téléphone de ta mère vibre dans ta main. Réunion avec le directeur à neuf heures. Et ce soir : réunion parents-profs.
+N|Le téléphone de ta mère vibre dans ta main. Réunion avec le directeur à neuf heures. Et demain soir : réunion parents-profs.
 T|Tu vas à mon bureau. Je vais à ton collège. Et tu ne touches à rien !
 N|Tu fais oui de la tête. Avec la tête de ta mère. Lila trouve ça très inquiétant.
+N|Premier test : les talons. Tu fais trois pas. Tu glisses. Tu te rattrapes au frigo.
+N|Vingt-sept règles te tombent sur la tête.
+M|Mais comment tu fais pour marcher avec ça toute la journée ?!
+T|On ne marche pas. On souffre. Avec élégance.
+N|Ta mère, elle, monte dans ta chambre pour prendre ton sac. Elle ouvre la porte. Trois assiettes. Une chaussette sur la lampe. Et une odeur.
+T|Qu'est-ce qui est mort ici ?
+M|C'est mon parfum. Il s'appelle « Adolescence ».
+## TRAJET
+N|Deuxième problème : ta mère va au bureau en voiture. Toi, t'as treize ans. Tu sais conduire… à Mario Kart.
+N|Alors tu prends le bus. En tailleur. Avec des talons.
+N|Une petite mamie se lève pour te laisser sa place. Tu as l'air tellement fatiguée.
+N|Tu sors le téléphone de ta mère pour jouer. Il n'y a qu'un seul jeu : sudoku, niveau expert.
+N|Par contre, il y a quatre mille photos de toi bébé. Dans le bain. Tout nu.
+M|Maman… pourquoi t'as gardé ça ?!
+N|Tout le bus se retourne. Tu viens de crier « maman » avec la voix d'une dame de quarante-deux ans.
+N|Pendant ce temps, dans le bus scolaire, ta mère s'assoit à côté de Sami.
+S|Wesh frère, bien ou quoi ?
+T|Bonjour Samuel. Je vais très bien, merci. Et toi, tu as bien dormi ?
+N|Sami se fige. Personne ne l'appelle Samuel. Même pas sa propre mère.
+S|Frère… c'est quoi ce délire ?
+N|Sami décide de lui donner un cours accéléré. Leçon numéro un : on ne dit pas « je suis fatigué ». On dit « je suis en PLS ».
+T|Je suis… en PLS. Et cette réunion de travail était… très cringe ?
+S|Voilà ! Ça, c'est mon frère !
+N|Ta mère note tout dans un petit carnet. Elle a déjà trois pages.
 ## BUREAU1
 N|Quand tu entres dans le bureau de ta mère, tout l'open space arrête de respirer.
 N|Sandrine, sa collègue, cache son paquet de chips dans un tiroir.
@@ -78,6 +102,28 @@ T|C'est qui, Inès ?
 S|Frère. Tu me parles d'Inès depuis trois mois.
 N|Ta mère sort ton téléphone. Quarante-sept messages non lus.
 N|Quarante-six viennent d'elle.
+N|Avant de partir, ta mère goûte le gratin de la cantine. Elle demande à parler au chef.
+T|Bonjour monsieur. Votre gratin manque de légumes. Et d'un peu d'amour.
+N|Le chef la regarde. Personne ne lui a jamais parlé d'amour. Demain, il y aura des brocolis au menu.
+N|Toute l'école va te détester.
+## COUR
+N|Dans la cour, Kevin, le caïd de la cinquième, arrache la casquette d'un petit sixième.
+N|D'habitude, tu regardes tes chaussures. Mais aujourd'hui, ta mère est aux commandes.
+T|Kevin. Tu rends cette casquette. Tout de suite. Et tu t'excuses.
+K|Sinon quoi ?
+T|Sinon j'appelle ta mère. J'ai son numéro. On fait du yoga ensemble le jeudi.
+N|Kevin devient tout blanc. Il rend la casquette. Il s'excuse. Deux fois.
+K|Pardon… S'il te plaît, appelle pas ma mère.
+N|Dans la cour, quarante élèves te regardent comme une légende.
+N|Et là… Inès s'approche.
+I|C'était trop classe, ce que t'as fait.
+N|Ta mère se rappelle ce qu'a dit Sami. Trois mois. Elle décide de t'aider.
+T|Merci, Inès. Tu sais… je parle souvent de toi.
+N|Non. Non, non, non.
+I|Ah bon ? Moi aussi, je parle souvent de toi.
+N|Inès repart en souriant. Ta mère vient de régler trois mois de ta vie en douze secondes.
+S|Frère. T'as parlé à Inès ?! T'es un génie ou t'es malade ?
+T|Les deux, Samuel. Les deux.
 ## BUREAU2
 N|Au bureau, la réunion commence. Monsieur Garnier projette un graphique qui descend.
 B|Nathalie, vos chiffres sont en baisse !
@@ -92,6 +138,76 @@ N|Tu réponds en moins de deux minutes. Règle quinze.
 N|Au gymnase, ta mère monte trois mètres. Puis elle reste là-haut. Avec ton corps. Et un vertige.
 S|Tu descends quand ?
 T|Quand quelqu'un aura inventé la règle vingt-neuf !
+## CAFE
+N|Au bureau, à la machine à café, Sandrine baisse la voix.
+D|Nathalie… je peux vous dire un secret ? Ici, tout le monde vous appelle… le Dragon.
+M|Le Dragon ?!
+D|Mais c'est affectueux ! Enfin… un peu.
+N|Sandrine t'apprend que ta mère mange à son bureau tous les midis. Toute seule. Pour pouvoir partir à dix-sept heures trente pile.
+N|Dix-sept heures trente. Juste à temps pour être là quand tu rentres du collège.
+M|Elle fait ça… pour moi ?
+N|Tu ne savais pas que tu pleurais. Ton mascara, lui, le savait.
+## VISIO
+N|L'après-midi, monsieur Garnier débarque, paniqué.
+B|Nathalie ! Le client japonais est en visio ! Vous présentez. En anglais !
+N|Ton niveau d'anglais : sixième, chapitre deux.
+M|Hello ! My name is Nathalie. I am thirteen… euh, forty-two years old. Brian is in the kitchen.
+N|Silence. Le client te regarde. Puis il éclate de rire. Et il signe le contrat.
+N|Il a cru que c'était de l'humour britannique.
+B|Nathalie… je ne sais pas ce que vous avez pris ce matin. Mais reprenez-en demain.
+## SOIR
+N|Et si toi aussi, ta mère a plus de règles que le code de la route, écris en commentaire combien il y en a chez toi.
+N|Dix-huit heures. Tu rentres à la maison. Dans le corps de ta mère, ça veut dire une seule chose : il faut faire à manger.
+N|Tu n'as jamais cuisiné. Sauf des pâtes. Une fois. Les pompiers étaient venus.
+N|Lila s'assoit sur le plan de travail. Elle sait tout. Elle a tout entendu ce matin.
+L|Si tu veux que je garde le secret, j'ai des conditions.
+M|Des conditions ?
+L|Un : pas de légumes pendant un mois. Deux : je me couche à minuit. Trois : on adopte un chien.
+M|Lila, c'est du chantage !
+L|Non. C'est du business. Et la boule à neige reste dans ma chambre. En otage.
+N|Tu signes le contrat. Sur une serviette en papier.
+N|Derrière toi, les pâtes brûlent. L'alarme incendie se met à hurler.
+L|Meilleure soirée de ma vie.
+N|La porte s'ouvre. Ta mère rentre du collège. Dans ton corps. Elle sent le gymnase et la défaite.
+T|Pourquoi ça sent le brûlé ? Et pourquoi Lila mange de la glace au dîner ?
+M|On a… négocié.
+## JEU
+N|Vingt heures. Sami t'appelle pour votre tournoi en ligne. Sauf que c'est ta mère qui répond.
+S|Frère, connecte-toi, le tournoi commence !
+T|Un tournoi de quoi ? Il faut tirer sur des gens ? Bon. D'accord.
+N|Ta mère n'a jamais touché une manette. Elle la tient à l'envers.
+N|Dix minutes plus tard : vingt-sept victoires d'affilée.
+S|FRÈRE ?! T'es devenu une légende !
+T|Championne de Tetris, mille neuf cent quatre-vingt-dix. Ça ne s'oublie pas.
+N|Tu découvres que ta mère a eu une vie avant toi. Et apparemment, elle était terrifiante.
+## NUIT
+N|Vingt-et-une heures. Ta mère, dans ton corps, te regarde droit dans les yeux.
+T|Brosse-toi les dents. Et pose ce téléphone.
+M|Maman. Là, c'est moi la mère. C'est moi qui dis ça.
+N|Elle réfléchit. Puis elle va se brosser les dents. Toute seule. Sans qu'on lui dise. C'est la première fois que ton corps fait ça.
+N|Minuit. Personne ne dort. Trois petits coups contre le mur. Comme quand t'étais petit et que tu avais peur de l'orage.
+T|Tu dors ?
+M|Non. Ton lit est immense. Et il y a dix-sept coussins. Pourquoi dix-sept coussins ?
+T|Et toi, pourquoi il y a une chaussette sous ton oreiller ?
+M|C'est… une longue histoire.
+N|Vous rigolez. Tous les deux. À travers le mur. Ça faisait longtemps.
+## JOUR2
+N|Deuxième jour. Six heures cinquante-huit. Cette fois, c'est toi qui as réglé le réveil. Vengeance.
+M|DEBOUT ! Ton cousin Hugo est déjà à son cours de violon !
+N|Mais ton lit est vide. Ta mère est dans la cuisine. Dans ton corps. Elle a fait des crêpes.
+T|Assieds-toi. J'ai un peu changé le règlement.
+N|Sur le frigo, une nouvelle règle, écrite à la main : « Règle vingt-neuf : pas de crêpe sans câlin. »
+L|C'est la règle la plus bizarre de toute l'histoire de cette maison.
+N|Lila, elle, te rend la boule à neige. Elle a déjà choisi le nom du chien.
+N|Au collège, à midi : brocolis. Toute la cantine regarde ta table.
+S|Frère… c'est toi qui as fait ça ?
+T|Les vitamines, Samuel. Les vitamines.
+N|Au bureau, tu as compris le truc. Tu arrives avec des croissants. Et une idée.
+M|Vendredi, tout le monde vient en pyjama !
+N|Monsieur Garnier ouvre la bouche pour dire non. Puis il pense à son chien. Il dit oui.
+B|Moi, je viendrai avec mon pyjama Spider-Man.
+N|Sandrine t'apporte un café. Elle ne t'appelle plus le Dragon. Elle t'appelle Nath.
+N|Toute la journée, vous vous envoyez des messages.
 ## EMOTION
 N|À la récré, ta mère ouvre ton cahier de brouillon.
 N|Entre deux équations, il y a une liste. Ton écriture.
@@ -116,6 +232,8 @@ P|Vous êtes… sûrs que tout va bien, chez vous ?
 N|En rentrant, vous vous asseyez dans l'escalier de l'immeuble. Elle a tes baskets aux pieds. Toi, ses talons à la main.
 T|J'ai lu ta liste.
 M|J'ai trouvé ta photo.
+T|Pourquoi tu m'as jamais dit que t'avais eu quatre sur vingt, toi aussi ?
+M|Parce que je voulais que tu fasses mieux que moi. Pas… que tu aies peur de moi.
 N|Long silence. L'ascenseur passe deux fois.
 N|Vous prenez une inspiration en même temps. Et vous dites, en même temps :
 M|Je suis fier de toi.
@@ -129,6 +247,10 @@ T|Euh… pour quoi ?
 M|Je sais pas encore. J'anticipe.
 N|Sur le frigo, il n'y a plus vingt-sept règles. Il n'en reste qu'une. Règle numéro un : on se parle.
 N|Et en dessous, en tout petit : règle deux, Hugo, on s'en fiche.
+N|Ton téléphone vibre. Un message d'Inès : « Ciné samedi ? »
+T|Maman… qu'est-ce que t'as dit à Inès ?!
+M|Rien. J'ai juste… anticipé.
+N|Ah, et Lila a eu son chien. Le contrat sur la serviette en papier était parfaitement valable.
 N|Le téléphone de ta mère sonne. Mamie Odette, en appel vidéo.
 O|Alors, ma chérie ? Elle a marché, ma boule à neige ?
 N|Ta mère devient toute blanche.

@@ -40,6 +40,10 @@ export const DEFS = {
     colors: { top: '#e8e0c8', shirt: '#ffffff', sleeve: '#ffffff', pants: '#2a3a5a', shoes: '#1a1a1a', hair: '#c89a50' },
     face: { iris: '#2a6a9a', irisLow: '#7ab0e0' }, expr: 'smug',
   },
+  kevin: { id: 'kevin', outfit: 'hoodie', hair: 'spiky', legLen: 0.66, torsoH: 0.48, R: 0.3, shoulderW: 0.22, colors: { top: '#b8262a', strings: '#1a1a1a', pants: '#1c1c24', shoes: '#1a1a1a', hair: '#1a1410' }, face: { iris: '#3a2a1a', irisLow: '#7a5a3a' }, expr: 'smug' },
+  petit: { id: 'petit', outfit: 'hoodie', hair: 'short', scale: 0.78, R: 0.34, colors: { top: '#5ab0e0', strings: '#ffffff', pants: '#3a4a6a', shoes: '#e8e8e8', hair: '#c08a40' }, face: { iris: '#2a5a9a', irisLow: '#7ab0e0' }, expr: 'worried' },
+  chef: { id: 'chef', outfit: 'vest', hair: 'bald', toque: true, legLen: 0.72, torsoH: 0.56, R: 0.32, shoulderW: 0.25, armLen: 0.27, foreLen: 0.24, colors: { top: '#2c3038', shirt: '#ffffff', sleeve: '#2c3038', pants: '#3a3a44', shoes: '#1a1a1a', hair: '#7a6a5a' }, face: { mustache: '#3a2a1a' }, expr: 'deadpan' },
+  vieille: { id: 'vieille', outfit: 'cardigan', hair: 'whitebun', glasses: '#6a5a4a', roundGlasses: true, scale: 0.92, legLen: 0.6, torsoH: 0.46, R: 0.29, colors: { top: '#b89a70', inner: '#ffffff', pants: '#6a5a50', shoes: '#4a3a30', hair: '#e8e4ec' }, face: { lashes: true, iris: '#5a4a3a' }, expr: 'happy' },
   ines: { id: 'ines', outfit: 'hoodie', hair: 'long', colors: { top: '#e85a9a', strings: '#ffffff', pants: '#3a3a5a', shoes: '#ffffff', hair: '#2a1a14' }, face: { lashes: true }, expr: 'happy' },
 };
 
@@ -62,5 +66,6 @@ export function buildCast() {
   const cast = {};
   for (const [k, d] of Object.entries(DEFS)) cast[k] = new Char(d);
   cast.chat = new Cat();
+  cast.chien = new Cat({ dog: true, col: '#b07a44', ear: '#6a4020', snout: '#f0d8b0' });
   return cast;
 }

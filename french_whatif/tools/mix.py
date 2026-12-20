@@ -128,14 +128,30 @@ plan = [
     (lt(9, 0), lt(27, 0), 122, ['C', 'Am', 'F', 'G'], 'bouncy', 0.85, 0),
     (lt(27, 0), lt(31, 0), 132, ['Dm', 'Bb', 'Gm', 'A'], 'tense', 1.0, 0),
     (lt(32, 0) + 0.4, lt(47, 0), 100, ['Dm', 'Gm', 'Bb', 'A'], 'sneaky', 0.85, 0),
-    (lt(47, 0), lt(59, 0), 124, ['F', 'Dm', 'Bb', 'C'], 'bouncy', 0.8, 0),
-    (lt(59, 0), lt(71, 0), 126, ['G', 'Em', 'C', 'D'], 'happy', 0.8, 0),
-    (lt(71, 0), lt(73, 0.9), 120, ['Am', 'F', 'Dm', 'E'], 'tense', 0.7, 0),
-    (lt(74, 0), lt(83, 0), 118, ['C', 'G', 'Am', 'F'], 'happy', 0.75, 2),
-    (lt(83, 0), lt(93, 0), 72, ['Am', 'F', 'C', 'G'], 'piano', 1.0, 0),
-    (lt(93, 0), lt(101, 0), 104, ['Am', 'F', 'Dm', 'E'], 'sneaky', 0.75, 2),
-    (lt(101, 0), lt(109, 0), 70, ['F', 'C', 'Dm', 'Bb'], 'piano', 1.0, 0),
-    (lt(110, 0) + 0.3, endt + 3.5, 124, ['C', 'G', 'Am', 'F'], 'happy', 0.85, 0),
+    (lt(47, 0), lt(54, 0), 124, ['F', 'Dm', 'Bb', 'C'], 'bouncy', 0.8, 0),
+    (lt(54, 0), lt(70, 0), 116, ['C', 'G', 'Am', 'F'], 'bouncy', 0.8, 2),
+    (lt(70, 0), lt(82, 0), 124, ['F', 'Dm', 'Bb', 'C'], 'bouncy', 0.8, 0),
+    (lt(82, 0), lt(98, 0), 126, ['G', 'Em', 'C', 'D'], 'happy', 0.8, 0),
+    (lt(98, 0), lt(103, 0), 100, ['Am', 'F', 'Dm', 'E'], 'sneaky', 0.85, 3),
+    (lt(103, 0), lt(115, 0), 126, ['C', 'G', 'Am', 'F'], 'happy', 0.8, 3),
+    (lt(115, 0), lt(117, 0), 120, ['Am', 'F', 'Dm', 'E'], 'tense', 0.7, 0),
+    (lt(117, 0), lt(124, 0), 118, ['C', 'G', 'Am', 'F'], 'happy', 0.75, 2),
+    (lt(124, 0), lt(127, 0), 128, ['Dm', 'Bb', 'Gm', 'A'], 'tense', 0.7, 0),
+    (lt(127, 0), lt(131, 0), 100, ['Dm', 'Gm', 'Bb', 'A'], 'sneaky', 0.75, 5),
+    (lt(131, 0), lt(135, 0), 70, ['F', 'C', 'Dm', 'Bb'], 'piano', 0.9, 0),
+    (lt(135, 0), lt(139, 0.5), 132, ['Dm', 'Bb', 'Gm', 'A'], 'tense', 0.85, 2),
+    (lt(139, 0.5), lt(142, 0), 126, ['G', 'Em', 'C', 'D'], 'happy', 0.8, 0),
+    (lt(142, 0), lt(152, 0), 122, ['C', 'Am', 'F', 'G'], 'bouncy', 0.8, 0),
+    (lt(152, 0), lt(154, 0), 140, ['Dm', 'Bb', 'Gm', 'A'], 'tense', 0.8, 0),
+    (lt(154, 0), lt(157, 0), 104, ['Am', 'F', 'Dm', 'E'], 'sneaky', 0.75, 0),
+    (lt(157, 0), lt(161, 0), 128, ['Dm', 'Bb', 'Gm', 'A'], 'tense', 0.8, 4),
+    (lt(161, 0), lt(165, 0), 130, ['G', 'Em', 'C', 'D'], 'happy', 0.85, 2),
+    (lt(165, 0), lt(175, 0), 68, ['C', 'Am', 'F', 'G'], 'piano', 0.8, 0),
+    (lt(175, 0), lt(191, 0), 120, ['C', 'G', 'Am', 'F'], 'happy', 0.75, 0),
+    (lt(191, 0), lt(201, 0), 72, ['Am', 'F', 'C', 'G'], 'piano', 1.0, 0),
+    (lt(201, 0), lt(209, 0), 104, ['Am', 'F', 'Dm', 'E'], 'sneaky', 0.75, 2),
+    (lt(209, 0), lt(219, 0), 70, ['F', 'C', 'Dm', 'Bb'], 'piano', 1.0, 0),
+    (lt(220, 0) + 0.3, endt + 3.5, 124, ['C', 'G', 'Am', 'F'], 'happy', 0.85, 0),
 ]
 for p in plan: section(*p)
 # stingers
@@ -143,8 +159,8 @@ def riser(d):
     t = tt(d); f = 200 * 2 ** (t / d * 3); ph = 2 * np.pi * np.cumsum(f) / SR
     return ((np.sin(ph) * 0.3 + 0.5 * hpf(noise(d), 2000)) * (t / d) ** 2).astype(np.float32)
 add(music, riser(lt(31, 0) - lt(30, 0)), lt(30, 0), 0.35)
-add(music, riser(1.6), lt(109, 0) - 1.6, 0.3)
-add(music, riser(1.2), lt(123, 0) - 1.2, 0.3)
+add(music, riser(1.6), lt(219, 0) - 1.6, 0.3)
+add(music, riser(1.2), lt(237, 0) - 1.2, 0.3)
 for m in (72, 76, 79, 84): add(music, bell(m, 2.0), endt + 0.8 + (m - 72) * 0.03, 0.25)
 
 # ---------------- SFX ----------------
@@ -211,10 +227,44 @@ def flicker_s(d):
     t = tt(d); x = np.sign(np.sin(2 * np.pi * 120 * t)) * ((np.sin(t * 53) + np.sin(t * 31.7) + np.sin(t * 77.1)) / 3 > 0.2)
     return lpf((x * 0.25).astype(np.float32), 1500)
 
+def bark():
+    t = tt(0.22); f = 520 * np.exp(-t * 4); ph = 2 * np.pi * np.cumsum(f) / SR
+    x = (np.sign(np.sin(ph)) * 0.5 + bpf(noise(0.22), 400, 3000) * 0.6) * env_ad(0.22, 0.005, 0.06)
+    return lpf(x.astype(np.float32), 2500)
+def knock(): return (lpf(noise(0.12), 500) * env_ad(0.12, 0.001, 0.025) * 3).astype(np.float32)
+def beeps(d, f=3100, on=0.18, off=0.12):
+    out = np.zeros(int(d * SR), np.float32); k = 0.0
+    while k < d - on:
+        t = tt(on); b = (np.sign(np.sin(2 * np.pi * f * t)) * 0.25 * env_ad(on, 0.003, None)).astype(np.float32)
+        out[int(k * SR):int(k * SR) + len(b)] += b[:len(out) - int(k * SR)]; k += on + off
+    return lpf(out, 5000)
+def sizzle(d): return (bpf(noise(d), 2500, 9000) * (0.35 + 0.2 * np.sin(2 * np.pi * 7 * tt(d))) * np.minimum(1, tt(d) / 0.5) * np.minimum(1, (d - tt(d)) / 0.5)).astype(np.float32)
+def siren(d=1.4):
+    t = tt(d); f = np.where((t * 2.5) % 1 < 0.5, 660, 880); ph = 2 * np.pi * np.cumsum(f) / SR
+    return (np.sin(ph) * 0.3 * np.sin(np.pi * t / d) ** 0.3).astype(np.float32)
+def laugh(d=1.2):
+    out = np.zeros(int(d * SR), np.float32)
+    for k in range(5):
+        t = tt(0.16); f = 260 - k * 12 - 120 * t; ph = 2 * np.pi * np.cumsum(f) / SR
+        x = (np.sin(ph) + 0.5 * np.sin(2 * ph) + bpf(noise(0.16), 500, 3000) * 0.3) * np.sin(np.pi * t / 0.16) * 0.35
+        st = int(k * 0.2 * SR); out[st:st + len(x)] += x.astype(np.float32)[:len(out) - st]
+    return out
+def ringtone(n=3):
+    out = np.zeros(int((n * 0.9) * SR), np.float32)
+    for k in range(n):
+        for j, m in enumerate((88, 84, 91)):
+            b = bell(m, 0.3); st = int((k * 0.9 + j * 0.12) * SR); out[st:st + len(b)] += b[:len(out) - st]
+    return out
+def coin(): return (bell(95, 0.25) + np.concatenate([np.zeros(int(0.06 * SR), np.float32), bell(100, 0.19)])[:int(0.25 * SR)]).astype(np.float32)
+def brush(d=1.2): return (bpf(noise(d), 2500, 8000) * (0.5 + 0.5 * np.abs(np.sin(2 * np.pi * 4 * tt(d)))) * 0.5).astype(np.float32)
 SFX_TEXT = {'BAM !': (door, 0.9), 'ZIP !': (lambda: whoosh(0.25), 0.8), 'TCHAC !': (tchac, 0.8), 'CLING': (ting, 0.6), 'GLUPS': (gulp, 0.8),
             '…': (crickets, 0.5), '★ JACKPOT ★': (lambda: okding() + 0, 0.6), 'ZOUM': (lambda: whoosh(0.35), 0.9), '↘ -40 %': (wahwah, 0.5),
-            'VERTIGE': (wobble, 0.6), 'DING': (lambda: bell(88, 1.0), 0.6), 'CROC CROC': (crunch, 0.8), '◀◀ REWIND': (rewind, 0.7), 'pffff…': (sigh, 0.0), 'snif': (None, 0)}
-prev_set = None
+            'VERTIGE': (wobble, 0.6), 'DING': (lambda: bell(88, 1.0), 0.6), 'CROC CROC': (crunch, 0.8), '◀◀ REWIND': (rewind, 0.7), 'pffff…': (sigh, 0.0), 'snif': (None, 0),
+            'POUF !': (puff_s, 0.7), 'GRRR…': (lambda: lpf(wobble(0.8), 400), 0.6), 'TOC TOC TOC': (lambda: np.concatenate([knock(), np.zeros(int(0.2 * SR), np.float32), knock(), np.zeros(int(0.2 * SR), np.float32), knock()]), 0.9),
+            'PIN-PON !': (siren, 0.5), 'BIIIP BIIIP !': (lambda: beeps(1.4), 0.5), 'HA HA HA': (laugh, 0.6), 'FROTT FROTT': (brush, 0.6), 'GLOUPS': (gulp, 0.8),
+            'OUPS !': (boing, 0.6), 'VROUM !': (lambda: whoosh(0.5), 0.8), 'PAF PAF PAF': (lambda: np.concatenate([click(), np.zeros(int(0.15 * SR), np.float32)] * 3), 0.9), 'LÉGENDE !': (okding, 0.6),
+            'EURÊKA !': (lambda: bell(91, 1.0), 0.5), 'SIGNÉ !': (okding, 0.5), 'DEBOUT !': (lambda: beeps(1.0, 2600), 0.4), 'BEURK': (wahwah, 0.4), '♥': (shimmer, 0.4), '?!': (boing, 0.5)}
+prev_set = None; prev_alarm = None
 for s in cues['shots']:
     if prev_set is not None and s['set'] != prev_set: add(sfx, whoosh(0.45), s['t0'] - 0.25, 0.35)
     elif s['spin']: add(sfx, whoosh(0.6), s['t0'], 0.4)
@@ -226,7 +276,13 @@ for s in cues['shots']:
     if s['id'] in ('vibre', 'vibre2'): add(sfx, vibrate(), s['t0'], 0.5)
     if s['id'] == 'appel':
         for k in range(3): add(sfx, bell(83, 0.5) + 0, s['t0'] + 0.3 + k * 0.6, 0.3)
-    if s['id'] == 'door-open': add(sfx, door(), s['t0'] + 0.1, 0.4)
+    if s['id'] in ('door-open', 'door2', 'cb-door', 'porte-toi', 'chambre-porte'): add(sfx, door(), s['t0'] + 0.1, 0.4)
+    if s['id'] in ('jour2-reveil',): add(sfx, alarm(1.0), s['t0'] + 0.1, 0.25)
+    if s['id'] in ('split-appel', 'appelle-mere'): add(sfx, ringtone(2), s['t0'] + 0.05, 0.3)
+    if s['id'] in ('le-chien', 'chien', 'nom-chien'): add(sfx, bark(), s['t0'] + 0.3, 0.5); add(sfx, bark(), s['t0'] + 0.6, 0.45)
+    if s['alarm'] and s['id'] != prev_alarm: add(sfx, beeps(min(3.0, s['t1'] - s['t0'])), s['t0'], 0.3)
+    prev_alarm = s['id'] if s['alarm'] else None
+    if s['smoke']: add(sfx, sizzle(min(4.0, s['t1'] - s['t0'])), s['t0'], 0.3)
 for u in cues['ui']:
     ty, t0 = u['type'], u['t0']
     if ty == 'title': add(sfx, boom(), t0, 0.6); add(sfx, pop(500), t0, 0.4)
@@ -242,6 +298,17 @@ for u in cues['ui']:
         add(sfx, whoosh(0.3), t0, 0.35)
         for a in u['n']: add(sfx, pop(1200), t0 + a, 0.3)
     elif ty in ('note', 'letter'): add(sfx, paper(), t0, 0.6)
+    elif ty == 'clock': add(sfx, bell(84, 0.6), t0, 0.3); add(sfx, click(), t0 + 0.05, 0.3)
+    elif ty == 'stink': add(sfx, wahwah(), t0, 0.35)
+    elif ty == 'split': add(sfx, whoosh(0.3), t0, 0.35)
+    elif ty == 'visio':
+        add(sfx, ringtone(2), t0, 0.3)
+        if u.get('laughAt') is not None: add(sfx, laugh(1.4), t0 + u['laughAt'], 0.55)
+        if u.get('signAt') is not None: add(sfx, okding(), t0 + u['signAt'], 0.5)
+    elif ty == 'game':
+        cd = u.get('countDur') or 2.0; n = int(u.get('cnt') or 20)
+        for k in range(n): add(sfx, coin(), t0 + 0.3 + cd * (k / max(1, n - 1)) ** 1.0, 0.22)
+        add(sfx, okding(), t0 + 0.3 + cd + 0.1, 0.5)
     elif ty == 'photo': add(sfx, whoosh(0.3), t0, 0.3); add(sfx, paper(), t0 + 0.1, 0.4)
     elif ty == 'flash': add(sfx, boom(), t0, 0.35)
     elif ty == 'swirl': add(sfx, shimmer(min(2.0, u['t1'] - t0)), t0, 0.45)

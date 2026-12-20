@@ -8,7 +8,7 @@ const V = (a) => new THREE.Vector3(...a);
 const D2R = Math.PI / 180;
 const cl = (x, a = 0, b = 1) => Math.max(a, Math.min(b, x));
 const lerp = (a, b, t) => a + (b - a) * t;
-const VOICE = { M: 'maman', T: 'toi', L: 'lila', S: 'sami', P: 'prof', B: 'garnier', D: 'sandrine', O: 'mamie' };
+const VOICE = { M: 'maman', T: 'toi', L: 'lila', S: 'sami', P: 'prof', B: 'garnier', D: 'sandrine', O: 'mamie', K: 'kevin', I: 'ines' };
 
 export class Director {
   constructor(E, tl) {
@@ -33,7 +33,7 @@ export class Director {
     this.tmp = new THREE.Vector3();
     this.tags = TAGS(api);
     window.SHOT_LIST = this.shots.map(s => [s.id, s.start.toFixed(2), s.end.toFixed(2)]);
-    window.CUES = { shots: this.shots.map(s => ({ id: s.id, set: s.set || 'kitchen', t0: s.start, t1: s.end, puff: !!s.puff, flicker: !!s.flicker, spin: !!(s.cam && s.cam.spin) })), ui: this.ui.map(u => ({ type: u.type, t0: u.t0, t1: u.t1, text: u.text || '', state: u.state || '', n: (u.msgs || u.lines || []).map(m => m.at ?? 0) })) };
+    window.CUES = { shots: this.shots.map(s => ({ id: s.id, set: s.set || 'kitchen', t0: s.start, t1: s.end, puff: !!s.puff && !s.puff.smoke, smoke: !!(s.puff && s.puff.smoke), alarm: !!s.alarm, flicker: !!s.flicker, spin: !!(s.cam && s.cam.spin) })), ui: this.ui.map(u => ({ type: u.type, t0: u.t0, t1: u.t1, text: u.text || '', state: u.state || '', laughAt: u.laughAt ?? null, signAt: u.signAt ?? null, countDur: u.countDur ?? null, cnt: u.to ?? null, n: (u.msgs || u.lines || []).map(m => m.at ?? 0) })) };
   }
   shotAt(t) { let lo = 0, hi = this.shots.length - 1; while (lo < hi) { const m = (lo + hi + 1) >> 1; if (this.shots[m].start <= t) lo = m; else hi = m - 1; } return this.shots[lo]; }
   talkOf(name, t) {
@@ -44,6 +44,15 @@ export class Director {
       const k = Math.floor((t - L.t0) * 25); v = Math.max(v, L.env[cl(k, 0, L.env.length - 1)] || 0);
     }
     return v;
+  }
+  tlOf(name, t) {
+    let v = 0;
+    for (const L of this.tl.lines) {
+      if (t < L.t0 - 0.25 || t > L.t1 + 0.4) continue;
+      if (VOICE[L.sp] !== name) continue;
+      v = Math.max(v, cl((t - L.t0 + 0.2) / 0.35) * cl((L.t1 + 0.4 - t) / 0.4));
+    }
+    return v * v * (3 - 2 * v);
   }
   frame(t) {
     const E = this.E, s = this.shotAt(t);
@@ -68,10 +77,13 @@ export class Director {
       if (this.lastShot !== s) { this.lastShot = s; this.stage(s, t, u, lt); this.placeCam(s, t, u, lt); }
       E.renderer.render(E.scene, E.camera);
     }
-    const c = E.octx;
+    const c = E.octx, LK = E.LOOK;
+    c.filter = `saturate(${LK.sat}) contrast(${LK.con})`;
     c.drawImage(E.renderer.domElement, 0, 0);
+    c.filter = 'none';
+    if (LK.warm > 0) { c.save(); c.globalCompositeOperation = 'soft-light'; c.fillStyle = `rgba(255,190,130,${LK.warm * 3})`; c.fillRect(0, 0, E.W, E.H); c.restore(); }
     vignette(c, E.W, E.H, s.vig ?? 0.42);
-    if (s.tint) { c.fillStyle = s.tint; c.fillRect(0, 0, E.W, E.H); }
+    if (s.tint) { const tn = typeof s.tint === 'function' ? s.tint(u, t) : s.tint; if (tn) { c.fillStyle = tn; c.fillRect(0, 0, E.W, E.H); } }
     const proj = (name) => { const ch = E.cast[name]; if (!ch || !ch.root.visible) return null; ch.head.getWorldPosition(this.tmp); this.tmp.y += ch.P.R * 1.25; this.tmp.project(E.camera); if (this.tmp.z > 1) return null; return [(this.tmp.x + 1) / 2 * E.W, (1 - this.tmp.y) / 2 * E.H]; };
     if (t >= this.tags[0] && t < this.tags[1] && s.tags !== false && !s.split) this.drawTags(c, proj, t);
     drawUI(c, this.ui, t, E.W, E.H, proj);
@@ -98,6 +110,7 @@ export class Director {
     if (s.light) { const o = s.light; if (o.hemi !== undefined) E.hemi.intensity = o.hemi; if (o.sun !== undefined) E.sun.intensity = o.sun; if (o.sky) E.hemi.color.set(o.sky); if (o.sunC) E.sun.color.set(o.sunC); if (o.fill !== undefined) E.fill.intensity = o.fill; }
     if (s.flicker) { const f = (Math.sin(t * 53) + Math.sin(t * 31.7) + Math.sin(t * 77.1)) / 3; const k = f > 0.2 ? 0.25 : 1; E.hemi.intensity *= k; E.sun.intensity *= k; }
     E.ambient.intensity = s.amb ?? 0.15;
+    if (set.userData.dyn.night) for (const m of set.userData.dyn.night) m.visible = !!s.night;
     this.off = set.position;
     const all = [...Object.values(E.cast), ...E.extras.kid, ...E.extras.adult];
     for (const c of all) c.root.visible = false;
@@ -111,14 +124,24 @@ export class Director {
     // puff fx
     this.puffs.forEach(m => m.visible = false);
     if (s.puff) {
-      const pf = s.puff, age = t - (s.start + (pf.at || 0));
-      if (age >= 0 && age < (pf.dur || 1.0)) {
+      const pf = s.puff, age = t - (pf.t0 ?? (s.start + (pf.at || 0)));
+      if (pf.smoke && age >= 0) {
+        const base = V(pf.p).add(this.off), R = pf.r || 1, grow = ease.out(cl(age / 1.2));
+        this.puffs.forEach((m, i) => {
+          const ph = (i * 0.137 + age * 0.22) % 1, a = i * 2.4 + age * 0.3, r = (0.1 + ph * 0.45) * R;
+          m.visible = true; m.position.set(base.x + Math.cos(a) * r * 0.6, base.y + ph * 1.4 * R * 0.6, base.z + Math.sin(a) * r * 0.35 + ph * 0.3);
+          m.scale.setScalar((0.07 + ph * 0.2) * R * grow);
+          m.material.opacity = (pf.op ?? 0.8) * Math.min(1, (1 - ph) * 1.6) * grow;
+          m.material.color.set(pf.color || '#666'); m.material.emissive.set(pf.color || '#666');
+        });
+      } else if (age >= 0 && age < (pf.dur || 1.0)) {
         const k = age / (pf.dur || 1.0), base = V(pf.p).add(this.off);
         this.puffs.forEach((m, i) => {
           const a = i * 2.4, r = (0.25 + (i % 5) * 0.12) * ease.out(k) * (pf.r || 1);
           m.visible = true; m.position.set(base.x + Math.cos(a) * r, base.y + Math.sin(i * 1.7) * r * 0.6 + k * 0.3, base.z + Math.sin(a) * r * 0.6);
           m.scale.setScalar((0.12 + (i % 3) * 0.06) * (pf.r || 1) * (1 - k * 0.6) * ease.back(cl(k * 4)));
-          m.material.opacity = 1 - cl((k - 0.5) * 2);
+          m.material.opacity = (1 - cl((k - 0.5) * 2)) * (pf.op ?? 1);
+          m.material.color.set(pf.color || '#ffffff'); m.material.emissive.set(pf.color || '#ffffff');
         });
       }
     }
@@ -171,14 +194,15 @@ export class Director {
     }
     if (d.shake) { headAdd[1] += Math.sin(lt * d.shake * 6.28) * 12; }
     if (d.nod) { headAdd[0] += Math.sin(lt * d.nod * 6.28) * 10; }
-    ch.update({ t: t + (ch.seed || 0) * 0.1, pose, pose2, blend, expr, look, talk, walk, headAdd, over: d.over, noIdle: d.noIdle, seatH: d.seatH, blink: d.blink });
+    const tl = (name === 'x' || d.gest === false || (d.mouth && !d.gest)) ? 0 : this.tlOf(name, t);
+    ch.update({ t: t + (ch.seed || 0) * 0.1, pose, pose2, blend, expr, look, talk, walk, headAdd, over: d.over, noIdle: d.noIdle, seatH: d.seatH, blink: d.blink, tl, gest: typeof d.gest === 'number' ? d.gest : 1 });
     if (ch.root && d.lean !== undefined) ch.spine.rotation.x += d.lean * D2R;
   }
   placeProp(k, pd, t, u, lt) {
     const P = this.props[k]; if (!P) return; const o = P.obj; o.visible = true;
     const d = typeof pd === 'function' ? pd(u, lt) : pd;
     if (d.on) {
-      const ch = this.E.cast[d.on]; const hand = ch.arms[d.hand || 'R'].hand;
+      const ch = this.E.cast[d.on]; const hand = d.hand === 'head' ? ch.head : ch.arms[d.hand || 'R'].hand;
       if (o.parent !== hand) hand.add(o);
       o.position.set(...(d.off || [0, -0.12, 0.03])); o.rotation.set(...(d.rot || [0, 0, 0]).map(x => x * D2R)); o.scale.setScalar(d.scale || 1);
     } else {
@@ -227,5 +251,31 @@ export class Director {
     if (c.roll) cam.rotateZ(c.roll * D2R * (c.rollAnim ? Math.sin(lt * 2) : 1));
     if (c.spin) cam.rotateZ(c.spin * ease.inout(u) * D2R);
     cam.fov = lerp(c.fov ?? 32, c.fov2 ?? (c.fov ?? 32), k); cam.updateProjectionMatrix();
+    if (!c.tight && !s.split) this.autoFrame(s, c, cam, tg);
+  }
+  // safety: a face looking at the camera must never fill more than ~60% of the frame, nor be cut at the top
+  autoFrame(s, c, cam, tg) {
+    const E = this.E, fwd = new THREE.Vector3(); cam.getWorldDirection(fwd);
+    const hp = new THREE.Vector3(), hd = new THREE.Vector3(), v = new THREE.Vector3();
+    let need = cam.fov, top = null;
+    for (const n of Object.keys(s.cast || {})) {
+      const ch = E.cast[n]; if (!ch || !ch.head || !ch.root.visible) continue;
+      if (c.ots && c.ots[0] === n) continue;
+      ch.head.getWorldPosition(hp); v.copy(hp).sub(cam.position);
+      const depth = v.dot(fwd); if (depth < 0.15) continue;
+      const vn = v.clone().normalize(); if (vn.dot(fwd) < Math.cos((cam.fov * 0.62) * D2R)) continue;
+      ch.head.getWorldDirection(hd); if (-hd.dot(vn) < 0.15) continue; // back of head = over-the-shoulder, fine
+      const R = (ch.P?.R ?? 0.3) * 1.15;
+      const f = 2 * Math.atan((2 * R / 0.6) / (2 * depth)) / D2R;
+      if (f > need) need = f;
+      if (!top || depth < top.depth) top = { depth, y: hp.y + R, hp: hp.clone() };
+    }
+    if (need > cam.fov) { cam.fov = Math.min(need, 68); cam.updateProjectionMatrix(); }
+    if (top) {
+      const pt = new THREE.Vector3(top.hp.x, top.y, top.hp.z).project(cam);
+      if (pt.y > 0.9 && pt.y < 1.6) {
+        cam.rotateX(Math.atan((pt.y - 0.86) * Math.tan(cam.fov * 0.5 * D2R)));
+      }
+    }
   }
 }

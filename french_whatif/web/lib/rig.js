@@ -287,6 +287,7 @@ export class Char {
     if (def.hair) head.add(buildHair(def.hair, P.R, c.hair || '#3b2418'));
     if (def.glasses) { this.glasses = glasses(P.R, def.glasses === true ? '#2a1838' : def.glasses, def.roundGlasses); head.add(this.glasses); }
     if (def.earrings) for (const sx of [-1, 1]) { const e = ball(P.R * 0.07, '#ffffff', 0.6, 10); e.position.set(sx * P.R * 0.98, -P.R * 0.28, 0); head.add(e); }
+    if (def.toque) { const tq = inked(new THREE.CylinderGeometry(P.R * 0.72, P.R * 0.62, P.R * 0.8, 24), toon('#ffffff'), 1.04); tq.position.y = P.R * 1.05; head.add(tq); const tp = ball(P.R * 0.55, '#ffffff', 0.9, 20); tp.scale.set(1.3, 0.7, 1.3); tp.position.y = P.R * 1.5; head.add(tp); }
     if (def.cap) { const cp = hairCap(P.R, def.cap, 1.0, 0.2, 1.06); head.add(cp); const v = rbox(P.R * 0.9, P.R * 0.06, P.R * 0.6, 0.01, def.cap); v.position.set(0, P.R * 0.55, P.R * 0.85); v.rotation.x = 0.25; head.add(v); }
     // arms
     const ua = (def.armLen ?? 0.24) * s, fa = (def.foreLen ?? 0.22) * s, ar = 0.058 * s;
@@ -366,6 +367,30 @@ export class Char {
       l.kn.rotation.set((arr[2] + kneeW) * D2R, 0, 0);
       l.an.rotation.set(-(arr[2] - arr[0]) * D2R * (hipDrop > 0.5 ? 0.0 : 0) , 0, 0);
     }
+    // conversational gestures driven by a smoothed talk level
+    const tl = st.tl || 0;
+    if (tl > 0.01) {
+      const g1 = Math.sin(t * 3.1 + sd), g2 = Math.sin(t * 2.3 + sd * 1.7 + 1.0);
+      this.head.rotation.x += (Math.sin(t * 8.5 + sd) * 2.0 + g1 * 2.5) * tl * D2R;
+      this.head.rotation.z += g2 * 3.2 * tl * D2R;
+      this.spine.rotation.x += (2.0 + g1 * 1.5) * tl * D2R;
+      this.spine.rotation.y += g2 * 2.5 * tl * D2R;
+      const seated = hipDrop > 0.5;
+      for (const k of ['L', 'R']) {
+        const arr = p['arm' + k] || [4, 9, 0, 12, 0];
+        const idleish = arr[0] < 30 && arr[0] > -10 && arr[3] < 60 && Math.abs(arr[1]) < 20 && !(p['hand' + k] > 0.6);
+        if (!idleish || wk > 0.05) continue;
+        const a = this.arms[k];
+        const main = ((sd % 2) === 0) === (k === 'R');
+        const amp = (main ? 1 : 0.45) * tl * (seated ? 0.55 : 1) * (st.gest ?? 1);
+        const beat = 0.5 + 0.5 * Math.sin(t * (main ? 3.3 : 2.6) + sd + (k === 'L' ? 2.1 : 0));
+        a.sh.rotation.x += -(20 + 18 * beat) * amp * D2R;
+        a.sh.rotation.z += a.sx * (5 + 9 * beat) * amp * D2R;
+        a.el.rotation.x += -(40 + 34 * beat) * amp * D2R;
+        a.wr.rotation.x += -(10 * beat) * amp * D2R;
+        setHand(a.hand, Math.max(0.05, (p['hand' + k] ?? 0.28) - 0.22 * amp));
+      }
+    }
     // blink (deterministic)
     let blink = 0;
     const period = 3.1 + (sd % 7) * 0.31, ph2 = ((t + sd * 0.37) % period);
@@ -378,23 +403,31 @@ export class Char {
 
 // ---------- cat ----------
 export class Cat {
-  constructor() {
+  constructor(o = {}) {
+    const col = o.col || '#f0a040', dog = !!o.dog;
     const root = new THREE.Group();
-    const body = capsule(0.11, 0.22, '#f0a040', 1, 16); body.rotation.z = Math.PI / 2; body.position.y = 0.16; root.add(body);
+    const body = capsule(0.11, 0.22, col, 1, 16); body.rotation.z = Math.PI / 2; body.position.y = 0.16; root.add(body);
     const head = new THREE.Group(); head.position.set(0.25, 0.28, 0); root.add(head);
-    head.add(ball(0.12, '#f0a040', 1, 24));
-    for (const sz of [-1, 1]) { const e = inked(new THREE.ConeGeometry(0.045, 0.08, 8), toon('#f0a040')); e.position.set(0, 0.11, sz * 0.06); e.rotation.x = sz * -0.3; head.add(e); }
-    const face = new Face({ iris: '#3a8c2a', irisLow: '#8fd66a', skin: '#f0a040' });
-    face.opts.cat = true;
+    head.add(ball(0.12, col, 1, 24));
+    if (!dog) for (const sz of [-1, 1]) { const e = inked(new THREE.ConeGeometry(0.045, 0.08, 8), toon(col)); e.position.set(0, 0.11, sz * 0.06); e.rotation.x = sz * -0.3; head.add(e); }
+    else {
+      for (const sz of [-1, 1]) { const e = ball(0.055, o.ear || '#6a4020', 1, 14); e.scale.set(0.55, 1.3, 0.9); e.position.set(-0.02, 0.0, sz * 0.115); e.rotation.x = sz * 0.35; head.add(e); this['ear' + sz] = e; }
+      const sn = ball(0.06, o.snout || '#e8c8a0', 1, 16); sn.scale.set(1.1, 0.8, 1); sn.position.set(0.1, -0.04, 0); head.add(sn);
+      const no = ball(0.022, '#1a1414', 0.8, 10); no.position.set(0.165, -0.02, 0); head.add(no);
+    }
+    const face = new Face({ iris: dog ? '#4a2a10' : '#3a8c2a', irisLow: dog ? '#a06a3a' : '#8fd66a', skin: col });
+    face.opts.cat = !dog;
+    this.dog = dog;
     const fm = face.mesh(0.12); fm.rotation.y = Math.PI / 2; head.add(fm);
-    for (const [x, z] of [[0.15, 0.07], [0.15, -0.07], [-0.15, 0.07], [-0.15, -0.07]]) { const l = capsule(0.035, 0.08, '#f0a040', 1, 8); l.position.set(x, 0.06, z); root.add(l); }
-    const tail = inked(new THREE.TubeGeometry(new THREE.CatmullRomCurve3([new THREE.Vector3(-0.22, 0.18, 0), new THREE.Vector3(-0.34, 0.26, 0), new THREE.Vector3(-0.36, 0.42, 0.04), new THREE.Vector3(-0.3, 0.5, 0.08)]), 20, 0.022, 8), toon('#f0a040'));
+    for (const [x, z] of [[0.15, 0.07], [0.15, -0.07], [-0.15, 0.07], [-0.15, -0.07]]) { const l = capsule(0.035, 0.08, col, 1, 8); l.position.set(x, 0.06, z); root.add(l); }
+    const tail = inked(new THREE.TubeGeometry(new THREE.CatmullRomCurve3(dog ? [new THREE.Vector3(-0.22, 0.18, 0), new THREE.Vector3(-0.3, 0.26, 0), new THREE.Vector3(-0.34, 0.34, 0.02)] : [new THREE.Vector3(-0.22, 0.18, 0), new THREE.Vector3(-0.34, 0.26, 0), new THREE.Vector3(-0.36, 0.42, 0.04), new THREE.Vector3(-0.3, 0.5, 0.08)]), 20, 0.022, 8), toon(col));
     root.add(tail);
     this.root = root; this.head = head; this.face = face; this.tail = tail;
   }
   update(st) {
     const t = st.t || 0;
-    this.tail.rotation.x = Math.sin(t * 2) * 0.25;
+    this.tail.rotation.x = Math.sin(t * (this.dog ? 9 : 2)) * (this.dog ? 0.35 : 0.25);
+    if (this.dog) { this.root.children[0].position.y = 0.16 + Math.abs(Math.sin(t * 4)) * 0.006; }
     this.head.rotation.z = Math.sin(t * 1.3) * 0.05;
     let blink = ((t % 3.7) < 0.14) ? 1 : 0;
     this.face.draw({ expr: st.expr || 'smug', look: st.look || [0, 0], talk: st.talk || 0, blink, over: st.over });

@@ -6,9 +6,9 @@ SCRIPT = '/home/user/Arman-Project-/french_whatif/script_fr.txt'
 RAW = f'{S}/tts/raw'; PROC = f'{S}/tts/proc'; BUILD = f'{S}/build'
 os.makedirs(PROC, exist_ok=True); os.makedirs(BUILD, exist_ok=True)
 SR = 48000
-PITCH = {'T': 1.12, 'L': 1.30, 'S': 1.0, 'O': 0.97, 'P': 0.98}  # pitch ratio
-TEMPO = {'N': 1.12}  # others 1.08
-DEF_TEMPO = 1.08
+PITCH = {'T': 1.12, 'L': 1.30, 'S': 1.0, 'O': 0.97, 'P': 0.98, 'K': 1.08, 'I': 1.18}  # pitch ratio
+TEMPO = {'N': 1.05}  # others 1.03
+DEF_TEMPO = 1.03
 
 lines, sections = [], {}
 sec = None
@@ -71,11 +71,11 @@ for L in lines:
         t0 = prev['t0'] + 0.04
     else:
         if prev is not None:
-            gap = 0.12
-            if i in sec_starts: gap = 0.35
+            gap = 0.2
+            if i in sec_starts: gap = 0.6
             if prev['text'].strip().lower().startswith('pouf'): gap = 0.55
-            if prev['sp'] != L['sp']: gap = max(gap, 0.16)
-            if prev['text'].rstrip().endswith('?') and L['sp'] != 'N': gap = max(gap, 0.2)
+            if prev['sp'] != L['sp']: gap = max(gap, 0.26)
+            if prev['text'].rstrip().endswith('?') and L['sp'] != 'N': gap = max(gap, 0.3)
             t0 = max(prev['t1'], prev.get('t1o', 0)) + gap
         else: t0 = t
     t1 = t0 + d
@@ -87,7 +87,7 @@ for L in lines:
 def shift_after(idx, s):
     for E in out:
         if E['i'] >= idx: E['t0'] = round(E['t0'] + s, 3); E['t1'] = round(E['t1'] + s, 3)
-for idx, s in [(9, 0.5), (32, 0.3), (85, 0.25), (104, 0.6), (105, 0.3), (110, 0.4), (124, 0.0)]:
+for idx, s in [(9, 0.5), (32, 0.3), (98, 0.3), (119, 0.25), (127, 0.3), (143, 0.3), (153, 0.6), (157, 0.3), (162, 1.2), (165, 0.3), (169, 0.5), (175, 0.8), (182, 0.2), (185, 0.2), (191, 5.0), (214, 0.6), (215, 0.3), (220, 0.4)]:
     shift_after(idx, s)
 dur = max(E['t1'] for E in out) + 4.0
 json.dump({'dur': round(dur, 3), 'lines': out, 'sections': sections}, open(f'{BUILD}/timeline.json', 'w'), ensure_ascii=False)

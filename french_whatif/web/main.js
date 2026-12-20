@@ -4,6 +4,7 @@ import { SETS } from './lib/sets.js';
 import { buildCast, extraDef } from './lib/cast.js';
 import { Char } from './lib/rig.js';
 import { Director } from './lib/director.js';
+import { LOOK } from './lib/toon.js';
 
 const W = 1920, H = 1080;
 const Q = new URLSearchParams(location.search);
@@ -11,8 +12,8 @@ const renderer = new THREE.WebGLRenderer({ antialias: true, preserveDrawingBuffe
 renderer.setPixelRatio(1);
 renderer.setSize(W, H);
 renderer.outputColorSpace = THREE.SRGBColorSpace;
-renderer.toneMapping = THREE.NeutralToneMapping;
-renderer.toneMappingExposure = 1.0;
+renderer.toneMapping = { agx: THREE.AgXToneMapping, aces: THREE.ACESFilmicToneMapping, neutral: THREE.NeutralToneMapping }[LOOK.tm] ?? THREE.AgXToneMapping;
+renderer.toneMappingExposure = LOOK.exp;
 renderer.shadowMap.enabled = true;
 renderer.shadowMap.type = THREE.PCFSoftShadowMap;
 document.body.appendChild(renderer.domElement);
@@ -21,7 +22,7 @@ const scene = new THREE.Scene();
 scene.background = new THREE.Color('#1a1420');
 const pmrem = new THREE.PMREMGenerator(renderer);
 scene.environment = pmrem.fromScene(new RoomEnvironment(), 0.04).texture;
-scene.environmentIntensity = 0.55;
+scene.environmentIntensity = LOOK.env;
 
 const hemi = new THREE.HemisphereLight('#ffffff', '#886655', 1.0); scene.add(hemi);
 const sun = new THREE.DirectionalLight('#ffffff', 2.0);
@@ -43,12 +44,12 @@ const camera = new THREE.PerspectiveCamera(35, W / H, 0.05, 200);
 const out = document.createElement('canvas'); out.width = W; out.height = H;
 const octx = out.getContext('2d');
 
-const engine = { THREE, renderer, scene, camera, sets, cast, extras, hemi, sun, fill, ambient, W, H, octx, out };
+const engine = { LOOK, THREE, renderer, scene, camera, sets, cast, extras, hemi, sun, fill, ambient, W, H, octx, out };
 
 function applyLight(set) {
   const L = set.userData.light, o = set.position;
-  hemi.color.set(L.sky); hemi.groundColor.set(L.ground); hemi.intensity = L.hemi;
-  sun.position.set(o.x + L.sun[0], o.y + L.sun[1], o.z + L.sun[2]); sun.target.position.copy(o); sun.color.set(L.sunC); sun.intensity = L.sunI;
+  hemi.color.set(L.sky).lerp(new THREE.Color('#cddcf2'), 0.35); hemi.groundColor.set(L.ground); hemi.intensity = L.hemi * LOOK.hs;
+  sun.position.set(o.x + L.sun[0], o.y + L.sun[1], o.z + L.sun[2]); sun.target.position.copy(o); sun.color.set(L.sunC).lerp(new THREE.Color('#ffe2b8'), 0.4); sun.intensity = L.sunI * LOOK.ss;
   fill.position.set(o.x - L.sun[0], o.y + 3, o.z + 6); fill.target.position.copy(o); fill.intensity = L.fill;
 }
 engine.applyLight = applyLight;

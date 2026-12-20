@@ -69,6 +69,7 @@ function room(g, W, D, H, o) {
   for (const sx of [-1, 1]) box(0.03, 0.1, D, o.skirt || '#f8f4ec', sx * (W / 2 - 0.015), 0.05, 0, g, false);
   if (o.dado) { box(W, o.dado, 0.02, o.dadoColor, 0, o.dado / 2, -D / 2 + 0.01, g, false); box(W, 0.04, 0.04, '#f8f4ec', 0, o.dado, -D / 2 + 0.02, g, false); }
 }
+let NIGHT_TEX = null;
 function windowOn(g, x, y, z, w, h, sky, rotY = 0, frame = '#ffffff', mullions = true) {
   const wg = new THREE.Group(); wg.position.set(x, y, z); wg.rotation.y = rotY; g.add(wg);
   const pane = new THREE.Mesh(new THREE.PlaneGeometry(w, h), new THREE.MeshBasicMaterial({ map: sky, toneMapped: false })); pane.position.z = 0.005; wg.add(pane);
@@ -76,6 +77,9 @@ function windowOn(g, x, y, z, w, h, sky, rotY = 0, frame = '#ffffff', mullions =
   box(w + ft * 2, ft, 0.08, frame, 0, h / 2 + ft / 2, 0.02, wg, false); box(w + ft * 2, ft, 0.14, frame, 0, -h / 2 - ft / 2, 0.05, wg, false);
   box(ft, h, 0.08, frame, -w / 2 - ft / 2, 0, 0.02, wg, false); box(ft, h, 0.08, frame, w / 2 + ft / 2, 0, 0.02, wg, false);
   if (mullions) { box(0.04, h, 0.05, frame, 0, 0, 0.02, wg, false); box(w, 0.04, 0.05, frame, 0, h * 0.18, 0.02, wg, false); }
+  if (!NIGHT_TEX) NIGHT_TEX = skyTex('#0b1230', '#2a3570', (c, w_, h_) => { const r = rand(3); c.fillStyle = '#fff'; for (let i = 0; i < 40; i++) c.fillRect(r() * w_, r() * h_ * 0.6, 2, 2); c.fillStyle = '#fff6d0'; c.beginPath(); c.arc(w_ * 0.72, h_ * 0.25, 18, 0, 7); c.fill(); c.fillStyle = '#1a2250'; for (let i = 0; i < 8; i++) { const bh = 40 + r() * 90; c.fillRect(i * 34, h_ - bh, 30, bh); c.fillStyle = '#ffd870'; for (let k = 0; k < 4; k++) if (r() > 0.5) c.fillRect(i * 34 + 6 + (k % 2) * 12, h_ - bh + 10 + Math.floor(k / 2) * 20, 6, 8); c.fillStyle = '#1a2250'; } });
+  const np = new THREE.Mesh(new THREE.PlaneGeometry(w, h), new THREE.MeshBasicMaterial({ map: NIGHT_TEX, toneMapped: false })); np.position.z = 0.008; np.visible = false; wg.add(np);
+  (g.userData.dyn.night = g.userData.dyn.night || []).push(np);
   return wg;
 }
 function frameArt(g, x, y, z, w, h, drawFn, rotY = 0, frame = '#3a2a1a') {
@@ -229,6 +233,7 @@ SETS.kitchen = () => {
   const toasts = []; for (const x of [-0.05, 0.05]) { const tt = rb(0.035, 0.14, 0.12, 0.012, '#d8a058', x, 0.16, 0, toaster); toasts.push(tt); }
   g.userData.dyn.toasts = toasts;
   const kettle = cyl(0.08, 0.1, 0.2, M('#f0f0f0', 0.3), -1.0, 1.05, -D / 2 + 0.3, g);
+  box(0.62, 0.012, 0.5, M('#1a1a1e', 0.3), -1.62, 0.952, -D / 2 + 0.36, g, false);
   // fridge with rules
   const fr = new THREE.Group(); fr.position.set(0.85, 0, -D / 2 + 0.38); g.add(fr);
   rb(0.85, 1.9, 0.72, 0.06, M('#f4f4f0', 0.35), 0, 0.95, 0, fr);
@@ -311,6 +316,11 @@ SETS.bedroom = () => {
   const rug = new THREE.Mesh(new THREE.CircleGeometry(1.0, 40), M('#e07a5a', 1)); rug.rotation.x = -Math.PI / 2; rug.position.set(0.3, 0.005, 0.6); rug.receiveShadow = true; g.add(rug);
   // clothes pile & backpack
   rb(0.42, 0.45, 0.2, 0.07, '#2a2a3a', 0.9, 0.22, -1.4, g);
+  // mess (shown on demand): plates, sock on the lamp, clothes
+  const mess = new THREE.Group(); g.add(mess); mess.visible = false; g.userData.dyn.mess = mess;
+  for (const [x, y, z] of [[1.35, 0.78, -1.75], [0.2, 0.02, 0.9], [-0.6, 0.02, 0.2]]) { cyl(0.13, 0.11, 0.025, '#f4f4f0', x, y, z, mess); sph(0.05, '#c8a040', x + 0.03, y + 0.03, z, mess).scale.set(1, 0.35, 0.8); }
+  { const so = rb(0.09, 0.2, 0.05, 0.03, '#e8e8e0', 2.2, 1.2, -2.0, mess); so.rotation.z = 0.9; box(0.1, 0.05, 0.055, '#d03a3a', 2.28, 1.27, -2.0, mess).rotation.z = 0.9; }
+  for (let i = 0; i < 5; i++) { const cl_ = rb(0.35, 0.06, 0.28, 0.03, ['#3a6ad0', '#d04a3a', '#2a2a3a', '#e0b030', '#4aa060'][i], -0.2 + i * 0.35, 0.03 + (i % 2) * 0.03, 0.4 + (i % 3) * 0.3, mess); cl_.rotation.y = i * 0.7; }
   return g;
 };
 
@@ -360,6 +370,9 @@ SETS.office = () => {
   plant(g, -5.4, -4.3, 1.1); plant(g, 5.4, 0.5, 1.0); plant(g, 1.4, -4.3, 0.9);
   // water cooler
   cyl(0.18, 0.18, 0.9, '#e8e8ec', 2.6, 0.45, -4.4, g); cyl(0.15, 0.15, 0.4, M('#8ac8ff', 0.1), 2.6, 1.1, -4.4, g);
+  // coffee corner
+  box(1.1, 0.9, 0.55, '#c8ccd2', 3.9, 0.45, -4.65, g); box(1.14, 0.04, 0.6, '#e8e4dc', 3.9, 0.92, -4.65, g);
+  { const cm = coffeeMachineProp(); cm.position.set(3.7, 0.94, -4.68); g.add(cm); for (let i = 0; i < 3; i++) { const cu = cupProp(); cu.position.set(4.15 + i * 0.1, 0.94, -4.55); g.add(cu); } }
   // drawer unit for mom's desk (dyn)
   g.userData.dyn.momDesk = scr[1];
   const dwu = new THREE.Group(); dwu.position.set(-0.4, 0, -1.6); g.add(dwu);
@@ -563,13 +576,15 @@ export function drawRules(tex, state) {
   }
   const rules = ['Debout 6h58', 'Lit fait', 'Pas de jeux vidéo', 'Devoirs AVANT tout', 'Violon (comme Hugo)', 'Pas de sucre', 'Coucher 21h', 'Chambre rangée', 'Pas de bruit', 'Chaussons !', 'Agenda signé', 'Pas de soda', 'Brosser les dents', 'Pas de téléphone à table', 'Répondre à maman < 2 min', 'Pas de casquette', 'Dire bonjour', 'Pas de "bof"', 'Sac prêt la veille', 'Lire 30 min', 'Pas de télé', 'Plier le linge', 'Pas de miettes', 'Ranger chaussures', 'Merci / pardon', 'Pas de retard', 'Ne pas discuter'];
   c.font = '19px Kalam';
+  const sp = state === 'r29' ? 20.6 : 22.5;
   rules.forEach((r, i) => {
-    const y = 96 + i * 22.5;
+    const y = 96 + i * sp;
     const hl = (state === 'r14' && i === 13) || (state === 'r15' && i === 14);
     if (hl) { c.fillStyle = 'rgba(255,230,60,0.85)'; c.fillRect(18, y - 17, w - 36, 22); }
     c.fillStyle = hl ? '#1a1a3a' : '#2a3a8a'; c.fillText(`${i + 1}. ${r}`, 26, y);
   });
-  if (state === 'r28' || state === 'r28b') { c.fillStyle = '#c0203a'; c.font = '24px Marker'; c.fillText('28. NE PAS SOUPIRER', 26, 96 + 27 * 22.5 + 4); }
+  if (state === 'r28' || state === 'r28b' || state === 'r29') { c.fillStyle = '#c0203a'; c.font = '24px Marker'; c.fillText('28. NE PAS SOUPIRER', 26, 96 + 27 * sp + 4); }
+  if (state === 'r29') { c.fillStyle = '#d0307a'; c.font = '30px Kalam'; c.fillText('29. Pas de crêpe sans câlin ♥', 30, 96 + 28 * sp + 12); }
   tex.needsUpdate = true;
 }
 export function drawBoard(tex, mode) {
@@ -620,3 +635,138 @@ export function backpackProp() { const g = new THREE.Group(); rb(0.32, 0.4, 0.16
 export function agendaProp() { const g = new THREE.Group(); box(0.15, 0.2, 0.025, '#2a6ac0', 0, 0, 0, g); box(0.14, 0.19, 0.02, '#ffffff', 0.006, 0, 0, g, false); return g; }
 export function chalkProp() { const g = new THREE.Group(); cyl(0.008, 0.008, 0.07, '#ffffff', 0, 0, 0, g, 8); return g; }
 export function toyBoxProp() { const g = new THREE.Group(); box(0.5, 0.3, 0.35, '#5ab0e0', 0, 0.15, 0, g); sph(0.06, '#e04a4a', -0.1, 0.33, 0, g); box(0.08, 0.08, 0.08, '#f0c030', 0.1, 0.34, 0.05, g); return g; }
+
+
+// ================== v2 additions ==================
+// city strip seen through bus windows (repeats horizontally)
+function cityDraw(seed, school) {
+  return (c, w, h) => {
+    const r = rand(seed);
+    const gr = c.createLinearGradient(0, 0, 0, h); gr.addColorStop(0, '#9cc8f0'); gr.addColorStop(1, '#e8f0f4'); c.fillStyle = gr; c.fillRect(0, 0, w, h);
+    for (let i = 0; i < 26; i++) { const bw = 60 + r() * 90, bh = 70 + r() * 150, x = i * 42 + r() * 20; c.fillStyle = ['#c9b8a0', '#d8c8b0', '#b8a890', '#e0d0bc', '#a8b4c0'][i % 5]; c.fillRect(x, h - bh - 30, bw, bh); c.fillStyle = 'rgba(70,90,120,0.55)'; for (let yy = h - bh - 18; yy < h - 50; yy += 26) for (let xx = x + 8; xx < x + bw - 12; xx += 20) c.fillRect(xx, yy, 10, 14); }
+    for (let i = 0; i < 12; i++) { const x = i * 90 + r() * 40; c.fillStyle = '#6a4a30'; c.fillRect(x, h - 70, 6, 40); c.fillStyle = ['#5a9a4a', '#4a8a3a', '#6aaa5a'][i % 3]; c.beginPath(); c.arc(x + 3, h - 80, 26, 0, 7); c.fill(); }
+    c.fillStyle = '#8a8a90'; c.fillRect(0, h - 30, w, 30); c.fillStyle = '#c8c8c8'; c.fillRect(0, h - 32, w, 4);
+  };
+}
+SETS.bus = () => {
+  const g = setBase('bus', [360, 0, 0], { sky: '#e6f0ff', ground: '#6a6a72', hemi: 1.3, sun: [2, 8, 5], sunC: '#fff1d6', sunI: 1.2, fill: 0.65 });
+  const L = 10, Wd = 2.6, H = 2.3;
+  const fl = box(L, 0.05, Wd, '#4a4e5a', 0, -0.025, 0, g, false); fl.receiveShadow = true;
+  box(L, 0.006, 0.6, '#3a3d46', 0, 0.003, 0, g, false);
+  box(L, 0.05, Wd, '#eef0f2', 0, H, 0, g, false);
+  const panel = M('#d8dce4', 0.7), seatM = std('#2a5aa8', 0.8), bandM = std('#e0402a', 0.8);
+  const cities = [];
+  for (const sz of [-1, 1]) {
+    box(L, 0.95, 0.06, panel, 0, 0.475, sz * Wd / 2, g, false);
+    box(L, 0.08, 0.07, bandM, 0, 0.92, sz * Wd / 2, g, false);
+    box(L, 0.42, 0.06, '#eef0f2', 0, H - 0.21, sz * Wd / 2, g, false);
+    for (let i = 0; i <= 10; i++) box(0.1, 0.95, 0.08, '#b8bcc6', -L / 2 + i * 1.0, 1.42, sz * Wd / 2, g, false);
+    const ct = canvasTex(1024, 256, cityDraw(7 + (sz > 0 ? 5 : 0)), [1, 1]);
+    const sc = new THREE.Mesh(new THREE.PlaneGeometry(L * 1.8, 3.0), new THREE.MeshBasicMaterial({ map: ct })); sc.position.set(0, 1.2, sz * (Wd / 2 + 2.2)); sc.rotation.y = sz > 0 ? Math.PI : 0; g.add(sc);
+    cities.push({ tex: ct, dir: sz > 0 ? -1 : 1 });
+    // ceiling rail
+    const rail = cyl(0.022, 0.022, L, '#d0d4da', 0, 1.98, sz * 0.4, g, 10); rail.rotation.z = Math.PI / 2;
+  }
+  // ends
+  box(0.06, H, Wd, panel, L / 2, H / 2, 0, g, false);
+  box(0.06, 1.0, Wd, panel, -L / 2, 0.5, 0, g, false); box(0.06, 0.35, Wd, panel, -L / 2, H - 0.17, 0, g, false);
+  { const ws = canvasTex(512, 256, cityDraw(21)); const wm = new THREE.Mesh(new THREE.PlaneGeometry(Wd, 0.95), new THREE.MeshBasicMaterial({ map: ws })); wm.position.set(-L / 2 - 0.02, 1.47, 0); wm.rotation.y = Math.PI / 2; g.add(wm); }
+  // line display
+  { const lt = canvasTex(512, 96, (c) => { c.fillStyle = '#101010'; c.fillRect(0, 0, 512, 96); c.fillStyle = '#ffb020'; c.font = 'bold 54px Inter'; c.fillText('42  →  CENTRE', 30, 66); }); const lm = new THREE.Mesh(new THREE.PlaneGeometry(1.1, 0.2), new THREE.MeshBasicMaterial({ map: lt, toneMapped: false })); lm.position.set(-L / 2 + 0.06, 2.12, 0); lm.rotation.y = Math.PI / 2; g.add(lm); g.userData.dyn.lineTex = lt; }
+  // seats: rows facing -x, two each side of the aisle
+  const seats = [];
+  for (let i = 0; i < 8; i++) for (const z of [-0.98, -0.54, 0.54, 0.98]) {
+    const x = -3.6 + i * 1.0, sg = new THREE.Group(); sg.position.set(x, 0, z); g.add(sg);
+    rb(0.42, 0.1, 0.42, 0.04, seatM, 0, 0.42, 0, sg); rb(0.08, 0.55, 0.42, 0.04, seatM, 0.24, 0.72, 0, sg);
+    cyl(0.03, 0.04, 0.38, '#8a8e98', 0, 0.19, 0, sg, 8); seats.push([x, z]);
+  }
+  for (let i = 0; i < 4; i++) for (const sz of [-1, 1]) cyl(0.024, 0.024, H, '#f0c020', -3.1 + i * 2.0, H / 2, sz * 0.34, g, 10);
+  g.userData.dyn.seatM = seatM; g.userData.dyn.bandM = bandM; g.userData.dyn.cities = cities; g.userData.dyn.seats = seats;
+  return g;
+};
+export function busScroll(E, t, school = false) {
+  const d = E.sets.bus.userData.dyn;
+  if (d._sch !== school) { d.seatM.color.set(school ? '#3a8a5a' : '#2a5aa8'); d.bandM.color.set(school ? '#f0b020' : '#e0402a'); d._sch = school; const c = d.lineTex.userData.ctx; c.fillStyle = '#101010'; c.fillRect(0, 0, 512, 96); c.fillStyle = '#ffb020'; c.font = 'bold 54px Inter'; c.fillText(school ? 'RAMASSAGE SCOLAIRE' : '42  →  CENTRE', 20, 66); d.lineTex.needsUpdate = true; }
+  for (const c of d.cities) c.tex.offset.x = (t * 0.09 * c.dir) % 1;
+}
+
+SETS.momroom = () => {
+  const g = setBase('momroom', [400, 0, 0], { sky: '#dfe6ff', ground: '#6a5a7a', hemi: 0.9, sun: [3, 5, 4], sunC: '#ffe6c4', sunI: 1.8, fill: 0.45 });
+  const W = 5.2, D = 5, H = 2.7;
+  room(g, W, D, H, { floorMat: texMat(woodTex('#9a6a44', '#704a2c'), 0.7), wallMat: texMat(wallpaperTex('#ead8d8', '#dcc2c4', 'dots'), 0.95) });
+  const bed = new THREE.Group(); bed.position.set(0, 0, -1.25); g.add(bed);
+  box(2.0, 0.36, 2.15, '#5a3a2a', 0, 0.2, 0, bed); rb(2.15, 1.15, 0.12, 0.05, '#7a5a8a', 0, 0.6, -1.08, bed);
+  rb(1.94, 0.2, 2.05, 0.06, '#f6f4f0', 0, 0.46, 0.02, bed);
+  rb(2.02, 0.12, 1.45, 0.05, '#c8a8c8', 0, 0.58, 0.32, bed);
+  const r = rand(17), cols = ['#f4d0d8', '#ffffff', '#d8c0e8', '#f0e0b0', '#c8e0d8', '#e8b0c0', '#b8c8e8'];
+  let n = 0;
+  for (const [cnt, y, z, sx, sy] of [[5, 0.82, -0.88, 0.36, 0.34], [6, 0.74, -0.7, 0.3, 0.26], [6, 0.66, -0.52, 0.24, 0.2]]) {
+    for (let i = 0; i < cnt; i++) { const x = -0.82 + i * (1.64 / (cnt - 1)); const cu = rb(sx, sy, 0.12, 0.05, cols[n++ % cols.length], x, y, z, bed); cu.rotation.z = (r() - 0.5) * 0.4; cu.rotation.x = -0.25; }
+  }
+  g.userData.dyn.bed = bed;
+  for (const sx of [-1, 1]) {
+    box(0.48, 0.52, 0.42, '#6a4a34', sx * 1.35, 0.26, -2.2, g);
+    const lamp = new THREE.Group(); lamp.position.set(sx * 1.35, 0.52, -2.2); g.add(lamp);
+    cyl(0.025, 0.03, 0.3, '#c8a060', 0, 0.15, 0, lamp);
+    const sh = new THREE.Mesh(new THREE.CylinderGeometry(0.1, 0.16, 0.2, 20, 1, true), new THREE.MeshStandardMaterial({ color: '#fbe8c0', side: 2, emissive: '#ffc870', emissiveIntensity: 0.7 })); sh.position.y = 0.38; lamp.add(sh);
+  }
+  windowOn(g, -W / 2 + 0.01, 1.6, 0.4, 1.1, 1.2, skyTex('#7fb2ff', '#ffd8a8'), Math.PI / 2);
+  box(0.6, 2.1, 1.5, '#e8dcc8', W / 2 - 0.32, 1.05, 0.9, g);
+  frameArt(g, 0, 1.95, -D / 2 + 0.01, 0.7, 0.5, (c, w, h) => { c.fillStyle = '#8ac0e8'; c.fillRect(0, 0, w, h); c.fillStyle = '#fbf7f4'; c.beginPath(); c.arc(90, 80, 30, 0, 7); c.arc(170, 95, 22, 0, 7); c.fill(); });
+  const rug = new THREE.Mesh(new THREE.CircleGeometry(1.0, 40), M('#9a6a8a', 1)); rug.rotation.x = -Math.PI / 2; rug.position.set(0, 0.005, 0.7); rug.receiveShadow = true; g.add(rug);
+  door(g, W / 2 - 0.01, -0.6, -Math.PI / 2, '#f1ebe0');
+  return g;
+};
+
+const asphaltTex = () => canvasTex(512, 512, (c, w, h) => { const r = rand(4); c.fillStyle = '#8c8c88'; c.fillRect(0, 0, w, h); for (let i = 0; i < 2500; i++) { c.fillStyle = r() > 0.5 ? 'rgba(60,60,60,0.25)' : 'rgba(200,200,190,0.2)'; c.fillRect(r() * w, r() * h, 2, 2); } }, [6, 6]);
+SETS.cour = () => {
+  const g = setBase('cour', [440, 0, 0], { sky: '#d8e8ff', ground: '#8a8a80', hemi: 1.1, sun: [6, 9, 5], sunC: '#fff0d8', sunI: 2.6, fill: 0.45 });
+  const gr = new THREE.Mesh(new THREE.PlaneGeometry(40, 40), texMat(asphaltTex(), 0.95)); gr.rotation.x = -Math.PI / 2; gr.receiveShadow = true; g.add(gr);
+  // painted lines + hopscotch
+  for (let i = 0; i < 6; i++) { const q = new THREE.Mesh(new THREE.PlaneGeometry(0.5, 0.5), M(i % 2 ? '#f0f0f0' : '#e8d040', 1)); q.rotation.x = -Math.PI / 2; q.position.set(-3.5, 0.006, 1.5 - i * 0.55); g.add(q); }
+  { const ln = new THREE.Mesh(new THREE.RingGeometry(1.6, 1.68, 48), M('#f4f4f4', 1)); ln.rotation.x = -Math.PI / 2; ln.position.set(2.5, 0.006, -1.0); g.add(ln); }
+  // school building
+  const bw = 22, bh = 6.5;
+  box(bw, bh, 0.4, '#e8d4b0', 0, bh / 2, -6.2, g);
+  box(bw, 0.3, 0.8, '#b05a3a', 0, bh + 0.15, -6.0, g, false);
+  box(bw, 0.7, 0.05, '#c8a880', 0, 0.35, -5.98, g, false);
+  const wsky = skyTex('#9cc8f0', '#e0eef8');
+  for (let i = 0; i < 7; i++) for (let j = 0; j < 2; j++) { if (i === 3 && j === 0) continue; windowOn(g, -9 + i * 3, 1.7 + j * 2.4, -5.99, 1.5, 1.3, wsky, 0, '#ffffff', true); }
+  door(g, 0, -5.99, 0, '#3a6a9a', true, 2.4);
+  poster(g, 0, 3.3, -5.98, 3.2, 0.5, (c, w, h) => { c.fillStyle = '#1a3a6a'; c.fillRect(0, 0, w, h); c.fillStyle = '#fff'; c.font = 'bold 30px Archivo'; c.fillText('COLLÈGE JEAN MOULIN', 18, 34); });
+  // sky backdrop around
+  const sk = skyTex('#7ab0ee', '#e8f2fa');
+  const dome = new THREE.Mesh(new THREE.CylinderGeometry(19, 19, 20, 40, 1, true), new THREE.MeshBasicMaterial({ map: sk, side: THREE.BackSide })); dome.position.y = 8; g.add(dome);
+  // trees
+  for (const [x, z, s_] of [[-7, -3.5, 1.2], [7.5, -3.8, 1.1], [-8, 4, 1.0], [8.5, 3, 1.3], [0, 9, 1.2], [-4, 9.5, 1.0], [5, 9.5, 1.1]]) {
+    cyl(0.14 * s_, 0.18 * s_, 2.2 * s_, '#7a5232', x, 1.1 * s_, z, g, 10);
+    for (const [dx, dy, dz, rr_] of [[0, 2.6, 0, 1.1], [0.6, 2.2, 0.3, 0.8], [-0.6, 2.3, -0.2, 0.85], [0.1, 3.2, 0.1, 0.75]]) sph(rr_ * s_, M(['#5a9a48', '#4a8a3c', '#6aa852'][Math.abs(Math.round(dx * 5)) % 3], 0.9), x + dx * s_, dy * s_, z + dz * s_, g);
+  }
+  // benches
+  for (const [x, z, ry] of [[-5, -4.6, 0], [5, -4.6, 0], [-6.5, 1.5, Math.PI / 2]]) { const b = new THREE.Group(); b.position.set(x, 0, z); b.rotation.y = ry; g.add(b); box(1.8, 0.06, 0.45, '#b07a4a', 0, 0.45, 0, b); box(1.8, 0.35, 0.05, '#b07a4a', 0, 0.75, -0.2, b); for (const sx of [-1, 1]) box(0.06, 0.45, 0.4, '#3a3a40', sx * 0.8, 0.22, 0, b); }
+  // basketball hoop
+  { const hg = new THREE.Group(); hg.position.set(6.5, 0, 0.5); hg.rotation.y = -Math.PI / 2; g.add(hg); cyl(0.07, 0.07, 3.0, '#2a4a8a', 0, 1.5, -0.4, hg, 10); box(1.2, 0.8, 0.05, '#f4f4f4', 0, 3.05, -0.3, hg); const ring = new THREE.Mesh(new THREE.TorusGeometry(0.22, 0.02, 8, 24), M('#e05a20')); ring.rotation.x = Math.PI / 2; ring.position.set(0, 2.8, 0.0); hg.add(ring); }
+  // fence on the far side
+  for (let i = 0; i < 30; i++) cyl(0.025, 0.025, 1.6, '#4a6a4a', -14 + i, 0.8, 7.5, g, 6);
+  { const f = box(30, 0.05, 0.05, '#4a6a4a', 0, 1.5, 7.5, g, false); }
+  return g;
+};
+
+// ----- extra props -----
+export function panProp() { const g = new THREE.Group(); cyl(0.17, 0.15, 0.06, M('#2a2a2e', 0.4, 0.6), 0, 0.03, 0, g, 24); const pa = cyl(0.14, 0.14, 0.03, '#3a2a18', 0, 0.06, 0, g, 20); box(0.3, 0.025, 0.04, '#1a1a1a', 0.3, 0.05, 0, g); g.userData.food = pa; return g; }
+export function iceCreamProp() { const g = new THREE.Group(); cyl(0.07, 0.05, 0.06, '#f4f4f8', 0, 0.03, 0, g, 18); sph(0.055, '#f4a0c0', -0.02, 0.08, 0, g); sph(0.05, '#fff4d8', 0.03, 0.09, 0.01, g); sph(0.045, '#8a5a3a', 0, 0.13, 0, g); return g; }
+export function controllerProp() { const g = new THREE.Group(); rb(0.2, 0.05, 0.1, 0.03, '#26262e', 0, 0, 0, g); for (const sx of [-1, 1]) { const gp = rb(0.06, 0.05, 0.1, 0.025, '#26262e', sx * 0.09, -0.01, 0.04, g); gp.rotation.y = sx * 0.3; } sph(0.012, '#e04a4a', 0.05, 0.03, -0.01, g); sph(0.012, '#4ac04a', 0.07, 0.03, 0.01, g); box(0.05, 0.01, 0.015, '#888', -0.05, 0.028, 0, g); return g; }
+export function crepesProp() { const g = new THREE.Group(); cyl(0.17, 0.15, 0.02, '#ffffff', 0, 0.01, 0, g, 28); for (let i = 0; i < 6; i++) cyl(0.13, 0.13, 0.012, i % 2 ? '#e8b860' : '#f0c878', 0, 0.025 + i * 0.013, 0, g, 24); sph(0.03, '#c03040', 0.02, 0.11, 0.01, g); return g; }
+export function cupProp() { const g = new THREE.Group(); cyl(0.04, 0.034, 0.09, '#ffffff', 0, 0.045, 0, g, 18); cyl(0.035, 0.035, 0.005, '#5a3a20', 0, 0.088, 0, g, 18); const h = new THREE.Mesh(new THREE.TorusGeometry(0.022, 0.007, 6, 12), M('#ffffff')); h.position.set(0.045, 0.05, 0); g.add(h); return g; }
+export function toothbrushProp() { const g = new THREE.Group(); box(0.016, 0.17, 0.012, '#3ab0e0', 0, 0, 0, g); box(0.02, 0.04, 0.02, '#ffffff', 0, 0.09, 0.01, g); return g; }
+export function capProp() { const g = new THREE.Group(); const d = new THREE.Mesh(new THREE.SphereGeometry(0.13, 20, 10, 0, Math.PI * 2, 0, Math.PI / 2), M('#e0302a')); d.castShadow = true; g.add(d); const v = rb(0.2, 0.02, 0.14, 0.01, '#e0302a', 0, 0.005, 0.15, g); return g; }
+export function napkinProp() { const g = new THREE.Group(); const t = canvasTex(256, 256, (c) => { c.fillStyle = '#fbfbf6'; c.fillRect(0, 0, 256, 256); c.strokeStyle = '#e0d8d0'; c.lineWidth = 6; c.strokeRect(12, 12, 232, 232); c.fillStyle = '#2a3a8a'; c.font = '34px Kalam'; c.fillText('CONTRAT', 52, 60); c.font = '22px Kalam'; ['1. Pas de légumes', '2. Dodo minuit', '3. UN CHIEN'].forEach((l, i) => c.fillText(l, 26, 110 + i * 36)); c.font = '30px Marker'; c.fillStyle = '#c0203a'; c.fillText('Lila ✍', 120, 228); }); const m = new THREE.Mesh(new THREE.PlaneGeometry(0.22, 0.22), new THREE.MeshStandardMaterial({ map: t, roughness: 1, side: 2 })); g.add(m); return g; }
+export function brocoliProp() { const g = new THREE.Group(); rb(0.36, 0.03, 0.26, 0.02, '#c8ccd4', 0, 0.015, 0, g); for (let i = 0; i < 7; i++) { const x = -0.12 + (i % 4) * 0.08, z = -0.06 + Math.floor(i / 4) * 0.1; cyl(0.012, 0.015, 0.04, '#8ac060', x, 0.05, z, g, 6); sph(0.035, '#3a8a2a', x, 0.08, z, g); } return g; }
+export function laptopProp() { const g = new THREE.Group(); box(0.36, 0.015, 0.25, '#b8bcc4', 0, 0.008, 0, g); const lid = new THREE.Group(); lid.position.set(0, 0.015, -0.12); g.add(lid); box(0.36, 0.24, 0.012, '#b8bcc4', 0, 0.12, 0, lid); const st = canvasTex(256, 160, (c) => { c.fillStyle = '#1a2a4a'; c.fillRect(0, 0, 256, 160); c.fillStyle = '#e8d8c8'; c.beginPath(); c.arc(80, 70, 30, 0, 7); c.fill(); c.fillStyle = '#2a2a2a'; c.fillRect(48, 100, 64, 60); c.fillStyle = '#3a6aa8'; c.fillRect(170, 100, 70, 50); }); const sm = new THREE.Mesh(new THREE.PlaneGeometry(0.33, 0.21), new THREE.MeshBasicMaterial({ map: st, toneMapped: false })); sm.position.set(0, 0.12, 0.007); lid.add(sm); lid.rotation.x = -0.25; return g; }
+export function papersProp() {
+  const g = new THREE.Group(); const r = rand(11); const kids = [];
+  for (let i = 0; i < 16; i++) { const m = new THREE.Mesh(new THREE.PlaneGeometry(0.1, 0.12), new THREE.MeshStandardMaterial({ color: i % 3 ? '#fffdf2' : '#ffe870', side: 2, roughness: 1 })); g.add(m); kids.push({ m, x: (r() - 0.5) * 0.9, z: (r() - 0.5) * 0.6, y0: 1.7 + r() * 0.8, sp: 0.8 + r() * 0.5, ph: r() * 6 }); }
+  g.userData.spin = (t, k) => { for (const q of kids) { const y = Math.max(0.005, q.y0 - k * 2.6 * q.sp); q.m.position.set(q.x + Math.sin(t * 3 + q.ph) * 0.08, y, q.z); q.m.rotation.set(y > 0 ? Math.sin(t * 4 + q.ph) * 0.8 : -Math.PI / 2, q.ph, y > 0 ? Math.cos(t * 3 + q.ph) * 0.5 : 0); } };
+  return g;
+}
+export function coffeeMachineProp() { const g = new THREE.Group(); rb(0.45, 0.6, 0.4, 0.04, '#2a2a30', 0, 0.3, 0, g); box(0.3, 0.12, 0.05, '#101014', 0, 0.48, 0.2, g); box(0.14, 0.03, 0.12, '#8a8a90', 0, 0.12, 0.16, g); sph(0.02, '#40e070', 0.12, 0.48, 0.23, g); return g; }

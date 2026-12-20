@@ -13,13 +13,18 @@ export function gradientMap() {
   return ramp;
 }
 
+const QS = new URLSearchParams(typeof location !== 'undefined' ? location.search : '');
+export const LOOK = {
+  eis: +(QS.get('eis') ?? 0.45), tm: QS.get('tm') ?? 'aces', exp: +(QS.get('exp') ?? 0.95), hs: +(QS.get('hs') ?? 0.72), ss: +(QS.get('ss') ?? 1.3),
+  sat: +(QS.get('sat') ?? 0.92), con: +(QS.get('con') ?? 1.04), warm: +(QS.get('warm') ?? 0.06), env: +(QS.get('env') ?? 0.45),
+};
 const matCache = new Map();
 export function toon(color, opts = {}) {
   const key = color + JSON.stringify(opts);
   if (matCache.has(key) && !opts.unique) return matCache.get(key);
   const m = new THREE.MeshToonMaterial({ color: new THREE.Color(color), gradientMap: gradientMap(), ...opts.mat });
-  if (opts.emissive) { m.emissive = new THREE.Color(opts.emissive); m.emissiveIntensity = opts.ei ?? 0.25; }
-  else { m.emissive = new THREE.Color(color); m.emissiveIntensity = opts.ei ?? 0.18; }
+  if (opts.emissive) { m.emissive = new THREE.Color(opts.emissive); m.emissiveIntensity = (opts.ei ?? 0.25) * LOOK.eis; }
+  else { m.emissive = new THREE.Color(color); m.emissiveIntensity = (opts.ei ?? 0.18) * LOOK.eis; }
   matCache.set(key, m);
   return m;
 }
