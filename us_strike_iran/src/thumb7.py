@@ -1,4 +1,4 @@
-"""Iran map + circular photo callout + 'DESTROYED' thumbnail.
+"""Iran map + circular photo callout + 'DESTROYED?' thumbnail.
 usage: python3 thumb7.py OUT.jpg [PHOTO.jpg]   (PHOTO = your own / licensed image shown in the circle)"""
 import os, sys, math, numpy as np, cv2, shapefile
 S = os.environ['VIDEO_WORK']
@@ -56,10 +56,10 @@ def font(sz):
     except Exception: pass
     return ft
 F = font(190)
-s2 = Image.new('RGBA', (W, H), (0, 0, 0, 0)); ImageDraw.Draw(s2).text((106, 66), 'AIRCRAFT', font=F, fill=(0, 0, 0, 220))
+s2 = Image.new('RGBA', (W, H), (0, 0, 0, 0)); ImageDraw.Draw(s2).text((106, 66), 'IRAN SITE', font=F, fill=(0, 0, 0, 220))
 lay.alpha_composite(s2.filter(ImageFilter.GaussianBlur(10)))
-d = ImageDraw.Draw(lay); d.text((100, 56), 'AIRCRAFT', font=F, fill=WHITE)
-tw = d.textlength('DESTROYED', font=F); bx = (100, 280, 100 + tw + 70, 280 + 200)
-d.rectangle(bx, fill=RED); d.text((bx[0] + 35, bx[1] - 32), 'DESTROYED', font=F, fill=WHITE)
+d = ImageDraw.Draw(lay); d.text((100, 56), 'IRAN SITE', font=F, fill=WHITE)
+tw = d.textlength('DESTROYED?', font=F); bx = (100, 280, 100 + tw + 70, 280 + 200)
+d.rectangle(bx, fill=RED); d.text((bx[0] + 35, bx[1] - 32), 'DESTROYED?', font=F, fill=WHITE)
 img = Image.alpha_composite(img, lay).convert('RGB')
 img.resize((1280, 720), Image.LANCZOS).save(sys.argv[1], quality=94)
