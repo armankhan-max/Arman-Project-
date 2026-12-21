@@ -15,8 +15,8 @@ export function gradientMap() {
 
 const QS = new URLSearchParams(typeof location !== 'undefined' ? location.search : '');
 export const LOOK = {
-  eis: +(QS.get('eis') ?? 0.45), tm: QS.get('tm') ?? 'aces', exp: +(QS.get('exp') ?? 0.95), hs: +(QS.get('hs') ?? 0.55), ss: +(QS.get('ss') ?? 1.3),
-  sat: +(QS.get('sat') ?? 1.12), con: +(QS.get('con') ?? 1.07), warm: +(QS.get('warm') ?? 0.06), env: +(QS.get('env') ?? 0.3), vig: +(QS.get('vig') ?? 0.58),
+  eis: +(QS.get('eis') ?? 0.45), tm: QS.get('tm') ?? 'aces', exp: +(QS.get('exp') ?? 0.86), hs: +(QS.get('hs') ?? 0.48), ss: +(QS.get('ss') ?? 1.05),
+  sat: +(QS.get('sat') ?? 1.14), con: +(QS.get('con') ?? 1.07), warm: +(QS.get('warm') ?? 0.06), env: +(QS.get('env') ?? 0.22), vig: +(QS.get('vig') ?? 0.32),
 };
 const matCache = new Map();
 // ---- character look: own camera-relative key, lavender shadow step, cream rim crescent (independent of the set lights)
@@ -30,8 +30,8 @@ export const CHAR_U = {
   uRim2: { value: new THREE.Vector2(-0.78, 0.62).normalize() },
   uScene: { value: 0.32 },
   uSceneD: { value: 0.1 },
-  uCharK: { value: +(QS.get('ck') ?? 1.0) },
-  uThr: { value: +(QS.get('thr') ?? 0.1) },
+  uCharK: { value: +(QS.get('ck') ?? 0.95) },
+  uThr: { value: +(QS.get('thr') ?? 0.25) },
 };
 let CHAR_MODE = false;
 export function setCharMode(on) { CHAR_MODE = !!on; }
