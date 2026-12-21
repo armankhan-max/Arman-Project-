@@ -145,7 +145,7 @@ export class Director {
   }
   drawTags(c, proj, t) {
     const age = t - this.tags[0];
-    for (const [name, txt, col] of [['maman', 'TOI', '#13a383'], ['toi', 'MAMAN', '#6d2a6b']]) {
+    for (const [name, txt, col] of [['maman', 'LE FILS', '#13a383'], ['toi', 'MAMAN', '#6d2a6b']]) {
       const p = proj(name); if (!p) continue;
       const s = Math.min(1, age / 0.3);
       c.save(); c.translate(p[0], p[1] - 10); c.scale(s, s);

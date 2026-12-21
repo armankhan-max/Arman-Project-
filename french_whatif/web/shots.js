@@ -77,7 +77,7 @@ export function SHOTS({ lt, tl }) {
   sh(2, 0, { id: 'hook-prof', set: 'classroom', light: EVE, cast: hookCast(), dyn: hookDyn, cam: on('prof', 1.25, 25, { fov: 28 }), tags: false });
   sh(3, 0, { id: 'hook-reveal', set: 'classroom', light: EVE, cast: hookCast('deadpan'), dyn: hookDyn, cam: { p: [-3.5, 1.55, -3.3], t: [-2.4, 1.2, -1.7], p2: [-3.2, 1.45, -2.6], fov: 32 }, tags: false });
   sh(3, 0.55, { id: 'hook-reveal2', set: 'classroom', light: EVE, cast: hookCast('smug'), dyn: hookDyn, cam: on('maman', 1.0, 35, { fov: 28, a: 0.15 }), tags: false,
-    ui: [{ type: 'label', text: 'TOI', at: 'maman', at_: 0, L: 3, f: 0.6, dur: 6.5, bg: '#13a383', arrow: true }] });
+    ui: [{ type: 'label', text: 'LE FILS', at: 'maman', at_: 0, L: 3, f: 0.6, dur: 6.5, bg: '#13a383', arrow: true }] });
   sh(4, 0, { id: 'hook-quatre', set: 'classroom', light: EVE, cast: { ...hookCast('joy'), maman: { ...hookCast().maman, expr: 'joy', pose: SP('shrug'), at: 'prof' } }, dyn: hookDyn, cam: on('maman', 1.2, -30, { fov: 30 }), tags: false });
   sh(5, 0, { id: 'hook-glasses', set: 'classroom', light: EVE, cast: { ...hookCast('happy', 'shocked'), prof: { ...hookCast().prof, pose: SP('facepalm'), expr: 'shocked' } }, dyn: (E, u) => { hookDyn(E); E.cast.prof.glasses.visible = u < 0.6; }, cam: on('prof', 1.0, 15, { fov: 28, a: 0.15 }), tags: false });
   sh(6, 0, { id: 'hook-defend', set: 'classroom', light: EVE, cast: hookCast('happy', 'suspicious'), dyn: (E) => { hookDyn(E); E.cast.prof.glasses.visible = false; }, cam: { p: [-1.5, 1.55, -1.2], t: [-2.4, 1.15, -2.9], fov: 32 }, tags: false });
@@ -378,7 +378,7 @@ export function SHOTS({ lt, tl }) {
   // end card
   sh(238, 1, { o: 0.6, id: 'endcard', set: 'kitchen', cast: { toi: { p: K.toi, r: 0, ...sit('toi'), expr: 'smug', at: 'cam' }, maman: { p: [1.4, 0.4], r: -60, expr: 'happy', pose: 'crossed', at: 'cam' }, lila: { p: K.lila, r: 0, ...sit('lila'), expr: 'joy', pose: SP('cheer') } }, dyn: kitchenDyn('one'),
     cam: { p: [0.4, 1.5, 3.6], t: [0.5, 1.0, 0.0], p2: [0.4, 1.6, 4.4], fov: 34 }, tags: false,
-    ui: [{ type: 'title', text: 'ET TOI ?', at: 0.3, y: 260, size: 120 }, { type: 'title', text: 'Avec qui tu échangerais ?', at: 0.8, y: 380, size: 70, color: '#ffffff', font: 'Kalam' }] });
+    ui: [{ type: 'title', text: 'ET VOUS ?', at: 0.3, y: 260, size: 120 }, { type: 'title', text: 'Avec qui tu échangerais ?', at: 0.8, y: 380, size: 70, color: '#ffffff', font: 'Kalam' }] });
   // ======================================================================
   // ======================  v2 : extended scenes  =========================
   // ======================================================================
@@ -440,7 +440,7 @@ export function SHOTS({ lt, tl }) {
   sh(57, 0, { id: 'sudoku', set: 'bus', cast: { maman: momBus(), vieille: { p: [-1.05, -0.2], r: -90, pose: 'holdUpR', expr: 'happy' } }, props: phB, extras: busAdults, dyn: busD(), cam: on('maman', 1.15, 40, { fov: 30 }),
     ui: [{ type: 'rule', head: 'JEUX INSTALLÉS : 1', text: 'Sudoku — niveau expert', L: 57, f: 0.35, until: 'line', border: '#2a4a8a', y: 840 }] });
   sh(58, 0, { id: 'photos-bebe', set: 'bus', cast: { maman: momBus({ expr: 'surprised' }) }, props: phB, extras: busAdults, dyn: busD(), cam: on('maman', 1.3, 30, { fov: 30 }),
-    ui: [{ type: 'phone', title: 'Galerie', subtitle: '4 012 photos', avatar: '#2a9a4a', L: 58, f: 0.05, until: 'line', x: 0.3, badge: '4 000', badgeSub: 'PHOTOS DE TOI BÉBÉ', badgeAt: 0.3, msgs: [] }] });
+    ui: [{ type: 'phone', title: 'Galerie', subtitle: '4 012 photos', avatar: '#2a9a4a', L: 58, f: 0.05, until: 'line', x: 0.3, badge: '4 000', badgeSub: 'PHOTOS DE BÉBÉ', badgeAt: 0.3, msgs: [] }] });
   sh(58, 0.62, { id: 'tout-nu', set: 'bus', cast: { maman: momBus({ expr: 'shocked', pose: SP('phone2') }) }, props: phB, extras: busAdults, dyn: busD(), cam: on('maman', 0.95, 15, { fov: 28, a: 0.2, hand: 0.4 }),
     ui: [{ type: 'label', text: 'DANS LE BAIN.', x: 0.5, y: 0.16, L: 58, f: 0.65, dur: 1.0, bg: '#2a6aa8' }, { type: 'label', text: 'TOUT NU.', x: 0.5, y: 0.27, L: 58, f: 0.85, until: 'line', bg: '#c0203a' }] });
   sh(59, 0, { id: 'garde-ca', set: 'bus', cast: { maman: momBus({ expr: 'angry', pose: SP('scold') }) }, extras: busAdults, dyn: busD(), cam: on('maman', 1.15, 35, { fov: 30, shake: 0.8, shakeDur: 0.5 }),
@@ -580,7 +580,7 @@ export function SHOTS({ lt, tl }) {
 
   // ---------- SOIR (142-156) ----------
   sh(142, 0, { id: 'cta-regles', set: 'kitchen', light: EVE, cast: {}, dyn: kitchenDyn('r28'), cam: { p: [0.95, 1.35, -0.7], t: [0.93, 1.28, -2.25], p2: [0.93, 1.3, -1.3], fov: 32 }, tags: false,
-    ui: [{ type: 'rule', head: 'ET CHEZ TOI ?', text: 'Combien de règles ? ↓', L: 142, f: 0.45, until: 'line', border: '#e07a20', y: 820 }] });
+    ui: [{ type: 'rule', head: 'ET CHEZ VOUS ?', text: 'Combien de règles ? ↓', L: 142, f: 0.45, until: 'line', border: '#e07a20', y: 820 }] });
   const lilaCounter = (o = {}) => ({ p: [-2.75, -2.42], r: 15, ...sit('lila', 0.97), expr: 'smug', at: 'maman', ...o });
   const momCook = (o = {}) => ({ p: [-1.5, -1.85], r: 25, pose: 'idle', expr: 'worried', at: 'lila', ...o });
   const panK = { pan: { p: [-1.62, 0.958, -2.64] } };
