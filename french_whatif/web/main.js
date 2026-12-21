@@ -5,6 +5,7 @@ import { buildCast, extraDef } from './lib/cast.js';
 import { Char } from './lib/rig.js';
 import { Director } from './lib/director.js';
 import { LOOK } from './lib/toon.js';
+import { runCheck } from './check.js';
 
 const W = 1920, H = 1080;
 const Q = new URLSearchParams(location.search);
@@ -34,6 +35,23 @@ const ambient = new THREE.AmbientLight('#ffffff', 0.15); scene.add(ambient);
 
 const sets = {};
 for (const [k, f] of Object.entries(SETS)) { const g = f(); g.visible = false; scene.add(g); sets[k] = g; }
+// set grade: deeper, richer, warmer backgrounds so the characters carry the frame (reference: dark warm sets, saturated accents)
+const GRADE = { l: +(Q.get('gl') ?? 0.66), s: +(Q.get('gs') ?? 1.28), tex: +(Q.get('gt') ?? 0.68) };
+const graded = new WeakSet(), _hsl = {};
+function gradeColor(c) {
+  c.getHSL(_hsl);
+  const l = _hsl.l, sat = Math.min(1, _hsl.s * GRADE.s + 0.03);
+  const nl = l * GRADE.l + 0.015 - Math.max(0, l - 0.8) * 0.12;
+  c.setHSL(_hsl.h, sat, Math.max(0, nl));
+  if (_hsl.s < 0.08) { const w = new THREE.Color(0.06, 0.03, -0.01).multiplyScalar(nl); c.r += w.r; c.g += w.g; c.b = Math.max(0, c.b + w.b); }
+}
+function gradeMat(m) {
+  if (!m || graded.has(m) || m.userData.char || m.isShaderMaterial || m.isMeshBasicMaterial || m.isSpriteMaterial || m.isLineBasicMaterial) return;
+  graded.add(m);
+  if (m.map) m.color.multiply(new THREE.Color(GRADE.tex * 1.04, GRADE.tex, GRADE.tex * 0.92));
+  else if (m.color) gradeColor(m.color);
+}
+for (const g of Object.values(sets)) g.traverse(o => { if (o.isMesh) (Array.isArray(o.material) ? o.material : [o.material]).forEach(gradeMat); });
 const cast = buildCast();
 for (const c of Object.values(cast)) { c.root.visible = false; scene.add(c.root); }
 const extras = { kid: [], adult: [] };
@@ -63,6 +81,7 @@ async function init() {
     const tl = await (await fetch('/build/timeline.json')).json();
     director = new Director(engine, tl);
   }
+  window.CHECK = (n) => runCheck(engine, n); window.ENGINE = engine; window.DIRECTOR = director;
   window.APP_READY = true;
 }
 

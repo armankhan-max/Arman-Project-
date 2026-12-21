@@ -61,7 +61,7 @@ export class Director {
       E.renderer.setScissorTest(true);
       const halves = s.split;
       halves.forEach((h, k) => {
-        const sub = { ...h, start: s.start, end: s.end, id: s.id + k };
+        const sub = { ...h, start: s.start, end: s.end, id: s.id + k, _sub: true };
         this.stage(sub, t, u, lt);
         const x = k === 0 ? 0 : E.W / 2;
         E.camera.aspect = (E.W / 2) / E.H; E.camera.updateProjectionMatrix();
@@ -82,7 +82,7 @@ export class Director {
     c.drawImage(E.renderer.domElement, 0, 0);
     c.filter = 'none';
     if (LK.warm > 0) { c.save(); c.globalCompositeOperation = 'soft-light'; c.fillStyle = `rgba(255,190,130,${LK.warm * 3})`; c.fillRect(0, 0, E.W, E.H); c.restore(); }
-    vignette(c, E.W, E.H, s.vig ?? 0.42);
+    vignette(c, E.W, E.H, s.vig ?? LK.vig);
     if (s.tint) { const tn = typeof s.tint === 'function' ? s.tint(u, t) : s.tint; if (tn) { c.fillStyle = tn; c.fillRect(0, 0, E.W, E.H); } }
     const proj = (name) => { const ch = E.cast[name]; if (!ch || !ch.root.visible) return null; ch.head.getWorldPosition(this.tmp); this.tmp.y += ch.P.R * 1.25; this.tmp.project(E.camera); if (this.tmp.z > 1) return null; return [(this.tmp.x + 1) / 2 * E.W, (1 - this.tmp.y) / 2 * E.H]; };
     if (t >= this.tags[0] && t < this.tags[1] && s.tags !== false && !s.split) this.drawTags(c, proj, t);
@@ -90,7 +90,7 @@ export class Director {
   }
   drawTags(c, proj, t) {
     const age = t - this.tags[0];
-    for (const [name, txt, col] of [['maman', 'TOI', '#1f4fd6'], ['toi', 'MAMAN', '#8c1f3f']]) {
+    for (const [name, txt, col] of [['maman', 'TOI', '#13a383'], ['toi', 'MAMAN', '#6d2a6b']]) {
       const p = proj(name); if (!p) continue;
       const s = Math.min(1, age / 0.3);
       c.save(); c.translate(p[0], p[1] - 10); c.scale(s, s);
@@ -153,15 +153,31 @@ export class Director {
     ch.root.visible = true;
     let p = d.p || [0, 0];
     let p3 = p.length === 3 ? p : [p[0], 0, p[1]];
-    let walk = 0, r = d.r ?? 0;
+    let walk = 0, r = d.r ?? 0, walkDist = 0, stride = 0;
     if (d.to) {
       const [a, b] = d.walkSpan || [0, 1]; const k = cl((u - a) / (b - a));
       const q = d.to.length === 3 ? d.to : [d.to[0], 0, d.to[1]];
-      const kk = d.ease === 'lin' ? k : ease.inout(k);
-      p3 = p3.map((v, i) => lerp(v, q[i], kk));
-      walk = (k > 0 && k < 1 && !d.slide) ? (d.walk ?? 1) : 0;
+      const E_ = d.ease === 'lin' ? (x => x) : ease.inout;
+      const kk = E_(k);
       const p0 = p.length === 3 ? p : [p[0], 0, p[1]];
-      if (d.faceMove && k < 1) r = Math.atan2(q[0] - p0[0], q[2] - p0[2]) / D2R;
+      p3 = p3.map((v, i) => lerp(v, q[i], kk));
+      const dist = Math.hypot(q[0] - p0[0], q[2] - p0[2]);
+      const sdur = Math.max(0.05, (s.end - s.start) * (b - a));
+      const avg = dist / sdur;
+      const dk = 0.04 / sdur, k2 = cl(k + dk), k1 = cl(k - dk);
+      const v = dist * (E_(k2) - E_(k1)) / Math.max(1e-4, (k2 - k1) * sdur);
+      if (!d.slide && dist > 0.05 && k > 0 && k < 1) {
+        walk = (d.walk ?? 1) * Math.min(1, v / Math.max(0.12, 0.45 * avg));
+        const LL = ch.P ? ch.P.legLen : 0.6, S0 = 1.25 * LL * (d.scale ?? 1);
+        stride = Math.min(2.1 * S0, Math.max(0.65 * S0, S0 * (0.7 + 0.3 * avg / 0.9), avg / 1.7));
+        walkDist = dist * kk;
+      }
+      if (dist > 0.35 && d.faceMove !== false) {
+        const my = Math.atan2(q[0] - p0[0], q[2] - p0[2]) / D2R;
+        const tw = d.faceMove ? (k < 1 ? ease.inout(cl(k / 0.12)) : 0) : ease.inout(cl(k / 0.14)) * (1 - ease.inout(cl((k - 0.86) / 0.14)));
+        const dlt = ((my - r + 540) % 360) - 180;
+        r = r + dlt * tw;
+      }
     }
     if (d.hop) p3 = [p3[0], p3[1] + Math.abs(Math.sin(lt * d.hop * Math.PI)) * 0.15, p3[2]];
     ch.root.position.set(p3[0] + this.off.x, p3[1] + this.off.y, p3[2] + this.off.z);
@@ -195,7 +211,7 @@ export class Director {
     if (d.shake) { headAdd[1] += Math.sin(lt * d.shake * 6.28) * 12; }
     if (d.nod) { headAdd[0] += Math.sin(lt * d.nod * 6.28) * 10; }
     const tl = (name === 'x' || d.gest === false || (d.mouth && !d.gest)) ? 0 : this.tlOf(name, t);
-    ch.update({ t: t + (ch.seed || 0) * 0.1, pose, pose2, blend, expr, look, talk, walk, headAdd, over: d.over, noIdle: d.noIdle, seatH: d.seatH, blink: d.blink, tl, gest: typeof d.gest === 'number' ? d.gest : 1 });
+    ch.update({ t: t + (ch.seed || 0) * 0.1, pose, pose2, blend, expr, look, talk, walk, walkDist, stride, headAdd, over: d.over, noIdle: d.noIdle, seatH: d.seatH, blink: d.blink, tl, gest: typeof d.gest === 'number' ? d.gest : 1 });
     if (ch.root && d.lean !== undefined) ch.spine.rotation.x += d.lean * D2R;
   }
   placeProp(k, pd, t, u, lt) {
@@ -213,8 +229,8 @@ export class Director {
     if (d.spin !== undefined && o.userData.spin) o.userData.spin(t, typeof d.spin === 'function' ? d.spin(u) : d.spin);
     if (d.draw && P.draw) P.draw(d.draw, u, lt);
   }
-  placeCam(s, t, u, lt) {
-    const E = this.E, cam = E.camera, c = s.cam || {};
+  camBase(s, c, t, u) {
+    const E = this.E;
     let p, tg;
     const k = c.e === 'lin' ? u : (c.e === 'out' ? ease.out(u) : ease.inout(u));
     if (c.ots) {
@@ -240,6 +256,56 @@ export class Director {
       if (!p2) { const a = c.a ?? 0.07; p2 = p1.clone().lerp(t1, a); }
       p = p1.lerp(p2, k).add(this.off); tg = t1.lerp(t2, k).add(this.off);
       if (c.orbit) { const ang = c.orbit * (k - 0.5) * D2R; const rel = p.clone().sub(tg); rel.applyAxisAngle(new THREE.Vector3(0, 1, 0), ang); p = tg.clone().add(rel); }
+    }
+    return { p, tg, k };
+  }
+  // heads the camera must not sit in / look through (everyone but the subject)
+  camHeads(skip) {
+    const E = this.E, out = [];
+    const add = (ch) => { if (!ch.root.visible || !ch.head || !ch.P) return; const h = new THREE.Vector3(); ch.head.getWorldPosition(h); out.push([h, ch.P.R]); };
+    for (const [k, ch] of Object.entries(E.cast)) if (k !== skip) add(ch);
+    for (const xs of Object.values(E.extras || {})) xs.forEach(add);
+    return out;
+  }
+  camBad(q, tg, heads, los) {
+    let w = 0; const seg = new THREE.Vector3(), d = new THREE.Vector3();
+    for (const [h, R] of heads) {
+      const dd = h.distanceTo(q); if (dd < R * (los ? 2.0 : 1.5)) w = Math.max(w, R * (los ? 2.0 : 1.5) - dd);
+      if (!los) continue;
+      seg.subVectors(tg, q); const L = seg.length(); seg.divideScalar(L); d.subVectors(h, q); const tt = d.dot(seg);
+      if (tt > 0.05 && tt < L - 0.3) { const dist = d.addScaledVector(seg, -tt).length(); if (dist < R * 1.1) w = Math.max(w, R * 1.1 - dist); }
+    }
+    return w;
+  }
+  // pick one yaw offset for the whole shot (deterministic: sampled at fixed points of the shot)
+  findClear(s, c, t, u, lt) {
+    const UP = new THREE.Vector3(0, 1, 0), cands = [0, 10, -10, 20, -20, 30, -30, 40, -40, 52, -52], sc = cands.map(() => 0);
+    const ray = new THREE.Raycaster(), setM = [], sg = this.E.sets[s.set];
+    if (c.on && sg) sg.traverseVisible(o => { if (o.isMesh && !o.material.isShaderMaterial && !o.material.transparent && o.material.side !== THREE.BackSide) setM.push(o); });
+    for (const us of [0.08, 0.5, 0.92]) {
+      const ts = s.start + (s.end - s.start) * us;
+      this.stage(s, ts, us, ts - s.start);
+      const { p, tg } = this.camBase(s, c, ts, us), heads = this.camHeads(c.on), rel = p.clone().sub(tg);
+      cands.forEach((a, i) => {
+        const q = tg.clone().add(rel.clone().applyAxisAngle(UP, a * D2R));
+        let b = this.camBad(q, tg, heads, !!c.on);
+        if (c.on && setM.length) { // set geometry (poles, walls) between camera and subject
+          const dir = tg.clone().sub(q), L = dir.length(); ray.set(q, dir.divideScalar(L)); ray.far = L - 0.3;
+          const h = ray.intersectObjects(setM, false)[0]; if (h) b = Math.max(b, 0.2 + (L - h.distance) * 0.05);
+        }
+        sc[i] = Math.max(sc[i], b);
+      });
+    }
+    this.stage(s, t, u, lt);
+    const z = sc.findIndex(v => v === 0); if (z >= 0) return cands[z];
+    let bi = 0; sc.forEach((v, i) => { if (v < sc[bi]) bi = i; }); return cands[bi];
+  }
+  placeCam(s, t, u, lt) {
+    const E = this.E, cam = E.camera, c = s.cam || {};
+    let { p, tg, k } = this.camBase(s, c, t, u);
+    if (!c.ots && !s._sub && c.clear !== false) {
+      if (s._clr === undefined) s._clr = this.findClear(s, c, t, u, lt);
+      if (s._clr) { const rel = p.clone().sub(tg).applyAxisAngle(new THREE.Vector3(0, 1, 0), s._clr * D2R); p = tg.clone().add(rel); }
     }
     // handheld + shake
     const hh = c.hand ?? 1, dist = p.distanceTo(tg);

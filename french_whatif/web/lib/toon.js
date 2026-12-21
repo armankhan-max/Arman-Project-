@@ -15,18 +15,71 @@ export function gradientMap() {
 
 const QS = new URLSearchParams(typeof location !== 'undefined' ? location.search : '');
 export const LOOK = {
-  eis: +(QS.get('eis') ?? 0.45), tm: QS.get('tm') ?? 'aces', exp: +(QS.get('exp') ?? 0.95), hs: +(QS.get('hs') ?? 0.72), ss: +(QS.get('ss') ?? 1.3),
-  sat: +(QS.get('sat') ?? 0.92), con: +(QS.get('con') ?? 1.04), warm: +(QS.get('warm') ?? 0.06), env: +(QS.get('env') ?? 0.45),
+  eis: +(QS.get('eis') ?? 0.45), tm: QS.get('tm') ?? 'aces', exp: +(QS.get('exp') ?? 0.95), hs: +(QS.get('hs') ?? 0.55), ss: +(QS.get('ss') ?? 1.3),
+  sat: +(QS.get('sat') ?? 1.12), con: +(QS.get('con') ?? 1.07), warm: +(QS.get('warm') ?? 0.06), env: +(QS.get('env') ?? 0.3), vig: +(QS.get('vig') ?? 0.58),
 };
 const matCache = new Map();
+// ---- character look: own camera-relative key, lavender shadow step, cream rim crescent (independent of the set lights)
+export const CHAR_U = {
+  uKeyV: { value: new THREE.Vector3(-0.42, 0.52, 0.74).normalize() },
+  uKeyCol: { value: new THREE.Color(1.0, 0.96, 0.9) },
+  uShade: { value: new THREE.Color('#9d94c8') },
+  uRimCol: { value: new THREE.Color('#ffe7b8') },
+  uRimK: { value: 0.62 },
+  uRimW: { value: 0.085 },
+  uRim2: { value: new THREE.Vector2(-0.78, 0.62).normalize() },
+  uScene: { value: 0.32 },
+  uSceneD: { value: 0.1 },
+  uCharK: { value: +(QS.get('ck') ?? 1.0) },
+  uThr: { value: +(QS.get('thr') ?? 0.1) },
+};
+let CHAR_MODE = false;
+export function setCharMode(on) { CHAR_MODE = !!on; }
+function charShader(m, o) {
+  m.onBeforeCompile = (sh) => {
+    Object.assign(sh.uniforms, CHAR_U);
+    sh.uniforms.uSelfShade = { value: o.shadeMul ?? 1.0 };
+    sh.fragmentShader = sh.fragmentShader.replace('void main() {', `uniform vec3 uKeyV; uniform vec3 uKeyCol; uniform vec3 uShade; uniform vec3 uRimCol; uniform float uRimK; uniform float uRimW; uniform vec2 uRim2; uniform float uScene; uniform float uSceneD; uniform float uCharK; uniform float uThr; uniform float uSelfShade;
+void main() {`).replace('vec3 outgoingLight = reflectedLight.directDiffuse + reflectedLight.indirectDiffuse + totalEmissiveRadiance;', `
+      vec3 nV = normalize(normal);
+      float ndl = dot(nV, uKeyV);
+      float fw = fwidth(ndl) * 0.9 + 0.012;
+      float litK = smoothstep(uThr - fw, uThr + fw, ndl);
+      vec3 base = diffuseColor.rgb;
+      vec3 shadeC = base * mix(vec3(1.0), uShade, uSelfShade);
+      vec3 charL = mix(shadeC, base, litK) * uKeyCol;
+      vec3 vV = normalize(vViewPosition);
+      float dv = clamp(dot(nV, vV), 0.0, 1.0);
+      float radial = sqrt(1.0 - dv * dv);
+      vec2 n2 = normalize(nV.xy + 1e-5);
+      float side = smoothstep(0.15, 0.6, dot(n2, uRim2));
+      float fr = fwidth(radial) + 0.008;
+      float rim = smoothstep(1.0 - uRimW - fr, 1.0 - uRimW + fr, radial) * side;
+      vec3 outgoingLight = charL * uCharK + reflectedLight.indirectDiffuse * uScene + reflectedLight.directDiffuse * uSceneD + totalEmissiveRadiance;
+      outgoingLight = mix(outgoingLight, uRimCol * uCharK * max(vec3(0.55), base * 1.2), rim * uRimK);`);
+  };
+  m.customProgramCacheKey = () => 'charToon' + (o.shadeMul ?? 1);
+}
 export function toon(color, opts = {}) {
-  const key = color + JSON.stringify(opts);
+  const ch = opts.char ?? CHAR_MODE;
+  const key = color + JSON.stringify(opts) + (ch ? '#c' : '');
   if (matCache.has(key) && !opts.unique) return matCache.get(key);
   const m = new THREE.MeshToonMaterial({ color: new THREE.Color(color), gradientMap: gradientMap(), ...opts.mat });
-  if (opts.emissive) { m.emissive = new THREE.Color(opts.emissive); m.emissiveIntensity = (opts.ei ?? 0.25) * LOOK.eis; }
+  if (ch) {
+    m.emissive = new THREE.Color(color); m.emissiveIntensity = (opts.cei ?? 0.0);
+    charShader(m, opts); m.userData.char = true;
+  } else if (opts.emissive) { m.emissive = new THREE.Color(opts.emissive); m.emissiveIntensity = (opts.ei ?? 0.25) * LOOK.eis; }
   else { m.emissive = new THREE.Color(color); m.emissiveIntensity = (opts.ei ?? 0.18) * LOOK.eis; }
   matCache.set(key, m);
   return m;
+}
+// ink tinted by the fill colour (coloured lines like hand-inked cartoons)
+export function inkFor(fill) {
+  if (!fill) return INK;
+  const f = new THREE.Color(fill), hsl = {}; f.getHSL(hsl);
+  if (hsl.s < 0.12 && hsl.l > 0.7) return INK;
+  const o = INK.clone();
+  return o.lerp(f.clone().multiplyScalar(0.34), 0.32);
 }
 
 const outlineMats = new Map();
@@ -42,7 +95,8 @@ export function outlineMat(width = 1.0, color = INK) {
         vec3 n = normalize((projectionMatrix * vec4(normalMatrix * normal, 0.0)).xyz);
         vec2 off = normalize(n.xy + 1e-5);
         off.x /= uAspect;
-        clip.xy += off * uW * clip.w * 2.0;
+        float k = pow(clamp(2.6 / max(clip.w, 0.05), 0.42, 2.4), 0.45);
+        clip.xy += off * uW * k * clip.w * 2.0;
         gl_Position = clip;
       }`,
     fragmentShader: `uniform vec3 uC; void main(){ gl_FragColor = vec4(uC,1.0); }`,
@@ -53,11 +107,11 @@ export function outlineMat(width = 1.0, color = INK) {
 }
 
 // Mesh with ink outline as a sibling-child.
-export function inked(geo, mat, width = 1.0) {
+export function inked(geo, mat, width = 1.0, ink) {
   const g = new THREE.Group();
   const m = new THREE.Mesh(geo, mat);
   m.castShadow = true; m.receiveShadow = true;
-  const o = new THREE.Mesh(geo, outlineMat(width));
+  const o = new THREE.Mesh(geo, outlineMat(width, ink || (CHAR_MODE && mat.color ? inkFor('#' + mat.color.getHexString(THREE.SRGBColorSpace)) : INK)));
   o.renderOrder = -1;
   g.add(o); g.add(m);
   g.userData.main = m;

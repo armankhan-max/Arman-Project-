@@ -106,7 +106,7 @@ const R = {
     c.save(); c.clip();
     // header
     c.fillStyle = '#ffffff'; c.fillRect(22, 22, pw - 44, 150);
-    c.fillStyle = it.avatar || '#8c1f3f'; c.beginPath(); c.arc(100, 110, 40, 0, 7); c.fill();
+    c.fillStyle = it.avatar || '#6d2a6b'; c.beginPath(); c.arc(100, 110, 40, 0, 7); c.fill();
     c.fillStyle = '#fff'; c.font = '800 36px Mont'; c.textAlign = 'center'; c.fillText((it.title || '?')[0], 100, 123); c.textAlign = 'left';
     c.fillStyle = INK; c.font = '800 38px Mont'; c.fillText(it.title || '', 160, 106); c.font = '26px Inter'; c.fillStyle = '#888'; c.fillText(it.subtitle || 'en ligne', 160, 142);
     let yy = 210;
@@ -222,7 +222,7 @@ const R = {
     c.restore();
     if (laugh) { c.save(); c.translate(330, -170); c.rotate(-0.15); c.font = '90px Marker'; c.lineWidth = 16; c.strokeStyle = INK; c.lineJoin = 'round'; c.strokeText('HA HA HA !', 0, 0); c.fillStyle = '#ffd23a'; c.fillText('HA HA HA !', 0, 0); c.restore(); }
     // self view
-    rr(c, ww / 2 - 300, wh / 2 - 250, 250, 160, 16); c.fillStyle = '#8c1f3f'; c.fill(); c.fillStyle = '#fbf7f4'; c.beginPath(); c.arc(ww / 2 - 175, wh / 2 - 175, 45, 0, 7); c.fill(); c.fillStyle = '#4a2a20'; c.beginPath(); c.arc(ww / 2 - 175, wh / 2 - 190, 44, Math.PI, 0); c.fill();
+    rr(c, ww / 2 - 300, wh / 2 - 250, 250, 160, 16); c.fillStyle = '#6d2a6b'; c.fill(); c.fillStyle = '#fbf7f4'; c.beginPath(); c.arc(ww / 2 - 175, wh / 2 - 175, 45, 0, 7); c.fill(); c.fillStyle = '#7a3420'; c.beginPath(); c.arc(ww / 2 - 175, wh / 2 - 190, 44, Math.PI, 0); c.fill();
     c.fillStyle = '#fff'; c.font = '700 22px Inter'; c.fillText('Nathalie', ww / 2 - 290, wh / 2 - 100);
     c.fillStyle = '#e0203a'; c.beginPath(); c.arc(0, wh / 2 - 45, 26, 0, 7); c.fill();
     if (signed) { const k = ease.back(cl((age - it.signAt) / 0.35)); c.save(); c.translate(-150, 120); c.rotate(-0.18); c.scale(k * 1.0, k * 1.0); rr(c, -330, -80, 660, 160, 24); c.fillStyle = 'rgba(255,255,255,0.92)'; c.fill(); c.lineWidth = 12; c.strokeStyle = '#2a9a4a'; c.stroke(); c.fillStyle = '#2a9a4a'; c.font = '900 76px Mont'; c.textAlign = 'center'; c.fillText('CONTRAT SIGNÉ ✔', 0, 26); c.restore(); }

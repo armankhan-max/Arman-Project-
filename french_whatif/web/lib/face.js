@@ -1,5 +1,6 @@
 // Flat drawn faces on a sphere head (canvas texture), with expressions, blinking and lip-sync.
 import * as THREE from 'three';
+import { toon } from './toon.js';
 
 const INK = '#2a1838';
 const SZ = 512;
@@ -49,7 +50,10 @@ export class Face {
       p.setXYZ(i, x, y, Math.sqrt(Math.max(Rp * Rp - r * r, 0)));
     }
     g.computeVertexNormals();
-    const m = new THREE.Mesh(g, new THREE.MeshBasicMaterial({ map: this.tex, transparent: true, depthWrite: false, polygonOffset: true, polygonOffsetFactor: -2, polygonOffsetUnits: -4, toneMapped: false }));
+    // same character shading as the head (key / lavender step / rim) so lids and skin always match
+    const mat = toon('#ffffff', { char: true, unique: true });
+    Object.assign(mat, { map: this.tex, transparent: true, depthWrite: false, polygonOffset: true, polygonOffsetFactor: -2, polygonOffsetUnits: -4 });
+    const m = new THREE.Mesh(g, mat);
     m.renderOrder = 2;
     return m;
   }

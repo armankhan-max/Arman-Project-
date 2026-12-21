@@ -77,12 +77,12 @@ export function SHOTS({ lt, tl }) {
   sh(2, 0, { id: 'hook-prof', set: 'classroom', light: EVE, cast: hookCast(), dyn: hookDyn, cam: on('prof', 1.25, 25, { fov: 28 }), tags: false });
   sh(3, 0, { id: 'hook-reveal', set: 'classroom', light: EVE, cast: hookCast('deadpan'), dyn: hookDyn, cam: { p: [-3.5, 1.55, -3.3], t: [-2.4, 1.2, -1.7], p2: [-3.2, 1.45, -2.6], fov: 32 }, tags: false });
   sh(3, 0.55, { id: 'hook-reveal2', set: 'classroom', light: EVE, cast: hookCast('smug'), dyn: hookDyn, cam: on('maman', 1.0, 35, { fov: 28, a: 0.15 }), tags: false,
-    ui: [{ type: 'label', text: 'TOI', at: 'maman', at_: 0, L: 3, f: 0.6, dur: 6.5, bg: '#1f4fd6', arrow: true }] });
+    ui: [{ type: 'label', text: 'TOI', at: 'maman', at_: 0, L: 3, f: 0.6, dur: 6.5, bg: '#13a383', arrow: true }] });
   sh(4, 0, { id: 'hook-quatre', set: 'classroom', light: EVE, cast: { ...hookCast('joy'), maman: { ...hookCast().maman, expr: 'joy', pose: SP('shrug'), at: 'prof' } }, dyn: hookDyn, cam: on('maman', 1.2, -30, { fov: 30 }), tags: false });
   sh(5, 0, { id: 'hook-glasses', set: 'classroom', light: EVE, cast: { ...hookCast('happy', 'shocked'), prof: { ...hookCast().prof, pose: SP('facepalm'), expr: 'shocked' } }, dyn: (E, u) => { hookDyn(E); E.cast.prof.glasses.visible = u < 0.6; }, cam: on('prof', 1.0, 15, { fov: 28, a: 0.15 }), tags: false });
   sh(6, 0, { id: 'hook-defend', set: 'classroom', light: EVE, cast: hookCast('happy', 'suspicious'), dyn: (E) => { hookDyn(E); E.cast.prof.glasses.visible = false; }, cam: { p: [-1.5, 1.55, -1.2], t: [-2.4, 1.15, -2.9], fov: 32 }, tags: false });
   sh(7, 0, { id: 'hook-door', set: 'classroom', light: EVE, cast: hookCast('nervous'), dyn: (E) => { hookDyn(E); E.cast.prof.glasses.visible = false; }, cam: { p: [2.6, 1.4, 2.0], t: [4.6, 1.35, 2.6], p2: [3.5, 1.38, 2.3], fov: 32 }, tags: false,
-    ui: [{ type: 'label', text: 'MAMAN', at: 'toi', L: 7, f: 0.45, until: 'line', bg: '#8c1f3f', arrow: true }] });
+    ui: [{ type: 'label', text: 'MAMAN', at: 'toi', L: 7, f: 0.45, until: 'line', bg: '#6d2a6b', arrow: true }] });
   sh(7, 0.6, { id: 'hook-door2', set: 'classroom', light: EVE, cast: { ...hookCast('worried'), maman: { ...hookCast().maman, expr: 'worried', at: [4.6, 1.3, 2.6] } }, dyn: (E) => { hookDyn(E); E.cast.prof.glasses.visible = false; }, cam: on('maman', 1.1, -60, { fov: 30 }), tags: false });
   // rewind
   sh(8, 0, { id: 'rewind', set: 'classroom', light: EVE, cast: hookCast('worried'), dyn: hookDyn, cam: { p: [-0.2, 1.8, 0.4], t: [-2.4, 0.9, -2.5], p2: [0.6, 2.2, 1.6], fov: 34, spin: -25 }, tags: false, tint: 'rgba(40,60,160,0.25)',
@@ -96,7 +96,7 @@ export function SHOTS({ lt, tl }) {
   sh(9, 0, { id: 'bed-top', set: 'bedroom', cast: { toi: lying('closed') }, dyn: bedDyn('06:58'), cam: { p: [-1.55, 2.3, -0.9], t: [-1.55, 0.95, -1.55], fov: 30, a: 0.15, roll: 0 },
     ui: [{ type: 'label', text: 'RÉVEIL : 7h00', x: 0.25, y: 0.2, at: 0.3, dur: 1.9, bg: '#2a6a3a' }] });
   sh(9, 0.5, { id: 'door-burst', set: 'bedroom', cast: { toi: lying('closed'), maman: { p: [2.3, 1.6], to: [1.2, 0.6], walkSpan: [0.2, 0.9], r: -110, pose: 'hips', expr: 'strict', at: 'toi' } }, dyn: bedDyn('06:58'),
-    cam: { p: [-0.6, 1.3, 1.9], t: [2.2, 1.2, 1.4], fov: 32, shake: 1.2, shakeDur: 0.4 }, ui: [{ type: 'label', text: 'MAMAN : 6h58', x: 0.72, y: 0.18, at: 0.25, dur: 1.8, bg: '#8c1f3f' }, { type: 'sfx', text: 'BAM !', x: 0.78, y: 0.42, at: 0.05, dur: 0.8, size: 120 }] });
+    cam: { p: [-0.6, 1.3, 1.9], t: [2.2, 1.2, 1.4], fov: 32, shake: 1.2, shakeDur: 0.4 }, ui: [{ type: 'label', text: 'MAMAN : 6h58', x: 0.72, y: 0.18, at: 0.25, dur: 1.8, bg: '#6d2a6b' }, { type: 'sfx', text: 'BAM !', x: 0.78, y: 0.42, at: 0.05, dur: 0.8, size: 120 }] });
   sh(10, 0, { id: 'debout', set: 'bedroom', cast: { toi: lying('shocked'), maman: { p: [-0.55, -0.9], r: -100, pose: 'scold', expr: 'angry', at: 'toi' } }, dyn: bedDyn('06:58'), cam: on('maman', 1.5, -25, { fov: 30, shake: 0.6, shakeDur: 0.3 }) });
   sh(10, 0.55, { id: 'debout-toi', set: 'bedroom', cast: { toi: lying('sleepy', { look: [0.5, -0.3] }), maman: { p: [-0.55, -0.9], r: -100, pose: 'scold', expr: 'angry', at: 'toi' } }, dyn: bedDyn('06:59'), cam: { p: [-1.4, 1.55, -0.75], t: [-1.55, 0.95, -1.6], fov: 28, a: 0.12 } });
   // Hugo cutaway (studio)
@@ -166,7 +166,7 @@ export function SHOTS({ lt, tl }) {
     ui: [{ type: 'label', text: 'TAILLEUR', x: 0.3, y: 0.3, L: 33, f: 0.2, dur: 1.4 }, { type: 'label', text: 'COLLANTS', x: 0.7, y: 0.5, L: 33, f: 0.4, dur: 1.4 }, { type: 'label', text: 'TALONS (AÏE)', x: 0.4, y: 0.72, L: 33, f: 0.62, dur: 1.8, bg: '#d0203a' }] });
   sh(34, 0, { id: 'my-body', set: 'kitchen', cast: sw({ toi: { expr: 'strict' } }), props: globeT, dyn: kitchenDyn('r28', false), cam: { ots: ['maman', 'toi'], side: 1, back: 0.9, fov: 32, a: 0.15 } });
   sh(34, 0.45, { id: 'brows', set: 'kitchen', cast: sw({ toi: { expr: 'strict', at: 'cam' } }), props: globeT, dyn: kitchenDyn('r28', false), cam: on('toi', 0.9, 20, { fov: 28, a: 0.1 }),
-    ui: [{ type: 'label', text: 'SOURCILS DE MAMAN', x: 0.5, y: 0.14, L: 34, f: 0.6, until: 'line', bg: '#8c1f3f' }] });
+    ui: [{ type: 'label', text: 'SOURCILS DE MAMAN', x: 0.5, y: 0.14, L: 34, f: 0.6, until: 'line', bg: '#6d2a6b' }] });
   sh(35, 0, { id: 'qu-as-tu-fait', set: 'kitchen', cast: sw({ toi: { pose: 'scold', expr: 'angry' } }), props: { globe: { on: 'toi', hand: 'L', off: [-0.06, -0.12, 0.08] } }, dyn: kitchenDyn('r28', false), cam: on('toi', 1.3, 30, { fov: 30, shake: 0.4 }) });
   sh(36, 0, { id: 'ta-voix', set: 'kitchen', cast: sw({ toi: { pose: 'crossed', expr: 'strict' } }), props: {}, dyn: kitchenDyn('r28', false), cam: { p: [0.6, 1.45, 3.3], t: [0.6, 1.2, -0.1], fov: 34, a: 0.1 } });
   sh(37, 0, { id: 'pas-moi', set: 'kitchen', cast: sw({ maman: { pose: 'stopR', expr: 'worried' } }), dyn: kitchenDyn('r28', false), cam: on('maman', 1.2, -25, { fov: 30 }) });
@@ -247,7 +247,7 @@ export function SHOTS({ lt, tl }) {
   sh(92, 0, { id: '47', set: 'canteen', cast: cant({ toi: { pose: SP('phone'), expr: 'surprised' } }), props: { phone: { on: 'toi', hand: 'R', off: [0, -0.1, 0.04], rot: [-60, 0, 0] } }, extras: cantExtras, cam: on('toi', 1.0, 35, { fov: 30 }),
     ui: [{ type: 'phone', title: 'Messages', avatar: '#2f6bff', L: 92, f: 0.25, until: 'line', badge: '47', badgeSub: 'MESSAGES NON LUS', badgeAt: 0.4, msgs: [] }] });
   sh(93, 0, { id: '46-maman', set: 'canteen', cast: cant({ toi: { pose: SP('phone'), expr: 'nervous' } }), extras: cantExtras,
-    cam: on('toi', 1.3, -30, { fov: 30 }), ui: [{ type: 'phone', title: 'Maman (46)', avatar: '#8c1f3f', L: 93, f: 0, until: 'line', x: 0.3, msgs: [{ text: 'Tu es arrivé ?', at: 0 }, { text: 'Réponds.', at: 0.15 }, { text: 'Règle 15 !!!', at: 0.3 }, { text: 'Je vois que tu as lu.', at: 0.45 }, { text: '??', at: 0.6 }, { text: '…', at: 0.7 }] }] });
+    cam: on('toi', 1.3, -30, { fov: 30 }), ui: [{ type: 'phone', title: 'Maman (46)', avatar: '#6d2a6b', L: 93, f: 0, until: 'line', x: 0.3, msgs: [{ text: 'Tu es arrivé ?', at: 0 }, { text: 'Réponds.', at: 0.15 }, { text: 'Règle 15 !!!', at: 0.3 }, { text: 'Je vois que tu as lu.', at: 0.45 }, { text: '??', at: 0.6 }, { text: '…', at: 0.7 }] }] });
 
   // ================= OFFICE 2 (meeting) =================
   const meet = (o = {}) => ({
@@ -269,11 +269,11 @@ export function SHOTS({ lt, tl }) {
   sh(120, 0, { id: 'croissant-cry', set: 'office', cast: meet({ sandrine: { expr: 'cry', pose: SP('holdUpR') } }), props: { croissant: { on: 'sandrine', hand: 'R', off: [0, -0.1, 0.05] } }, extras: meetX, dyn: officeDyn('excel', 0, 1), cam: on('sandrine', 1.05, -30, { fov: 30 }) });
   sh(121, 0, { id: 'vibre2', set: 'office', cast: meet({ maman: { pose: SP('phone'), expr: 'surprised' } }), props: { phone: { on: 'maman', hand: 'R', off: [0, -0.1, 0.04], rot: [-60, 0, 0] } }, extras: meetX, dyn: officeDyn('excel', 0, 1), cam: on('maman', 1.0, 20, { fov: 30, shake: 0.2 }) });
   sh(121, 0.35, { id: 'msg-from-me', set: 'office', cast: meet({ maman: { pose: SP('phone'), expr: 'deadpan' } }), extras: meetX, dyn: officeDyn('excel', 0, 1), cam: on('maman', 1.6, 40, { fov: 32 }),
-    ui: [{ type: 'phone', title: 'Moi (mon tél)', avatar: '#1f4fd6', L: 121, f: 0.35, until: 'line', msgs: [{ text: 'C\'est maman.', at: 0.2 }] }] });
+    ui: [{ type: 'phone', title: 'Moi (mon tél)', avatar: '#13a383', L: 121, f: 0.35, until: 'line', msgs: [{ text: 'C\'est maman.', at: 0.2 }] }] });
   sh(122, 0, { id: 'corde-msg', set: 'office', cast: meet({ maman: { pose: SP('phone'), expr: 'deadpan' } }), extras: meetX, dyn: officeDyn('excel', 0, 1), cam: on('maman', 1.6, 40, { fov: 32 }),
-    ui: [{ type: 'phone', title: 'Moi (mon tél)', avatar: '#1f4fd6', L: 122, f: 0, until: 'line', msgs: [{ text: 'C\'est maman.', at: 0 }, { text: 'POURQUOI ton prof de sport veut que je grimpe à une CORDE ?', at: 0.2 }] }] });
+    ui: [{ type: 'phone', title: 'Moi (mon tél)', avatar: '#13a383', L: 122, f: 0, until: 'line', msgs: [{ text: 'C\'est maman.', at: 0 }, { text: 'POURQUOI ton prof de sport veut que je grimpe à une CORDE ?', at: 0.2 }] }] });
   sh(123, 0, { id: 'reponse', set: 'office', cast: meet({ maman: { pose: SP('phone2'), expr: 'smug' } }), extras: meetX, dyn: officeDyn('excel', 0, 1), cam: on('maman', 1.2, -20, { fov: 30 }),
-    ui: [{ type: 'phone', title: 'Moi (mon tél)', avatar: '#1f4fd6', L: 123, f: 0, until: 'line', msgs: [{ text: 'POURQUOI ton prof de sport veut que je grimpe à une CORDE ?', at: 0 }, { text: 'Bon courage 💪', me: true, at: 0.3 }] }, { type: 'rule', head: 'RÈGLE N°15', text: 'Réponse en 1 min 59 ✔', L: 123, f: 0.5, until: 'line', y: 900, border: '#2a9a4a' }] });
+    ui: [{ type: 'phone', title: 'Moi (mon tél)', avatar: '#13a383', L: 123, f: 0, until: 'line', msgs: [{ text: 'POURQUOI ton prof de sport veut que je grimpe à une CORDE ?', at: 0 }, { text: 'Bon courage 💪', me: true, at: 0.3 }] }, { type: 'rule', head: 'RÈGLE N°15', text: 'Réponse en 1 min 59 ✔', L: 123, f: 0.5, until: 'line', y: 900, border: '#2a9a4a' }] });
 
   // ================= GYM =================
   const rope = (o = {}) => ({ p: [1.5, 2.3, -1.15], r: 0, pose: 'climb', expr: 'dizzy', noIdle: false, ...o });
@@ -392,7 +392,7 @@ export function SHOTS({ lt, tl }) {
 
   // ---------- DECOUVERTE : heels + bedroom smell (47-53) ----------
   sh(47, 0, { id: 'talons-pas', set: 'kitchen', cast: sw({ maman: { p: [1.55, 0.35], to: [1.0, -1.45], walkSpan: [0.0, 0.95], faceMove: true, pose: balance, expr: 'worried', walk: 0.7, at: [1.0, 0.5, -1.6] } }), dyn: kitchenDyn('r28', false),
-    cam: { p: [2.6, 0.42, 0.3], t: [1.2, 0.3, -0.75], fov: 36, hand: 1.6 }, ui: [{ type: 'label', text: 'PREMIER TEST : LES TALONS', x: 0.5, y: 0.14, at: 0.1, dur: 2.0, bg: '#8c1f3f' }] });
+    cam: { p: [2.6, 0.42, 0.3], t: [1.2, 0.3, -0.75], fov: 36, hand: 1.6 }, ui: [{ type: 'label', text: 'PREMIER TEST : LES TALONS', x: 0.5, y: 0.14, at: 0.1, dur: 2.0, bg: '#6d2a6b' }] });
   sh(47, 0.48, { id: 'glisse', set: 'kitchen', cast: sw({ maman: { p: [1.0, -1.45], r: 20, rx: -14, pose: 'armsUp', expr: 'shocked', at: 'cam' } }), dyn: kitchenDyn('r28', false), cam: on('maman', 1.3, 25, { fov: 32, shake: 1.2, shakeDur: 0.4 }),
     ui: [{ type: 'sfx', text: 'OUPS !', x: 0.72, y: 0.3, at: 0.05, dur: 0.9, size: 130, color: '#ffd23a' }] });
   sh(47, 0.72, { id: 'frigo-grab', set: 'kitchen', cast: sw({ maman: { p: [1.0, -1.7], r: 175, pose: 'grab2', expr: 'nervous', lean: 12 } }), dyn: kitchenDyn('r28', false), cam: { p: [2.3, 1.45, -0.7], t: [0.95, 1.2, -1.9], fov: 32, shake: 0.6, shakeDur: 0.3 } });
@@ -401,7 +401,7 @@ export function SHOTS({ lt, tl }) {
   sh(49, 0, { id: 'marcher-avec-ca', set: 'kitchen', cast: sw({ maman: { p: [1.0, -1.55], r: 15, pose: 'scold', expr: 'angry', at: 'toi' } }), props: { papers: { p: [1.0, 0, -1.55], spin: 1 } }, dyn: kitchenDyn('r28', false), cam: on('maman', 1.25, 30, { fov: 30 }) });
   sh(50, 0, { id: 'on-souffre', set: 'kitchen', cast: sw({ toi: { pose: 'crossed', expr: 'proud', at: 'maman' } }), dyn: kitchenDyn('r28', false), cam: on('toi', 1.25, 25, { fov: 30 }) });
   sh(50, 0.55, { id: 'elegance', set: 'kitchen', cast: sw({ toi: { pose: 'hips', expr: 'smug', at: 'cam' } }), dyn: kitchenDyn('r28', false), cam: on('toi', 1.0, -15, { fov: 30, a: 0.15 }),
-    ui: [{ type: 'label', text: 'AVEC ÉLÉGANCE', at: 'toi', L: 50, f: 0.6, until: 'line', bg: '#8c1f3f' }] });
+    ui: [{ type: 'label', text: 'AVEC ÉLÉGANCE', at: 'toi', L: 50, f: 0.6, until: 'line', bg: '#6d2a6b' }] });
   const messDyn = bedDyn('07:12', false, true);
   sh(51, 0, { id: 'chambre-porte', set: 'bedroom', cast: { toi: { p: [2.35, 1.6], to: [1.15, 0.75], walkSpan: [0.05, 0.6], r: -120, pose: 'idle', expr: 'deadpan', expr2: 'suspicious', ex2: 0.5, at: [0.2, 0.1, 0.9] } }, dyn: messDyn,
     cam: { p: [-1.3, 1.55, 2.0], t: [1.4, 1.0, 0.2], p2: [-1.0, 1.5, 1.7], fov: 34 } });
@@ -447,7 +447,7 @@ export function SHOTS({ lt, tl }) {
     ui: [{ type: 'sfx', text: '?!', x: 0.8, y: 0.3, at: 0.1, dur: 1.2, size: 170 }] });
   sh(60, 0, { id: 'bus-se-retourne', set: 'bus', cast: { maman: momBus({ expr: 'nervous', pose: SP('idle') }) }, extras: busLook('shocked'), dyn: busD(), cam: { p: [-4.4, 1.7, 0.3], t: [0.4, 1.05, 0], p2: [-4.0, 1.65, 0.25], fov: 36 } });
   sh(60, 0.55, { id: 'voix-42', set: 'bus', cast: { maman: momBus({ expr: 'nervous', pose: SP('idle'), look: [0.6, 0] }) }, extras: busLook('suspicious'), dyn: busD(), cam: on('maman', 1.05, 45, { fov: 28, a: 0.12 }),
-    ui: [{ type: 'label', text: 'VOIX DE 42 ANS', at: 'maman', L: 60, f: 0.6, until: 'line', bg: '#8c1f3f' }] });
+    ui: [{ type: 'label', text: 'VOIX DE 42 ANS', at: 'maman', L: 60, f: 0.6, until: 'line', bg: '#6d2a6b' }] });
   // school bus
   const kidsBus = [
     { kind: 'kid', i: 0, p: [0.4, 0.98], r: -90, ...sit('toi', 0.47), expr: 'happy' }, { kind: 'kid', i: 1, p: [1.4, -0.54], r: -90, ...sit('toi', 0.47), expr: 'smug' },
@@ -510,7 +510,7 @@ export function SHOTS({ lt, tl }) {
   sh(99, 0, { id: 'habitude', set: 'cour', cast: cour({ toi: { p: [-2.4, 2.4], r: 140, pose: 'lookDown', expr: 'sad', at: null } }), props: capK, extras: ring(), cam: on('toi', 1.0, 15, { fov: 30 }), tint: 'rgba(90,100,130,0.28)', tags: false,
     ui: [{ type: 'label', text: 'D\'HABITUDE…', x: 0.5, y: 0.14, at: 0.1, dur: 2.2, bg: '#5a6a8a' }] });
   sh(99, 0.55, { id: 'aux-commandes', set: 'cour', cast: cour({ toi: { p: [-2.4, 2.4], to: TP, walkSpan: [0.1, 1], r: 135, pose: 'idle', expr: 'determined', walk: 1 } }), props: capK, extras: ring(), cam: { p: [-3.6, 0.7, 4.6], t: [-1.6, 1.25, 1.5], fov: 36 },
-    ui: [{ type: 'label', text: 'MAMAN AUX COMMANDES', x: 0.5, y: 0.14, at: 0.15, dur: 2.0, bg: '#8c1f3f' }] });
+    ui: [{ type: 'label', text: 'MAMAN AUX COMMANDES', x: 0.5, y: 0.14, at: 0.15, dur: 2.0, bg: '#6d2a6b' }] });
   sh(100, 0, { id: 'rends-casquette', set: 'cour', cast: cour({ toi: { pose: 'pointR', expr: 'strict' }, kevin: { at: 'toi' } }), props: capK, extras: ring(), cam: on('toi', 1.0, 30, { fov: 30 }) });
   sh(100, 0.55, { id: 'excuses', set: 'cour', cast: cour({ toi: { pose: 'scold', expr: 'angry' }, kevin: { at: 'toi', expr: 'suspicious' } }), props: capK, extras: ring(), cam: { ots: ['kevin', 'toi'], side: 1, off: 0.55, fov: 30 } });
   sh(101, 0, { id: 'sinon-quoi', set: 'cour', cast: cour({ kevin: { pose: 'crossed', expr: 'smug', at: 'toi' } }), props: { cap: { on: 'kevin', hand: 'L', off: [0, -0.06, 0.06] } }, extras: ring(), cam: { ots: ['toi', 'kevin'], side: -1, off: 0.55, fov: 30, a: 0.12 } });
@@ -554,9 +554,9 @@ export function SHOTS({ lt, tl }) {
   sh(131, 0, { id: 'midi-seule', set: 'office', cast: { maman: momDesk({ pose: SP('holdUpR'), expr: 'deadpan' }) }, props: { croissant: { on: 'maman', hand: 'R', off: [0, -0.1, 0.05] } }, dyn: officeDyn(), cam: { p: [1.2, 1.9, 1.2], t: [-1.0, 1.0, -1.0], fov: 32 }, tint: 'rgba(120,140,170,0.25)', tags: false,
     ui: [{ type: 'clock', text: '12h00', sub: 'toute seule', L: 131, f: 0.1, dur: 2.6, bg: '#5a6a8a' }] });
   sh(131, 0.6, { id: 'dix-sept-trente', set: 'office', cast: { maman: { p: [-0.4, -0.4], to: [4.0, -0.3], walkSpan: [0.05, 0.9], r: 90, faceMove: true, pose: 'idle', expr: 'determined', walk: 1 } }, dyn: officeDyn(), cam: { p: [-3.5, 1.7, 3.6], t: [1.0, 1.1, 0.5], fov: 34 }, tint: 'rgba(120,140,170,0.25)', tags: false,
-    ui: [{ type: 'clock', text: '17h30', sub: 'PILE.', L: 131, f: 0.62, until: 'line', bg: '#8c1f3f' }] });
+    ui: [{ type: 'clock', text: '17h30', sub: 'PILE.', L: 131, f: 0.62, until: 'line', bg: '#6d2a6b' }] });
   sh(132, 0, { id: 'a-temps', set: 'kitchen', light: EVE, cast: { toi: { p: [3.0, 1.6], to: [2.0, 0.9], walkSpan: [0.1, 0.7], r: -130, pose: 'idle', expr: 'deadpan' }, maman: { p: [1.4, 0.5], r: 70, pose: 'idle', expr: 'tender', at: 'toi' } }, dyn: kitchenDyn('r28'),
-    cam: { p: [-0.6, 1.6, 3.4], t: [1.9, 1.05, 0.9], fov: 32 }, tint: 'rgba(255,190,120,0.18)', tags: false, ui: [{ type: 'label', text: 'JUSTE À TEMPS', x: 0.5, y: 0.14, L: 132, f: 0.4, until: 'line', bg: '#8c1f3f' }] });
+    cam: { p: [-0.6, 1.6, 3.4], t: [1.9, 1.05, 0.9], fov: 32 }, tint: 'rgba(255,190,120,0.18)', tags: false, ui: [{ type: 'label', text: 'JUSTE À TEMPS', x: 0.5, y: 0.14, L: 132, f: 0.4, until: 'line', bg: '#6d2a6b' }] });
   sh(133, 0, { id: 'pour-moi', set: 'office', cast: cafe({ maman: { expr: 'sad', pose: 'holdChest' }, sandrine: { expr: 'tender' } }), props: cupS, dyn: officeDyn(), cam: { p: [3.95, 1.6, -2.45], t: [3.1, 1.5, -3.7], fov: 30, a: 0.15, hand: 0.5 } });
   sh(134, 0, { id: 'mascara', set: 'office', cast: cafe({ maman: { expr: 'cry', pose: 'idle' }, sandrine: { expr: 'worried' } }), props: cupS, dyn: officeDyn(), cam: { p: [3.75, 1.6, -2.75], t: [3.1, 1.52, -3.7], fov: 28, a: 0.2, hand: 0.4 },
     ui: [{ type: 'label', text: 'MASCARA : ✖', at: 'maman', L: 134, f: 0.6, until: 'line', bg: '#2a2a3a' }] });
@@ -645,7 +645,7 @@ export function SHOTS({ lt, tl }) {
   sh(163, 0, { id: 'tetris-1990', set: 'bedroom', ...nightK, cast: { toi: { p: [1.6, -1.35], r: -100, ...sit('toi', 0.48), pose: SP('crossed'), expr: 'proud', at: 'cam' }, maman: bedMom({ expr: 'shocked' }) }, props: {}, dyn: jeuDyn, cam: on('toi', 1.15, 30, { fov: 30 }),
     ui: [{ type: 'label', text: 'CHAMPIONNE 1990', at: 'toi', L: 163, f: 0.3, until: 'line', bg: '#e0a020', color: '#161c55' }] });
   sh(164, 0, { id: 'vie-avant-toi', set: 'bedroom', ...nightK, cast: { toi: { p: [1.6, -1.35], r: -100, ...sit('toi', 0.48), pose: SP('crossed'), expr: 'smug', at: 'maman' }, maman: bedMom({ expr: 'surprised', expr2: 'shocked', ex2: 0.6 }) }, dyn: jeuDyn, cam: on('maman', 1.2, 25, { fov: 30, d2: 0.9 }),
-    ui: [{ type: 'label', text: 'TERRIFIANTE', at: 'maman', L: 164, f: 0.72, until: 'line', bg: '#8c1f3f' }] });
+    ui: [{ type: 'label', text: 'TERRIFIANTE', at: 'maman', L: 164, f: 0.72, until: 'line', bg: '#6d2a6b' }] });
 
   // ---------- NUIT (165-174) ----------
   const momBedEdge = (o = {}) => ({ p: [0.3, -0.3], r: 0, ...sit('maman', 0.56), pose: SP('phone'), expr: 'deadpan', at: 'toi', ...o });
@@ -727,7 +727,7 @@ export function SHOTS({ lt, tl }) {
   sh(190, 0, { id: 'messages', split: [
     { set: 'office', cast: { maman: momDesk({ pose: SP('phone'), expr: 'joy' }) }, props: phM, dyn: officeDyn(), cam: on('maman', 1.15, 50, { fov: 32, h: 0.15 }) },
     { set: 'canteen', cast: cant({ toi: { pose: SP('phone'), expr: 'happy' }, sami: { expr: 'suspicious', at: 'toi' } }), props: { phone: { on: 'toi', hand: 'R', off: [0, -0.1, 0.04], rot: [-60, 0, 0] } }, extras: cantExtras, cam: on('toi', 1.2, 25, { fov: 32 }) }],
-    tags: false, ui: [{ type: 'split', at: 0 }, { type: 'phone', title: 'Moi (mon tél)', avatar: '#1f4fd6', L: 190, f: 0.25, dur: msgDur, x: 0.5, rot: 0, msgs: [
+    tags: false, ui: [{ type: 'split', at: 0 }, { type: 'phone', title: 'Moi (mon tél)', avatar: '#13a383', L: 190, f: 0.25, dur: msgDur, x: 0.5, rot: 0, msgs: [
       { text: 'Sami m\'a appris « wesh ».', at: 0.4 }, { text: 'Maman. Non.', me: true, at: 1.4 }, { text: 'Wesh.', at: 2.2 }, { text: 'Garnier a pleuré. Encore.', me: true, at: 3.2 },
       { text: 'Kevin m\'a dit bonjour. Avec respect.', at: 4.3 }, { text: 'Bienvenue au collège.', me: true, at: 5.5 }] }] });
 

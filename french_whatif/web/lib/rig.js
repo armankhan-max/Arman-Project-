@@ -1,6 +1,6 @@
 // Characters built from shapes: sphere head with drawn face, capsule limbs with real elbows/knees/finger joints.
 import * as THREE from 'three';
-import { toon, inked, capsule, ball, lathe, rbox, outlineMat, roundedBoxGeo } from './toon.js';
+import { toon, inked, capsule, ball, lathe, rbox, outlineMat, roundedBoxGeo, setCharMode, inkFor, INK } from './toon.js';
 import { Face } from './face.js';
 
 const D2R = Math.PI / 180;
@@ -180,9 +180,27 @@ function buildHair(style, R, color, extra) {
       g.add(hairCap(R, color, 1.15, 0.3));
       g.add(hairBack(R, color, 1.05, -0.05));
       break;
+    case 'swoop': {
+      g.add(hairCap(R, color, 1.12, 0.3, 1.065));
+      g.add(hairBack(R, color, 1.05, -0.02));
+      const f = ball(R * 0.6, color, 0.9, 24); f.scale.set(1.3, 0.4, 0.62); add(f, 0.2, 0.8, 0.46); f.rotation.set(0.42, 0.18, -0.36);
+      const f2 = ball(R * 0.36, color, 0.9, 20); f2.scale.set(1.15, 0.44, 0.7); add(f2, -0.4, 0.76, 0.42); f2.rotation.set(0.34, -0.2, 0.48);
+      for (const [x, z, rx, rz, h] of [[0.04, -0.2, -0.55, -0.3, 0.42], [-0.14, -0.26, -0.7, 0.34, 0.3]]) {
+        const cn = inked(new THREE.ConeGeometry(R * 0.12, R * h, 10), toon(color), 0.9);
+        cn.position.set(x * R, R * (0.98 + h * 0.3), z * R); cn.rotation.set(rx, 0, rz); g.add(cn);
+      }
+      for (const sx of [-1, 1]) { const sb = ball(R * 0.2, color, 0.8, 12); sb.scale.set(0.35, 0.9, 0.6); add(sb, sx * 0.95, 0.12, 0.12); }
+      break;
+    }
     case 'none': default: break;
   }
   return g;
+}
+function latheStrip(profile, color, phi0, dphi, sz, width = 0.6) {
+  const pts = profile.map(([r, y]) => new THREE.Vector2(Math.max(r, 0.0001), y));
+  const geo = new THREE.LatheGeometry(pts, 6, phi0, dphi);
+  geo.scale(1, 1, sz); geo.computeVertexNormals();
+  return inked(geo, toon(color), width);
 }
 
 function glasses(R, color = '#2a1838', round = false) {
@@ -221,6 +239,28 @@ const OUT = {
     }
     return g;
   },
+  jacket(c, p, s) {
+    const T = p.torsoH, SZ = 0.8;
+    const prof = [[0.17, -0.085], [0.212, -0.06], [0.222, 0.06], [0.23, 0.2], [0.228, 0.3], [0.205, T * 0.92], [0.14, T * 0.995], [0.085, T * 1.03]];
+    const body = lathe(prof.map(([r, y]) => [r * s, y]), c.top, 1, 32, 1, SZ);
+    const g = new THREE.Group(); g.add(body);
+    const ac = c.accent || '#f2b632';
+    const rAt = (y) => { for (let i = 1; i < prof.length; i++) if (y <= prof[i][1]) { const [r0, y0] = prof[i - 1], [r1, y1] = prof[i]; return (r0 + (r1 - r0) * (y - y0) / (y1 - y0)) * s; } return prof[prof.length - 1][0] * s; };
+    const band = (ys, k) => ys.map(y => [rAt(y) * k, y]);
+    // ribbed hem band
+    g.add(lathe([[0.176, -0.09], [0.216, -0.066], [0.221, -0.02], [0.214, -0.012]].map(([r, y]) => [r * s, y]), c.hem || ac, 0.7, 32, 1, SZ * 1.01));
+    // chest yoke stripe (two-tone track jacket)
+    g.add(lathe(band([T * 0.6, T * 0.62, T * 0.68, T * 0.7], 1.016), ac, 0.6, 32, 1, SZ));
+    // zip line down the front
+    g.add(latheStrip(band([-0.07, -0.02, 0.06, 0.13, 0.2, 0.26, 0.3, T * 0.8, T * 0.92], 1.03), c.zip || '#1d2a2a', -0.032, 0.064, SZ, 0.5));
+    // zipped-up stand collar
+    const cp = [[0.15, T * 0.925], [0.168, T * 0.95], [0.152, T * 1.005], [0.128, T * 1.02], [0.122, T * 0.99], [0.136, T * 0.935], [0.15, T * 0.925]];
+    g.add(lathe(cp.map(([r, y]) => [r * s, y]), ac, 0.7, 30, 1, 0.92));
+    const pull = rbox(0.024 * s, 0.05 * s, 0.012 * s, 0.006 * s, ac, 0.5); pull.position.set(0.006 * s, T * 0.9, rAt(T * 0.9) * SZ + 0.012 * s); pull.rotation.x = -0.45; g.add(pull);
+    // side pockets (welt)
+    for (const sx of [-1, 1]) { const pk = rbox(0.07 * s, 0.012 * s, 0.02 * s, 0.005 * s, c.zip || '#1d2a2a', 0.4); pk.position.set(sx * 0.12 * s, 0.07, 0.15 * s); pk.rotation.set(-0.1, sx * 0.55, sx * 0.5); g.add(pk); }
+    return g;
+  },
   blazer(c, p, s) {
     const T = p.torsoH;
     const body = lathe([[0.15, -0.04], [0.185, 0.0], [0.19, 0.12], [0.215, 0.28], [0.22, T * 0.8], [0.19, T * 0.95], [0.11, T * 1.0], [0.06, T * 1.03]].map(([r, y]) => [r * s, y]), c.top, 1, 30, 1, 0.78);
@@ -255,9 +295,122 @@ const OUT = {
   },
 };
 
+
+// ---------- smooth bending limb (sleeve / trouser tube rebuilt every frame from 3 joint points) ----------
+const _v = () => new THREE.Vector3();
+export class SoftLimb {
+  constructor(o) {
+    this.o = o;
+    const seg = this.seg = o.seg ?? 14, nUp = this.nUp = 6, nJ = this.nJ = 6, nLo = this.nLo = 6, cap = this.cap = 3;
+    this.nBody = nUp + nJ + nLo + 1;
+    this.nRing = cap + this.nBody + cap;
+    const nv = this.nRing * seg + 2;
+    const g = new THREE.BufferGeometry();
+    this.pos = new Float32Array(nv * 3); this.nor = new Float32Array(nv * 3);
+    const col = new Float32Array(nv * 3);
+    g.setAttribute('position', new THREE.BufferAttribute(this.pos, 3));
+    g.setAttribute('normal', new THREE.BufferAttribute(this.nor, 3));
+    g.setAttribute('color', new THREE.BufferAttribute(col, 3));
+    const idx = [], R = this.nRing, p0 = R * seg, p1 = R * seg + 1;
+    for (let i = 0; i < R - 1; i++) for (let j = 0; j < seg; j++) {
+      const j1 = (j + 1) % seg, a = i * seg + j, b = i * seg + j1, c = (i + 1) * seg + j, d = (i + 1) * seg + j1;
+      idx.push(a, b, c, b, d, c);
+    }
+    for (let j = 0; j < seg; j++) { const j1 = (j + 1) % seg; idx.push(p0, j1, j); idx.push(p1, (R - 1) * seg + j, (R - 1) * seg + j1); }
+    g.setIndex(idx);
+    // colour bands along the limb: o.bands = [[fromFrac, '#hex'], ...]
+    const bands = (o.bands || [[0, o.color]]).map(([f, c]) => [f, new THREE.Color(c)]);
+    const colAt = (f) => { let c = bands[0][1]; for (const [ff, cc] of bands) if (f >= ff - 1e-6) c = cc; return c; };
+    for (let r = 0; r < R; r++) {
+      const f = r < cap ? 0 : r >= cap + this.nBody ? 1 : (r - cap) / (this.nBody - 1);
+      const c = colAt(f);
+      for (let j = 0; j < seg; j++) { const k = (r * seg + j) * 3; col[k] = c.r; col[k + 1] = c.g; col[k + 2] = c.b; }
+    }
+    const c0 = colAt(0), c1 = colAt(1);
+    col.set([c0.r, c0.g, c0.b], p0 * 3); col.set([c1.r, c1.g, c1.b], p1 * 3);
+    this.geo = g;
+    const mat = toon('#ffffff', { mat: { vertexColors: true }, char: true });
+    const ink = o.ink || inkFor(o.color || (o.bands && o.bands[0][1]));
+    this.group = inked(g, mat, o.width ?? 1.0, ink);
+    this.group.traverse(m => { if (m.isMesh) m.frustumCulled = false; });
+    this.P = Array.from({ length: this.nBody }, _v); this.T = Array.from({ length: this.nBody }, _v);
+    this.N = _v(); this.B = _v(); this.t1 = _v(); this.t2 = _v(); this.t3 = _v(); this.P1 = _v(); this.P2 = _v();
+    this.rad = new Float32Array(this.nBody);
+  }
+  // A, B, C: joint centres (Vector3) in the parent's space
+  update(A, B, C) {
+    const o = this.o, { nUp, nJ, nLo, seg, cap } = this;
+    const ab = this.t1.subVectors(B, A), bc = this.t2.subVectors(C, B);
+    const Lab = Math.max(ab.length(), 1e-4), Lbc = Math.max(bc.length(), 1e-4);
+    ab.divideScalar(Lab); bc.divideScalar(Lbc);
+    const bend = Math.acos(Math.max(-1, Math.min(1, ab.dot(bc))));
+    const d = Math.min(Lab, Lbc) * (0.08 + 0.34 * Math.min(1, bend / 1.9));
+    this.P1.copy(B).addScaledVector(ab, -d); this.P2.copy(B).addScaledVector(bc, d);
+    let n = 0;
+    const P = this.P;
+    for (let i = 0; i < nUp; i++) P[n++].lerpVectors(A, this.P1, i / nUp);
+    for (let i = 0; i < nJ; i++) { const t = i / nJ, a = (1 - t) * (1 - t), b = 2 * (1 - t) * t, c = t * t; P[n++].set(0, 0, 0).addScaledVector(this.P1, a).addScaledVector(B, b).addScaledVector(this.P2, c); }
+    for (let i = 0; i <= nLo; i++) P[n++].lerpVectors(this.P2, C, i / nLo);
+    // tangents + arc length
+    let tot = 0; const cum = this._cum || (this._cum = new Float32Array(this.nBody));
+    for (let i = 0; i < n; i++) {
+      const a = P[Math.max(0, i - 1)], b = P[Math.min(n - 1, i + 1)];
+      this.T[i].subVectors(b, a); if (this.T[i].lengthSq() < 1e-12) this.T[i].copy(i ? this.T[i - 1] : ab); this.T[i].normalize();
+      if (i) tot += P[i].distanceTo(P[i - 1]); cum[i] = tot;
+    }
+    const [r0, r1, r2] = o.r, bu = o.bulge || [0, 0], sj = Lab / (Lab + Lbc);
+    for (let i = 0; i < n; i++) {
+      const sf = cum[i] / Math.max(tot, 1e-6);
+      let r;
+      if (sf < sj) { const t = sf / sj; r = r0 + (r1 - r0) * t + bu[0] * Math.sin(Math.PI * t); }
+      else { const t = (sf - sj) / (1 - sj); r = r1 + (r2 - r1) * t + bu[1] * Math.sin(Math.PI * t); }
+      if (o.cuff && sf > 1 - o.cuff[0]) r *= o.cuff[1];
+      this.rad[i] = r;
+    }
+    // frames (parallel transport)
+    const N = this.N, Bv = this.B, T0 = this.T[0];
+    N.set(0, 0, 1); if (Math.abs(T0.z) > 0.9) N.set(1, 0, 0);
+    N.addScaledVector(T0, -N.dot(T0)).normalize();
+    const pos = this.pos, nor = this.nor;
+    const put = (vi, x, y, z, nx, ny, nz) => { const k = vi * 3; pos[k] = x; pos[k + 1] = y; pos[k + 2] = z; nor[k] = nx; nor[k + 1] = ny; nor[k + 2] = nz; };
+    const ring = (ri, C0, T, r, ca, sa) => { // ca: radial scale (cos phi), sa: tangent normal component
+      for (let j = 0; j < seg; j++) {
+        const a = j / seg * Math.PI * 2, cs = Math.cos(a), sn = Math.sin(a);
+        const nx = N.x * cs + Bv.x * sn, ny = N.y * cs + Bv.y * sn, nz = N.z * cs + Bv.z * sn;
+        put(ri * seg + j, C0.x + nx * r * ca, C0.y + ny * r * ca, C0.z + nz * r * ca, nx * ca + T.x * sa, ny * ca + T.y * sa, nz * ca + T.z * sa);
+      }
+    };
+    const tmp = this.t3;
+    // start cap (frame of ring 0)
+    Bv.crossVectors(T0, N);
+    for (let c = 0; c < cap; c++) {
+      const phi = (cap - c) / (cap + 1) * Math.PI / 2, r = this.rad[0];
+      tmp.copy(P[0]).addScaledVector(T0, -r * Math.sin(phi));
+      ring(c, tmp, T0, r, Math.cos(phi), -Math.sin(phi));
+    }
+    for (let i = 0; i < n; i++) {
+      const T = this.T[i];
+      if (i) { N.addScaledVector(T, -N.dot(T)).normalize(); }
+      Bv.crossVectors(T, N);
+      ring(cap + i, P[i], T, this.rad[i], 1, 0);
+    }
+    const Te = this.T[n - 1];
+    for (let c = 0; c < cap; c++) {
+      const phi = (c + 1) / (cap + 1) * Math.PI / 2, r = this.rad[n - 1];
+      tmp.copy(P[n - 1]).addScaledVector(Te, r * Math.sin(phi));
+      ring(cap + n + c, tmp, Te, r, Math.cos(phi), Math.sin(phi));
+    }
+    const R = this.nRing;
+    put(R * seg, P[0].x - T0.x * this.rad[0], P[0].y - T0.y * this.rad[0], P[0].z - T0.z * this.rad[0], -T0.x, -T0.y, -T0.z);
+    put(R * seg + 1, P[n - 1].x + Te.x * this.rad[n - 1], P[n - 1].y + Te.y * this.rad[n - 1], P[n - 1].z + Te.z * this.rad[n - 1], Te.x, Te.y, Te.z);
+    this.geo.attributes.position.needsUpdate = true; this.geo.attributes.normal.needsUpdate = true;
+  }
+}
+
 // ---------- character ----------
 export class Char {
   constructor(def) {
+    setCharMode(true);
     this.def = def;
     const s = def.scale ?? 1;
     const R = def.R ?? 0.3;
@@ -268,52 +421,58 @@ export class Char {
     const root = new THREE.Group(); root.name = def.id;
     const hips = new THREE.Group(); hips.position.y = P.legLen; root.add(hips);
     const spine = new THREE.Group(); hips.add(spine);
-    const outfit = OUT[def.outfit || 'hoodie'](c, P, s);
+    const outfit = OUT[def.outfit || 'hoodie'](c, P, s, def);
     spine.add(outfit);
     // pelvis / pants top
     if (def.bottom !== 'skirt') {
       const pel = lathe([[0.15, -0.12], [0.195, -0.06], [0.2, 0.04]].map(([r, y]) => [r * s, y * s]), c.pants, 1, 24, 1, 0.8);
       hips.add(pel);
+      if (c.belt) { const b = lathe([[0.204, -0.005], [0.206, 0.03]].map(([r, y]) => [r * s, y * s]), c.belt, 0.6, 24, 1, 0.8); hips.add(b); }
     } else {
       const sk = lathe([[0.23, -0.4], [0.235, -0.3], [0.205, -0.1], [0.185, 0.02]].map(([r, y]) => [r * s, y * s]), c.pants, 1, 28, 1, 0.82);
       hips.add(sk);
     }
     const neck = new THREE.Group(); neck.position.y = P.torsoH; spine.add(neck);
     const head = new THREE.Group(); head.position.y = P.R * 0.92; neck.add(head);
-    const headBall = inked(new THREE.SphereGeometry(P.R, 40, 30), toon(c.skin || '#fbf7f4', { ei: 0.5 }), 1.25);
+    const headBall = inked(new THREE.SphereGeometry(P.R, 48, 36), toon(c.skin || '#f6eee6'), 1.3, INK);
     head.add(headBall);
-    this.face = new Face({ ...(def.face || {}), skin: c.skin || '#fbf7f4' });
+    this.face = new Face({ ...(def.face || {}), skin: c.skin || '#f6eee6' });
     const fm = this.face.mesh(P.R); head.add(fm);
-    if (def.hair) head.add(buildHair(def.hair, P.R, c.hair || '#3b2418'));
+    if (def.hair) head.add(buildHair(def.hair, P.R, c.hair || '#3b2418', c));
     if (def.glasses) { this.glasses = glasses(P.R, def.glasses === true ? '#2a1838' : def.glasses, def.roundGlasses); head.add(this.glasses); }
-    if (def.earrings) for (const sx of [-1, 1]) { const e = ball(P.R * 0.07, '#ffffff', 0.6, 10); e.position.set(sx * P.R * 0.98, -P.R * 0.28, 0); head.add(e); }
+    if (def.earrings) for (const sx of [-1, 1]) { const e = ball(P.R * 0.07, def.earrings === true ? '#ffffff' : def.earrings, 0.6, 10); e.position.set(sx * P.R * 0.98, -P.R * 0.28, 0); head.add(e); }
     if (def.toque) { const tq = inked(new THREE.CylinderGeometry(P.R * 0.72, P.R * 0.62, P.R * 0.8, 24), toon('#ffffff'), 1.04); tq.position.y = P.R * 1.05; head.add(tq); const tp = ball(P.R * 0.55, '#ffffff', 0.9, 20); tp.scale.set(1.3, 0.7, 1.3); tp.position.y = P.R * 1.5; head.add(tp); }
     if (def.cap) { const cp = hairCap(P.R, def.cap, 1.0, 0.2, 1.06); head.add(cp); const v = rbox(P.R * 0.9, P.R * 0.06, P.R * 0.6, 0.01, def.cap); v.position.set(0, P.R * 0.55, P.R * 0.85); v.rotation.x = 0.25; head.add(v); }
-    // arms
-    const ua = (def.armLen ?? 0.24) * s, fa = (def.foreLen ?? 0.22) * s, ar = 0.058 * s;
-    const sw = (def.shoulderW ?? 0.205) * s;
+    // arms: joint groups (skeleton) + one smooth sleeve tube from shoulder to wrist
+    const ua = (def.armLen ?? 0.24) * s, fa = (def.foreLen ?? 0.22) * s, ar = 0.056 * s;
+    const sw = (def.shoulderW ?? (def.outfit === 'dress' ? 0.215 : 0.245)) * s;
     this.arms = {};
+    const sleeve = c.sleeve || c.top;
     for (const [k, sx] of [['L', 1], ['R', -1]]) {
-      const sh = new THREE.Group(); sh.position.set(sx * sw, P.torsoH * 0.84, 0); spine.add(sh);
-      const up = capsule(ar, ua, c.sleeve || c.top, 1, 14); up.position.y = -ua / 2; sh.add(up);
-      const shBall = ball(ar * 1.15, c.sleeve || c.top, 0.9, 16); sh.add(shBall);
+      const sh = new THREE.Group(); sh.position.set(sx * sw, P.torsoH * 0.83, 0); spine.add(sh);
       const el = new THREE.Group(); el.position.y = -ua; sh.add(el);
-      const fo = capsule(ar * 0.92, fa, c.sleeve || c.top, 1, 14); fo.position.y = -fa / 2; el.add(fo);
-      if (def.cuffs) { const cf = inked(new THREE.CylinderGeometry(ar * 1.0, ar * 1.0, 0.04 * s, 14), toon(def.cuffs)); cf.position.y = -fa + 0.01; el.add(cf); }
-      const wr = new THREE.Group(); wr.position.y = -fa - 0.02 * s; el.add(wr);
-      const hand = makeHand(sx, s * (def.handScale ?? 1.15), def.nails);
+      const wr = new THREE.Group(); wr.position.y = -fa - 0.012 * s; el.add(wr);
+      let bands = def.shortSleeve ? [[0, sleeve], [0.3, c.skin || '#f6eee6']] : [[0, sleeve]];
+      if (!def.shortSleeve && c.armBand) bands.push([0.2, c.armBand], [0.27, sleeve]);
+      if (!def.shortSleeve && c.cuff) bands.push([0.9, c.cuff]);
+      const limb = new SoftLimb({ r: [ar * 1.12, ar * 0.95, ar * 0.86], bulge: [ar * 0.08, ar * 0.05], bands, color: sleeve, width: 1.0 });
+      spine.add(limb.group);
+      const hand = makeHand(sx, s * (def.handScale ?? 1.12), def.nails);
       wr.add(hand);
-      this.arms[k] = { sh, el, wr, hand, sx };
+      this.arms[k] = { sh, el, wr, hand, sx, limb };
     }
     // legs
-    const th = P.legLen * 0.5 - 0.02 * s, sn = P.legLen * 0.5 - 0.05 * s, lr = (def.legR ?? 0.07) * s;
+    const th = P.legLen * 0.5 - 0.02 * s, sn = P.legLen * 0.5 - 0.05 * s, lr = (def.legR ?? 0.068) * s;
+    this.lg = { L1: th, L2: sn + 0.03 * s };
     this.legs = {};
+    const legCol = c.legs || c.pants;
     for (const [k, sx] of [['L', 1], ['R', -1]]) {
       const hp = new THREE.Group(); hp.position.set(sx * 0.095 * s, 0, 0); hips.add(hp);
-      const tg = capsule(lr, th, c.legs || c.pants, 1, 14); tg.position.y = -th / 2; hp.add(tg);
       const kn = new THREE.Group(); kn.position.y = -th; hp.add(kn);
-      const sg = capsule(lr * 0.9, sn, c.legs || c.pants, 1, 14); sg.position.y = -sn / 2; kn.add(sg);
       const an = new THREE.Group(); an.position.y = -sn - 0.03 * s; kn.add(an);
+      const bands = def.shorts ? [[0, legCol], [0.32, c.skin || '#f6eee6']] : (c.sock ? [[0, legCol], [0.93, c.sock]] : [[0, legCol]]);
+      const limb = new SoftLimb({ r: [lr * 1.08, lr * 0.9, lr * (def.bottom === 'skirt' || def.heels ? 0.62 : 0.92)], bulge: [lr * 0.06, lr * 0.05], bands, color: legCol, width: 1.0 });
+      hips.add(limb.group);
       let shoe;
       if (def.heels) {
         shoe = new THREE.Group();
@@ -322,50 +481,91 @@ export class Char {
       } else {
         shoe = new THREE.Group();
         const f = rbox(0.12 * s, 0.075 * s, 0.22 * s, 0.035 * s, c.shoes || '#ffffff', 1); f.position.set(0, -0.015 * s, 0.04 * s); shoe.add(f);
-        const sole = rbox(0.125 * s, 0.022 * s, 0.225 * s, 0.01 * s, c.sole || '#3a2f4a', 0.6); sole.position.set(0, -0.05 * s, 0.04 * s); shoe.add(sole);
+        const toe = ball(0.06 * s, c.shoes || '#ffffff', 0.9, 16); toe.scale.set(1, 0.62, 0.9); toe.position.set(0, -0.022 * s, 0.11 * s); shoe.add(toe);
+        const sole = rbox(0.128 * s, 0.024 * s, 0.235 * s, 0.01 * s, c.sole || '#3a2f4a', 0.6); sole.position.set(0, -0.052 * s, 0.045 * s); shoe.add(sole);
+        if (c.lace) { const l = rbox(0.06 * s, 0.012 * s, 0.06 * s, 0.005 * s, c.lace, 0.5); l.position.set(0, 0.024 * s, 0.07 * s); l.rotation.x = 0.25; shoe.add(l); }
       }
       an.add(shoe);
-      this.legs[k] = { hp, kn, an, sx };
+      this.legs[k] = { hp, kn, an, sx, limb };
     }
     this.root = root; this.hips = hips; this.spine = spine; this.neck = neck; this.head = head;
     this.seed = (def.id || 'x').split('').reduce((a, ch) => a + ch.charCodeAt(0), 0);
     root.traverse(o => { if (o.isMesh) { o.frustumCulled = false; } });
+    this._a = _v(); this._b = _v(); this._c = _v(); this._m = new THREE.Matrix4();
+    setCharMode(false);
+    this.update({ t: 0 });
   }
 
-  // state: {pose, pose2, blend, expr, look, talk, walk, t, over, headAdd:[nod,turn,tilt], noIdle}
+  // state: {pose, pose2, blend, expr, look, talk, walk, walkDist, stride, t, over, headAdd:[nod,turn,tilt], noIdle}
   update(st) {
-    const t = st.t || 0, sd = this.seed;
+    const t = st.t || 0, sd = this.seed, P = this.P, s = this.s;
     let p = typeof st.pose === 'object' ? st.pose : (POSES[st.pose] || POSES.idle);
     if (st.pose2) p = blendPose(p, typeof st.pose2 === 'object' ? st.pose2 : POSES[st.pose2], st.blend ?? 1);
     const g = (k, i, d) => poseVal(p, k, i, d);
     const idle = st.noIdle ? 0 : 1;
     const br = Math.sin(t * 2.2 + sd) * idle;
-    // walk cycle
-    const wk = st.walk || 0, ph = (st.walkPhase ?? t * 7.5);
-    const sw = Math.sin(ph) * wk, swc = Math.cos(ph) * wk;
+    const wk = Math.max(0, Math.min(1.6, st.walk || 0)), w = Math.min(1, wk);
     const hipDrop = g('hipDrop', 0, 0);
-    this.hips.position.y = this.P.legLen * (1 - hipDrop * 0.47) + Math.abs(swc) * 0.03 * wk + br * 0.004;
-    if (hipDrop > 0.5) this.hips.position.y = this.P.legLen * 0.53 + (st.seatH ?? 0);
-    this.spine.rotation.set((g('lean', 0, 0) + br * 0.8 + wk * 4) * D2R, (g('twist', 0, 0) + sw * 6) * D2R, (g('side', 0, 0) + Math.sin(t * 0.9 + sd) * 1.2 * idle) * D2R);
+    const seated = hipDrop > 0.5;
+    // ---------- gait (planted feet: phase follows distance travelled)
+    const stride = st.stride || 1.25 * P.legLen;
+    const cyc = (st.walkDist ?? t * 1.2) / stride + 0.13;
+    const pL = ((cyc % 1) + 1) % 1, pR = (pL + 0.5) % 1;
+    const duty = 0.58, S = duty * stride, { L1, L2 } = this.lg;
+    const Lmax = 0.985 * (L1 + L2), H0 = L1 + L2;
+    const worst = H0 - Math.sqrt(Math.max(Lmax * Lmax - (S / 2) * (S / 2), 1e-6));
+    const bob = Math.min(0.028 * s, Math.max(0.008 * s, 0.4 * worst)), drop = Math.max(0, worst - bob) + 0.004 * s;
+    const hipsWalk = -(drop + bob * (0.5 + 0.5 * Math.cos(4 * Math.PI * (pL - 0.04))));
+    let hipsY = P.legLen * (1 - hipDrop * 0.47) + br * 0.004;
+    if (seated) hipsY = P.legLen * 0.53 + (st.seatH ?? 0);
+    if (w > 0 && !seated) hipsY += hipsWalk * w;
+    this.hips.position.y = hipsY;
+    const twH = -4 * Math.cos(2 * Math.PI * pL) * w, chestW = 4 * Math.cos(2 * Math.PI * pL) * w;
+    this.hips.rotation.set(0, twH * D2R, 2.0 * Math.sin(2 * Math.PI * pL) * w * D2R);
+    const lean = g('lean', 0, 0) + br * 0.8 + 4 * w * Math.min(1.4, wk);
+    this.spine.rotation.set(lean * D2R, (g('twist', 0, 0) + chestW - twH) * D2R, (g('side', 0, 0) + Math.sin(t * 0.9 + sd) * 1.2 * idle - 1.6 * Math.sin(2 * Math.PI * pL) * w) * D2R);
     const hd = p.head || [0, 0, 0], ha = st.headAdd || [0, 0, 0];
-    this.head.rotation.set((hd[0] + ha[0] + Math.sin(t * 1.3 + sd * 2) * 1.5 * idle) * D2R, (hd[1] + ha[1] + Math.sin(t * 0.7 + sd) * 3 * idle) * D2R, (hd[2] + ha[2] + Math.sin(t * 1.1 + sd * 3) * 1.5 * idle) * D2R, 'YXZ');
+    const nod = 1.6 * Math.cos(4 * Math.PI * (pL - 0.08)) * w;
+    this.head.rotation.set((hd[0] + ha[0] + Math.sin(t * 1.3 + sd * 2) * 1.5 * idle - lean * 0.35 * w - nod) * D2R, (hd[1] + ha[1] + Math.sin(t * 0.7 + sd) * 3 * idle - chestW * 0.6) * D2R, (hd[2] + ha[2] + Math.sin(t * 1.1 + sd * 3) * 1.5 * idle) * D2R, 'YXZ');
+    // ---------- arms
+    const Asw = 17 * Math.min(1.5, wk);
     for (const k of ['L', 'R']) {
-      const a = this.arms[k], arr = p['arm' + k] || [4, 9, 0, 12, 0];
-      const swing = (k === 'L' ? -1 : 1) * sw * 28;
+      const a = this.arms[k], arr = p['arm' + k] || POSES.idle['arm' + k];
+      const ph = k === 'L' ? pL : pR;
+      const idleish = arr[0] < 35 && arr[0] > -15 && arr[3] < 70 && Math.abs(arr[1]) < 24;
+      const swing = idleish && !seated ? -Asw * Math.cos(2 * Math.PI * (ph - 0.04)) * w : 0;
       const sway = Math.sin(t * 1.6 + sd + (k === 'L' ? 0 : 1.7)) * 2.2 * idle;
-      a.sh.order = 'XYZ';
-      a.sh.rotation.set(-(arr[0] + swing + sway) * D2R, (arr[2] || 0) * a.sx * D2R * 0 + (arr[2] || 0) * D2R * (k === 'L' ? 1 : -1), a.sx * (arr[1] + br * 0.6) * D2R);
-      a.el.rotation.set(-(arr[3] + Math.abs(swing) * 0.4) * D2R, 0, 0);
+      a.sh.rotation.set(-(arr[0] + swing + sway) * D2R, (arr[2] || 0) * D2R * (k === 'L' ? 1 : -1), a.sx * (arr[1] + br * 0.6 + (idleish ? 2 * w : 0)) * D2R, 'XZY');
+      a.el.rotation.set(-(arr[3] + (idleish ? (8 + 14 * Math.max(0, swing) / Math.max(Asw, 1e-3)) * w : 0)) * D2R, 0, 0);
       a.wr.rotation.set(-(arr[4] || 0) * D2R, 0, 0);
       setHand(a.hand, p['hand' + k] ?? 0.28);
     }
+    // ---------- legs: pose angles blended with 2-bone IK walk
     for (const k of ['L', 'R']) {
       const l = this.legs[k], arr = p['leg' + k] || [0, 4, 0];
-      const s2 = (k === 'L' ? 1 : -1) * sw * 30;
-      const kneeW = wk ? Math.max(0, (k === 'L' ? -1 : 1) * Math.cos(ph) * 1) * 38 * wk : 0;
-      l.hp.rotation.set(-(arr[0] + s2) * D2R, 0, l.sx * arr[1] * D2R);
-      l.kn.rotation.set((arr[2] + kneeW) * D2R, 0, 0);
-      l.an.rotation.set(-(arr[2] - arr[0]) * D2R * (hipDrop > 0.5 ? 0.0 : 0) , 0, 0);
+      let th = arr[0] * D2R, kn = arr[2] * D2R, an = 0, out = arr[1];
+      if (w > 0 && !seated) {
+        const ph = k === 'L' ? pL : pR;
+        let fwd, lz, toe;
+        const heel = 9 * D2R, toeDrag = 14 * D2R, lift = 0.075 * P.legLen, peel = 0.035 * s;
+        if (ph < duty) { const q = ph / duty; fwd = (S / 2) * (1 - 2 * q); const kk = sstep((q - 0.78) / 0.22); toe = -heel * (1 - sstep(q / 0.18)) + toeDrag * kk; lz = peel * kk; }
+        else { const q = (ph - duty) / (1 - duty), e = sstep(q); fwd = (S / 2) * (-1 + 2 * e); lz = lift * Math.pow(Math.sin(Math.PI * q), 1.2) + peel * (1 - sstep(q / 0.3)); toe = toeDrag * (1 - sstep(q / 0.55)) - heel * sstep((q - 0.6) / 0.4); }
+        const ankleY0 = P.legLen - L1 - L2;
+        const ty = ankleY0 + lz - hipsY, tz = fwd;
+        let dd = Math.hypot(ty, tz); dd = Math.min(Math.max(dd, Math.abs(L1 - L2) + 1e-4), (L1 + L2) * 0.9995);
+        const phi = Math.atan2(tz, -ty);
+        const cc = (L1 * L1 + dd * dd - L2 * L2) / (2 * L1 * dd);
+        const thA = phi + Math.acos(Math.max(-1, Math.min(1, cc)));
+        const kz = L1 * Math.sin(thA), ky = -L1 * Math.cos(thA);
+        const shA = Math.atan2(tz - kz, -(ty - ky));
+        const knB = thA - shA;
+        th = th + (thA - th) * w; kn = kn + (knB - kn) * w; an = (toe + shA) * w; out = out + (1.5 - out) * w;
+      } else if (!seated) {
+        an = -(th - kn) * 0; // feet keep the pose
+      }
+      l.hp.rotation.set(-th, -this.hips.rotation.y, l.sx * out * D2R);
+      l.kn.rotation.set(kn, 0, 0);
+      l.an.rotation.set(an, 0, 0);
     }
     // conversational gestures driven by a smoothed talk level
     const tl = st.tl || 0;
@@ -375,22 +575,22 @@ export class Char {
       this.head.rotation.z += g2 * 3.2 * tl * D2R;
       this.spine.rotation.x += (2.0 + g1 * 1.5) * tl * D2R;
       this.spine.rotation.y += g2 * 2.5 * tl * D2R;
-      const seated = hipDrop > 0.5;
       for (const k of ['L', 'R']) {
-        const arr = p['arm' + k] || [4, 9, 0, 12, 0];
+        const arr = p['arm' + k] || POSES.idle['arm' + k];
         const idleish = arr[0] < 30 && arr[0] > -10 && arr[3] < 60 && Math.abs(arr[1]) < 20 && !(p['hand' + k] > 0.6);
-        if (!idleish || wk > 0.05) continue;
+        if (!idleish || w > 0.05) continue;
         const a = this.arms[k];
         const main = ((sd % 2) === 0) === (k === 'R');
-        const amp = (main ? 1 : 0.45) * tl * (seated ? 0.55 : 1) * (st.gest ?? 1);
+        const amp = (main ? 1 : 0.4) * tl * (seated ? 0.55 : 1) * (st.gest ?? 1);
         const beat = 0.5 + 0.5 * Math.sin(t * (main ? 3.3 : 2.6) + sd + (k === 'L' ? 2.1 : 0));
-        a.sh.rotation.x += -(20 + 18 * beat) * amp * D2R;
-        a.sh.rotation.z += a.sx * (5 + 9 * beat) * amp * D2R;
-        a.el.rotation.x += -(40 + 34 * beat) * amp * D2R;
+        a.sh.rotation.x += -(18 + 16 * beat) * amp * D2R;
+        a.sh.rotation.z += a.sx * (4 + 6 * beat) * amp * D2R;
+        a.el.rotation.x += -(38 + 30 * beat) * amp * D2R;
         a.wr.rotation.x += -(10 * beat) * amp * D2R;
         setHand(a.hand, Math.max(0.05, (p['hand' + k] ?? 0.28) - 0.22 * amp));
       }
     }
+    this.updateLimbs();
     // blink (deterministic)
     let blink = 0;
     const period = 3.1 + (sd % 7) * 0.31, ph2 = ((t + sd * 0.37) % period);
@@ -398,12 +598,32 @@ export class Char {
     if (st.blink !== undefined) blink = st.blink;
     this.face.draw({ expr: st.expr || this.def.expr || 'deadpan', look: st.look || [0, 0], talk: st.talk || 0, blink, over: st.over });
   }
+  // rebuild the sleeve / trouser tubes from the joint groups (all in spine / hips space)
+  updateLimbs() {
+    const A = this._a, B = this._b, C = this._c, M = this._m;
+    for (const k of ['L', 'R']) {
+      const a = this.arms[k];
+      a.sh.updateMatrix(); a.el.updateMatrix(); a.wr.updateMatrix();
+      A.copy(a.sh.position);
+      B.set(0, 0, 0).applyMatrix4(a.el.matrix).applyMatrix4(a.sh.matrix);
+      C.set(0, 0.012 * this.s, 0).applyMatrix4(a.wr.matrix).applyMatrix4(a.el.matrix).applyMatrix4(a.sh.matrix);
+      a.limb.update(A, B, C);
+      const l = this.legs[k];
+      l.hp.updateMatrix(); l.kn.updateMatrix(); l.an.updateMatrix();
+      A.copy(l.hp.position);
+      B.set(0, 0, 0).applyMatrix4(l.kn.matrix).applyMatrix4(l.hp.matrix);
+      C.set(0, 0.0, 0).applyMatrix4(l.an.matrix).applyMatrix4(l.kn.matrix).applyMatrix4(l.hp.matrix);
+      l.limb.update(A, B, C);
+    }
+  }
   attach(obj, side = 'R') { this.arms[side].hand.add(obj); obj.position.set(0, -0.08 * this.s, 0.0); return obj; }
 }
+function sstep(x) { x = Math.max(0, Math.min(1, x)); return x * x * (3 - 2 * x); }
 
 // ---------- cat ----------
 export class Cat {
   constructor(o = {}) {
+    setCharMode(true);
     const col = o.col || '#f0a040', dog = !!o.dog;
     const root = new THREE.Group();
     const body = capsule(0.11, 0.22, col, 1, 16); body.rotation.z = Math.PI / 2; body.position.y = 0.16; root.add(body);
@@ -423,6 +643,7 @@ export class Cat {
     const tail = inked(new THREE.TubeGeometry(new THREE.CatmullRomCurve3(dog ? [new THREE.Vector3(-0.22, 0.18, 0), new THREE.Vector3(-0.3, 0.26, 0), new THREE.Vector3(-0.34, 0.34, 0.02)] : [new THREE.Vector3(-0.22, 0.18, 0), new THREE.Vector3(-0.34, 0.26, 0), new THREE.Vector3(-0.36, 0.42, 0.04), new THREE.Vector3(-0.3, 0.5, 0.08)]), 20, 0.022, 8), toon(col));
     root.add(tail);
     this.root = root; this.head = head; this.face = face; this.tail = tail;
+    setCharMode(false);
   }
   update(st) {
     const t = st.t || 0;
