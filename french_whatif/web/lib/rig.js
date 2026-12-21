@@ -86,7 +86,7 @@ function makeHand(side, s, nails) {
     const j2 = new THREE.Group(); j2.position.y = -0.045 * s; base.add(j2);
     const seg2 = capsule(0.018 * s, 0.03 * s, GLOVE, 0.75, 10);
     seg2.position.y = -0.018 * s; j2.add(seg2);
-    if (nails) { const n = new THREE.Mesh(new THREE.SphereGeometry(0.012 * s, 8, 6), toon('#d0203a')); n.position.set(-side * 0.008 * s, -0.04 * s, 0); j2.add(n); }
+    if (nails) { const n = new THREE.Mesh(new THREE.SphereGeometry(0.012 * s, 8, 6), toon('#d0203a')); n.position.set(side * 0.009 * s, -0.04 * s, 0); j2.add(n); }
     g.add(base);
     fingers.push([base, j2]);
   }
@@ -104,10 +104,11 @@ function setHand(h, curl) {
   const point = curl === 'point';
   fingers.forEach(([b, j], i) => {
     let c = point ? (i === 0 ? 0 : 1) : curl;
-    b.rotation.z = side * c * 1.5;
-    j.rotation.z = side * c * 1.7;
+    // fingers fold toward the palm, which faces the body at rest (thumb forward)
+    b.rotation.z = -side * c * 1.35;
+    j.rotation.z = -side * c * 1.55;
   });
-  thumb.rotation.z = side * (point ? 0.9 : (typeof curl === 'number' ? curl : 0.5) * 0.9);
+  thumb.rotation.z = -side * (point ? 0.9 : (typeof curl === 'number' ? curl : 0.5) * 0.8);
 }
 
 // ---------- hair ----------

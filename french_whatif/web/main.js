@@ -36,7 +36,7 @@ const ambient = new THREE.AmbientLight('#ffffff', 0.15); scene.add(ambient);
 const sets = {};
 for (const [k, f] of Object.entries(SETS)) { const g = f(); g.visible = false; scene.add(g); sets[k] = g; }
 // set grade: deeper, richer, warmer backgrounds so the characters carry the frame (reference: dark warm sets, saturated accents)
-const GRADE = { l: +(Q.get('gl') ?? 0.6), s: +(Q.get('gs') ?? 1.12), tex: +(Q.get('gt') ?? 0.5), basic: +(Q.get('gb') ?? 0.8) };
+const GRADE = { l: +(Q.get('gl') ?? 0.52), s: +(Q.get('gs') ?? 1.12), tex: +(Q.get('gt') ?? 0.42), basic: +(Q.get('gb') ?? 0.8) };
 const graded = new WeakSet(), _hsl = {};
 function gradeColor(c) {
   c.getHSL(_hsl);

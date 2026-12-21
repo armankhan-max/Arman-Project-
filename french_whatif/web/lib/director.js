@@ -81,12 +81,46 @@ export class Director {
     c.filter = `saturate(${LK.sat}) contrast(${LK.con})`;
     c.drawImage(E.renderer.domElement, 0, 0);
     c.filter = 'none';
+    this.spot(c, s);
     if (LK.warm > 0) { c.save(); c.globalCompositeOperation = 'soft-light'; c.fillStyle = `rgba(255,190,130,${LK.warm * 3})`; c.fillRect(0, 0, E.W, E.H); c.restore(); }
     vignette(c, E.W, E.H, s.vig ?? LK.vig);
     if (s.tint) { const tn = typeof s.tint === 'function' ? s.tint(u, t) : s.tint; if (tn) { c.fillStyle = tn; c.fillRect(0, 0, E.W, E.H); } }
     const proj = (name) => { const ch = E.cast[name]; if (!ch || !ch.root.visible) return null; ch.head.getWorldPosition(this.tmp); this.tmp.y += ch.P.R * 1.25; this.tmp.project(E.camera); if (this.tmp.z > 1) return null; return [(this.tmp.x + 1) / 2 * E.W, (1 - this.tmp.y) / 2 * E.H]; };
     if (t >= this.tags[0] && t < this.tags[1] && s.tags !== false && !s.split) this.drawTags(c, proj, t);
     drawUI(c, this.ui, t, E.W, E.H, proj);
+  }
+  // focus: the set falls off into soft shadow, with a soft pool of light around every character on screen
+  spot(c, s) {
+    const E = this.E, A = s.spot ?? E.LOOK.spot;
+    if (!(A > 0) || s.split) return;
+    const W = E.W, H = E.H, cam = E.camera;
+    if (!this.spotC) { this.spotC = document.createElement('canvas'); this.spotC.width = W; this.spotC.height = H; this.spotX = this.spotC.getContext('2d'); this._sv = new THREE.Vector3(); }
+    const x = this.spotX, v = this._sv;
+    x.globalCompositeOperation = 'source-over'; x.clearRect(0, 0, W, H);
+    x.fillStyle = `rgba(9,6,15,${A})`; x.fillRect(0, 0, W, H);
+    x.globalCompositeOperation = 'destination-out';
+    const list = [];
+    for (const ch of Object.values(E.cast)) if (ch.root.visible && ch.head) list.push([ch, 1]);
+    for (const xs of Object.values(E.extras || {})) for (const ch of xs) if (ch.root.visible) list.push([ch, 0.5]);
+    let n = 0;
+    for (const [ch, k] of list) {
+      const R = ch.P ? ch.P.R : 0.2;
+      ch.head.getWorldPosition(v); v.project(cam);
+      if (v.z > 1 || v.z < -1) continue;
+      const hx = (v.x + 1) / 2 * W, hy = (1 - v.y) / 2 * H;
+      let x0 = hx, x1 = hx, y0 = hy, y1 = hy;
+      const pts = [ch.hips]; if (ch.legs) pts.push(ch.legs.L.an, ch.legs.R.an); if (ch.arms) pts.push(ch.arms.L.wr, ch.arms.R.wr);
+      for (const o of pts) { if (!o) continue; o.getWorldPosition(v); v.project(cam); if (v.z > 1) continue; const px = (v.x + 1) / 2 * W, py = (1 - v.y) / 2 * H; x0 = Math.min(x0, px); x1 = Math.max(x1, px); y0 = Math.min(y0, py); y1 = Math.max(y1, py); }
+      ch.head.getWorldPosition(v); v.y += R; v.project(cam); const rpx = Math.min(H * 2, Math.abs((1 - v.y) / 2 * H - hy)) + 8;
+      y0 = Math.min(y0, hy - rpx * 1.3);
+      const cx = (x0 + x1) / 2, cy = (y0 + y1) / 2, rx = (x1 - x0) / 2 * 1.3 + rpx * 1.6, ry = (y1 - y0) / 2 * 1.25 + rpx * 1.3;
+      if (cx + rx < 0 || cx - rx > W || cy + ry < 0 || cy - ry > H) continue;
+      x.save(); x.translate(cx, cy); x.scale(rx / ry, 1);
+      const g = x.createRadialGradient(0, 0, ry * 0.42, 0, 0, ry);
+      g.addColorStop(0, `rgba(0,0,0,${k})`); g.addColorStop(1, 'rgba(0,0,0,0)');
+      x.fillStyle = g; x.beginPath(); x.arc(0, 0, ry, 0, Math.PI * 2); x.fill(); x.restore(); n++;
+    }
+    if (n) c.drawImage(this.spotC, 0, 0);
   }
   drawTags(c, proj, t) {
     const age = t - this.tags[0];

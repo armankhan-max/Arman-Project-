@@ -46,6 +46,27 @@ export function runCheck(E, names = ['toi', 'maman']) {
       for (let k = 0; k < pa.count; k += 2) { v.fromBufferAttribute(pa, k).applyMatrix4(mm.matrixWorld); cnt++; if (!inside(v, shell)) outc++; }
       det.push([i, mm.geometry.type.replace('Geometry', ''), +(outc / cnt).toFixed(2)]);
     });
+    // hands: which way do fingers curl and where is the palm facing, relative to the body midline
+    const hands = {};
+    for (const pk of Object.keys(POSES)) {
+      ch.update({ t: 0, pose: pk, noIdle: true, expr: 'deadpan' }); ch.root.updateMatrixWorld(true);
+      const hr = {};
+      for (const k of ['L', 'R']) {
+        const h = ch.arms[k].hand, { fingers, thumb } = h.userData;
+        const pc = new THREE.Vector3(); h.children[0].getWorldPosition(pc);
+        const tips = fingers.map(([b, j]) => { const v = new THREE.Vector3(0, -0.035 * ch.s, 0); j.localToWorld(v); return v; });
+        const bases = fingers.map(([b]) => b.getWorldPosition(new THREE.Vector3()));
+        const tt = new THREE.Vector3(0, -0.05 * ch.s, 0); thumb.localToWorld(tt);
+        const curl = tips.map((v, i) => +(v.clone().sub(bases[i]).x * Math.sign(pc.x)).toFixed(3));
+        // palm normal ~ average (tip - base) cross finger-row direction
+        const row = bases[2].clone().sub(bases[0]).normalize(), down = tips[1].clone().sub(bases[1]).normalize();
+        const minGap = Math.min(tips[0].distanceTo(tips[1]), tips[1].distanceTo(tips[2]));
+        const pin = [pc, ...tips, tt].filter(v => inside(v, body)).length;
+        hr[k] = { inBody: pin, palmX: +pc.x.toFixed(3), curlOut: curl, thumbFromPalm: tt.clone().sub(pc).toArray().map(v => +v.toFixed(3)), row: row.toArray().map(v => +v.toFixed(2)), down: down.toArray().map(v => +v.toFixed(2)), minTipGap: +minGap.toFixed(3) };
+      }
+      hands[pk] = hr;
+    }
+    out.hands = out.hands || {}; out.hands[n] = hands;
     out.parts = out.parts || {}; out.parts[n] = { head: parts, outfitVisibleFrac: det };
     // walk: stance foot slide + ground + knee
     const LL = ch.P.legLen, S0 = 1.45 * LL, v = 0.9, fps = 25;
