@@ -1,7 +1,7 @@
 // Toon look: 3-step ramp shading + inverted-hull ink outline (screen-constant width).
 import * as THREE from 'three';
 
-export const INK = new THREE.Color('#2a1838');
+export const INK = new THREE.Color('#302220');
 
 let ramp = null;
 export function gradientMap() {
@@ -15,8 +15,8 @@ export function gradientMap() {
 
 const QS = new URLSearchParams(typeof location !== 'undefined' ? location.search : '');
 export const LOOK = {
-  eis: +(QS.get('eis') ?? 0.45), tm: QS.get('tm') ?? 'aces', exp: +(QS.get('exp') ?? 0.86), hs: +(QS.get('hs') ?? 0.42), ss: +(QS.get('ss') ?? 0.95),
-  sat: +(QS.get('sat') ?? 1.14), con: +(QS.get('con') ?? 1.07), warm: +(QS.get('warm') ?? 0.06), env: +(QS.get('env') ?? 0.22), vig: +(QS.get('vig') ?? 0.32), spot: +(QS.get('spot') ?? 0.6),
+  eis: +(QS.get('eis') ?? 0.45), tm: QS.get('tm') ?? 'aces', exp: +(QS.get('exp') ?? 0.8), hs: +(QS.get('hs') ?? 0.52), ss: +(QS.get('ss') ?? 1.1),
+  sat: +(QS.get('sat') ?? 1.45), con: +(QS.get('con') ?? 1.02), warm: +(QS.get('warm') ?? 0), env: +(QS.get('env') ?? 0.22), vig: +(QS.get('vig') ?? 0.1), spot: +(QS.get('spot') ?? 0.2), bri: +(QS.get('bri') ?? 1), lift: +(QS.get('lift') ?? 0.34), cream: +(QS.get('cream') ?? 0.25),
 };
 const matCache = new Map();
 // ---- character look: own camera-relative key, lavender shadow step, cream rim crescent (independent of the set lights)
@@ -87,7 +87,7 @@ export function outlineMat(width = 1.0, color = INK) {
   const key = width + ':' + color.getHexString();
   if (outlineMats.has(key)) return outlineMats.get(key);
   const m = new THREE.ShaderMaterial({
-    uniforms: { uW: { value: 0.0042 * width }, uC: { value: color.clone() }, uAspect: { value: 16 / 9 } },
+    uniforms: { uW: { value: 0.0032 * width }, uC: { value: color.clone() }, uAspect: { value: 16 / 9 } },
     vertexShader: `
       uniform float uW; uniform float uAspect;
       void main(){

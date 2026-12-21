@@ -277,6 +277,6 @@ const R = {
 
 export function vignette(c, W, H, strength = 0.38) {
   const g = c.createRadialGradient(W / 2, H / 2, H * 0.45, W / 2, H / 2, H * 1.05);
-  g.addColorStop(0, 'rgba(20,10,30,0)'); g.addColorStop(1, `rgba(20,10,30,${strength})`);
+  g.addColorStop(0, 'rgba(36,34,66,0)'); g.addColorStop(1, `rgba(36,34,66,${strength})`);
   c.fillStyle = g; c.fillRect(0, 0, W, H);
 }

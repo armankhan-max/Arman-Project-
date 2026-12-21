@@ -2,7 +2,7 @@
 import * as THREE from 'three';
 import { toon } from './toon.js';
 
-const INK = '#2a1838';
+const INK = '#302220';
 const SZ = 512;
 
 export const EXPR = {
