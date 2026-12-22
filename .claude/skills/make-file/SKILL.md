@@ -11,10 +11,11 @@ end to end and push the final MP4. Reference result: `us_strike_iran/` (video + 
 The user's own style references were two "Special File" videos (Pickaxe Mountain, Dimona).
 
 ## User's hard rules (never break)
-1. **NO TEXT IN CHAT.** The user writes in Hindi/Hinglish. Don't narrate, summarise or ask questions.
-   If a "say what you're doing" reminder appears, answer with at most 6–8 Hinglish words
-   (e.g. "Render chal raha hai."). When the video is pushed, write 2–4 short Hinglish lines only
-   (where the file is). If they ask for the file, send it with SendUserFile.
+1. **NO TEXT IN CHAT.** The user writes in Hindi/Hinglish. Start working immediately.
+   Your ONLY chat message at the start is a single "👍" (that is the "thumbs-up react"), then no
+   status, no plan, no questions. If a "say what you're doing" reminder appears, answer with at most
+   6–8 Hinglish words (e.g. "Render chal raha hai."). When the video is pushed, write 2–4 short
+   Hinglish lines only (file path in the repo). If they ask for the file, send it with SendUserFile.
 2. **No subtitles / captions burned in.** On-screen labels, tags, titles and quote cards are part
    of the style and stay; spoken words are never captioned.
 3. Research properly (WebSearch, recent dates). Every claim on screen must be sourced; say
@@ -114,3 +115,11 @@ cp .claude/skills/make-file/edl_example_us_strike_iran.py $VIDEO_WORK/tools/sf/e
     `CREDITS.md` (imagery dates + licences, DEM, Natural Earth, fonts, original music, every news source quoted),
     `README.md` (chapters with timestamps), `src/` (tools used). Commit, push to the session branch,
     then 2–4 Hinglish lines in chat.
+14. **Thumbnail + metadata (only when the user asks, or at the end as a bonus file)**:
+    big white Oswald line + red box line (max 3–4 words total), red arrow / red circle callout,
+    real Sentinel-2 / EOX imagery as background: `tools/thumb2.py` (satellite + arrow + circle),
+    `tools/thumb5.py` (night map + glow), `tools/thumb7.py OUT.jpg [PHOTO.jpg]` (Iran-style map + circular photo callout).
+    Copy one and change the text/coordinates. Never use CNN/NBC/other news photos with logos;
+    use only public-domain, own or Sentinel imagery (altering a copyrighted photo does NOT make it legal).
+    Title / description / tags: see `youtube_metadata_example.md` (chapters with timestamps, credits,
+    honest "illustrative / unconfirmed" notes, tags, 3 hashtags). Save as `<slug>/youtube_metadata.md`.
