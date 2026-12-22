@@ -1,0 +1,868 @@
+## intro
+> quote("We've knocked out their nuclear capability. And we'll do it again.", meta="15 DEC 2026 · G20 SUMMIT · DORAL, FLORIDA", kind="TRANSCRIPT", src="PRESIDENT DONALD TRUMP · CLOSING PRESS CONFERENCE", bg="blur:tehran")
+On December 15th, 2026, standing at his own golf resort in Florida, the President of the United States made a sweeping claim.
+> big("\"KNOCKED OUT\"", sub="THE PRESIDENT · ON IRAN'S NUCLEAR CAPABILITY · 15 DEC 2026", col1='orange')
+"We've knocked out their nuclear capability," he said. "And we'll do it again."
+> mapv('iran', hl=['IRN'], pins=['tehran'], caption="TEHRAN", sub="SAME DAY · 15 DEC 2026")
+Seven thousand miles away, Tehran answered within hours.
+> quote("We have begun. So the first order to break the blockade has been given to the armed forces.", meta="14–15 DEC 2026 · STATE TELEVISION", kind="IRIB", src="MOHSEN REZAEI · SECRETARY, SUPREME NATIONAL SECURITY COUNCIL")
+The secretary of Iran's Supreme National Security Council went on state television and said, "We have begun."
+> @warned quote("Mr Trump can be sure that if he attacks, we will bring him to ruin.", meta="DEC 2026 · WARNING TO WASHINGTON", kind="VIA EURONEWS", src="MOHSEN REZAEI")
+And he warned that if America attacks again, Iran would bring its president to ruin.
+> mapv('hormuz', hl=['IRN'], ships='hormuz', caption="STRAIT OF HORMUZ", sub="16–17 DEC 2026")
+Two days later, at least eight tankers were struck in the Strait of Hormuz in a single day.
+> big("THE HIGHEST", sub="SINGLE-DAY TOTAL OF THE WAR")
+The highest single-day total of the entire war.
+> night("SO WHICH IS IT?", tag="RECONSTRUCTION")
+So which is it?
+> split2('fordow', 'fordow', y1='JUNE 2025 · BEFORE', y2='JUNE 2025 · AFTER')
+Is Iran's nuclear program really destroyed, as the president says?
+> stat(440.9, "KG", label="URANIUM ENRICHED TO 60%", sub="IAEA · LAST VERIFIED COUNT · JUNE 2025", dec=1)
+Or is it simply buried, scattered, and hidden, by a country that now says it has nothing left to lose?
+> big("NOBODY", line2="CAN SEE IT", sub="UN INSPECTORS · NO ACCESS")
+Because here is the uncomfortable truth.
+The United Nations' nuclear watchdog says it cannot tell the world where Iran's most dangerous uranium is.
+> sat('pickaxe', year='2026', label='KUH-E KOLANG GAZ LA', zoom=(1.05,1.25))
+And the one mountain the president keeps naming as his next target has never been inspected.
+> @Not big("NOT ONCE.")
+Not once.
+> mapv('mideast', hl=['IRN'], arcs='region_all', caption="THREE WARS IN EIGHTEEN MONTHS", sub="JUNE 2025 – DEC 2026")
+This is the story of three wars in eighteen months, two bombing campaigns, a dead supreme leader, a closed strait, and a claim of victory that the evidence does not fully support.
+> docfile("SPECIAL FILE", "IRAN · NUCLEAR", lines=["WHAT WAS HIT", "WHAT SURVIVED", "WHAT COMES NEXT"])
+We are going to open the file and go through it piece by piece.
+What was hit. What survived. And what Tehran is threatening to do next.
+## title
+> title("DESTROYED?", "TRUMP'S IRAN CLAIM · AND TEHRAN'S ANSWER", bg='natanz')
+Destroyed? Trump's Iran claim, and Tehran's answer.
+## c1
+> chap("01", "THE CLAIM", "DORAL, FLORIDA · DECEMBER 2026")
+Chapter one. The claim.
+> mapv('us_fl', pins=['doral'], caption="TRUMP NATIONAL DORAL", sub="G20 LEADERS' SUMMIT · 14–15 DEC 2026")
+The G20 summit of 2026 was held at Trump National Doral, near Miami.
+It was supposed to be about trade.
+> quote("Maybe somebody thinks it's fine, but it's not.", meta="14 DEC 2026 · OPENING SESSION", kind="REMARKS", src="PRESIDENT TRUMP · ON A NUCLEAR-ARMED IRAN · VIA THE JERUSALEM POST")
+But in his opening remarks, the president told the leaders of the world's largest economies that the United States would never allow Iran to have a nuclear weapon.
+> quote("Maybe somebody thinks it's fine, but it's not.", meta="14 DEC 2026 · OPENING SESSION", kind="REMARKS", src="PRESIDENT TRUMP · VIA THE JERUSALEM POST")
+"Maybe somebody thinks it's fine," he said, "but it's not."
+> quote("We've knocked out their nuclear capability. And we'll do it again.", meta="15 DEC 2026 · CLOSING PRESS CONFERENCE", kind="TRANSCRIPT", src="PRESIDENT TRUMP · VIA CBN NEWS")
+The next day, at his closing press conference, he went further.
+He said America had knocked out Iran's nuclear capability, and would do it again if needed.
+> quote("In Iran we essentially won the war.", meta="15 DEC 2026 · CLOSING PRESS CONFERENCE", kind="TRANSCRIPT", src="PRESIDENT TRUMP")
+He said that in Iran, America had essentially won the war.
+> quote("They're never going to have a nuclear weapon.", meta="15 DEC 2026", kind="TRANSCRIPT", src="PRESIDENT TRUMP")
+He said Iran would never have a nuclear weapon.
+> sat('pickaxe', year='2026', label='PICKAXE MOUNTAIN', sublabel='KUH-E KOLANG GAZ LA', zoom=(1.0,1.2))
+And then he named a target.
+> quote("I will hit Pickaxe Mountain.", meta="15 DEC 2026 · CLOSING PRESS CONFERENCE", kind="TRANSCRIPT", src="PRESIDENT TRUMP · AS REPORTED BY CBN AND JNS")
+"I will hit Pickaxe Mountain," he said.
+> quote("We have all sorts of cameras on every door at Pickaxe Mountain.", meta="15 DEC 2026", kind="TRANSCRIPT", src="PRESIDENT TRUMP · VIA CBN NEWS")
+He claimed the United States had cameras watching every door of that mountain.
+> quote("They can't do a damn thing about it.", meta="15 DEC 2026", kind="TRANSCRIPT", src="PRESIDENT TRUMP · VIA JNS")
+And if Iran started working there, he said, America would knock that out too, and Iran couldn't do a thing about it.
+> quote("They so badly want to reach a deal. I don't know if I'll do it, because I don't believe they're serious about it.", meta="DEC 2026 · AFTER THE G20", kind="REMARKS", src="PRESIDENT TRUMP · VIA YNET NEWS")
+On talks, he said Iran's leaders wanted a deal badly, but that he did not believe they were serious.
+> big("A CLAIM", line2="AND A THREAT", sub="IN THE SAME BREATH")
+So in one breath, there is a claim and a threat.
+> big("THE CLAIM", sub="IRAN'S NUCLEAR CAPABILITY · DESTROYED", col1='cyan')
+The claim is that Iran's nuclear capability has been destroyed.
+> big("THE THREAT", sub="A NEW STRIKE · ON A NAMED MOUNTAIN", col1='red')
+The threat is that America will strike again, at a mountain the president says he is already watching.
+> big("BOTH", line2="CAN'T BE FULLY TRUE", col2='orange')
+Those two ideas sit uneasily together.
+If the capability is gone, why is there still a target?
+> photo('trump', "DONALD TRUMP", "PRESIDENT OF THE UNITED STATES")
+To be fair to the president, he has been saying versions of this for a year and a half.
+> quote("Completely and totally obliterated.", meta="21 JUN 2025 · ADDRESS TO THE NATION", kind="WHITE HOUSE", src="PRESIDENT TRUMP · ON FORDOW, NATANZ AND ISFAHAN")
+In June 2025, after the first American strike, he said Iran's enrichment sites had been completely and totally obliterated.
+> quote("We've knocked out their nuclear. We still have to take care of, I would say one or two sites, but we can do that in 10 minutes.", meta="1 NOV 2026", kind="REMARKS", src="PRESIDENT TRUMP · VIA TBS NEWS")
+In November 2026, he said America had knocked out Iran's nuclear program, but still had one or two sites to take care of.
+"We can do that in ten minutes," he said.
+> mapv('israel', hl=['ISR'], caption="ISRAEL", sub="NEW PRIME MINISTER · SWORN IN DEC 2026")
+And there is a new player at the table.
+> photo('eisenkot', "GADI EISENKOT", "PRIME MINISTER OF ISRAEL · SINCE DEC 2026")
+On December 10th, 2026, Gadi Eisenkot, a former army chief of staff, won a confidence vote in Israel's parliament and replaced Benjamin Netanyahu as prime minister.
+> quote("Bibi was a great warrior. I believe that Gadi is a great warrior.", meta="15 DEC 2026", kind="REMARKS", src="PRESIDENT TRUMP · VIA CBN NEWS")
+Trump praised him the same week, calling him a great warrior, and the two men are expected to meet with Iran at the top of the agenda.
+> mapv('iran', hl=['IRN'], pins=['tehran'], caption="TEHRAN'S VIEW", sub="DECEMBER 2026")
+Tehran sees all of this very differently.
+> quote("Our bombs are clean.", meta="21 DEC 2026 · WEEKLY PRESS BRIEFING", kind="FOREIGN MINISTRY", src="ESMAEIL BAGHAEI · SPOKESMAN · VIA IRAN INTERNATIONAL")
+Iran's foreign ministry spokesman warned of a decisive response to any American attack on Pickaxe Mountain.
+> quote("The situation will certainly escalate in the future.", meta="21 DEC 2026", kind="FOREIGN MINISTRY", src="ESMAEIL BAGHAEI · VIA IRAN INTERNATIONAL")
+"The situation will certainly escalate in the future," he said.
+> quote("No one in Iran will kneel before the enemy.", meta="21 DEC 2026", kind="REMARKS", src="ABBAS ARAGHCHI · FOREIGN MINISTER · VIA IRAN INTERNATIONAL")
+And the foreign minister, Abbas Araghchi, said no one in Iran would kneel before the enemy.
+> sat('natanz', year='2026', label='NATANZ', zoom=(1.0,1.18))
+To understand whether the president's claim holds up, we have to go back.
+Not to this year, and not even to last year.
+> chap("02", "THE PROGRAM", "1957 – 2025")
+We have to go back to the beginning.
+## c2
+> timeline([("1957","ATOMS FOR PEACE"),("1967","TEHRAN REACTOR"),("1979","REVOLUTION")], hi=0, kicker="IRAN'S NUCLEAR PROGRAM")
+Iran's nuclear program did not start as an enemy project.
+> big("ATOMS", line2="FOR PEACE", kicker="1957 · EISENHOWER", col2='cyan', sub="CIVIL NUCLEAR COOPERATION WITH THE SHAH")
+It started with American help.
+In 1957, under President Eisenhower's Atoms for Peace program, the United States signed a civil nuclear agreement with the Shah of Iran.
+> @1967 timeline([("1957","ATOMS FOR PEACE"),("1967","TEHRAN REACTOR"),("1979","REVOLUTION")], hi=1, kicker="IRAN'S NUCLEAR PROGRAM")
+In 1967, a small American-supplied research reactor started operating in Tehran.
+> mapv('iran', hl=['IRN'], pins=['bushehr'], caption="BUSHEHR", sub="REACTOR CONSTRUCTION BEGINS · 1975")
+The Shah had grand plans, more than twenty nuclear power reactors, and West German companies began building the first one at Bushehr on the Gulf coast.
+> @1979 timeline([("1957","ATOMS FOR PEACE"),("1967","TEHRAN REACTOR"),("1979","REVOLUTION")], hi=2, kicker="IRAN'S NUCLEAR PROGRAM")
+Then came 1979.
+The revolution swept the Shah away, and the new Islamic Republic inherited a half-built reactor and a deep suspicion of the West.
+> mapv('iran_iraq', hl=['IRN','IRQ'], caption="IRAN–IRAQ WAR", sub="1980 – 1988")
+During the long war with Iraq in the 1980s, the Bushehr site was bombed repeatedly.
+> big("CHEMICAL", line2="WEAPONS", kicker="IRAN–IRAQ WAR", col2='red', sub="USED AGAINST IRANIAN SOLDIERS")
+And Iran's leaders watched Saddam Hussein use chemical weapons against their soldiers while much of the world looked away.
+> big("SELF-RELIANCE", sub="THE LESSON TEHRAN TOOK FROM THE 1980s")
+Many analysts say that was when Iran's leadership decided it could only rely on itself.
+> mapv('pak_iran', hl=['PAK','IRN'], caption="THE A.Q. KHAN NETWORK", sub="CENTRIFUGE DESIGNS · LATE 1980s")
+In the late 1980s, Iran secretly obtained centrifuge designs and parts through the black market network of the Pakistani scientist Abdul Qadeer Khan.
+> big("BLACK MARKET", sub="THE SAME NETWORK LATER SUPPLIED LIBYA AND NORTH KOREA")
+The same network later supplied Libya and North Korea.
+Iran told the inspectors nothing about it.
+> sat('natanz', year='2025', label='NATANZ', sublabel='REVEALED · AUGUST 2002', zoom=(1.0,1.15))
+For two decades, the work went on quietly.
+Then in August 2002, an Iranian opposition group held a press conference in Washington and revealed two secret sites.
+> @One mapv('iran', hl=['IRN'], pins=['natanz','arak'], caption="TWO SECRET SITES", sub="REVEALED AUGUST 2002")
+One was a heavy water plant at Arak.
+The other was a huge enrichment facility being built under the desert near the town of Natanz.
+> toon('centrifuge')
+Enrichment is the heart of this story, so it is worth understanding.
+> icons(1, label="U-238 · 99.3%", sub="NATURAL URANIUM · MOSTLY THE HEAVY ISOTOPE", kind='core', split=0)
+Natural uranium is mostly one type of atom, uranium two-thirty-eight.
+> icons(1, label="U-235 · 0.7%", sub="THE FISSILE ISOTOPE · THE ONE THAT MATTERS", kind='core')
+Less than one percent is the useful kind, uranium two-thirty-five.
+> bars("HOW ENRICHED?", "SHARE OF U-235", [("NATURAL URANIUM", 0.7, "0.7%", 'gray'), ("POWER REACTOR FUEL", 4, "3–5%", 'cyan'), ("IRAN'S STOCKPILE", 60, "60%", 'orange'), ("WEAPONS-GRADE", 90, "~90%", 'red')])
+To fuel a power reactor, you spin uranium gas in thousands of centrifuges until about three to five percent is two-thirty-five.
+> big("~90%", kicker="WEAPONS-GRADE", sub="HIGHLY ENRICHED URANIUM FOR A BOMB", col1='red')
+To make a bomb, you keep going, to around ninety percent.
+> big("SAME MACHINES", sub="CIVILIAN FUEL OR WEAPON MATERIAL")
+The catch is that it's the same machines either way.
+A country that can make reactor fuel can, with time, make bomb fuel.
+> sat('fordow', year='2025', label='FORDOW', sublabel='BUILT INSIDE A MOUNTAIN NEAR QOM', zoom=(1.0,1.2))
+In 2009, Western intelligence exposed a second enrichment plant, built deep inside a mountain near the holy city of Qom.
+> big("EXPOSED", kicker="25 SEPTEMBER 2009", sub="OBAMA · BROWN · SARKOZY · PITTSBURGH")
+It was called Fordow, and President Obama revealed it alongside the leaders of Britain and France.
+> terrain('fordow', label="FORDOW", sub="HALLS ESTIMATED 80–90 M UNDER ROCK")
+Fordow was designed for one purpose, to survive an air strike.
+Its enrichment halls sit roughly eighty to ninety meters under the rock.
+> big("STUXNET", kicker="2010", sub="A CYBER WEAPON INSIDE NATANZ")
+Then came sabotage.
+Around 2010, a computer worm later named Stuxnet was discovered.
+> toon('centrifuge')
+It had been quietly ordering Natanz's centrifuges to spin themselves apart, while showing operators that everything was normal.
+> stat(1000, "", label="CENTRIFUGES REPORTEDLY DAMAGED", sub="ESTIMATES · INSTITUTE FOR SCIENCE AND INTERNATIONAL SECURITY", prefix="~")
+By some estimates, around a thousand centrifuges were destroyed.
+It is widely reported to have been a joint American and Israeli operation, though neither government has ever confirmed it.
+> timeline([("2015","JCPOA SIGNED"),("2018","US WITHDRAWS"),("2021","60% ENRICHMENT")], hi=0, kicker="THE DEAL")
+Then came diplomacy.
+In July 2015, Iran signed a deal with the United States, Britain, France, Germany, Russia and China.
+> bars("THE 2015 DEAL", "JCPOA LIMITS", [("ENRICHMENT CAP", 3.67, "3.67%", 'cyan'), ("STOCKPILE CAP", 300, "300 KG", 'cyan')], maxv=300, sep=True)
+It capped enrichment at three point six seven percent and limited the stockpile of enriched uranium to three hundred kilograms.
+> big("INSPECTORS", line2="EVERYWHERE", sub="THE MOST INTRUSIVE REGIME EVER NEGOTIATED")
+Inspectors were given more access than anywhere else in the world.
+> @2018 timeline([("2015","JCPOA SIGNED"),("2018","US WITHDRAWS"),("2021","60% ENRICHMENT")], hi=1, kicker="THE DEAL")
+But in May 2018, in his first term, Donald Trump pulled the United States out of the deal and reimposed sanctions.
+> quote("The Iran deal is defective at its core.", meta="8 MAY 2018 · DIPLOMATIC RECEPTION ROOM", kind="WHITE HOUSE", src="PRESIDENT DONALD TRUMP")
+He called it defective at its core.
+A year later, Iran began breaking the limits, step by step.
+> sat('natanz', year='2025', label='NATANZ', sublabel='JULY 2020 · EXPLOSION', zoom=(1.12,1.32), focus=(0.48,0.42))
+In July 2020, a mysterious explosion tore through a centrifuge assembly building at Natanz.
+> photo('generic_scientist', "MOHSEN FAKHRIZADEH", "KILLED 27 NOV 2020 · NEAR TEHRAN", nophoto=True)
+In November 2020, Iran's top nuclear scientist, Mohsen Fakhrizadeh, was shot dead on a road outside Tehran.
+> sat('natanz', year='2025', label='NATANZ', sublabel='APRIL 2021 · POWER KNOCKED OUT', zoom=(1.0,1.2))
+And in April 2021, another blast knocked out power at Natanz.
+> timeline([("2015","JCPOA SIGNED"),("2018","US WITHDRAWS"),("2021","60% ENRICHMENT")], hi=2, kicker="THE DEAL")
+Iran's answer was to go further than ever before.
+That same month, it started enriching uranium to sixty percent.
+> bars("HOW ENRICHED?", "SHARE OF U-235", [("POWER REACTOR FUEL", 4, "3–5%", 'cyan'), ("IRAN · FROM APRIL 2021", 60, "60%", 'orange'), ("WEAPONS-GRADE", 90, "~90%", 'red')])
+No country without nuclear weapons had ever done that.
+And the hardest part of enrichment is the early stage.
+Going from sixty to ninety percent takes only a fraction of the time and effort.
+> sat('pickaxe', year='2021', label='KUH-E KOLANG GAZ LA', sublabel='NEW ROADS · 2021', zoom=(1.0,1.2))
+At the same time, just south of Natanz, construction crews began tunneling into a granite mountain.
+Remember that mountain.
+We will come back to it.
+> stat(440.9, "KG", label="ENRICHED TO 60%", sub="IAEA ESTIMATE · AS OF 13 JUNE 2025", dec=1)
+By the spring of 2025, the International Atomic Energy Agency estimated Iran had about four hundred and forty kilograms of uranium enriched to sixty percent.
+> icons(10, label="≈10 WEAPONS", sub="IF ENRICHED FURTHER · IAEA SIGNIFICANT-QUANTITY MATH", kind='core')
+If enriched further, that is enough for roughly ten nuclear weapons.
+> quote("We did not have any proof of a systematic effort to move into a nuclear weapon.", meta="JUNE 2025", kind="INTERVIEW", src="RAFAEL GROSSI · DIRECTOR GENERAL, IAEA")
+The agency's chief, Rafael Grossi, said there was no proof of a systematic effort to build a bomb.
+> mapv('world_iaea', hl=['IRN'], caption="IAEA BOARD OF GOVERNORS", sub="12 JUNE 2025 · NON-COMPLIANCE FINDING")
+But on June 12th, 2025, the agency's board formally found Iran in breach of its obligations for the first time in two decades.
+> night("THE NEXT MORNING", tag="13 JUNE 2025")
+The next morning, Israel attacked.
+## c3
+> chap("03", "TWELVE DAYS", "13 – 24 JUNE 2025")
+Chapter three. Twelve days.
+> mapv('israel_iran', hl=['IRN','ISR'], routes='rising_lion', caption="OPERATION RISING LION", sub="13 JUNE 2025 · ISRAEL")
+In the early hours of June 13th, 2025, Israel launched what it called Operation Rising Lion.
+> stat(200, "+", label="ISRAELI JETS", sub="FIRST NIGHT · ABOUT 100 TARGETS · IDF FIGURES")
+More than two hundred Israeli jets struck around a hundred targets in the first night alone.
+> sat('natanz', year='2025', label='NATANZ', sublabel='STRUCK · 13 JUNE 2025', zoom=(1.0,1.15))
+They hit Natanz, missile bases, air defenses, and the homes of Iran's top commanders.
+> roster([("MOHAMMAD BAGHERI","CHIEF OF STAFF, ARMED FORCES"),("HOSSEIN SALAMI","COMMANDER, IRGC"),("AMIR ALI HAJIZADEH","IRGC AEROSPACE FORCE")], title="KILLED ON THE FIRST DAY")
+The chief of Iran's armed forces, Mohammad Bagheri, was killed.
+So was the commander of the Revolutionary Guards, Hossein Salami, and the head of its missile force, Amir Ali Hajizadeh.
+> big("NUCLEAR", line2="SCIENTISTS", sub="SEVERAL KILLED IN COORDINATED STRIKES")
+Several of Iran's senior nuclear scientists were killed in their homes in coordinated strikes.
+> mapv('israel_iran', hl=['IRN','ISR'], arcs='iran_israel', caption="TRUE PROMISE III", sub="IRAN'S RESPONSE · JUNE 2025")
+Iran hit back with what it called Operation True Promise Three.
+> stat(550, "+", label="BALLISTIC MISSILES", sub="PLUS ROUGHLY 1,000 DRONES · OVER TWELVE DAYS", prefix="~")
+Over the next twelve days, it fired more than five hundred ballistic missiles and around a thousand drones at Israel.
+> mapv('israel', hl=['ISR'], pins=['telaviv','haifa','beersheba'], caption="HITS ACROSS ISRAEL", sub="TEL AVIV · HAIFA · BEERSHEBA")
+Most were intercepted, but dozens got through, hitting apartment blocks in Tel Aviv, a refinery in Haifa, and a hospital in Beersheba.
+> bars("THE HUMAN COST", "TWELVE-DAY WAR · OFFICIAL FIGURES", [("KILLED IN ISRAEL", 33, "~30", 'cyan'), ("KILLED IN IRAN", 1060, "1,000+", 'orange')], maxv=1100)
+In Israel, around thirty people were killed.
+In Iran, the government said more than a thousand.
+> big("TOO DEEP", sub="FORDOW · BEYOND THE REACH OF ISRAEL'S BOMBS")
+But Israel could not finish the job on its own.
+> terrain('fordow', label="FORDOW", sub="ONLY ONE WEAPON BUILT FOR THIS")
+Fordow was too deep for any bomb Israel had.
+Only one weapon in the world was designed for it.
+> bomb('side')
+It is called the GBU-57, the Massive Ordnance Penetrator.
+> @thirty bomb('weight')
+It weighs thirty thousand pounds.
+> bomb('xsection')
+Most of that weight is not explosive at all.
+It is a hardened steel body, built to punch through rock and concrete before it goes off.
+> mapv('us_mo', pins=['whiteman'], caption="WHITEMAN AIR FORCE BASE", sub="MISSOURI · HOME OF THE B-2")
+And only one aircraft can carry it, the B-2 stealth bomber, based at Whiteman Air Force Base in Missouri.
+> mapv('pacific', routes='decoy', tag="ROUTE ILLUSTRATIVE", caption="THE DECOY", sub="21 JUNE 2025 · B-2s HEADING WEST")
+On June 21st, 2025, a group of B-2s took off and flew west, across the Pacific, toward Guam.
+Flight trackers noticed.
+So did the world's media.
+> big("THE DECOY")
+They were the decoy.
+> mapv('atlantic', routes='midnight_hammer', tag="ROUTE ILLUSTRATIVE", caption="OPERATION MIDNIGHT HAMMER", sub="7 × B-2 · EASTBOUND")
+At the same time, seven other B-2s flew east, over the Atlantic, radios quiet, refueling in the air.
+> stat(18, " HRS", label="OUTBOUND FLIGHT", sub="ABOUT 37 HOURS ROUND TRIP · PENTAGON BRIEFING")
+They flew for about eighteen hours to reach Iran.
+> stat(125, "+", label="AIRCRAFT", sub="OPERATION MIDNIGHT HAMMER · PENTAGON")
+More than a hundred and twenty-five American aircraft took part, including fighters, tankers and surveillance planes.
+> night("2:10 AM", tag="IRAN TIME · 22 JUNE 2025")
+At ten past two in the morning, Iran time, the first bombs fell on Fordow.
+> icons(14, label="14 × GBU-57", sub="12 ON FORDOW · 2 ON NATANZ", kind='bomb', split=12)
+Fourteen Massive Ordnance Penetrators were dropped, the first ever used in combat.
+Twelve on Fordow.
+Two on Natanz.
+> terrain('fordow', shafts=True, label="DOWN THE VENTS", sub="BOMBS AIMED AT VENTILATION SHAFTS · REPORTED")
+At Fordow, the bombs were reportedly aimed down the ventilation shafts, one after another, into the same holes, to reach deeper than a single bomb could.
+> sat('natanz', year='2025', label='NATANZ', sublabel='2 × GBU-57 · 22 JUNE 2025', zoom=(1.05,1.25))
+At Natanz, the two remaining bombs were aimed at the underground enrichment halls, which Israeli strikes had already damaged days earlier.
+> mapv('gulf', hl=['IRN'], arcs='tomahawks', pins=['isfahan'], caption="ISFAHAN", sub="TOMAHAWKS FROM A US SUBMARINE")
+A U.S. submarine fired more than two dozen Tomahawk cruise missiles at the uranium conversion facility at Isfahan.
+> quote("Our B-2s went in and out and back without the world knowing at all.", meta="22 JUN 2025 · PENTAGON BRIEFING", kind="DEPARTMENT OF DEFENSE", src="PETE HEGSETH · SECRETARY OF DEFENSE")
+According to the Pentagon, Iran's fighters never took off, and its air defenses never fired a shot.
+> quote("Completely and totally obliterated.", meta="21 JUN 2025 · ADDRESS TO THE NATION", kind="WHITE HOUSE", src="PRESIDENT TRUMP")
+That night, the president addressed the nation and said Iran's key enrichment sites had been completely and totally obliterated.
+> mapv('hormuz', hl=['IRN'], caption="22 JUNE 2025", sub="IRAN'S PARLIAMENT BACKS A MOTION TO CLOSE HORMUZ")
+In Tehran, parliament backed a motion to close the Strait of Hormuz.
+But the final decision belonged to the security council, and the strait stayed open.
+For now.
+> sat('aludeid', year='2025', label='AL UDEID AIR BASE', sublabel='QATAR · LARGEST US BASE IN THE MIDDLE EAST', zoom=(1.0,1.15))
+Iran's answer came the next evening.
+> mapv('gulf', hl=['IRN','QAT'], arcs='iran_qatar', pins=['aludeid'], caption="AL UDEID", sub="23 JUNE 2025")
+It fired a salvo of missiles at Al Udeid Air Base in Qatar, the largest American base in the Middle East.
+> big("ADVANCE", line2="WARNING", sub="IRAN SIGNALLED THE ATTACK BEFOREHAND")
+But Iran had warned in advance.
+The base had been largely emptied, the missiles were intercepted, and no one was killed.
+> big("CEASEFIRE", col1='orange', sub="ANNOUNCED 23 JUNE · IN EFFECT 24 JUNE 2025")
+A few hours later, the president announced a ceasefire.
+> quote("They don't know what the f*** they're doing.", meta="24 JUN 2025 · WHITE HOUSE LAWN", kind="REMARKS", src="PRESIDENT TRUMP · ON ISRAEL AND IRAN BREAKING THE CEASEFIRE")
+When both sides kept firing the next morning, he told reporters on the White House lawn that neither of them knew what they were doing, using a word we can't repeat here.
+> big("12 DAYS", sub="13 – 24 JUNE 2025", col1='orange')
+The Twelve-Day War was over.
+> chap("", "DID IT WORK?", "THE FIRST ASSESSMENTS")
+But one question was already splitting Washington.
+Did it work?
+> doc("DEFENSE INTELLIGENCE AGENCY", "PRELIMINARY ASSESSMENT · LEAKED 24 JUNE 2025", ["Above-ground structures damaged.", "Entrances sealed, not destroyed.", "Centrifuges largely intact.", "Program set back by a few months."], hl=3, stamp="LOW CONFIDENCE")
+On June 24th, CNN and The New York Times reported on a leaked, preliminary assessment from the Defense Intelligence Agency.
+> big("A FEW", line2="MONTHS", sub="THE LEAKED DIA ESTIMATE OF THE SETBACK", col2='orange')
+It reportedly found that the strikes had sealed entrances and damaged buildings, but had set Iran's program back by only a few months.
+> quote("The nuclear program is obliterated.", meta="25 JUN 2025", kind="REMARKS", src="PETE HEGSETH · SECRETARY OF DEFENSE")
+The White House was furious.
+The Defense Secretary called the report low confidence and insisted the program had been obliterated.
+> quote("Severely damaged.", meta="25 JUN 2025 · STATEMENT", kind="CIA", src="JOHN RATCLIFFE · DIRECTOR, CIA · ON IRAN'S NUCLEAR SITES")
+The CIA director said new intelligence showed the sites were severely damaged and would take years to rebuild.
+> quote("Severe damage, but not total damage.", meta="JUNE 2025", kind="ASSESSMENT", src="RAFAEL GROSSI · DIRECTOR GENERAL, IAEA")
+And the head of the UN's nuclear watchdog said the damage was severe, but not total.
+> big("MONTHS", line2="NOT YEARS?", sub="GROSSI · IRAN COULD RESTART SOME ENRICHMENT")
+Grossi went further.
+He warned that Iran could probably restart some enrichment within months.
+> big("TWO", line2="ARGUMENTS", sub="BUILDINGS DESTROYED · OR CAPABILITY DESTROYED?")
+Notice what was really being argued about.
+Everyone agreed buildings had been destroyed.
+The fight was over something harder to see.
+What had happened to the uranium, the machines, and the knowledge?
+> chap("04", "THE MISSING URANIUM", "WHERE IS IT?")
+And that brings us to the biggest unanswered question of this entire story.
+## c4
+> stat(440.9, "KG", label="URANIUM ENRICHED TO 60%", sub="IAEA · LAST VERIFIED BEFORE THE WAR", dec=1)
+Remember the four hundred and forty kilograms of sixty percent uranium.
+> sat('isfahan', year='2025', label='ISFAHAN', sublabel='TUNNEL COMPLEX', zoom=(1.0,1.2))
+According to the IAEA chief, a large part of it was stored in a tunnel complex at Isfahan when the war began.
+> quote("A little over 200 kilos, maybe slightly more.", meta="2026 · ON THE ISFAHAN STOCKPILE", kind="INTERVIEW", src="RAFAEL GROSSI · DIRECTOR GENERAL, IAEA")
+Grossi has said the amount at Isfahan was a little over two hundred kilograms, with more at Natanz.
+> sat('isfahan', year='2025', label='TUNNEL ENTRANCES', sublabel='FILLED WITH EARTH BEFORE THE STRIKES', zoom=(1.15,1.4), focus=(0.55,0.45))
+Before the American strike, Iran had filled the tunnel entrances at Isfahan with earth.
+The Tomahawks hit the entrances and the buildings above.
+But the bunker busters were never used there.
+> big("SEALED", line2="NOT DESTROYED", col2='orange')
+So the tunnels were sealed shut.
+But the material inside was not necessarily destroyed.
+> mapv('iran', hl=['IRN'], pins=['tehran'], caption="2 JULY 2025", sub="IRAN SUSPENDS COOPERATION WITH THE IAEA")
+And in early July 2025, Iran formally suspended its cooperation with the IAEA, accusing the agency of passing information to Israel.
+> big("NO", line2="INSPECTORS", sub="AT THE BOMBED SITES · SINCE JUNE 2025", col2='red')
+Inspectors were not allowed back into the bombed sites.
+> quote("The Agency cannot provide any information on the current size, composition or whereabouts of the stockpile.", meta="IAEA REPORT · 2026", kind="BOARD OF GOVERNORS", src="INTERNATIONAL ATOMIC ENERGY AGENCY")
+In its reports, the agency said it could not provide any information on the current size, composition or whereabouts of the stockpile.
+> big("WHEREABOUTS:", line2="UNVERIFIED", col2='red')
+Think about that.
+The world's nuclear inspectors cannot say where enough material for around ten bombs is.
+> sat('isfahan', year='2025', label='ISFAHAN', sublabel='VEHICLE ACTIVITY · FEB 2026 · IAEA', zoom=(1.1,1.3), focus=(0.55,0.45))
+By February 2026, the IAEA reported regular vehicle activity around the entrance to the Isfahan tunnels.
+> quote("Iran's uranium stockpile probably intact in Isfahan.", meta="10 MAR 2026", kind="HEADLINE", src="THE NATIONAL · REPORTING RAFAEL GROSSI")
+And in March and again in April 2026, Grossi said he believed most of the highly enriched uranium was probably still there, likely intact.
+> big("THE PARADOX", sub="WHAT IS HIDDEN CANNOT BE BOMBED · WHAT IS BURIED CANNOT BE COUNTED")
+And this is the paradox at the center of the president's claim.
+> sat('fordow', year='2025-06', label='FORDOW', sublabel='BUILDINGS · CAN BE SEEN', zoom=(1.0,1.15))
+You can destroy a building you can see.
+You can collapse a tunnel entrance.
+> big("?", sub="THE MATERIAL · LOCATION UNKNOWN", col1='orange', size=220)
+But you cannot destroy material when you don't know exactly where it is.
+> icons(3, label="THREE PIECES", sub="MATERIAL · MACHINES · KNOWLEDGE", kind='pieces')
+Experts often describe a nuclear weapons capability as three things.
+The material, the machines, and the knowledge.
+> icons(3, label="MATERIAL", sub="UNACCOUNTED FOR", kind='pieces', hi=0)
+The material is unaccounted for.
+> icons(3, label="MACHINES", sub="HEAVILY DAMAGED · SOME LIKELY HIDDEN", kind='pieces', hi=1)
+The machines were heavily damaged, but Iran has spent years making centrifuges in small workshops that are easy to hide.
+> icons(3, label="KNOWLEDGE", sub="CANNOT BE BOMBED", kind='pieces', hi=2)
+And the knowledge lives in people's heads.
+Israel killed many scientists, but it cannot bomb an idea that is already known.
+> night("AND THEN", tag="WINTER 2025 – 2026")
+That was where things stood at the end of 2025.
+> check("END OF 2025", [("PROGRAM DAMAGED", "YES", "yes"), ("STOCKPILE LOCATED", "NO", "no"), ("INSPECTORS ON SITE", "NO", "no")], upto=3)
+A damaged program, a missing stockpile, and no inspectors.
+And then, in early 2026, everything got much worse.
+## c5
+> chap("05", "EPIC FURY", "28 FEBRUARY 2026")
+Chapter five. Epic Fury.
+> mapv('iran', hl=['IRN'], pins=['tehran','mashhad','isfahan','shiraz'], caption="JANUARY 2026", sub="PROTESTS · CRACKDOWN · TALKS")
+In January 2026, protests swept across Iran, driven by a collapsing currency and years of anger.
+They were met with a violent crackdown.
+> mapv('mideast', hl=['IRN'], ships='buildup', caption="THE BUILDUP", sub="LARGEST US DEPLOYMENT IN THE REGION SINCE 2003")
+At the same time, nuclear talks were limping along, and the United States began its largest military buildup in the region since the invasion of Iraq in 2003.
+> mapv('mideast', hl=['IRN'], ships='carriers', caption="CARRIERS", sub="JANUARY – FEBRUARY 2026")
+Aircraft carriers moved in.
+Bombers and tankers moved forward.
+> big("\"LEGALLY UNTENABLE\"", sub="IRAN TO THE IAEA ON NORMAL SAFEGUARDS · FEB 2026")
+Iran told the IAEA that normal inspections had become legally untenable and practically impossible.
+> big("\"TODAY\"", kicker="27 FEBRUARY 2026", sub="EMAIL TO US EMBASSY STAFF IN ISRAEL · AS REPORTED")
+On February 27th, the U.S. ambassador to Israel, Mike Huckabee, reportedly emailed embassy staff telling them that if they wanted to leave, they should leave today.
+> big("3:38 PM", kicker="27 FEBRUARY 2026 · EASTERN TIME", sub="THE ORDER · GIVEN ABOARD AIR FORCE ONE")
+That afternoon, aboard Air Force One, the president gave the order.
+> night("FIRST LIGHT", tag="28 FEBRUARY 2026")
+On the morning of February 28th, 2026, the United States and Israel struck Iran together.
+> big("EPIC FURY", sub="UNITED STATES", line2="ROARING LION", col2='orange')
+America called its part Operation Epic Fury.
+Israel called its part Roaring Lion.
+> stat(500, "", label="TARGETS ON DAY ONE", sub="US AND ISRAEL · REPORTED", prefix="~")
+Around five hundred targets were hit on the first day.
+> mapv('iran', hl=['IRN'], strikes=['natanz','fordow','isfahan','qom','tehran'], caption="NUCLEAR SITES HIT AGAIN", sub="NATANZ · FORDOW · ISFAHAN")
+The nuclear sites were struck again, Natanz, Fordow, Isfahan.
+But this time, the targets went far beyond the nuclear program.
+> sat('tehran', year='2025', label='TEHRAN', sublabel='28 FEB 2026', zoom=(1.0,1.2))
+Shortly after the first wave, Israeli strikes hit the compound of Iran's Supreme Leader in Tehran.
+> photo('khamenei', "AYATOLLAH ALI KHAMENEI", "SUPREME LEADER · 1989 – 2026")
+Ayatollah Ali Khamenei, who had ruled Iran for nearly thirty-seven years, was killed, along with several senior officials and members of his family.
+> big("DECAPITATION", sub="HOW REUTERS AND CNN DESCRIBED THE STRIKE", col1='red')
+News agencies described it as a decapitation strike.
+> big("165+", kicker="MINAB · SOUTHERN IRAN", sub="IRANIAN MEDIA CLAIM · NOT INDEPENDENTLY VERIFIED", col1='red')
+And in the southern city of Minab, Iranian media reported that a strike hit a girls' school, killing more than a hundred and sixty people.
+That figure has not been independently verified.
+> mapv('mideast', hl=['IRN'], arcs='retaliation_all', caption="THE RESPONSE", sub="28 FEB 2026 · WITHIN HOURS")
+This time, Iran did not send a polite warning.
+Within hours, ballistic missiles were flying toward Israel and toward American bases across the Gulf.
+> stat(170, "", label="BALLISTIC MISSILES · DAY ONE", sub="IDF ESTIMATE", prefix="~")
+The Israeli military estimated about a hundred and seventy ballistic missiles on the first day alone.
+> mapv('gulf', hl=['IRN'], pins=['aludeid','alisalem','aldhafra','bahrain5'], arcs='bases4', caption="FOUR US BASES", sub="NAMED BY THE IRGC")
+The Revolutionary Guards named four American targets.
+> mapv('gulf', hl=['IRN'], pins=['aludeid','alisalem','aldhafra','bahrain5'], arcs='bases4', caption="AL UDEID · ALI AL SALEM · AL DHAFRA · BAHRAIN", sub="28 FEB 2026")
+Al Udeid in Qatar, Ali Al Salem in Kuwait, Al Dhafra in the United Arab Emirates, and the headquarters of the U.S. Navy's Fifth Fleet in Bahrain.
+> mapv('mideast', hl=['ISR','BHR','KWT','QAT','ARE','SAU','JOR','IRQ'], hlcol='red', caption="EIGHT COUNTRIES", sub="STRUCK OR TARGETED IN THE FIRST DAYS")
+In the first days, Iranian missiles or drones struck or targeted Israel, Bahrain, Kuwait, Qatar, the Emirates, Saudi Arabia, Jordan and Iraq.
+> mapv('kuwait', hl=['KWT'], pins=['shuaiba'], caption="PORT SHUAIBA · KUWAIT", sub="1 MARCH 2026")
+On March 1st, a drone attack near Camp Arifjan in Kuwait killed six American Army reserve soldiers.
+> big("THE FIRST", line2="AMERICAN DEAD", sub="SIX ARMY RESERVE SOLDIERS · 103RD EXPEDITIONARY SUSTAINMENT COMMAND", col2='red')
+They were the first American service members killed in the war.
+More than thirty others were wounded.
+> mapv('qatar', hl=['QAT'], pins=['raslaffan'], caption="RAS LAFFAN", sub="QATAR · LNG HUB · 2 MARCH 2026")
+Qatar's giant gas facilities at Ras Laffan were hit, and its gas exports stopped.
+> doc("FORCE MAJEURE", "MARCH 2026 · ENERGY COMPANIES DECLARE THEY CANNOT DELIVER", ["QatarEnergy · 4 March.", "Kuwait Petroleum · 7 March.", "BAPCO, Bahrain · 9 March."], hl=0, stamp="SUSPENDED")
+Within days, energy companies in Qatar, Kuwait and Bahrain declared force majeure, a legal notice that they could no longer deliver what they had promised.
+> mapv('hormuz', hl=['IRN'], ships='stalled', caption="HORMUZ CLOSED", sub="28 FEB 2026")
+And Iran did what it had threatened to do for forty years.
+It closed the Strait of Hormuz.
+> mapv('world_oil', hl=['IRN'], routes='oil_flows', caption="A FIFTH OF THE WORLD'S OIL", sub="PASSES THROUGH HORMUZ · EIA")
+About a fifth of the world's oil normally passes through that narrow channel.
+> quote("No ship is allowed to pass the Strait of Hormuz.", meta="28 FEB 2026 · VHF RADIO WARNING", kind="IRGC NAVY", src="AS REPORTED")
+Revolutionary Guard boats broadcast warnings on marine radio that no ship was allowed through.
+> big("THE LARGEST", line2="SUPPLY DISRUPTION", sub="IN THE HISTORY OF THE OIL MARKET · AS WIDELY DESCRIBED")
+Analysts called it the largest oil supply disruption in history.
+> photo('mojtaba', "MOJTABA KHAMENEI", "SUPREME LEADER · FROM MARCH 2026", nophoto=True)
+In Tehran, the clerics who choose the supreme leader picked a successor within days, the dead leader's son, Mojtaba Khamenei, reportedly wounded in the first strike.
+> doc("FIRST STATEMENT", "MOJTABA KHAMENEI · 12 MARCH 2026 · READ ON STATE MEDIA", ["Keep the Strait of Hormuz closed.", "Regional states: stop hosting US bases."], hl=0, stamp="STATE MEDIA")
+His first statement, read on state media, vowed to keep the strait closed, and told the countries of the region to stop hosting American bases.
+> mapv('indian', hl=['LKA','IRN'], pins=['galle'], caption="OFF SRI LANKA", sub="4 MARCH 2026 · IRIS DENA SUNK")
+The war spread far beyond the Gulf.
+On March 4th, an American submarine sank the Iranian frigate Dena off the coast of Sri Lanka.
+Dozens of sailors were killed.
+> mapv('caucasus', hl=['AZE','IRN'], pins=['nakhchivan'], caption="NAKHCHIVAN", sub="AZERBAIJAN · IRANIAN DRONES · 5 MARCH 2026")
+Iranian drones even struck the Azerbaijani region of Nakhchivan.
+> mapv('lebanon', hl=['LBN','ISR'], caption="LEBANON", sub="SECOND FRONT · MARCH 2026")
+And in Lebanon, a second front opened between Israel and Hezbollah.
+> stat(886, "", label="KILLED IN LEBANON", sub="2–16 MARCH 2026 · LEBANESE HEALTH MINISTRY")
+In just two weeks, Lebanon's health ministry counted almost nine hundred people killed.
+> sat('kharg', year='2026', label='KHARG ISLAND', sublabel='IRAN\'S MAIN OIL EXPORT TERMINAL', zoom=(1.0,1.2))
+On March 13th, the United States bombed Kharg Island, the terminal that handles most of Iran's oil exports.
+The president said every military site on the island had been destroyed.
+> big("POWER PLANTS", line2="OIL WELLS", sub="30 MARCH 2026 · THE PRESIDENT'S THREAT IF HORMUZ STAYED SHUT", col2='orange')
+At the end of March, he threatened to destroy Iran's power plants and oil wells too, unless a deal reopened the strait.
+> roster([("ALI LARIJANI","SENIOR SECURITY OFFICIAL"),("GHOLAMREZA SOLEIMANI","BASIJ COMMANDER")], title="KILLED · 17 MARCH 2026")
+On March 17th, Israeli strikes killed Ali Larijani, one of the most powerful men in Iran.
+> stat(3, " MILLION", label="DISPLACED INSIDE IRAN", sub="UNHCR · 12 MARCH 2026")
+By mid-March, the UN said three million Iranians had been displaced inside their own country.
+> big("1%", kicker="INTERNET CONNECTIVITY", sub="IRAN'S NATIONWIDE BLACKOUT · UNTIL LATE MAY", col1='orange')
+The internet across Iran was cut to about one percent of normal.
+> photo('pezeshkian', "MASOUD PEZESHKIAN", "PRESIDENT OF IRAN · APOLOGY ON STATE TV · 6 MAR 2026")
+Even Iran's president, Masoud Pezeshkian, went on state television to apologize to neighboring countries for the attacks.
+The attacks continued anyway.
+> night("FIVE WEEKS", tag="MARCH – APRIL 2026")
+For five weeks, the war ground on.
+## c6
+> chap("06", "THE STRAIT", "CEASEFIRES · TALKS · BLOCKADE")
+Chapter six. The strait.
+> mapv('pak', hl=['PAK','IRN'], pins=['islamabad'], caption="THE MEDIATOR", sub="PAKISTAN · SHEHBAZ SHARIF · ASIM MUNIR")
+The first exit ramp was built by Pakistan.
+> big("CEASEFIRE", col1='orange', sub="ANNOUNCED 7 APRIL · IN EFFECT 8 APRIL 2026")
+On April 7th, the president announced a two-week ceasefire, mediated by Pakistan's prime minister and army chief.
+It required Iran to reopen the strait.
+> mapv('pak', hl=['PAK'], pins=['islamabad'], caption="THE ISLAMABAD TALKS", sub="11 APRIL 2026 · 21 HOURS")
+Days later, Vice President JD Vance led an American delegation to Islamabad.
+The talks went on for twenty-one hours.
+> big("NO DEAL", col1='red', sub="THE ISLAMABAD TALKS COLLAPSE")
+They ended with no deal.
+> mapv('hormuz', hl=['IRN'], ships='blockade', caption="THE BLOCKADE", sub="FROM 13 APRIL 2026")
+So on April 13th, the U.S. Navy began a blockade, stopping ships going in and out of Iranian ports.
+> big("DUAL", line2="BLOCKADE", sub="IRAN BLOCKS THE STRAIT · AMERICA BLOCKS IRAN", col2='orange')
+Now there were two blockades.
+Iran was blocking the strait, and America was blocking Iran.
+> mapv('hormuz', hl=['IRN'], ships='stalled', caption="STRANDED", sub="IMO · ~1,000 SHIPS · ~20,000 SEAFARERS")
+The International Maritime Organization estimated that around a thousand ships and twenty thousand seafarers were stuck in the Gulf.
+> mapv('hormuz', hl=['IRN'], mines=True, caption="MINES", sub="100+ SUSPECTED MINES FOUND BY US UNDERWATER DRONES")
+The water itself had become dangerous.
+American underwater drones would later find more than a hundred suspected mines in the shipping lanes.
+> big("PROJECT", line2="FREEDOM", sub="EARLY MAY 2026 · ESCORTS FOR STRANDED SHIPS · PAUSED AFTER DAYS", col2='cyan')
+In early May, the U.S. launched an operation to escort stranded ships out.
+Days later, the president paused it, citing great progress toward a deal.
+> mapv('hormuz', hl=['IRN'], caption="9 JUNE 2026", sub="US ARMY APACHE DOWNED NEAR THE STRAIT")
+In June, an Iranian drone shot down an American Apache helicopter near the strait.
+> mapv('europe_fr', pins=['versailles'], caption="VERSAILLES", sub="17 JUNE 2026")
+Then, in June, a breakthrough.
+> doc("THE ISLAMABAD MEMORANDUM", "SIGNED 17 JUNE 2026", ["End the war.", "Reopen the Strait of Hormuz.", "Suspend hostilities for 60 days.", "Lift the naval blockade."], hl=1, stamp="SIGNED")
+On June 17th, 2026, after a G7 summit in France, the president signed a memorandum of understanding with Iran's president, at a dinner with Emmanuel Macron at the Palace of Versailles.
+> mapv('europe_fr', pins=['versailles'], caption="PALACE OF VERSAILLES", sub="TRUMP · MACRON · 17 JUNE 2026")
+It was meant to end the war and reopen the Strait of Hormuz.
+> mapv('hormuz', hl=['IRN'], ships='flowing', caption="REOPENED", sub="18 JUNE 2026 · BLOCKADE LIFTED")
+The next day, the strait reopened, and the U.S. Navy lifted its blockade.
+> big("THREE", line2="WEEKS", sub="HOW LONG THE PEACE LASTED", col1='orange')
+It lasted about three weeks.
+> mapv('hormuz', hl=['IRN'], ships='attack', caption="8 JULY 2026", sub="COMMERCIAL SHIPS ATTACKED · INCLUDING A QATARI LNG TANKER")
+On July 8th, Iranian forces attacked three commercial vessels in the strait, including a Qatari gas tanker.
+> big("OVER", col1='red', sub="THE PRESIDENT DECLARES THE AGREEMENT DEAD")
+The president declared the agreement over.
+> mapv('iran', hl=['IRN'], strikes=['bushehr','ahvaz','bandarabbas','isfahan','tehran'], caption="80 TARGETS", sub="CENTCOM STRIKES · JULY 2026")
+American forces struck eighty targets across Iran.
+> mapv('jordan', hl=['JOR'], pins=['muwaffaq'], caption="MUWAFFAQ SALTI AIR BASE", sub="JORDAN · JULY 2026")
+Iran answered with dozens of counterattacks, and three American service members were killed at an air base in Jordan.
+> mapv('hormuz', hl=['IRN'], ships='blockade', caption="BLOCKADE REINSTATED", sub="14 JULY 2026")
+On July 14th, the naval blockade was back.
+> big("NO WAR", line2="NO PEACE", sub="THE STATE OF THINGS SINCE THE SUMMER", col2='orange')
+Since then, the region has lived in something one analyst called no war, no peace.
+> timeline([("AUG","A LULL"),("SEP","ATTACKS RESUME"),("OCT","9,000 TROOPS"),("NOV","RANGE CAP LIFTED")], hi=1, kicker="SECOND HALF OF 2026")
+August brought a lull.
+In September, the attacks resumed.
+> mapv('us_ny', pins=['un'], caption="UN GENERAL ASSEMBLY", sub="22 SEP 2026 · INDIRECT TALKS")
+At the UN General Assembly in New York, Iran's foreign minister held indirect talks with the president's envoys, Jared Kushner and Steve Witkoff.
+> big("REJECTED", sub="A SEVEN-DAY CEASEFIRE PROPOSAL · 26 SEP 2026", col1='red')
+Days later, the president rejected an Iranian proposal for a seven-day ceasefire.
+> mapv('hormuz', hl=['IRN'], ships='attack', caption="28 SEP – 5 OCT 2026", sub="AT LEAST 12 TANKER ATTACKS · A WAR RECORD AT THE TIME")
+In one week at the end of September, the Revolutionary Guards attacked at least twelve tankers.
+> @October timeline([("AUG","A LULL"),("SEP","ATTACKS RESUME"),("OCT","9,000 TROOPS"),("NOV","RANGE CAP LIFTED")], hi=2, kicker="SECOND HALF OF 2026")
+In October, about nine thousand more American troops arrived aboard the assault ship Makin Island and the carrier Theodore Roosevelt.
+> mapv('qatar', hl=['QAT'], caption="28 OCTOBER 2026", sub="IRAN REJECTS A QATARI PEACE PLAN")
+Iran rejected a Qatari peace plan.
+> mapv('kuwait', hl=['KWT'], caption="26 NOVEMBER 2026", sub="TWO ITALIAN TECHNICIANS KILLED IN KUWAIT")
+In November, falling debris from intercepted drones killed two Italian technicians working at an air defense site in Kuwait.
+> mapv('hormuz', hl=['IRN'], caption="4 DECEMBER 2026", sub="US F-16 LOST · FRIENDLY FIRE · AS REPORTED")
+And in early December, an American F-16 went down near Hormuz in what was reported as a friendly fire incident.
+> bars("THE STRAIT · NOVEMBER 2026", "COMMERCIAL TRAFFIC VS PRE-WAR", [("BEFORE THE WAR", 100, "100", 'gray'), ("NOVEMBER 2026", 35, "−65%", 'red')])
+By mid-November, commercial shipping through Hormuz was about sixty-five percent below pre-war levels.
+> stat(25, "", label="SEAFARERS KILLED", sub="IN AND AROUND THE STRAIT · UN · BY 11 NOV 2026", prefix="")
+The UN said at least twenty-five seafarers had been killed in and around the strait.
+> stat(25, " BN", label="OIL REVENUE DENIED TO IRAN", sub="US CENTRAL COMMAND · OCTOBER 2026", prefix="$")
+The American admiral in charge said the blockade had cost Iran around twenty-five billion dollars in oil revenue.
+> stat(170, "", label="VESSELS REDIRECTED", sub="SINCE THE BLOCKADE RESUMED · CENTCOM")
+Since it resumed, U.S. forces say they have turned back a hundred and seventy commercial ships.
+> mapv('uae_coast', hl=['ARE'], slick=True, caption="GEM NO. 2", sub="OIL SPILL · ~750 KM² · 9 OCT 2026")
+In October, an Iranian projectile hit a tanker off the Emirates, spreading an oil slick across some seven hundred and fifty square kilometers of sea.
+> bars("THE COST TO AMERICA", "AS REPORTED · 2026", [("SERVICE MEMBERS KILLED", 23, "23", 'red'), ("AIRCRAFT LOST OR DAMAGED", 81, "81", 'orange'), ("PATRIOT INTERCEPTORS USED", 65, "~65%", 'cyan')], maxv=100)
+And America has paid a price.
+> stat(23, "", label="US SERVICE MEMBERS KILLED", sub="PENTAGON · AS OF LATE OCTOBER 2026")
+By late October, the Pentagon had acknowledged twenty-three American service members killed.
+> stat(81, "", label="US AIRCRAFT LOST OR DAMAGED", sub="CONGRESSIONAL RESEARCH SERVICE · OCTOBER 2026")
+Congress's research service counted eighty-one American aircraft lost or damaged.
+> stat(65, "%", label="OF PATRIOT INTERCEPTORS USED", sub="AS REPORTED · BY JULY 2026", prefix="~")
+And by July, about two thirds of America's Patriot interceptors had reportedly been used up.
+> big("$48", line2="BILLION", sub="ESTIMATED US MILITARY COST · AS OF NOVEMBER 2026", col1='orange')
+The estimated military cost had passed forty-eight billion dollars.
+> stat(300, " M", label="BARRELS · US STRATEGIC PETROLEUM RESERVE", sub="BELOW THIS LEVEL · LOWEST IN 40 YEARS", prefix="<")
+America's emergency oil reserve fell to its lowest level in forty years.
+> mapv('world_oil', hl=['IRN'], caption="PAIN AT THE PUMP", sub="EUROPE · ASIA · AMERICA")
+And across Europe and Asia, energy prices soared.
+> quote("A small price to pay.", meta="DEC 2026 · G20", kind="REMARKS", src="PRESIDENT TRUMP · ON HIGHER OIL PRICES · AS REPORTED")
+At the G20, the president said higher oil prices were a small price to pay for keeping a nuclear weapon out of Iran's hands.
+> mapv('us', caption="NO STRIKES BEFORE THE MIDTERMS", sub="8 OCT 2026 · THE PRESIDENT")
+In October, he said there would be no new air strikes on Iran before the midterm elections in November.
+> sat('pickaxe', year='2026', label='PICKAXE MOUNTAIN', zoom=(1.0,1.25))
+The midterms are over now.
+And his attention has turned to one mountain.
+## c7
+> chap("07", "PICKAXE MOUNTAIN", "KUH-E KOLANG GAZ LA")
+Chapter seven. Pickaxe Mountain.
+> sat('pickaxe', year='2026', label='KUH-E KOLANG GAZ LA', zoom=(1.0,1.2))
+Its real name is Kuh-e Kolang Gaz La.
+Kolang means pickaxe.
+> sat('natanz', year='2025', label='NATANZ', label2='PICKAXE MOUNTAIN', zoom=(1.0,1.12))
+It rises just south of Natanz, the heart of Iran's enrichment program.
+> sat('natanz', year='2025', label='NATANZ', sublabel='JULY 2020 · CENTRIFUGE ASSEMBLY BUILDING DESTROYED', zoom=(1.1,1.3), focus=(0.48,0.42))
+After the explosion that destroyed the centrifuge assembly building at Natanz in 2020, Iran started digging into this mountain.
+> sat('pickaxe', year='2019', label='2019', sublabel='BARE ROCK', zoom=(1.0,1.12), big_year=True)
+From space, you can watch it being hollowed out.
+In 2019, there is bare rock.
+> sat('pickaxe', year='2021', label='2021', sublabel='NEW ROADS', zoom=(1.0,1.12), big_year=True)
+By 2021, there are new roads.
+> sat('pickaxe', year='2023', label='2023', sublabel='SPOIL PILES AT THE TUNNEL MOUTHS', zoom=(1.0,1.12), big_year=True)
+Then pale piles of crushed rock begin spreading from the tunnel entrances.
+> sat('pickaxe', year='2026', label='2026', sublabel='ENTRANCES · SUPPORT BUILDINGS · SECURITY PERIMETER', zoom=(1.0,1.12), big_year=True)
+Analysts have identified several tunnel portals, support buildings, and a security perimeter.
+> terrain('pickaxe', label="HOW DEEP?", sub="ESTIMATES · 80–100 M OF GRANITE")
+Independent analysts estimate the tunnels lie at least eighty to a hundred meters under granite.
+> bars("HOW DEEP?", "METRES OF ROCK OVERHEAD", [("GBU-57 · PUBLIC DEPTH FIGURE", 60, "~60 M", 'cyan'), ("FORDOW · BOMBED JUNE 2025", 90, "80–90 M", 'orange'), ("PICKAXE MOUNTAIN", 100, "100+ M", 'red')], maxv=110)
+America's biggest bunker buster is publicly rated to reach roughly sixty meters.
+That's why at Fordow, the bombs were stacked, one after another, into the same shafts.
+> terrain('pickaxe', shafts=True, label="PROBABLE SHAFT", sub="ANALYST ASSESSMENTS · NOT CONFIRMED")
+Analysts have marked what may be ventilation shafts at Pickaxe too.
+> big("NEVER", line2="INSPECTED", sub="THE IAEA HAS NEVER BEEN INSIDE", col2='red')
+And here is the key fact.
+UN inspectors have never been inside this mountain.
+Not once.
+> big("DENIED", sub="TEHRAN DENIES ANY NUCLEAR ACTIVITY AT THE SITE")
+Iran denies doing any nuclear work there.
+> sat('pickaxe', year='2026', label='SEPTEMBER 2026', sublabel='"SURGE IN CONSTRUCTION" · ANALYSTS VIA CNN', zoom=(1.08,1.3))
+But in September 2026, CNN reported that analysts had seen a surge in construction at the site.
+> terrain('pickaxe', label="TOO DEEP?", sub="THE US IS STUDYING NEW WAYS TO REACH DEEPLY BURIED SITES")
+And it reported that the U.S. military was studying new ways to hit facilities buried this deep.
+> quote("You probably could look at Pickaxe Mountain, and you have to take care of that. We can do that all very quickly.", meta="1 NOV 2026", kind="REMARKS", src="PRESIDENT TRUMP · VIA TBS NEWS")
+The president has been talking about this mountain for months.
+In November, he said it was one of one or two sites left to take care of.
+> quote("I will hit Pickaxe Mountain.", meta="15 DEC 2026 · DORAL", kind="TRANSCRIPT", src="PRESIDENT TRUMP")
+At the G20, he said he would hit it, if needed.
+> big("A NAMED", line2="TARGET", sub="RARELY DOES A PRESIDENT SAY IT OUT LOUD", col2='orange')
+It is very unusual for a president to name a specific target in public, weeks or months in advance.
+> big("WHY?", col1='orange')
+So why do it?
+> icons(3, label="THREE READINGS", sub="WARNING · LEVERAGE · PREPARATION", kind='pieces')
+There are three ways to read it.
+> icons(3, label="A WARNING", sub="DON'T MOVE THE URANIUM THERE", kind='pieces', hi=0)
+One, it's a warning.
+Telling Iran that America is watching, and that if the missing uranium ends up inside that mountain, it will be hit.
+> icons(3, label="LEVERAGE", sub="PRESSURE FOR A DEAL", kind='pieces', hi=1)
+Two, it's leverage, pressure to force Iran back to the table.
+> icons(3, label="PREPARATION", sub="LAYING THE GROUND FOR A STRIKE", kind='pieces', hi=2)
+And three, it's preparation, laying the political groundwork for a strike that has already been planned.
+> big("ALL THREE?", sub="THEY ARE NOT MUTUALLY EXCLUSIVE")
+It could be all three at once.
+> quote("A decisive response to any US attack on Iran's nuclear facilities at Pickaxe Mountain.", meta="21 DEC 2026 · WEEKLY BRIEFING", kind="FOREIGN MINISTRY", src="ESMAEIL BAGHAEI · AS PARAPHRASED BY IRAN INTERNATIONAL")
+Tehran's response has been blunt.
+The foreign ministry warned of a decisive response to any attack on the mountain.
+> big("\"EVEN A", line2="NUCLEAR STRIKE\"", sub="ONE IRANIAN LAWMAKER'S CLAIM ABOUT THE SITE", col2='orange')
+One Iranian lawmaker even claimed that not even a nuclear bomb could destroy it.
+That is almost certainly an exaggeration.
+> sat('pickaxe', year='2026', label='KUH-E KOLANG GAZ LA', sublabel='"OUT OF REACH"?', zoom=(1.1,1.35))
+But it tells you how much Iran has invested in the idea that this mountain is out of reach.
+## c8
+> chap("08", "TEHRAN'S ANSWER", "NOVEMBER – DECEMBER 2026")
+Chapter eight. Tehran's answer.
+> photo('rezaei', "MOHSEN REZAEI", "SECRETARY · SUPREME NATIONAL SECURITY COUNCIL")
+The man speaking most often for Iran's security establishment right now is Mohsen Rezaei.
+> timeline([("1981","IRGC COMMANDER"),("1997","STEPS DOWN"),("2026","SECURITY COUNCIL CHIEF")], hi=2, kicker="MOHSEN REZAEI")
+He was the commander of the Revolutionary Guards during the war with Iraq, and today he is secretary of the Supreme National Security Council.
+> doc("THE LETTER", "LATE OCTOBER 2026 · VIA QATARI MEDIATORS", ["From: Vice President JD Vance.", "To: Mohsen Rezaei.", "Subject: resuming negotiations."], hl=2, stamp="UNANSWERED")
+In late October, Vice President Vance sent him a letter through Qatari mediators, asking to restart negotiations.
+> quote("I have not answered the letter yet.", meta="DEC 2026", kind="REMARKS", src="MOHSEN REZAEI · VIA IBTIMES")
+By mid-December, Rezaei said he still had not answered it.
+> mapv('hormuz', hl=['IRN'], caption="3 NOVEMBER 2026", sub="REZAEI: HORMUZ STAYS CLOSED UNTIL THE BLOCKADE IS LIFTED")
+In early November, he said the strait would stay closed until America lifted its blockade and paid reparations.
+> mapv('range', hl=['IRN'], rings=[2000], caption="THE 2,000 KM LIMIT", sub="SELF-IMPOSED RANGE CAP · LIFTED 7 NOV 2026")
+Days later, the Revolutionary Guards announced they were lifting their own self-imposed limit of two thousand kilometers on the range of their missiles.
+> mapv('range', hl=['IRN'], rings=[2000, 3000], caption="BEYOND 2,000 KM", sub="PARTS OF EUROPE COME INTO REACH")
+That limit had been a quiet signal to Europe for years.
+Its removal was a message.
+> quote("We have begun.", meta="14 DEC 2026 · STATE TELEVISION", kind="IRIB", src="MOHSEN REZAEI · VIA EURONEWS")
+Then on December 14th, Rezaei went on state television.
+"We have begun," he said.
+He announced that the first order to break the blockade had been given to the armed forces.
+> quote("Of course there are further stages and this is the beginning.", meta="14 DEC 2026", kind="IRIB", src="MOHSEN REZAEI · VIA EURONEWS")
+"Of course there are further stages," he added, "and this is the beginning."
+> mapv('hormuz', hl=['IRN'], ships='warships', rings_at='bandarabbas', caption="THE RED LINE", sub="US WARSHIPS INSIDE A SET DISTANCE WILL BE TARGETED")
+He said Iranian forces would target American warships that came closer than a certain distance to Iran's coast.
+> mapv('mideast', hl=['IRN'], pins=['aludeid','alisalem','aldhafra','bahrain5','muwaffaq'], caption="\"ANY COUNTRY, NEAR OR FAR\"", sub="REZAEI · ON BASES USED TO ATTACK IRAN")
+And he said that if American or Israeli aircraft used bases in any country, near or far, Iran would immediately strike that very point.
+> quote("Mr Trump can be sure that if he attacks, we will bring him to ruin.", meta="DEC 2026", kind="IRIB", src="MOHSEN REZAEI · VIA EURONEWS")
+To the American president, he had one message.
+If he attacks, Iran will bring him to ruin.
+> photo('eisenkot', "GADI EISENKOT", "WARNED BY REZAEI · DEC 2026")
+He even warned Israel's new prime minister that Iran's response could bring down his government within months.
+> mapv('kuwait', hl=['KWT'], arcs='iran_kuwait', caption="KUWAIT", sub="IRGC CLAIMS DRONE STRIKE ON A BASE USED BY US FORCES")
+And the words were followed by action.
+The Revolutionary Guards claimed a drone strike on a base used by American forces in Kuwait.
+> mapv('hormuz', hl=['IRN'], pins=['hengam'], caption="HENGAM ISLAND", sub="IRAN SAYS IT WAS RETALIATION FOR A US STRIKE")
+Iran said it was retaliation for an American strike on a telecommunications tower on Hengam Island, in the strait.
+> quote("A dangerous escalation that threatens regional security and stability.", meta="DEC 2026", kind="STATEMENT", src="KUWAIT MINISTRY OF FOREIGN AFFAIRS · VIA IBTIMES")
+Kuwait called it a dangerous escalation.
+> quote("If the enemy seeks to continue the naval blockade, we will certainly organize offensive operations.", meta="DEC 2026", kind="REMARKS", src="AHMADREZA POURDASTAN · IRANIAN ARMY · VIA IBTIMES")
+A senior Iranian army figure, Ahmadreza Pourdastan, went further.
+> quote("If the enemy seeks to continue the naval blockade, we will certainly organize offensive operations.", meta="DEC 2026", kind="REMARKS", src="AHMADREZA POURDASTAN · IRANIAN ARMY · VIA IBTIMES")
+He said Iran would organize offensive operations if the blockade continued, and that preemptive operations against American ships could come in the near future.
+> big("PERMISSION", sub="POURDASTAN: NO SHIP THROUGH HORMUZ WITHOUT TEHRAN'S APPROVAL")
+The first step, he said, would be stopping every ship from crossing Hormuz without Iran's permission.
+> mapv('hormuz', hl=['IRN'], ships='attack8', caption="16–17 DECEMBER 2026", sub="AT LEAST 8 TANKERS STRUCK IN 24 HOURS")
+On December 16th and 17th, at least eight tankers were struck in a single day.
+> big("A NEW PHASE", sub="THE IRGC DECLARES A \"NEW PHASE OF MANAGEMENT\" IN HORMUZ", col1='orange')
+The Revolutionary Guards declared what they called a new phase of management in the strait.
+> mapv('hormuz', hl=['IRN'], ships='attack2', caption="20 DECEMBER 2026", sub="TWO MORE VESSELS HIT · UKMTO")
+On December 20th, two more vessels were hit by projectiles.
+> quote("Any action we take against the US naval blockade constitutes legitimate self-defense.", meta="21 DEC 2026", kind="FOREIGN MINISTRY", src="ESMAEIL BAGHAEI · VIA IRAN INTERNATIONAL")
+The next day, the foreign ministry called any action against the blockade legitimate self-defense.
+> big("NOT", line2="DISPLEASED", sub="BAGHAEI · ON SOME GULF STATES AND IRAN'S STRIKES ON US BASES", col2='orange')
+And it made an extraordinary claim, that some countries in the region were not displeased by Iran's attacks on American bases, and in some cases had even helped.
+It did not name them.
+> quote("If they take those measures today, tomorrow the Strait of Hormuz will be open.", meta="DEC 2026", kind="REMARKS", src="ABBAS ARAGHCHI · FOREIGN MINISTER · VIA CBN NEWS")
+Iran's foreign minister framed it as a simple trade.
+> doc("THE ISLAMABAD MEMORANDUM", "SIGNED 17 JUNE 2026 · TEHRAN'S COMPLAINT", ["Lift the naval blockade.", "Reopen the Strait of Hormuz."], hl=0, stamp="NOT HONORED?")
+He accused Washington of breaking its commitments under the memorandum signed six months earlier.
+And he said if America took those steps today, the strait would be open tomorrow.
+> mapv('iran', hl=['IRN'], pins=['tehran'], caption="22 DECEMBER 2026", sub="NATIONWIDE SHUTDOWN · TO SAVE ENERGY")
+Inside Iran, the strain is obvious.
+The government ordered a nationwide shutdown for December 22nd, just to conserve energy.
+> big("VIGOROUSLY", sub="PEZESHKIAN · IRAN WILL PURSUE ALTERNATIVE EXPORT ROUTES · 21 DEC")
+The president told parliament Iran would vigorously pursue new routes to export its oil.
+> big("CORNERED", col1='red', sub="A WOUNDED STATE · A NEW LEADER · AN ECONOMY UNDER SIEGE")
+This is a country that has lost its supreme leader, much of its military command, and most of its oil income.
+And that is exactly what makes this moment so dangerous.
+## c9
+> chap("09", "THE PLAYERS", "WHO DECIDES WHAT HAPPENS NEXT")
+Chapter nine. The players.
+Before we answer the big question, it helps to know who is actually making the decisions.
+> photo('trump', "DONALD TRUMP", "PRESIDENT OF THE UNITED STATES · SECOND TERM")
+In Washington, it is ultimately one man.
+> timeline([("JUN 2025","MIDNIGHT HAMMER"),("FEB 2026","EPIC FURY"),("2026","BLOCKADE")], hi=1, kicker="TRUMP · IRAN")
+Donald Trump has now ordered two bombing campaigns against Iran, something no American president before him had done.
+He pulled out of the 2015 deal, and he has said repeatedly that he still wants a better one.
+> big("THREATS", line2="AND OFFERS", sub="OFTEN IN THE SAME SENTENCE", col2='cyan')
+His style is to mix threats and offers, often in the same sentence, which makes his intentions hard to read, sometimes deliberately.
+> photo('vance', "JD VANCE", "VICE PRESIDENT · LED THE ISLAMABAD TALKS")
+His vice president, JD Vance, led the failed talks in Islamabad, and wrote the letter that Tehran has still not answered.
+> photo('mojtaba', "MOJTABA KHAMENEI", "SUPREME LEADER OF IRAN · SINCE MARCH 2026", nophoto=True)
+In Tehran, the final word now belongs to Mojtaba Khamenei, the son of the man killed on February 28th.
+> big("BEHIND", line2="THE SCENES", sub="CLOSE TO THE REVOLUTIONARY GUARDS · RARELY SEEN IN PUBLIC", col2='orange')
+For years he was described as a powerful figure behind the scenes, close to the Revolutionary Guards, but he rarely spoke in public.
+> night("A LEADER IN HIDING?", tag="2026")
+He became supreme leader in the middle of a war, reportedly wounded, and he has barely been seen since.
+> big("UNKNOWN", sub="HOW MUCH CONTROL THE NEW SUPREME LEADER TRULY HOLDS", col1='orange')
+How much control he really has over the Guards, and over the nuclear program, is one of the biggest unknowns in this story.
+> photo('pezeshkian', "MASOUD PEZESHKIAN", "PRESIDENT OF IRAN · ELECTED JULY 2024")
+Iran's elected president, Masoud Pezeshkian, is a former heart surgeon who won office in 2024 promising to reopen talks with the West.
+> big("NO CONTROL", sub="IRAN'S PRESIDENT DOES NOT RUN THE MILITARY OR THE NUCLEAR FILE", col1='orange')
+He signed the June memorandum.
+But in Iran's system, the president does not control the military or the nuclear file.
+> photo('araghchi', "ABBAS ARAGHCHI", "FOREIGN MINISTER OF IRAN")
+The foreign minister, Abbas Araghchi, is a career diplomat who helped negotiate the 2015 deal.
+> quote("If they take those measures today, tomorrow the Strait of Hormuz will be open.", meta="DEC 2026", kind="REMARKS", src="ABBAS ARAGHCHI · FOREIGN MINISTER · VIA CBN NEWS")
+He is the voice of the argument that a deal is still possible, if America lifts the blockade first.
+> photo('rezaei', "MOHSEN REZAEI", "SECRETARY · SUPREME NATIONAL SECURITY COUNCIL")
+And Mohsen Rezaei, the old Revolutionary Guards commander, is now the voice of the threats.
+When he says "we have begun," the military is listening.
+> photo('eisenkot', "GADI EISENKOT", "PRIME MINISTER OF ISRAEL · FORMER IDF CHIEF OF STAFF")
+In Israel, Gadi Eisenkot ran the army from 2015 to 2019.
+> big("A PERSONAL", line2="COST", sub="EISENKOT'S SON · KILLED IN GAZA · DEC 2023", col2='red')
+His own son was killed fighting in Gaza in December 2023.
+> mapv('israel_iran', hl=['ISR'], caption="THE SAME RED LINE", sub="ACROSS ISRAEL'S POLITICAL SPECTRUM")
+He is seen as more cautious than Netanyahu, but he is not a dove, and on Iran, Israeli leaders across the spectrum share the same red line.
+> photo('grossi', "RAFAEL GROSSI", "DIRECTOR GENERAL · INTERNATIONAL ATOMIC ENERGY AGENCY")
+And then there is the referee who can't get onto the field.
+Rafael Grossi, an Argentine diplomat, has led the IAEA since 2019.
+> big("NO ACCESS", sub="IAEA INSPECTORS · BOMBED SITES · PICKAXE MOUNTAIN", col1='red')
+His inspectors are the only people who could independently confirm whether the president's claim is true.
+And right now, they cannot get in.
+> mapv('mideast', hl=['IRN','QAT','OMN','PAK'], hlcol='cyan', caption="THE GO-BETWEENS", sub="QATAR · OMAN · PAKISTAN")
+Around them are the go-betweens, Qatar, Oman and Pakistan, carrying messages between two governments that refuse to trust each other.
+## c10
+> chap("10", "IS IT DESTROYED?", "WEIGHING THE EVIDENCE")
+Chapter ten. Is it destroyed?
+> big("THE CASE", line2="FOR \"YES\"", col2='cyan')
+Let's weigh the president's claim fairly, starting with the case that he is right.
+> check("WHAT WAS HIT", [("FORDOW ENRICHMENT HALLS", "HIT", "yes"), ("NATANZ ENRICHMENT PLANT", "HIT", "yes"), ("ISFAHAN CONVERSION FACILITIES", "HIT", "yes"), ("SENIOR NUCLEAR SCIENTISTS", "KILLED", "yes"), ("SUPREME LEADER", "KILLED", "yes")], upto=1)
+Fordow, the hardest target, was hit twice.
+In September 2025, the IAEA's chief said almost all of the sensitive equipment there had been destroyed.
+> check("WHAT WAS HIT", [("FORDOW ENRICHMENT HALLS", "HIT", "yes"), ("NATANZ ENRICHMENT PLANT", "HIT", "yes"), ("ISFAHAN CONVERSION FACILITIES", "HIT", "yes"), ("SENIOR NUCLEAR SCIENTISTS", "KILLED", "yes"), ("SUPREME LEADER", "KILLED", "yes")], upto=3)
+Natanz was struck repeatedly.
+The facilities at Isfahan, where uranium gas is turned into metal, the form needed for a bomb core, were heavily damaged.
+> check("WHAT WAS HIT", [("FORDOW ENRICHMENT HALLS", "HIT", "yes"), ("NATANZ ENRICHMENT PLANT", "HIT", "yes"), ("ISFAHAN CONVERSION FACILITIES", "HIT", "yes"), ("SENIOR NUCLEAR SCIENTISTS", "KILLED", "yes"), ("SUPREME LEADER", "KILLED", "yes")], upto=5)
+Many of the scientists who knew how to put the pieces together are dead.
+And the leader who would have had to make the final decision to build a bomb is gone.
+> big("SLOWER", line2="POORER · WATCHED", sub="WHAT IRAN'S PROGRAM IS TODAY")
+Add the blockade, the shattered economy, and constant surveillance, and it is fair to say Iran's program is slower, poorer, and more closely watched than at any time in two decades.
+> big("THE CASE", line2="FOR \"NO\"", col2='red')
+Now the case against.
+> check("WHAT IS UNKNOWN", [("60% URANIUM ACCOUNTED FOR", "NO", "no"), ("PICKAXE MOUNTAIN INSPECTED", "NO", "no"), ("INSPECTORS AT BOMBED SITES", "NO", "no"), ("CENTRIFUGE WORKSHOPS FOUND", "UNKNOWN", "unk"), ("KNOW-HOW ERASED", "NO", "no")], upto=1)
+First, the material.
+More than four hundred kilograms of sixty percent uranium has not been verified by anyone since June 2025.
+> check("WHAT IS UNKNOWN", [("60% URANIUM ACCOUNTED FOR", "NO", "no"), ("PICKAXE MOUNTAIN INSPECTED", "NO", "no"), ("INSPECTORS AT BOMBED SITES", "NO", "no"), ("CENTRIFUGE WORKSHOPS FOUND", "UNKNOWN", "unk"), ("KNOW-HOW ERASED", "NO", "no")], upto=3)
+Second, the places nobody can see.
+Pickaxe Mountain has never been inspected, and inspectors have not been allowed back to the bombed sites.
+> check("WHAT IS UNKNOWN", [("60% URANIUM ACCOUNTED FOR", "NO", "no"), ("PICKAXE MOUNTAIN INSPECTED", "NO", "no"), ("INSPECTORS AT BOMBED SITES", "NO", "no"), ("CENTRIFUGE WORKSHOPS FOUND", "UNKNOWN", "unk"), ("KNOW-HOW ERASED", "NO", "no")], upto=4)
+Third, the machines.
+> icons(3, label="MACHINES", sub="SMALL · CHEAP TO HIDE · HARD TO FIND", kind='pieces', hi=1)
+Modern centrifuges can be assembled in small, ordinary-looking buildings.
+To turn sixty percent uranium into weapons-grade material, you don't need thousands of them.
+> stat(300, "", label="ADVANCED CENTRIFUGES", sub="ROUGH ORDER OF MAGNITUDE CITED BY EXPERTS", prefix="~")
+Experts estimate a few hundred advanced machines could be enough.
+> stat(2, " WEEKS", label="ESTIMATED BREAKOUT TIME · EARLY 2025", sub="US OFFICIALS · TIME TO MAKE ENOUGH WEAPONS-GRADE URANIUM FOR ONE BOMB", prefix="1–")
+Before the wars, American officials estimated Iran's breakout time, the time needed to make enough weapons-grade uranium for one bomb, at just one to two weeks.
+> doc("ANNUAL THREAT ASSESSMENT", "US INTELLIGENCE COMMUNITY · MARCH 2025", ["Iran is not building a nuclear weapon.", "The weapons program suspended in 2003 has not been re-authorized.", "Pressure to build one is growing."], hl=0, stamp="MARCH 2025")
+But a bomb needs more than uranium.
+> icons(3, label="METAL · DESIGN · DELIVERY", sub="WHAT A WEAPON NEEDS BEYOND URANIUM", kind='pieces')
+It needs the uranium turned into metal, a working weapon design, and a way to deliver it.
+And in March 2025, America's own intelligence agencies told Congress they still assessed that Iran was not building a nuclear weapon.
+> check("WHAT IS UNKNOWN", [("60% URANIUM ACCOUNTED FOR", "NO", "no"), ("PICKAXE MOUNTAIN INSPECTED", "NO", "no"), ("INSPECTORS AT BOMBED SITES", "NO", "no"), ("CENTRIFUGE WORKSHOPS FOUND", "UNKNOWN", "unk"), ("KNOW-HOW ERASED", "NO", "no")], upto=5)
+And fourth, the knowledge.
+Iran has trained nuclear engineers for decades.
+You can kill a scientist.
+You cannot un-teach a university.
+> big("THE MOTIVE", sub="THE HARDEST THING TO BOMB", col1='orange')
+But there is a fifth factor that may matter more than all the others.
+The motive.
+> mapv('world_nk', hl=['LBY','PRK'], caption="LIBYA · NORTH KOREA", sub="TWO LESSONS TEHRAN HAS WATCHED")
+For years, Iranian hardliners have pointed to two examples.
+> mapv('world_nk', hl=['LBY'], caption="LIBYA · 2003 TO 2011", sub="GAVE UP ITS PROGRAM · LEADER OVERTHROWN AND KILLED")
+Libya gave up its nuclear program in 2003, and eight years later its leader was overthrown and killed.
+> mapv('world_nk', hl=['PRK'], caption="NORTH KOREA", sub="BUILT THE BOMB · NEVER INVADED")
+North Korea built the bomb, and nobody has invaded it.
+> quote("We have no decision to build a nuclear bomb but should Iran's existence be threatened, there will be no choice but to change our military doctrine.", meta="MAY 2024", kind="REMARKS", src="KAMAL KHARRAZI · ADVISER TO THE SUPREME LEADER · VIA REUTERS")
+Even before these wars, a senior adviser to the late supreme leader warned that if Iran's existence was threatened, its nuclear doctrine could change.
+> big("NOTHING", line2="LEFT TO LOSE?", col2='red')
+Today, Iran's leadership has been killed, its cities bombed, and its economy strangled.
+The fear among many analysts is simple.
+> night("NOTHING LEFT TO LOSE?", tag="ANALYSIS")
+A regime that believes it has nothing left to lose may decide the only guarantee of survival is the one weapon it has always said it did not want.
+> big("NO EVIDENCE", line2="EITHER WAY", sub="NO PUBLIC PROOF IRAN HAS DECIDED TO BUILD A BOMB", col2='cyan')
+And to be clear, there is no public evidence that Iran has made that decision.
+But there is also no way for outsiders to confirm that it hasn't.
+> big("DESTROYED?", sub="FACILITIES · LARGELY. CAPABILITY · UNPROVEN.", col1='orange')
+So is Iran's nuclear capability destroyed?
+> split2('fordow', 'fordow', y1='FACILITIES', y2='DEVASTATED')
+The honest answer is that its facilities have been devastated.
+> icons(3, label="CAPABILITY", sub="MATERIAL · KNOWLEDGE · WILL · NOT PROVEN GONE", kind='pieces')
+But the capability, the material, the knowledge, and the will, has not been proven gone.
+And that gap is where the next war could begin.
+## c11
+> chap("11", "WHAT COMES NEXT", "THREE PATHS")
+Chapter eleven. What comes next.
+> docfile("THREE PATHS", "DEC 2026", lines=["A DEAL", "A STRIKE", "THE GRIND"])
+From here, there are three broad paths.
+> big("PATH 1", line2="A DEAL", col2='cyan')
+Path one is a deal.
+> mapv('hormuz', hl=['IRN'], ships='flowing', caption="THE TRADE ON OFFER", sub="LIFT THE BLOCKADE ↔ OPEN THE STRAIT")
+Iran's foreign minister says the trade is simple, lift the blockade, and the strait opens.
+America wants something bigger, the uranium handed over or verified, and inspectors back.
+> doc("OPEN CHANNELS", "AS OF DECEMBER 2026", ["Qatar and Oman: back channels.", "Pakistan: original mediator.", "Vance letter: still unanswered."], hl=2, stamp="STALLED")
+Qatar, Oman and Pakistan have all carried messages.
+But the vice president's letter is still unanswered, and both sides say the other can't be trusted.
+> big("PATH 2", line2="A STRIKE", col2='red')
+Path two is a strike.
+> mapv('mideast', hl=['IRN'], ships='carriers', caption="THE TELLS", sub="TANKERS · BOMBERS · CARRIERS · DIPLOMATS")
+If America hits Pickaxe Mountain, the warning signs would be familiar.
+Tanker aircraft crossing the Atlantic, bombers moving forward, carriers gathering, and diplomats told to leave.
+> terrain('pickaxe', shafts=True, label="WHAT YOU'D SEE", sub="NO FIREBALL · SMALL CRATERS · COLLAPSED PORTALS")
+On the mountain itself, there would be no giant fireball.
+The blast would happen deep inside the rock.
+> sat('pickaxe', year='2026', label='THE NEXT MORNING', sublabel='CRATERS · COLLAPSED PORTALS', zoom=(1.15,1.4))
+The proof would come the next morning, in satellite images of small craters and collapsed tunnel entrances.
+> mapv('mideast', hl=['IRN'], arcs='retaliation_all', caption="AND THEN", sub="IRAN'S PROMISED RESPONSE")
+And then would come Iran's answer, which, if its officials are to be believed, would target bases across the region, ships in the Gulf, and anyone who helped.
+> big("PATH 3", line2="THE GRIND", col2='orange')
+Path three is the one we are already on.
+> mapv('hormuz', hl=['IRN'], ships='blockade', caption="NO WAR · NO PEACE", sub="THE BLOCKADE AND THE STRAIT · DAY BY DAY")
+The blockade continues.
+Tankers keep getting hit.
+Drones keep flying at bases.
+And neither side can quite win, or quite stop.
+> big("THE DANGER", sub="A GRIND CAN TURN INTO A WAR WITHOUT ANYONE DECIDING IT", col1='red')
+The danger of that path is that a single drone, or a single sunk ship, can turn a slow grind into a full war, without anyone actually deciding to start one.
+> photo('trump', "DONALD TRUMP", "PRESIDENT · MEETING WITH ISRAEL'S NEW PRIME MINISTER EXPECTED")
+In the coming days, the president is expected to meet Israel's new prime minister.
+Iran will be at the top of the agenda.
+> check("THE FILE · AS OF DEC 2026", [("NUCLEAR SITES BOMBED", "YES · TWICE", "yes"), ("URANIUM LOCATED", "NO", "no"), ("PICKAXE INSPECTED", "NO", "no"), ("A TARGET NAMED OUT LOUD", "YES", "yes"), ("IRAN THREATENING RETALIATION", "YES", "yes"), ("A DEAL ON THE TABLE", "NOT YET", "unk")], upto=6)
+So here is the file, as it stands.
+> check("THE FILE · AS OF DEC 2026", [('NUCLEAR SITES BOMBED', 'YES · TWICE', 'yes'), ('URANIUM LOCATED', 'NO', 'no'), ('PICKAXE INSPECTED', 'NO', 'no'), ('A TARGET NAMED OUT LOUD', 'YES', 'yes'), ('IRAN THREATENING RETALIATION', 'YES', 'yes'), ('A DEAL ON THE TABLE', 'NOT YET', 'unk')], upto=1)
+Nuclear sites bombed, yes, twice.
+> check("THE FILE · AS OF DEC 2026", [('NUCLEAR SITES BOMBED', 'YES · TWICE', 'yes'), ('URANIUM LOCATED', 'NO', 'no'), ('PICKAXE INSPECTED', 'NO', 'no'), ('A TARGET NAMED OUT LOUD', 'YES', 'yes'), ('IRAN THREATENING RETALIATION', 'YES', 'yes'), ('A DEAL ON THE TABLE', 'NOT YET', 'unk')], upto=2)
+Uranium located, no.
+> check("THE FILE · AS OF DEC 2026", [('NUCLEAR SITES BOMBED', 'YES · TWICE', 'yes'), ('URANIUM LOCATED', 'NO', 'no'), ('PICKAXE INSPECTED', 'NO', 'no'), ('A TARGET NAMED OUT LOUD', 'YES', 'yes'), ('IRAN THREATENING RETALIATION', 'YES', 'yes'), ('A DEAL ON THE TABLE', 'NOT YET', 'unk')], upto=3)
+Pickaxe Mountain inspected, no.
+> check("THE FILE · AS OF DEC 2026", [('NUCLEAR SITES BOMBED', 'YES · TWICE', 'yes'), ('URANIUM LOCATED', 'NO', 'no'), ('PICKAXE INSPECTED', 'NO', 'no'), ('A TARGET NAMED OUT LOUD', 'YES', 'yes'), ('IRAN THREATENING RETALIATION', 'YES', 'yes'), ('A DEAL ON THE TABLE', 'NOT YET', 'unk')], upto=4)
+A target named out loud, yes.
+> check("THE FILE · AS OF DEC 2026", [('NUCLEAR SITES BOMBED', 'YES · TWICE', 'yes'), ('URANIUM LOCATED', 'NO', 'no'), ('PICKAXE INSPECTED', 'NO', 'no'), ('A TARGET NAMED OUT LOUD', 'YES', 'yes'), ('IRAN THREATENING RETALIATION', 'YES', 'yes'), ('A DEAL ON THE TABLE', 'NOT YET', 'unk')], upto=5)
+Iran threatening retaliation, yes.
+> check("THE FILE · AS OF DEC 2026", [('NUCLEAR SITES BOMBED', 'YES · TWICE', 'yes'), ('URANIUM LOCATED', 'NO', 'no'), ('PICKAXE INSPECTED', 'NO', 'no'), ('A TARGET NAMED OUT LOUD', 'YES', 'yes'), ('IRAN THREATENING RETALIATION', 'YES', 'yes'), ('A DEAL ON THE TABLE', 'NOT YET', 'unk')], upto=6)
+A deal on the table, not yet.
+> docfile("WHAT TO WATCH", "THE NEXT FILE", lines=["TANKERS OVER THE ATLANTIC", "BOMBERS AT DIEGO GARCIA", "DIPLOMATS TOLD TO LEAVE"])
+And if you want to know what happens next before it happens, here is what to watch.
+> mapv('atlantic', routes='midnight_hammer', tag="ROUTE ILLUSTRATIVE", caption="TANKERS AND BOMBERS", sub="THE FIRST TELL")
+First, the sky.
+A surge of American refueling tankers crossing the Atlantic preceded both previous strikes.
+> mapv('indian', hl=['IRN'], pins=['diego'], caption="DIEGO GARCIA", sub="BOMBERS FORWARD-DEPLOYED IN THE INDIAN OCEAN")
+Second, bombers moving to forward bases like Diego Garcia, in the Indian Ocean.
+> mapv('mideast', hl=['IRN'], pins=['tehran','aludeid','bahrain5'], caption="EMBASSIES", sub="ORDERED DEPARTURES · TRAVEL WARNINGS · CLOSED AIRSPACE")
+Third, diplomats.
+Embassies ordering staff home, airlines rerouting around Iraq and the Gulf, and Iran closing its own airspace.
+> mapv('hormuz', hl=['IRN'], ships='attack2', caption="THE STRAIT", sub="UKMTO INCIDENT REPORTS · DAILY")
+And fourth, the strait itself, where every new attack on a tanker is a chance for things to spiral.
+## outro
+> quote("We've knocked out their nuclear capability. And we'll do it again.", meta="15 DEC 2026", kind="TRANSCRIPT", src="PRESIDENT TRUMP")
+The president says Iran's nuclear capability has been destroyed.
+> quote("Of course there are further stages and this is the beginning.", meta="14 DEC 2026", kind="IRIB", src="MOHSEN REZAEI")
+Tehran says it is only beginning.
+> sat('pickaxe', year='2026', label='PICKAXE MOUNTAIN', zoom=(1.0,1.3))
+Somewhere between those two statements is a mountain nobody has inspected, and uranium nobody can find.
+> night("WATCH THE MOUNTAIN", tag="DECEMBER 2026")
+If the bombs fall again, it will probably start there.
+> endcard()
+That is this file.
+If you want the next one when it opens, subscribe.
