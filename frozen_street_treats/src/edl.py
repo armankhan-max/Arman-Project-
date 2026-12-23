@@ -554,7 +554,7 @@ def plan():
     obj(w(98, 'regular', 1), ('snowcone', CX, 460, 1.6, 0), bg='teal', check_at='fine', check_xy=(1420, 460), check_r=140)
     obj(w(102, 'golas'), *[('snowcone', 300 + 330 * i, 470, .85, k) for i, k in enumerate((0, .05, .1, 'piraguas', 'kakigori'))], bg='cream', pills=[(a, 300 + 330 * i, 860, k, '#E5322B', 36) for i, (a, k) in enumerate((('SNOW CONE', 0), ('RASPADO', .05), ('GOLA', .1), ('PIRAGUA', 'piraguas'), ('KAKIGORI', 'kakigori')))])
     obj(w(103, 'whole'), ('snowcone', CX, 460, 1.7, 0), bg='cream', pills=[('COLORFUL SYRUP', CX, 990, 'colorful', '#F26D9A', 54)])
-    toon(w(104, 'sweet'), 'shave', s_at=.1, pills=[('SWEET SYRUP', 1570, 380, .1, YEL, 54), ('SHINY METAL BOWL', 330, 560, 'shiny', YEL, 54)])
+    toon(w(104, 'sweet'), 'shave', s_at=.1, pills=[('SWEET SYRUP', 1570, 380, .1, YEL, 54), ('SHINY METAL BOWL', 385, 560, 'shiny', YEL, 46)])
     toon(w(109, 'found'), 'scope', kind='comma', grow=True)
     big(w(111, 'just', 0, -.3), [('IN JUST', WHITE, 120, 0), ('2 WEEKS', RED, 300, 'two')], bg='dark')
     vid(ls(113), 4733, ss=14.0, grade='cold', label='LOOKING FOR THE CAUSE', label_at='looking')
