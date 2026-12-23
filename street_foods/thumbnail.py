@@ -84,8 +84,8 @@ d.line(pts+pts[:2],fill=(255,255,255,255),width=30,joint='curve'); d.polygon(pts
 im.alpha_composite(shadow(o,12,8,.85)); im.alpha_composite(o)
 
 # --- text
-o=Image.new('RGBA',(W,H)); d=ImageDraw.Draw(o); fo=ImageFont.truetype(FONT,212); t='TOXIC??'
-l,tp,r,bt=d.textbbox((0,0),t,font=fo); tw,th=r-l,bt-tp; bx,by=W-60-tw-76,34
-d.rectangle((bx,by,bx+tw+76,by+th+52),fill=RED+(255,)); d.text((bx+38-l,by+26-tp),t,font=fo,fill='white')
+o=Image.new('RGBA',(W*2,H*2)); d=ImageDraw.Draw(o); fo=ImageFont.truetype(FONT,440); t='TOXIC??'; sw=32
+l,tp,r,bt=d.textbbox((0,0),t,font=fo,stroke_width=sw)
+d.text((CX*2-(l+r)/2,40-tp),t,font=fo,fill='white',stroke_width=sw,stroke_fill=RED+(255,)); o=o.resize((W,H),Image.LANCZOS)
 im.alpha_composite(shadow(o,14,8,.8)); im.alpha_composite(o)
 im=im.convert('RGB'); im.save(D+'/thumbnail_1920x1080.png'); im.resize((1280,720),Image.LANCZOS).save(D+'/thumbnail_1280x720.png')
