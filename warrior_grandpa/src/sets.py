@@ -310,8 +310,7 @@ def farm(sk='day', autumn=False, snow=False, scare=True, door=True, night_window
                 for k in range(4): ball(px + R.uniform(-.16, .16), py + R.uniform(-.14, .14), .35 + k * .2, .19, mat('4e8a34', 'noise', bump=.5), seg=14)
                 for k in range(3): ball(px + R.uniform(-.24, .24), py - .2, R.uniform(.35, .95), .075, mat('e23c22', rough=.25), seg=16)
     box(6.2, 2.95, .05, .5, .5, .12, mat('8a8a90', 'stone'))
-    cyl(6.2, 2.95, .1, .07, 2.5, mat('8d6138', 'wood'))
-    if scare: scarecrow(6.2, 2.95)
+    if scare: cyl(6.2, 2.95, .1, .07, 2.5, mat('8d6138', 'wood')); scarecrow(6.2, 2.95)
     # props: wagon w/ hay, trough, milk cans, coop
     hay = mat('e0b14a', 'noise', scale=3, c2='b8862f', bump=.8)
     box(-1.6, 9.8, .7, 2.6, 1.4, .15, mat('8d5a34', 'wood'))
@@ -623,8 +622,8 @@ SHOTS = {
     'patch_morn': S(F('morning', scare=False), dict(loc=(6.2, -4.6, 1.75), tgt=(6.2, 6, 1.55), lens=32)),
     'patch_night': S(F('night', scare=False), dict(loc=(4.6, -5.4, 2.3), tgt=(5.6, 8, 2.8), lens=30)),
     'farm_night': S(F('night', scare=False), dict(loc=(0, -11, 2.6), tgt=(0, 6, 3.6), lens=28)),
-    'farm_storm': S(F('storm', scare=False, small=True), dict(loc=(4.5, 1.5, 1.7), tgt=(7.8, 9, 2.6), lens=30)),
-    'farm_dawn': S(F('morning', scare=False, door=False), dict(loc=(3.5, 1.0, 1.8), tgt=(7.8, 9, 2.6), lens=30)),
+    'farm_storm': S(F('storm', scare=False, small=True), dict(loc=(2.2, -6.5, 2.0), tgt=(6.0, 9, 3.6), lens=30), exp=1.9),
+    'farm_dawn': S(F('morning', scare=False), dict(loc=(2.6, -5.0, 1.8), tgt=(6.6, 9, 3.2), lens=30)),
     'hillroad': S(F('sunset', autumn=True, scare=False), dict(loc=(-1, -12, 1.7), tgt=(-9.5, 9, 2.2), lens=30)),
     'kitchen': S(also(kitchen, kitchen_table), dict(loc=(0, -5.4, 1.75), tgt=(0, 1, 1.4), lens=34)),
     'kit_stove': S(kitchen, dict(loc=(1.2, -2.6, 1.6), tgt=(1.5, 2.5, 1.5), lens=34)),

@@ -168,12 +168,12 @@ def build():
     # ============================================================== AGE 7 — THE CALL
     S('e1', None, 'valley', [a('kid6', 760, 1000, 1.5, yaw=150, mood='smile'), a(G, 1130, 1000, 1.5, yaw=-150, pose='cane')], IN)
     S('e1', 'name', 'valley', [cow(960, 960, .55, 1, look=.2)], (960, 700, 1.3, 960, 720, 1.6))
-    S('e2', None, 'valley', [a('kid6', 760, 1080, 2.1, yaw=35, mood='worry', pose='cup'), a(G, 1330, 1080, 1.9, d=-1, pose='cane', mood='dry', yaw=35, holdf='cane')], IN)
+    S('e2', None, 'valley', [a('kid6', 680, 1080, 2.1, yaw=35, mood='worry', pose='cup'), a(G, 1440, 1080, 1.9, d=-1, pose='cane', mood='dry', yaw=35, holdf='cane')], IN)
     S('e3', None, 'valley', [a(G, 960, hy=430, s=2.4, d=-1, mood='dry', yaw=25, pose='talk', keys=K(('cow', dict(pose='shrug', mood='smug')),))], IN)
     S('e4', None, 'valley', [a('kid6', 860, 1080, 2.2, yaw=35, mood='determined', pose='breath', keys=K((.1, dict(pose='roar', mood='shout')),))], IN, fx=sh(1010, 560, .1, n=2))
     S('e5', None, 'valley', [a(G, 960, hy=430, s=2.4, d=-1, mood='serious', yaw=25, pose='pointlow', gy=.8)], IN)
     S('e6', None, 'valley', [a('kid6', 800, 1080, 2.3, yaw=35, mood='angry', pose='breath', keys=K((.08, dict(pose='roar', mood='scream')),))], FAST, fx=sh(980, 560, .08), shake=((.1, 14, 1.0),))
-    S('e7', None, 'valley', [lambda t, d: [r.part(r.rr(200, 700, 1500, 34, 6), 'f1e2c8', 7), [r.part(r.rr(x, 600, 60, 420, 8), 'f1e2c8', 7) for x in (330, 760, 1190, 1600)]], lambda t, d: bird(t, d)], IN)
+    S('e7', None, 'valley', [lambda t, d: [r.part(r.rr(200, 700, 1500, 34, 6), 'f1e2c8', 7), [r.part(r.rr(x, 600, 60, 620, 8), 'f1e2c8', 7) for x in (330, 760, 1190, 1600)]], lambda t, d: bird(t, d)], IN)
     S('e8', None, 'valley', [a('kid6', 560, 1050, 1.8, yaw=35, mood='shout', pose='roar', keys=K((.7, dict(pose='breath', mood='closed')), (1.0, dict(pose='roar', mood='scream')))), a(G, 1330, 1050, 1.7, d=-1, pose='chin', mood='think', yaw=35)], IN, fx=F(sh(700, 640, 0, du=.6), sh(700, 640, 1.0, du=1)))
     S('e8', 'fall', 'valley', [a('kid9', 860, 1080, 2.2, D=dict(T=120, L=95), yaw=30, mood='closed', pose='stand', keys=K(('take', dict(mood='determined')), ('one', dict(pose='breath', mood='closed', dur=1.1, ez='ease', lean=-18)),))], FAST, sh=1)
     S('e9', None, 'valley', [a('kid9', 760, 1080, 2.5, D=dict(T=120, L=95), yaw=35, mood='scream', pose='breath', keys=K((.05, dict(pose='roar', dur=.12)), ('COME', dict(lean=26, hdx=20)),))], FAST, fx=F(sh(980, 520, 0, n=6), rays(.45, 'fff0c0', 900, 540)), shake=((0, 34, 1.4), ('COME', 38, 1.6)))
@@ -405,8 +405,8 @@ def build():
 
     # ============================================================== SOUP
     S('r1', None, 'living', [lambda t, d: with_(p.armchair, 480, 1010, 1.5), a(G, 480, 1010, 1.4, pose='sit', mood='sleep', yaw=12, tilt=10, hdy=10), lambda t, d: with_(lambda: p.armchair(False), 480, 1010, 1.5), a('mom', 1400, 1010, 1.45, d=-1, yaw=25, mood='dry', pose='chin', holdf='phone', gy=.8), a('teen', 1130, 1010, 1.4, yaw=20, mood='smile')], L2R, fx=lambda t, d: p.zzz(640, 540, t))
-    S('r1', "There's", 'kit_table', [lambda t, d: with_(p.pie, 1290, 660, 1.5), 'FG', lambda t, d: with_(p.pie, 1290, 622, 1.5)], IN)
-    S('r2', None, 'kit_table', [goose(560, 1010, 1.6, 1, walk=1.6, keys=K((0, dict(x=860, dur=.7, ez='lin')), ('bumps', dict(ext=.6, walk=0, dur=.12)),)), 'FG', lambda t, d: with_(p.pie, 1290 + 330 * ease((t - T_('falls')) / .5), 622 + 640 * max(0, t - T_('falls')) ** 2 * 2.4, 1.5, 60 * ease((t - T_('falls')) / .6))], W, shake=(('bumps', 18, .3),), fx=boom(960, 740, 'bumps', .7))
+    S('r1', "There's", 'kit_table', ['FG', lambda t, d: (r.ground_shadow(1290, 846, 130, .35), with_(p.pie, 1290, 800, 1.5))], IN)
+    S('r2', None, 'kit_table', [goose(560, 905, 1.75, 1, walk=1.6, keys=K((0, dict(x=880, dur=.7, ez='lin')), ('bumps', dict(ext=.6, walk=0, dur=.12)),)), 'FG', lambda t, d: with_(p.pie, 1290 + 330 * ease((t - T_('falls')) / .5), 800 + 640 * max(0, t - T_('falls')) ** 2 * 2.4, 1.5, 60 * ease((t - T_('falls')) / .6))], W, shake=(('bumps', 18, .3),), fx=boom(960, 740, 'bumps', .7))
     S('r3', None, 'kit_cu2', [lambda t, d: with_(p.pie, 240, -200 + 860 * clamp((t - T_('catches') + .3) / .3), 1.7, 20 - 20 * clamp((t - T_('catches') + .3) / .3)) if t < T_('catches') else None, a('mom', 1010, hy=440, s=2.1, d=-1, yaw=25, mood='dry', pose='chin', hold='phone', holdf=None, gy=.9, bx=.35, by=.05, fx=.3, fy=.9, keys=K(('catches-.12', dict(fx=1.05, fy=.25, fa=0, fk='grip', holdf='spoonM', dur=.12)),)), lambda t, d: with_(p.pie, 240, 660 + 26 * sin((t - T_('catches')) * 20) * max(0, 1 - 2 * (t - T_('catches'))), 1.7) if t >= T_('catches') else None], IN, fx=boom(240, 700, 'catches', 1.1), shake=(('catches', 24, .4),))
     S('r4', None, 'living_cu', [a('teen', 960, hy=450, s=2.4, yaw=20, mood='shock', keys=K(('Where', dict(mood='worry')),))], IN)
     S('r5', None, 'kit_cu2', [a('mom', 960, hy=440, s=2.4, d=-1, yaw=15, mood='dry', pose='chin', hold='phone', gy=.7, bx=.35, by=.05, keys=K(('looks', dict(yaw=60, mood='smug', gy=0)),))], IN)
