@@ -1,0 +1,52 @@
+from zero import *
+Z7=(.375,.565,.515,.935)  # washer seven in suds_mid
+L7=(.375,.33,.61,.90)     # in suds_low
+@shot('F01','f01-0.6')
+def _(s): pl(s,'walk_night'); s.prop(snow(170)); s.cam(0,.42,.5,1.1); s.cam(0,.42,.5,1.35,dur=s.dur); s.sfx(0,'wind',-14); s.sfx("f01:number-0.2",'washer_mad',-8)
+@shot('F02','f02-0.35')
+def _(s): pl(s,'suds_mid'); jig(s,*Z7,amp=14); d=act(s,'dot',(.95,3.25,0),yaw=-62,emo='angry',pose='pointR'); d.do("f02:Seven",pose='fist2' if 0 else 'hips',lean=14); d.do("f02:Bad",R=(4,14,36,'point',0),lean=8); d.jump("f02:Seven-0.1",.1,.3); foam(s,1010,900,.2,20,vy=-420); s.cam(0,.5,.62,1.5); s.cam(0,.5,.6,1.62,dur=s.dur); s.shake(0,7,.8); s.sfx(0,'washer_mad',-3); s.sfx("f02:Seven-0.1",'kick',-4)
+@shot('F03','f03-0.3')
+def _(s): pl(s,'suds_cu_r'); d=act(s,'dot','m',yaw=-14,emo='determined',pose='hips'); d.do("f03:seventy",emo='suspicious',look='cam'); fr(s,d,1.4,1.25); s.sfx(0,'washer_mad',-14)
+@shot('F04',"f03:She's#2-0.12")
+def _(s): pl(s,'suds_mid'); T=s.T("f03:winning-0.35"); jig(s,*Z7,amp=lambda t:11+10*(t>T-.5)); d=act(s,'dot',(1.0,3.2,0),yaw=-55,emo='angry',pose='brace'); d.wob(0,3.2,'lean',5,2.2); d.do(T,emo='shock',lean=-12,pose='wide',dur=.15); d.do(T+.6,emo='dry',look='cam',pose='rest'); foam(s,1030,960,T-.1,46,vx=420,vy=-560,sz=40); fr(s,d,1.9,1.7,dx=-.13,dy=.05); s.sfx(0,'washer_mad',-4); s.sfx(T-.1,'splash',0)
+@shot('F05','f04-0.35')
+def _(s): pl(s,'suds_cu'); d=act(s,'dot','m',yaw=20,emo='angry',pose='pointR'); d.do("f04:Are",pose='hips',emo='suspicious',lean=6); fr(s,d,1.3,1.15); s.sfx(0,'washer_mad',-12)
+@shot('F06',"f04:just-0.15")
+def _(s): pl(s,'suds_mural'); w=act(s,'walt','l',yaw=165,emo='curious',pose='rest'); w.do(.55,yaw=30,emo='nervous',pose='mid',dur=.25); s.cam(0,.44,.52,1.15); s.cam(0,.42,.52,1.25,dur=s.dur); s.sfx(.5,'gasp',-12)
+@shot('F07','f05-0.4')
+def _(s): pl(s,'suds_mid'); jig(s,*Z7,amp=6); w=act(s,'walt',(.35,3.35,0),yaw=-50,emo='gentle',pose='rest',lean=12,crouch=.25); w.do("f05:Listen-0.2",emo='curious',R=(-10,-24,34,'flat',0),lean=20,crouch=.4); w.do("f05:throat",emo='warm',look='dot'); d=act(s,'dot',(1.45,3.25,0),yaw=-48,emo='suspicious',pose='crossed',look='walt'); d.do("f05:something",emo='curious'); fr(s,[w,d],1.75,1.6,dy=.04); s.sfx(0,'washer',-8)
+@shot('F08','f06-0.3')
+def _(s): pl(s,'suds_low'); a=act(s,'walt',(-.55,3.55,0),yaw=70,emo='tired',pose='rest',scale=.92,sit=.16,sitting=0); T=s.T("f06:knees-0.2"); a.do(.4,sitting=1,lean=22,dur=T-.4,emo='hurt'); a.do(T+.5,emo='determined',pose='work'); a.hold(T+.4,'R',wrench); s.cam(0,.44,.42,1.06); s.cam(0,.44,.55,1.25,dur=s.dur); s.sfx(T-.1,'knee',-2)
+@shot('F09',"f06:And-0.12")
+def _(s): pl(s,'suds_low',grade=dict(tint=(1.08,1.0,.88))); a=act(s,'walt',(-.55,3.55,0),sit=.16,lean=22,yaw=66,emo='determined',pose='work',look='down'); a.hold(0,'R',wrench); a.wob(.2,9,'bob',.6,2.2); a.do("f06:nobody-0.2",emo='warm'); glow(a); fr(s,a,1.5,1.1,dx=.14); s.sfx(.1,'ratchet',-10); s.sfx(1.6,'ratchet',-12)
+@shot('F10','f07-0.35')
+def _(s):
+    pl(s,'suds_low',blur=10); T=[s.T("f07:sock-0.25"),s.T("f07:quarters-0.3"),s.T("f07:teeth-0.35")]; 
+    P2(s,560,690,pop(T[0],20),lambda c,t:sock(c),rot=lambda t:6*math.sin(t*3)); P2(s,1080,640,pop(T[1],20),lambda c,t:quarter(c)); P2(s,1210,770,pop(T[1]+.15,20),lambda c,t:quarter(c)); P2(s,1740,700,pop(T[2],15),lambda c,t:teeth(c,op=.5+.5*math.sin(t*14)*(t<T[2]+1.2)))
+    s.cam(0,.5,.52,1.1); s.cam(0,.5,.52,1.18,dur=s.dur); [s.sfx(x,'pop',-6) for x in T]; s.sfx(T[2]+.1,'chatter',-6)
+@shot('F11',"f07:They're-0.12")
+def _(s): pl(s,'suds_cu'); d=act(s,'dot','m',yaw=-8,emo='suspicious',pose='rest',look='down'); T=s.T("f07:checks-0.45"); d.do(T,R=(-13,6,24,'point',0),emo='shock',dur=.2); d.do(T+.55,emo='warm',pose='rest',look='cam'); fr(s,d,1.2,1.1)
+@shot('F12','f08-0.3')
+def _(s): pl(s,'suds_low'); jig(s,*L7,amp=2.2,hz=7,rot=.4); s.prop(notes_(1130,620,1.5,6)); s.cam(0,.47,.55,1.25); s.cam(0,.49,.58,1.6,dur=s.dur); s.sfx(0,'purr',-3)
+@shot('F13','f09-0.35')
+def _(s): pl(s,'suds_mid'); jig(s,*Z7,amp=1.6,hz=7,rot=.3); d=act(s,'dot',(1.1,3.2,0),yaw=-35,emo='curious',pose='crossed',look='walt'); d.do("f09:What-0.1",emo='dry',pose='hips'); w=act(s,'walt',(-.3,3.2,0),yaw=38,emo='tired',pose='wipe',look='dot'); w.do(1.,pose='rest',emo='gentle'); fr(s,[w,d],1.7,1.5)
+@shot('F14','f10-0.25')
+def _(s): pl(s,'suds_cu'); w=act(s,'walt','m',yaw=20,emo='shy',pose='mid'); T=s.T("f10:stomach-0.1"); w.do("f10:nothing-0.1",emo='gentle'); w.do("f10:life",emo='tired',look='down'); w.do(T,emo='shock',pose='tummy',look='down',dur=.18); w.do(T+.9,emo='ashamed',look='cam'); w.wob(T,T+1.1,'bob',1.2,9); fr(s,w,1.4,1.15); s.sfx(T,'tummy',1)
+@shot('F15','f11-0.4')
+def _(s): pl(s,'suds_cu_r'); d=act(s,'dot','m',yaw=-20,emo='sad',pose='rest',look='walt' if 0 else (-.6,0)); d.do("f11:looking",look=(.9,.05),yaw=30); fr(s,d,1.3,1.2)
+@shot('F16',"f11:same-0.2")
+def _(s): pl(s,'lot_wide'); s.prop(snow(130)); s.cam(0,.47,.53,1.15); s.cam(0,.47,.55,1.4,dur=s.dur); s.prop(lambda c,t:([c.drawRect(sk.Rect.MakeXYWH(x-22,-50,44,1200),fill(INK)) or c.drawRect(sk.Rect.MakeXYWH(x-14,-50,28,1200),fill('2f8f8a')) for x in(120,1800)],c.drawRect(sk.Rect.MakeXYWH(-10,-10,1960,70),fill('2f8f8a')),c.drawRect(sk.Rect.MakeXYWH(-10,60,1960,8),fill(INK)),c.drawRect(sk.Rect.MakeXYWH(-10,985,1960,120),fill('2f8f8a')),c.drawRect(sk.Rect.MakeXYWH(-10,979,1960,8),fill(INK))),'screen')
+@shot('F17',"f11:She#2-0.12" if 0 else "f11:just-0.35")
+def _(s):
+    pl(s,'suds_phone',blur=3); T1,T2=s.T("f11:soup-0.25"),s.T("f11:key-0.12"); 
+    P2(s,lambda t:lerp(420,1040,back(clamp((t-T1+.25)/.4),1.)),1030,17,lambda c,t:soup(c,t)); P2(s,1470,lambda t:lerp(500,1085,clamp((t-T2)/.18)**2) if t>T2 else -300,17,lambda c,t:key(c),rot=78); s.cam(0,.54,.78,1.75); s.cam(0,.56,.80,2.0,dur=s.dur); s.sfx(T1,'bowl',-4); s.sfx(T2+.16,'key_drop',-2)
+@shot('F18','f12-0.35')
+def _(s): pl(s,'suds_cu_r'); d=act(s,'dot','m',yaw=-18,emo='dry',pose='pointout'); d.do("f12:Dryer",pose='crossed',look='down'); d.do("f12:Don't-0.15",emo='suspicious',look=(-.6,0),R=(6,2,34,'point',0),lean=7); fr(s,d,1.3,1.1)
+@shot('F19',"f12.end+0.05")
+def _(s): pl(s,'suds_cu'); w=act(s,'walt','m',yaw=20,emo='hurt',pose='holdboth',look=(.6,0)); w.hold(0,'R',lambda c,*k:(c.translate(8,-4),c.scale(.8,.8),soup(c,1.))); w.do(.4,emo='happycry'); fr(s,w,1.2,1.1)
+@shot('F20','f13-0.35')
+def _(s):
+    pl(s,'suds_cot'); a=act(s,'walts',px=(1345,775),ppm=520,yaw=0,emo='tired',pose='chest2',rot=-88,scale=1.0); s.prop(quilt(800,1290,812,205),'mid'); a.do("f13:first",emo='closed'); s.cam(0,.42,.58,1.7); s.cam(0,.44,.56,1.4,dur=s.dur); zzz(a); s.sfx(.6,'creak',-12); s.sfx("f13:lying",'snore',-14)
+@shot('F21',"f13:You'd-0.15")
+def _(s):
+    pl(s,'suds_cot'); a=act(s,'walts',px=(1345,775),ppm=520,yaw=0,emo='closed',pose='chest2',rot=-88,scale=1.0); s.prop(quilt(800,1290,812,205),'mid'); a.do(1.,emo='warm'); s.cam(0,.60,.62,2.5); s.cam(0,.47,.56,1.12,dur=s.dur,ease='smooth'); s.sfx(.8,'snore',-14)

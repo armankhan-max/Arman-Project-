@@ -1,0 +1,210 @@
+## O
+o01|NARR|tense|It's your sixtieth birthday. It's snowing. And you're parked behind a supermarket, blowing out a match. Because you couldn't afford the candle.
+o02|NARR|neutral|This morning, you had a house. You had a job. You had nine thousand dollars, and a plan.
+o03|NARR|sarc|The plan was mostly naps.
+o04|NARR|tense|Now look at the dashboard. Ninety nine thousand, nine hundred and ninety nine miles. This car is so old, it only has room for five numbers. So what does it do, when it runs out?
+o05|NARR|epic|It goes back to zero.
+o06|WALT|sad|Well. That makes two of us.
+o07|NARR|epic|So. What if you had to start your whole life again, from zero, at sixty? No money. No house. No job. Just bad knees, and a station wagon.
+o08|NARR|sarc|Everybody will tell you it's too late. Everybody is wrong. And before we're done, I'll tell you how I know.
+## A
+a01|NARR|neutral|Let's rewind. Your name is Walt Pruitt. For thirty eight years, you've kept the machines running at the Bellweather light bulb factory.
+a02|NARR|sarc|Nobody alive has been around more light bulbs. You never once had a bright idea.
+a03|NARR|neutral|But you can fix anything. Toasters. Tractors. The church organ. People leave broken things on your porch, the way they leave babies in old movies.
+a04|NARR|tender|You only ever failed at one thing. The tape deck in your car. Three years ago, it swallowed a cassette, and it never gave it back.
+a05|WALT|soft|I'll get to it.
+a06|NARR|sad|You never got to it. Because that tape was Rose's. And if you broke it, that would be that.
+a07|NARR|tender|Rose was your wife. Thirty four years. She was funny. She was gorgeous. She was right about absolutely everything.
+a08|NARR|sarc|And so modest.
+a09|NARR|sad|She got sick in the spring. You mortgaged the house to pay the doctors. You'd have mortgaged the moon. And in the fall, you came home with just her hat.
+a10|NARR|tender|It's still in the car. Front seat. And every single time you drive, you buckle it in.
+a11|WALT|soft|Safety first.
+a12|NARR|neutral|Your son calls on Sundays. Danny. You ask how he is, and he says, fine. He asks how you are, and you say, fine.
+a13|NARR|sad|It's amazing, how much two men can hide inside one little word.
+## B
+b01|NARR|tense|Which brings us to this morning. There's a cake in the break room. It says, happy retirement. And you think, that's funny. I'm not retiring.
+b02|BOSS|soft|Walt. Buddy. We're closing. The whole plant. Today.
+b03|WALT|puzz|What about my pension?
+b04|BOSS|soft|Have some cake.
+b05|NARR|sarc|Thirty eight years. They give you a clock. It doesn't work.
+b06|NARR|neutral|You fix it on the way to the parking lot.
+b07|NARR|neutral|Eleven o'clock. The bank. You're four payments behind, and they've been very patient. They stopped being patient at ten fifty five.
+b08|CLERK|cold|You have until five, Mister Pruitt. We're so sorry for your loss.
+b09|NARR|sarc|She didn't say which one.
+b10|NARR|tense|And then, at ten past two, the phone rings.
+b11|SCAM|cry|Grandpa? It's me. I'm in trouble. Please, don't tell Dad.
+b12|WALT|panic|Theo?
+b13|NARR|sad|That was the mistake. He didn't know the name. You gave it to him.
+b14|NARR|tense|There's been an accident. There's a lawyer. There's bail. It's nine thousand dollars. And he's crying. And you taught that boy to ride a bike.
+b15|NARR|sad|You didn't even sit down. You sent him all of it.
+b16|NARR|tense|At three o'clock, you call Theo's real number, to see if he got home. He's in the library. He's been there all day.
+b17|NARR|sad|He's eating a burrito.
+b18|NARR|neutral|Now, don't you dare call that stupid. In a single year, Americans over sixty reported losing more than two billion dollars to scams. Those people don't hunt for fools. They hunt for anyone who picks up the phone when family calls.
+b19|NARR|sad|At five o'clock, you lock the front door, and you drop the key through the slot. Thirty four years of marriage fits in one station wagon. With room left over.
+b20|NARR|tender|That's the part that got you. The room left over.
+## C
+c01|NARR|neutral|So here you are. One wagon. One blanket. One clock. And eleven dollars and forty cents. And that's when your phone lights up.
+c02|DANNY|warm|Happy birthday, Dad! What are you up to?
+c03|NARR|tense|And this is it. This is the moment where you could say it. Help. It's four letters. You once fixed a church organ with a coat hanger, and you cannot say four letters.
+c04|WALT|fun|I'm, uh. I'm travelling! I retired! I'm going to see the world!
+c05|DANNY|shock|Dad! That's amazing! Send pictures!
+c06|NARR|sarc|Pictures. Wonderful.
+c07|NARR|tense|At two in the morning, the windows freeze on the inside. And there's somebody in the rearview mirror.
+c08|SHADE|cold|Sixty, Walt. It's a little late to begin, don't you think?
+c09|NARR|tense|He's got your face. He's got your voice. He's been waiting years for you to be quiet enough to hear him.
+c10|SHADE|cold|You had your turn. You know what comes after sixty? Sitting down.
+c11|NARR|sarc|I never liked him.
+## D
+d01|NARR|neutral|Day two. You learn that the library has heat. You learn that a man in a clean shirt can sit anywhere, for as long as he wants. So that's rule number one. Keep the shirt clean.
+d02|NARR|neutral|And that's how you find the laundromat. It's called Suds. It's open all night, it's as warm as toast, and on the back wall, somebody once painted a beach.
+d03|NARR|sarc|Palm trees. Blue water. One very confident seagull. You look at the wall. You look at your phone. And you look at the wall.
+d04|DANNY|fun|Florida! Look at you, Dad!
+d05|NARR|sarc|The next week, you're in Paris. That's a poster at the bus station. The week after that, it's Egypt. That's the sandpit behind the elementary school.
+d06|NARR|neutral|And in between the wonders of the world, you look for a job.
+## E
+e01|TYLER|fun|So, Walter! Where do you see yourself in five years?
+e02|WALT|puzz|Sixty five.
+e03|NARR|sarc|That's Tyler. He's twenty four. He's the regional manager of something. He interviews people from a beanbag.
+e04|TYLER|soft|It's just, we're kind of a young family here.
+e05|NARR|sarc|You're overqualified. You're underqualified. You're a perfect fit, for somewhere else. One place gets a computer to turn you down. It says, dear, first name.
+e06|NARR|sad|Forty one applications. Forty one no's. And after every no, the man in the mirror gets a little taller.
+e07|SHADE|cold|I told you so.
+e08|NARR|neutral|Here's something Tyler doesn't know. Researchers once looked at almost three million Americans who'd started a company. The ones behind the fastest growing businesses weren't twenty four. On average, they were forty five. And a fifty year old was about twice as likely to hit it big as a thirty year old.
+e09|NARR|sarc|Funny. Nobody ever prints that on a beanbag.
+## F
+f01|NARR|tense|And then comes the night of washer number seven.
+f02|DOT|angry|Stop it! Seven! Bad girl!
+f03|NARR|neutral|That's Dot. She's seventy one. She owns the place. She's having a fight with a washing machine, and the washing machine is winning.
+f04|DOT|angry|You! Seagull man! Are you gonna wash something, or just stand there?
+f05|WALT|soft|It's the drain pump. Listen. She's got something in her throat.
+f06|NARR|tender|So you get down on those terrible knees. And for eleven whole minutes, nobody on earth is sixty.
+f07|NARR|sarc|One sock. Two quarters. One set of false teeth. They're not Dot's. She checks.
+f08|NARR|neutral|And number seven starts to purr.
+f09|DOT|dry|Huh. What do I owe you?
+f10|NARR|tense|You almost say, nothing. You've said it your whole life. But this time, your stomach answers first.
+f11|NARR|tender|She doesn't ask. She's been looking at the same car, in the same parking lot, for five weeks. She just puts down a bowl of soup. And a key.
+f12|DOT|dry|There's a cot in the back. Dryer six is broken too. Don't make it weird.
+f13|NARR|tender|That night, for the first time in five weeks, you sleep lying down. And it's the strangest thing. You'd forgotten how tall you are.
+## G
+g01|NARR|neutral|You fix dryer six. You fix nine, and eleven, and the sign, and the clock. And then you run out of broken things. And for a man like you, that's dangerous.
+g02|NARR|neutral|So on Saturday morning, you put a folding table out on the sidewalk. And you write on a piece of cardboard. Broken things. Pay what you can.
+g03|NARR|sarc|The first hour, nobody comes. The second hour, it's a pigeon.
+g04|SHADE|cold|Go inside, old man. You're embarrassing us.
+g05|ALVA|soft|Excuse me. It's my husband's radio. It doesn't talk anymore.
+g06|NARR|tender|Mrs. Alvarez. Eighty one. She's holding it the way you hold a hat.
+g07|NARR|neutral|It's a fuse. A forty cent fuse. You put it in. You turn the knob. And out comes an old love song, on the same station where he left it.
+g08|NARR|tender|She doesn't say a word. She just picks it up. And she dances with it.
+g09|NARR|epic|And that's when you finally get it. All those years. All those porches. Nobody ever brought you a broken radio. They brought you somebody they missed.
+g10|NARR|neutral|The next Saturday, there are six people. Then there are twenty. A lamp. A doll. A tuba. And a boy named Marcus, with a dead laptop, and no money.
+g11|MARCUS|dry|Can you fix it?
+g12|WALT|fun|No idea. What is it?
+g13|NARR|sarc|So he teaches you laptops. And you teach him how to solder. He's seventeen. You're sixty. Put together, you make two very good thirty eight year olds.
+g14|NARR|neutral|And that thing they say about old dogs? When scientists tested thousands of people, they found that different parts of the mind peak at different ages. Speed peaks around eighteen. But vocabulary, your whole library of words, was still going up in the sixties.
+g15|NARR|sarc|You're not slow. You've just got a bigger library. It takes a minute to walk to the right shelf.
+## H
+h01|NARR|neutral|So life is getting better. Which is exactly when it comes back to bite you. It's December. It's Danny.
+h02|DANNY|soft|We've got your room ready, Dad. Penny made a sign. You're coming for Christmas, right?
+h03|NARR|tense|You've got a cot. You've got four hundred dollars. And you've got a lie the size of Florida. If you go, he'll see the car. He'll see the coat. He'll know.
+h04|WALT|fun|I'd love to, pal. It's just, the Grand Canyon. It's all booked.
+h05|DANNY|sad|Oh. Sure. No, that's... that's fine, Dad.
+h06|NARR|sad|Fine. There it is again.
+h07|NARR|sad|Christmas Eve. You drive past the old house. You only want to look. There's a tree in your window. There's somebody else's kid on your stairs.
+h08|NARR|tense|And on the way back, on the county road, in the snow, the wagon dies. And the heater dies with it.
+h09|SHADE|cold|Well. Here we are. Nobody knows where you are, Walt. You made sure of that.
+h10|SHADE|soft|You're tired. So stop. Just sit. You've earned it.
+h11|NARR|panic|No. No, no, no. Walt. Get up. Walter Pruitt, you stubborn old mule, get up! It's the belt! It's always the belt!
+h12|NARR|tense|And you don't know why. But you get up.
+h13|NARR|neutral|There's a ribbon on that yellow hat. It's a good one. It's strong. You tie it round the pulleys, with fingers you can't feel. And you turn the key.
+h14|WALT|cry|Come on. Come on, old girl. Not yet.
+h15|NARR|epic|And she starts.
+## I
+i01|NARR|neutral|New Year's Day. A video call. It's Penny, your granddaughter. She's eight. And you are back at the beach.
+i02|PENNY|small|Grandpa? Why does the ocean say, extra rinse?
+i03|NARR|sarc|You turn around. It does. Right next to the seagull. It's been saying it the whole time.
+i04|DANNY|cold|Dad. Where are you?
+i05|WALT|sad|I'm fine.
+i06|NARR|tender|You hang up. But you know that boy. He gets it from his mother. He's already looking for his keys.
+## J
+j01|NARR|tense|Four hundred miles. He drives all night. And at six in the morning, he finds a station wagon. He looks through the glass. There's a pillow. There's a toothbrush. And there's his mother's hat, with its seat belt on.
+j02|DANNY|angry|You told me you were in Egypt!
+j03|WALT|sad|It was a very good sandpit.
+j04|DANNY|angry|You slept in the car? In the winter? Why didn't you call me?
+j05|WALT|angry|Because I'm your father! I'm the one who fixes things!
+j06|DANNY|cry|I thought you didn't want to see us. After Mom. I thought it hurt you just to look at me.
+j07|NARR|sad|And there it is. You lied, so he wouldn't worry. He worried, and he didn't want to pry. Two grown men, saying fine, until it nearly buried them both.
+j08|WALT|cry|I lost the house, Danny. I lost everything.
+j09|DANNY|tender|You didn't lose me.
+j10|NARR|tender|It's a terrible hug. Neither of you has had any practice. It lasts for four minutes.
+j11|DANNY|soft|Come home with us, Dad. There's a chair by the window. You'd never have to do anything again.
+j12|NARR|tense|And it's a lovely chair. You can see it. You can see the blanket. You can see who's already sitting in it.
+j13|SHADE|soft|Now that's more like it.
+j14|NARR|neutral|At Yale, they followed six hundred and sixty people for more than twenty years. The ones who believed there was something good about getting older lived seven and a half years longer. That's a bigger difference than low blood pressure makes.
+j15|NARR|sarc|So choose your chair carefully.
+j16|WALT|soft|I'll come on Sundays, Danny. Every Sunday. But it's Saturday. And there's a line outside.
+j17|DANNY|puzz|A line for what?
+j18|NARR|epic|And he looks out of the window. Forty people. Lamps. Fans. A tuba, again. All of them standing in the snow, waiting for you.
+## K
+k01|NARR|tense|And right in the middle of all that, the phone on the wall rings. Dot picks it up. And you watch her face go white.
+k02|DOT|panic|Billy? Honey, slow down. How much?
+k03|NARR|tense|You know that face. You've worn it.
+k04|WALT|soft|Dot. Give me the phone.
+k05|SCAM|cry|Grandma, please. There's a lawyer. It's nine thousand dollars.
+k06|NARR|tense|It's him. The same sniffle. The same lawyer. And your hand closes. You could scream at him. Lord knows, you've earned it.
+k07|NARR|sarc|You do something much worse. You get chatty.
+k08|WALT|fun|Nine thousand? Sure, son. Let me find my glasses. Now, did I ever tell you about my washing machine?
+k09|NARR|sarc|You tell him about the pump. You tell him about your knees. The left one first. At noon, you go to look for your bank card. At one, you come back. With a library card.
+k10|WALT|fun|Four. Seven. Now, is that a one, or a seven?
+k11|SCAM|angry|Sir! Please! Just read me the number!
+k12|WALT|fun|Son, I'm sixty. I've got nowhere to be.
+k13|NARR|epic|Four hours and eleven minutes. With forty people listening, laughing into their mittens. Because every minute he spends on you is a minute he isn't calling somebody's grandmother.
+k14|NARR|tense|And then, at the very end, you stop joking.
+k15|WALT|cold|You called me on my birthday. You took everything I had. And I want you to know something. I'm still here.
+k16|WALT|soft|Now hang up. And go call your mother.
+k17|NARR|neutral|You don't get the money back. Almost nobody does. But that day, a thief with six telephones made exactly zero dollars.
+k18|NARR|neutral|And that afternoon, every family on that sidewalk picks a password. One silly word. If somebody calls you crying, and they don't know the word, you hang up, and you call them back on the number you know.
+k19|NARR|sarc|Pick yours tonight. And not banana. Everybody picks banana.
+## L
+l01|NARR|tender|That night, everyone's gone home. Danny's asleep on the cot. Penny's asleep on a pile of warm towels. And you go out to the car. With a screwdriver.
+l02|WALT|whisper|Okay, Rosie. Okay.
+l03|NARR|tender|Four screws. One spring. And three feet of tape, wrapped around the wheel like hair around a finger. You wind it back with a pencil. The way we used to.
+l04|NARR|whisper|And you press play.
+l05|ROSE|fun|Is it on? Is the little red light on? Walt! If you're hearing this, you finally fixed the thing. It only took you, what, ten years?
+l06|ROSE|tender|I know you, Walter Pruitt. One of these days, you're going to get lost. And you're too stubborn to ask for directions. So I'm leaving you some.
+l07|WALT|cry|Rosie?
+l08|NARR|tender|Hi, Walt.
+l09|NARR|tender|Yes. It's me. Who did you think was talking this whole time?
+## M
+m01|NARR|tender|I was there for the cake. I was there at the bank. I was there for Tyler.
+m02|NARR|sarc|I had some words for Tyler.
+m03|NARR|tender|And I was there on that road, on Christmas Eve, screaming at you about a belt. And you heard me. You always did. You just liked to pretend you didn't.
+m04|ROSE|fun|So. Direction number one. Turn left, Walt. No. Your other left.
+m05|ROSE|tender|Number two. Call Danny. Not on Sunday. Now.
+m06|ROSE|soft|And number three. That front seat. Don't you dare keep it empty for me.
+m07|WALT|cry|I had to start all over, Rosie. I was sixty years old. I was at zero.
+m08|NARR|tender|Oh, honey. No, you weren't. Look at the dial.
+m09|NARR|epic|The numbers went back to zero. The engine didn't. Every mile is still in there. Every winter. Every radio. Every single time you got up off that floor. Nobody starts from zero at sixty, Walt. You started from sixty.
+m10|NARR|tender|Go on. Look in the mirror.
+m11|NARR|sarc|See? He's got nothing to say.
+## N
+n01|NARR|neutral|Now, it's not a fairy tale. Your knees still predict the weather. You never got the house back. You've got two rooms above a laundromat, and everything you own smells like clean sheets.
+n02|NARR|neutral|But the table moved indoors. Marcus runs the computers. Three fellows from the bulb factory run the toasters. One of them used to be your boss.
+n03|BOSS|soft|I brought cake.
+n04|NARR|sarc|Even Tyler came in. With a broken beanbag. You fixed it. And you charged him double.
+n05|NARR|neutral|And Dot turned seventy two. She's been looking at that painted beach for thirty years. She's never once seen a real one.
+n06|DOT|dry|It's not a date.
+n07|WALT|soft|Nobody said it was a date.
+n08|NARR|sarc|She's wearing lipstick.
+n09|NARR|tender|So you open the car door for her. And there's the hat. On the front seat. With its belt on. And you stop.
+n10|DOT|soft|I can sit in the back, Walt.
+n11|NARR|tender|It's all right, honey. Go on.
+n12|NARR|tender|Besides. It always looked better on Penny.
+n13|NARR|neutral|Eleven hundred miles. And then the road just stops. And there it is. No paint. One very confident seagull. And nothing, anywhere, says extra rinse.
+n14|PENNY|fun|Grandpa! It's real!
+n15|NARR|neutral|You send Danny a picture. He zooms in. He checks every corner.
+n16|DANNY|fun|Okay. I believe you.
+n17|NARR|epic|So. What if you started your life from zero, at sixty? You'd be cold. You'd be scared. You'd hear the word no forty one times. But an American who turns sixty today still has, on average, more than twenty years to go. That's not the end of the movie. That's the sequel.
+n18|NARR|tender|So if you're sitting in a quiet house tonight, and there's somebody in the mirror telling you it's over, you tell him Rose says hush. Then fix something. Call someone. Say the four letters.
+n19|NARR|tender|As for me, this is my stop. You've got good company. You've got a full tank. And you finally know how to ask for directions.
+n20|WALT|whisper|Which way, Rosie?
+n21|NARR|tender|Turn left, honey.
+n22|NARR|fun|No. Your other left.

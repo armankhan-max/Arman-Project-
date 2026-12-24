@@ -1,0 +1,41 @@
+from zero import *
+@shot('D01','d01-0.6')
+def _(s): pl(s,'work_lib'); a=act(s,'walt',(200.9,1.9,0),yaw=-30,emo='tired',pose='chest2'); a.walk(.1,2.2,(199.3,2.0,0),turn=12); a.do('d01:heat',emo='happy'); s.push(1.06,1.2,.46,.52); s.sfx(0,'steps',-14)
+@shot('D02',"d01:You#2-0.15")
+def _(s): pl(s,'work_lib'); a=act(s,'walt','seat',sit=.0,yaw=16,emo='smug',pose='spoon',look='down'); a.do(0,R=(-12,-14,28,'grip',0),L=(-12,-14,28,'grip',0),dur=.01); a.hold(0,'R',lambda c,*k:(c.translate(9,-6),rr(c,-13,-10,26,18,1.2,'c8432f',1.4),c.drawLine(0,-10,0,8,stroke(INK,1.6)))); a.do('d01:sit',look='cam'); s.cam(0,.33,.55,1.6); s.cam(0,.33,.55,1.85,dur=s.dur)
+@shot('D03',"d01:So-0.1")
+def _(s): # washing the shirt in a sink
+    pl(s,'kitchen_cu_l' if 0 else 'suds_cu_rd'); a=act(s,'walts','m',yaw=-12,emo='determined',pose='work',look='down'); a.hold(0,'R',lambda c,*k:(c.translate(9,2),ol(c,spline([(-13,-12),(-7,-14),(0,-11),(7,-14),(13,-12),(11,-4),(9,-6),(9,14),(-9,14),(-9,-6),(-11,-4)],True,.08),'8fc4e8',1.5))); mod(a,lambda q,t:(q['handR'].__setitem__(1,q['handR'][1]+5*math.sin(t*10)),q['handL'].__setitem__(1,q['handL'][1]-5*math.sin(t*10)))); a.do('d01:clean',emo='proud',look='cam'); fr(s,a,1.7,1.55); s.sfx(.2,'splash',-10)
+    R=random.Random(3); B=[(R.uniform(700,1700),R.uniform(0,1),R.uniform(8,26)) for _ in range(16)]; s.prop(lambda c,t:[(c.drawCircle(x+20*math.sin(t*2+r),1150-900*((t*.3+u)%1),r,fill('dff4ff',.35)),c.drawCircle(x+20*math.sin(t*2+r),1150-900*((t*.3+u)%1),r,stroke('ffffff',3,.8))) for x,u,r in B],'front')
+@shot('D04','d02-0.4')
+def _(s): pl(s,'walk_night'); a=act(s,'waltc',(-3.6,.2,0),yaw=70,emo='tired',pose='chest2'); a.walk(0,3.,(-1.6,.3,0),turn=60); a.do(2.4,emo='curious',look=(.4,.5)); breath(a); s.prop(snow(150)); s.cam(0,.4,.52,1.3); s.cam(0,.5,.46,1.12,dur=s.dur); s.sfx(0,'snowsteps',-10)
+@shot('D05',"d02:open-0.3")
+def _(s): pl(s,'suds_wide'); a=act(s,'waltc','door',yaw=70,emo='wow',pose='chest2'); a.walk(.5,2.6,(-1.4,1.95,0),turn=165); s.cam(0,.38,.5,1.35); s.cam(0,.5,.46,1.06,dur=s.dur); s.sfx(0,'doorbell',-8); s.sfx(.2,'washer',-18)
+@shot('D06',"d02:back-0.6")
+def _(s): pl(s,'suds_mid'); s.cam(0,.2,.36,1.7); s.cam(0,.62,.36,1.7,dur=s.dur,ease='lin'); a=act(s,'waltc','m',yaw=170,emo='wow'); a.tr['alpha'].v0=0
+@shot('D07','d03-0.3')
+def _(s): pl(s,'suds_mural'); s.cam(0,.80,.55,1.75); s.cam(0,.16,.56,1.75,dur=s.T('d03:confident')-.3,ease='smooth'); s.cam("d03:confident-0.3",.50,.58,2.0,dur=.5); s.sfx("d03:confident+0.1",'gull',-7)
+@shot('D08',"d03:You-0.12")
+def _(s): pl(s,'suds_cu_r'); a=act(s,'waltc','m',yaw=30,emo='curious',pose='holdR',look=(.9,.4)); a.hold(0,'R',PR.phone); a.do("d03:phone-0.3",look='down'); a.do("d03:wall#2-0.4",look=(.9,.4),emo='suspicious'); a.do("d03:wall#2+0.4",look='cam',emo='smug'); fr(s,a,1.5,1.3); s.sfx("d03:wall#2+0.5",'ding',-10)
+@shot('D09','d04-0.9')
+def _(s): # Florida
+    pl(s,'suds_mural'); a=act(s,'walts','m',yaw=10,emo='grin',pose='upR',speaker='-',hroll=5); s.cam(0,.46,.52,1.2); s.prop(phoneframe(tilt=-3),'screen'); shutter(s,.25); s.sfx(.7,'gull',-14)
+    s.prop(lambda c,t:(c.save(),c.translate(*a.point('head',t)),c.scale(5.8,5.8),[ol(c,ov(sg*8-7,-3,sg*8+7,8),'2a2440',1) for sg in(-1,1)],c.drawLine(-3,1,3,1,stroke(INK,2.4)),c.restore()),'front')
+@shot('D10',"d04:Look+0.1")
+def _(s): pl(s,'house_cu'); a=act(s,'dan',px=(1080,1560),ppm=640,yaw=15,emo='happy',pose='holdR',look='down'); a.hold(0,'R',PR.phone); a.do("d04:Dad",look='cam',emo='proud'); fr(s,a,1.4,1.3)
+@shot('D11','d05-0.35')
+def _(s):
+    pl(s,'beach_paris'); a=act(s,'walts',px=(820,1560),ppm=600,yaw=14,emo='smug',pose='hips',speaker='-'); s.cam(0,.5,.5,1.2); s.prop(phoneframe(tilt=2.5),'screen',None,"d05:That's-0.1"); shutter(s,.2)
+    def beret(c,t): x,y=a.point('head',t); c.save(); c.translate(x,y); c.scale(a.root(t)[2]/84,a.root(t)[2]/84); b=spline([(-24,-14),(-20,-25),(2,-29),(24,-20),(23,-12),(0,-15)]); ol(c,b,'c8324a',1.8); shd(c,b,4,2); c.drawLine(2,-28,3,-33,stroke(INK,3)); c.restore()
+    s.prop(beret,'front'); s.sfx(.6,'accordion',-10); s.cam("d05:That's-0.1",.5,.5,1.04,dur=.8,ease='out')
+@shot('D12',"d05:bus-0.35")
+def _(s): pl(s,'beach_paris_w'); a=act(s,'walts',(599.3,2.0,0),yaw=14,emo='smug',pose='hips',speaker='-'); b=s.actor('cr5',(601.9,2.2,0),cast=crowd_look(5),yaw=-40,emo='suspicious',look='walts',pose='holdlow',scale=1.16); a.do(.9,emo='nervous',look='cr5'); s.push(1.05,1.14); 
+@shot('D13',"d05:The#3-0.15")
+def _(s): pl(s,'beach_egypt'); a=act(s,'walts','m',yaw=-12,emo='wow',pose='wide',speaker='-'); s.cam(0,.5,.52,1.3); s.prop(phoneframe(tilt=-2),'screen',None,"d05:That's#2-0.1"); shutter(s,.25); s.cam("d05:That's#2-0.1",.5,.5,1.06,dur=.7,ease='out')
+@shot('D14',"d05:sandpit-0.15")
+def _(s):
+    pl(s,'beach_egypt_w'); a=act(s,'walts','m',yaw=10,emo='frozen',pose='wide',speaker='-')
+    for i,(x,y) in enumerate(((297.3,1.6),(301.8,1.2),(302.6,2.2))): k=act(s,['theo','penny','marcus'][i],(x,y,.05),yaw=(1 if x<300 else -1)*50,emo='suspicious',pose=['holdlow','hips','crossed'][i],look='walts',scale=.98 if i!=1 else 1.25,speaker='-')
+    a.do(1.0,emo='nervous',look=(.8,0),pose='shrug'); s.push(1.08,1.22,.5,.56); s.sfx(.5,'boing',-12)
+@shot('D15','d06-0.3')
+def _(s): pl(s,'street_wide',grade=dict(sat=.85)); a=act(s,'walt',(-3.4,.9,0),yaw=80,emo='determined',pose='holdlow'); a.hold(0,'R',lambda c,*k:(rr(c,-9,-12,18,15,1,'fdf6e6',1.3),[c.drawLine(-6,-8+i*3,6-(i%2)*3,-8+i*3,stroke('8a8fa6',1)) for i in range(4)])); a.walk(0,s.dur+.6,(-.2,.9,0)); s.cam(0,.38,.56,1.35); s.cam(0,.5,.54,1.35,dur=s.dur,ease='lin'); s.sfx(0,'steps',-12)

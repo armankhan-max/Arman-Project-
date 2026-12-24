@@ -1,0 +1,121 @@
+from zero import *
+DAY=dict(tint=(1.02,1,.97))
+def rg(s,at,**k): r=act(s,'rose',at,alpha=.92,speaker=k.pop('spk','NARR'),**k); glow(r,1.2); return r
+@shot('N01','n01-0.7')
+def _(s): pl(s,'suds_cu_d'); a=act(s,'walt',px=(1152,1540),ppm=600,yaw=0,emo='dry',pose='rest',look='cam'); T=s.T("n01:knees-0.2"); a.do(T,look='down',pose='tummy' if 0 else 'knees',lean=10,emo='hurt'); a.do(T+1.,emo='smug',look=(.5,.7),lean=0,pose='pointR')
+@shot('N02',"n01:You-0.2")
+def _(s): pl(s,'porch_wide'); s.prop(snow(60)); s.cam(0,.5,.5,1.3); s.cam(0,.5,.48,1.08,dur=s.dur)
+@shot('N03',"n01:You've-0.15")
+def _(s): pl(s,'walk_wide'); s.cam(0,.5,.6,1.7); s.cam(0,.5,.26,1.9,dur=min(2.2,s.dur)); s.prop(snow(50))
+@shot('N04',"n01:everything-0.3")
+def _(s): pl(s,'suds_wide_d'); a=act(s,'walt','m',yaw=10,emo='closed',pose='holdboth'); a.hold(0,'R',lambda c,*k:(c.translate(8,-8),[rr(c,-15,-6+i*7,30,7,2.4,k_,1.4) for i,k_ in enumerate(('fdf6e6','8fd0c0','f4c24a'))])); a.do(.9,emo='happy',look='cam'); fr(s,a,2.0,1.7); s.sfx(.2,'sniff',-10)
+@shot('N05','n02-0.4')
+def _(s): pl(s,'shop_wide'); m=act(s,'marcus','you_right',yaw=-15,emo='happy',pose='work',look='down'); P2(s,1840,880,5,lambda c,t:laptop(c,on=1),'front'); w=act(s,'walt','you_behind',yaw=15,emo='happy',pose='work',look='down'); w.hold(0,'R',PR.screwdriver); C=crowd(s,[(-.9,1.5,0)],64,yaw=lambda i:30,items=[lambda c,*k:(c.translate(8,-9),lampp(c))]); s.cam(0,.52,.55,1.08); s.cam(0,.6,.55,1.4,dur=s.dur); s.sfx(0,'crowd',-14)
+@shot('N06',"n02:Three-0.15")
+def _(s):
+    pl(s,'shop_bench'); L=[crowd_look(131),crowd_look(134),None]; I=lambda c,*k:(c.translate(8,-6),toaster(c)); X=[(-.75,3.02,0),(.25,3.05,0),(1.3,3.02,0)]
+    for i in range(3):
+        if i<2: q=s.actor(f'tw{i}',X[i],cast=L[i],scale=1.16,yaw=[15,0][i],emo='happy',pose='holdboth'); q.look.old=1; q.look.hair='e8e4ee'
+        else: q=act(s,'boss',X[i],yaw=-15,emo='nervous',pose='holdboth'); q.do("n02:boss",emo='shy',look='cam')
+        q.hold(0,'R',I); q.jump(.4+.3*i,.05,.3)
+    s.cam(0,.5,.5,1.06); s.cam("n02:One-0.1",.66,.46,1.6,dur=1.); [s.sfx(.4+.3*i,'toaster',-8) for i in range(3)]
+@shot('N07','n03-0.35')
+def _(s): pl(s,'shop_bench'); b=act(s,'boss','pop',yaw=0,emo='shy',pose='holdboth',look='cam'); b.hold(0,'R',lambda c,*k:(c.translate(8,-7),cakes(c,s=.8))); fr(s,b,1.75,1.6)
+@shot('N08','n04-0.3')
+def _(s):
+    pl(s,'shop_wide'); t=act(s,'tyler','you_front',yaw=20,emo='nervous',pose='holdboth',speaker='-'); w=act(s,'walt','pop',yaw=-25,emo='curious',pose='hips',look='tyler')
+    def bag(c,*k): c.translate(8,0); p=spline([(-26,14),(-24,-8),(-6,-22),(12,-20),(26,-4),(27,14),(0,20)],True,.14); ol(c,p,'8a7ae0',2); shd(c,p,4,-6); [c.drawCircle(18+i*3,16+((k[0].q['t']*40+i*9)%30 if k and k[0] else i*6),1.8,fill('ffffff')) for i in range(5)]
+    t.hold(0,'R',bag); s.cam(0,.5,.55,1.1); s.cam(0,.5,.55,1.3,dur=s.dur)
+@shot('N09',"n04:You-0.15")
+def _(s): pl(s,'shop_bench'); w=act(s,'walt','pop',yaw=0,emo='determined',pose='work',look='down'); T=s.T("n04:charged-0.2"); w.hold(0,'R',PR.screwdriver); w.hold(T,'R',PR.fan((1,5,5,1))); w.do(T,emo='smug',look='cam',pose='showR'); fr(s,w,1.8,1.55); s.sfx("n04:double-0.1",'cash',-4)
+@shot('N10','n05-0.4')
+def _(s): pl(s,'suds_mid_d'); d=act(s,'dots','m',yaw=0,emo='warm',pose='holdboth'); d.hold(0,'R',lambda c,*k:(c.translate(8,-7),cakes(c,s=.8,lit=1) if 0 else cakes(c,s=.8))); d.do("n05:turned",emo='happy',look='cam'); fr(s,d,1.9,1.75); s.sfx(.2,'party_horn',-12)
+@shot('N11',"n05:She's#1-0.15")
+def _(s): pl(s,'suds_mural'); d=act(s,'dots','m',yaw=165,emo='sad',pose='rest'); d.do("n05:never-0.3",yaw=30,look='down'); s.cam(0,.5,.52,1.4); s.cam(0,.48,.52,1.15,dur=s.dur)
+@shot('N12','n06-0.4')
+def _(s): pl(s,'suds_cu_rd'); d=act(s,'dots',px=(1152,1540),ppm=620,yaw=-15,emo='dry',pose='crossed',look=(-.6,0)); fr(s,d,1.3,1.2)
+@shot('N13','n07-0.3')
+def _(s): pl(s,'suds_cu_d'); w=act(s,'walt',px=(1152,1540),ppm=620,yaw=15,emo='shy',pose='mid',look=(.6,0)); fr(s,w,1.3,1.2)
+@shot('N14','n08-0.3')
+def _(s): pl(s,'suds_cu_rd'); d=act(s,'dots',px=(1152,1540),ppm=620,yaw=-6,emo='shy',pose='clasp',look='down'); d.do("n08:lipstick",look='cam',emo='smug'); fr(s,d,1.1,.9); s.sfx("n08:lipstick",'sparkle',-10)
+@shot('N15','n09-0.4')
+def _(s): pl(s,'lot_wide',grade=dict(tint=(1.28,1.16,1.02),bright=.09)); w=act(s,'walt',(-.4,-1.15,0),yaw=20,emo='happy',pose='rest',look='dots'); d=act(s,'dots',(1.3,-1.2,0),yaw=-50,emo='warm',pose='clasp',look='walt'); w.walk(.2,1.3,(-.1,-1.1,0),turn=20); w.do(1.5,pose='mid'); s.cam(0,.5,.55,1.25); s.cam(0,.5,.55,1.5,dur=s.dur); s.sfx(1.4,'car_door',-6)
+@shot('N16',"n09:hat-0.35")
+def _(s): pl(s,'wag_hat_day'); s.cam(0,.5,.5,1.05); s.cam(0,.54,.45,1.45,dur=s.dur)
+@shot('N17',"n09:And#2-0.15" if 0 else "n09:you-0.3" if 0 else "n09:stop-0.4")
+def _(s): pl(s,'suds_cu_d',blur=10); s.color_bg if 0 else None; w=out(s,'walt',yaw=-20,emo='sad',pose='rest',look='down',grade=dict(tint=(1.28,1.16,1.02),bright=.09)); fr(s,w,1.15,1.05)
+@shot('N18','n10-0.5')
+def _(s): d=out(s,'dots',yaw=-22,emo='gentle',pose='clasp',look=(-.6,0),grade=dict(tint=(1.28,1.16,1.02),bright=.09)); fr(s,d,1.2,1.1)
+@shot('N19','n11-0.5')
+def _(s): pl(s,'lot_wide',grade=dict(tint=(1.28,1.16,1.02),bright=.09)); w=act(s,'walt',(-.1,-1.1,0),yaw=-30,emo='hurt',pose='holdboth',look='down'); w.hold(0,'R',lambda c,*k:(c.translate(8,-4),hat(c))); r=rg(s,(-1.15,-1.2,0),yaw=40,emo='gentle',pose='chest',look='walt'); w.do(.5,look='rose',emo='gentle'); r.do("n11:Go-0.1",emo='happy',pose='mid'); fr(s,[w,r],1.75,1.5); s.sfx(0,'sparkle',-8)
+@shot('N20','n12-0.35')
+def _(s): pl(s,'lot_wide',grade=dict(tint=(1.28,1.16,1.02),bright=.09)); p=act(s,'pennyh',(.2,-1.5,0),yaw=0,emo='happy',pose='cheer',look='cam',speaker='-'); p.jump(.6); p.jump(1.2); fr(s,p,1.6,1.4); s.sfx(.5,'pop',-8)
+@shot('N21','n13-0.4')
+def _(s): a=drv(s,'nohat_sea','walts',emo='happy',pose='brace',look='cam',yaw=-6); d=act(s,'dots',(-.38,.72,0),scale=1.0,sit=.5,yaw=8,emo='happy',pose='lap',speaker='-'); p=act(s,'pennyh',(0,1.35,0),scale=1.0,sit=.92,yaw=0,emo='grin',pose='lap',order=-5,speaker='-'); [drive(q,.7) for q in(a,d,p)]; s.cam(0,.5,.48,1.06); s.cam(0,.5,.47,1.18,dur=s.dur); s.sfx(0,'car_drive',-10)
+@shot('N22',"n13:And#2-0.2")
+def _(s): pl(s,'beach_wide'); s.cam(0,.72,.6,1.7); s.cam(0,.45,.5,1.04,dur=s.dur,ease='smooth'); s.prop(lambda c,t:[gull(c,700+i*230+60*t,330+i*70+20*math.sin(t+i),4-.5*i,t,i) for i in range(3)],'back'); s.sfx(0,'waves',-2)
+@shot('N23',"n13:No-0.2")
+def _(s): pl(s,'beach_two'); T=s.T("n13:One-0.25"); P2(s,lambda t:lerp(-200,780,smooth((t-T)/.7)),lambda t:lerp(300,1010,smooth((t-T)/.7)),12,lambda c,t:sgull(c,t=t),'front'); s.cam(0,.45,.55,1.1); s.cam(0,.42,.6,1.35,dur=s.dur); s.sfx(T+.7,'gull',-2)
+@shot('N24',"n13:nothing-0.3")
+def _(s): pl(s,'beach_wide'); w=act(s,'walts','m',yaw=-140,emo='wow',pose='rest'); d=act(s,'dots','l',yaw=140,emo='wow',pose='rest',speaker='-'); w.do(1.4,yaw=20,emo='happy',look='dots'); d.do(1.8,yaw=30,emo='happycry',look='walts'); s.cam(0,.46,.5,1.2); s.cam(0,.46,.52,1.45,dur=s.dur); s.sfx(0,'waves',-6)
+@shot('N25','n14-0.35')
+def _(s): pl(s,'beach_cu'); p=act(s,'pennyh',px=(1152,1440),ppm=720,yaw=0,emo='laugh',pose='cheer',look='cam'); [p.jump(.3+.65*i) for i in range(4)]; s.cam(0,.5,.52,1.1); s.cam(0,.5,.5,1.2,dur=s.dur); R=random.Random(2); s.prop(lambda c,t:[c.drawCircle(300+i*75+20*math.sin(i),1330-abs(math.sin(t*4.8+i*.7))*(120+R.random()*0+ (i*37%90)),9+(i%4)*3,fill('dff4ff',.9)) for i in range(24)],'front'); s.sfx(.2,'splash',-8)
+@shot('N26','n15-0.35')
+def _(s): pl(s,'beach_two'); W_=act(s,'walts',px=(1152,1470),ppm=520,yaw=0,emo='grin',pose='upR',look='cam'); d=act(s,'dots',px=(700,1470),ppm=520,yaw=10,emo='happy',pose='rest',look='cam',speaker='-'); p=act(s,'pennyh',px=(1600,1330),ppm=560,yaw=-10,emo='laugh',pose='cheer',look='cam',speaker='-'); s.prop(phoneframe(tilt=-2),'screen'); shutter(s,.5); s.cam(0,.5,.55,1.12)
+@shot('N27',"n15:He-0.15")
+def _(s): pl(s,'house_cu'); d=act(s,'dan',px=(1152,1540),ppm=620,yaw=10,emo='suspicious',pose='holdR',look='down'); d.hold(0,'R',PR.phone); d.do(.2,L=(-8,-10,30,'pinch',0)); d.do("n15:corner-0.3",lean=10,emo='curious'); fr(s,d,1.35,1.05); s.sfx("n15:zooms",'whoosh',-14)
+@shot('N28','n16-0.35')
+def _(s): pl(s,'house_cu'); d=act(s,'dan',px=(1152,1540),ppm=620,yaw=5,emo='curious',pose='holdR',look='down'); d.hold(0,'R',PR.phone); d.do("n16:believe-0.2",emo='happy',look='cam'); fr(s,d,1.2,1.1)
+@shot('N29','n17-0.6')
+def _(s): pl(s,'beach_eve'); w=act(s,'walts','m',yaw=-150,emo='gentle',pose='pockets'); s.cam(0,.5,.5,1.05); s.cam(0,.5,.55,1.35,dur=s.dur); s.sfx(0,'waves',-10)
+@shot('N30',"n17:You'd#1-0.15")
+def _(s): a=drv(s,'f_nite',emo='scared',pose='chest2',look='down'); shiver(a); fr(s,a,1.6,1.45); s.prop(frost(.8)); breath(a); s.prop(snow(60))
+@shot('N31',"n17:You'd#2-0.15")
+def _(s): a=mir(s,'smug',yaw=6,m=1.2,m1=1.1,look='cam')
+@shot('N32',"n17:You'd#3-0.15")
+def _(s): pl(s,'work_tyl_t'); t=act(s,'tyler','t',sit=.0,yaw=15,emo='gentle',pose='chest',hroll=-7,speaker='-'); t.shake(.4,5,10); fr(s,t,1.3,1.2)
+@shot('N33',"n17:But-0.15")
+def _(s): # a long sunny road of years ahead
+    s.color_bg('f2a26a','f9dca0'); 
+    def f(c,t):
+        c.drawCircle(1640,470,260,fill('fff3c0',.35,blur=40)); c.drawCircle(1640,470,150,fill('fff6d0')); H=spline([(-100,760),(500,690),(1100,740),(1700,660),(2400,720),(2400,1400),(-100,1400)],True,.1); ol(c,H,'8fc07a',8); r=poly([(-200,1330),(900,1330),(1660,692),(1610,688)]); ol(c,r,'8a7a9a',7)
+        N=max(0,(t-.8))*6.5
+        for i in range(22):
+            u=back(clamp(N-i)); 
+            if u<=.01: continue
+            k=(i+1)/23; x=lerp(560,1632,k**.62); y=lerp(1290,690,k**.62); q=lerp(8.4,.9,k**.62)*u; c.save(); c.translate(x,y); c.scale(q,q); rr(c,-7,-12,14,24,1.4,['e2557a','3f8fd0','4fb07a','e8b23a'][i%4],1.2); c.drawCircle(0,-16,3.4,fill('ffb53a')); c.restore()
+    s.prop(f,'back'); w=act(s,'walts',px=(330,1240),ppm=430,yaw=45,emo='curious',pose='rest',look=(.9,.3)); w.do(1.4,emo='wow'); w.do(3.,emo='happy',pose='cheer'); s.push(1.0,1.08); [s.sfx(.8+.3*i,'pop',-14) for i in range(11)]
+@shot('N34',"n17:That's#1-0.15")
+def _(s): pl(s,'beach_eve_two'); w=act(s,'walts',px=(1280,1420),ppm=480,yaw=-20,emo='happy',pose='rest',look='dots'); d=act(s,'dots',px=(830,1420),ppm=480,yaw=25,emo='happy',pose='rest',look='walts',speaker='-'); w.do("n17:sequel-0.25",look='cam',emo='smug'); s.cam(0,.47,.54,1.15); s.cam(0,.47,.52,1.35,dur=s.dur); s.sfx(0,'waves',-12)
+@shot('N35','n18-0.5')
+def _(s): pl(s,'kitchen_wide'); a=act(s,'alva','seat_l',sit=.0,yaw=25,emo='sad',pose='lap',speaker='-',look='down'); s.cam(0,.5,.5,1.05); s.cam(0,.42,.53,1.45,dur=s.dur); s.sfx(0,'clock',-10)
+@shot('N36',"n18:mirror-0.5")
+def _(s): a=mir(s,'smug',yaw=0,m=1.2,m1=1.1,look='cam'); a.do("n18:Rose-0.1",emo='shock'); a.do("n18:hush-0.05",emo='frozen',lean=-8); a.do("n18:hush+0.4",alpha=0,dur=.3)
+@shot('N37',"n18:Then-0.15")
+def _(s): pl(s,'kitchen_wide'); a=act(s,'alva','stove',yaw=-15,emo='determined',pose='work',look='down',speaker='-'); a.hold(0,'R',PR.screwdriver); a.do("n18:Call",pose='call',emo='gentle',look='cam'); a.hold("n18:Call",'R',PR.phone); fr(s,a,1.9,1.7)
+@shot('N38',"n18:Say#2-0.15")
+def _(s): pl(s,'kitchen_wide'); a=act(s,'alva','stove',yaw=0,emo='nervous',pose='call',look='down',speaker='-'); a.hold(0,'R',PR.phone); a.do("n18:letters",emo='happycry'); fr(s,a,1.5,1.35); s.prop(lambda c,t:c.drawRect(sk.Rect.MakeWH(PW,PH),fill('ffce7a',.10*clamp(t/1.5))),'mid')
+@shot('N39','n19-0.7')
+def _(s): pl(s,'beach_eve'); w=act(s,'walts','r',yaw=-60,emo='gentle',pose='pockets',look='rose'); r=rg(s,'l',yaw=50,emo='gentle',pose='clasp',look='walts'); s.cam(0,.47,.52,1.12); s.cam(0,.47,.53,1.4,dur=s.dur); s.sfx(0,'waves',-10)
+@shot('N40',"n19:You've#1-0.15")
+def _(s): pl(s,'beach_eve_two'); w=act(s,'walts',px=(1700,1440),ppm=480,yaw=0,emo='happy',pose='rest',look='cam'); d=act(s,'dots',px=(1290,1440),ppm=480,yaw=0,emo='happy',pose='rest',look='cam',speaker='-'); a=act(s,'dan',px=(860,1440),ppm=480,yaw=5,emo='happy',pose='rest',look='cam',speaker='-'); p=act(s,'pennyh',px=(470,1330),ppm=540,yaw=10,emo='grin',pose='wave',look='cam',speaker='-'); s.push(1.05,1.16)
+@shot('N41',"n19:And-0.15")
+def _(s): pl(s,'beach_eve_two'); r=act(s,'rose',px=(1152,1500),ppm=560,yaw=6,emo='gentle',pose='chest',look='cam',alpha=.95,speaker='NARR'); glow(r,1.2); r.do("n19:directions-0.2",emo='happy'); fr(s,r,1.35,1.2)
+SD=dict(tint=(1.1,.86,.74))
+@shot('N42','n20-0.6')
+def _(s): a=drv(s,'nohat_sea','walts',emo='gentle',pose='brace',look=(-.9,.1),yaw=-20); s.plate_grade=SD; r=act(s,'rose',(-.36,.72,0),scale=1.0,sit=.5,emo='gentle',yaw=26,look='walts',pose='lap',alpha=.9,speaker='NARR'); glow(r,1.2); drive(a,.4); s.cam(0,.5,.47,1.15); s.cam(0,.5,.46,1.3,dur=s.dur); s.sfx(0,'car_drive',-14)
+@shot('N43','n21-0.35')
+def _(s): pl(s,'wag_nohat_sea'); s.plate_grade=SD; r=act(s,'rose',(-.36,.72,0),scale=1.0,sit=.5,emo='gentle',yaw=22,look=(.8,0),pose='lap',alpha=.92,speaker='NARR'); glow(r,1.2); s.cam(0,.34,.46,1.8); s.cam(0,.34,.45,2.0,dur=s.dur)
+@shot('N44','n21.end+0.1')
+def _(s): a=drv(s,'nohat_sea','walts',emo='happy',pose='brace',look='cam',yaw=0); s.plate_grade=SD; drive(a,.5); a.do(.15,side=8,yaw=30,look=(.9,0),emo='determined'); a.do("n22:other",side=-8,yaw=-30,look=(-.9,0),emo='shock'); a.do("n22.end-0.1",emo='laugh',side=0,yaw=-4,look='cam'); r=act(s,'rose',(-.36,.72,0),scale=1.0,sit=.5,emo='gentle',yaw=26,look='walts',pose='lap',alpha=.9,speaker='NARR'); glow(r,1.2); r.do("n22-0.05",emo='smug',R=(14,-6,40,'point',0)); r.do("n22.end",emo='laugh',pose='lap'); s.cam(0,.5,.47,1.12); s.cam(0,.5,.46,1.25,dur=s.dur); s.sfx(.2,'tyre',-10)
+def carback(c,x,y,sc,t):
+    c.save(); c.translate(x,y+1.5*math.sin(t*15)); c.scale(sc,sc); [c.drawRect(sk.Rect.MakeXYWH(X-5,-6,10,10),fill(INK)) for X in(-24,24)]; p=spline([(-33,-3),(-34,-24),(-28,-29),(-23,-50),(23,-50),(28,-29),(34,-24),(33,-3)],True,.05); ol(c,p,'2f8f8a',2); rr(c,-20,-46,40,17,3,'ffdca0',1.4); rr(c,-29,-23,58,12,1.6,'9a5a34',1.4); [rr(c,X-4,-22,8,9,1.6,'ff5a3a',1.2) for X in(-29,29)]; rr(c,-31,-8,62,5,2,'dfe6f2',1.2); c.drawCircle(9,-37,6.4,fill(INK)); rr(c,-9,-55,18,5,1,'9a5a34',1.2); c.restore()
+@shot('N45',"n22.end+2.0")
+def _(s):
+    s.color_bg('d8788a','f7c48a'); D=s.dur
+    def f(c,t):
+        c.drawCircle(1152,700,330,fill('fff3c0',.4,blur=60)); c.drawCircle(1152,700,190,fill('fff6d0')); c.drawRect(sk.Rect.MakeXYWH(0,740,PW,600),fill('4f8fb0')); [c.drawLine(200+(i*431)%1900,765+i*13,200+(i*431)%1900+170,765+i*13,stroke('ffe0b0',5,.6)) for i in range(9)]; c.drawLine(0,740,PW,740,stroke(INK,6))
+        g=spline([(-50,900),(500,860),(900,880),(1152,850),(1500,880),(2000,850),(2400,890),(2400,1400),(-50,1400)],True,.1); ol(c,g,'e8c88a',7); r=poly([(560,1330),(1740,1330),(1178,858),(1126,858)]); ol(c,r,'7a6a8a',7); [c.drawPath(poly([(1152-w,y),(1152+w,y),(1152+w*.8,y-h),(1152-w*.8,y-h)]),fill('fff3c0')) for k in range(6) for z in [((k/6+t*.35)%1)] for y in [lerp(870,1330,z**2)] for w in [2+13*z**2] for h in [4+54*z**2]]
+        u=1-math.exp(-t*.38); carback(c,1152+lerp(130,14,u),lerp(1210,884,u),lerp(6.6,.75,u),t)
+        [gull(c,600+i*330+40*t,420+(i%2)*90+16*math.sin(t*1.3+i),3.2,t,i) for i in range(4)]
+    s.prop(f,'back'); s.cam(0,.5,.52,1.12); s.cam(0,.5,.5,1.02,dur=D); s.fade(D-1.6,D-.1,0,1); s.sfx(0,'waves',-10); s.sfx(.2,'horn',-16)

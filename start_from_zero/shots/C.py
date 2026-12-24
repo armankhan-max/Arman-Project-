@@ -1,0 +1,48 @@
+from zero import *
+@shot('C01','c01-0.6')
+def _(s): pl(s,'lot_wide'); s.cam(0,.47,.5,1.12); s.cam(0,.47,.53,1.5,dur=s.dur); s.prop(snow(170)); s.sfx(0,'wind',-14)
+@shot('C02',"c01:One#2-0.1")
+def _(s): a=drv(s,emo='tired',pose='brace',look='down'); a.do('c01:clock',R=(-12,-14,30,'grip',0)); a.hold('c01:clock-0.1','R',lambda c,ac,h,an:clock(c,ac,h,an,True,.8)); a.do('c01:eleven-0.1',look='down'); fr(s,a,1.7,1.5); s.prop(frost(.4)); breath(a); s.prop(snow(50,20,70))
+@shot('C03',"c01:eleven-0.15")
+def _(s): # $11.40 on the seat
+    pl(s,'wag_hat_nite',blur=9); C=[(1,980,760,-14),(5,1240,690,8),(5,1180,900,-6)]; Q=[(900,560),(1010,520),(1440,820),(1370,560)]
+    def f(c,t):
+        for i,(v,x,y,r) in enumerate(C):
+            u=back(clamp((t-.1-.18*i)/.3)); 
+            if u>.01: c.save(); c.translate(x,y); c.rotate(r); c.scale(u,u); PR.bill(c,v,380,bend=.15,ink=5); c.restore()
+        for i,(x,y) in enumerate(Q):
+            u=back(clamp((t-.8-.12*i)/.25))
+            if u>.01: c.save(); c.translate(x,y); c.scale(11*u,11*u); quarter(c); c.restore()
+    s.prop(f,'mid'); s.push(1.15,1.3,.5,.55); [s.sfx(.8+.12*i,'coin',-12) for i in range(3)]
+@shot('C04',"c01:phone-0.35")
+def _(s): pl(s,'wag_f_nite',blur=12); s.prop(bigphone(callscreen('dan'),960,560,1.0,-4,buzz=(.25,1.25,2.25)),'screen'); s.prop(lambda c,t:c.drawRect(sk.Rect.MakeWH(PW,PH),fill('8f8aff',.10+.06*math.sin(t*6)))); s.sfx(.25,'buzz',-4); s.push(1.05,1.12); s.sfx(1.25,'buzz',-4)
+@shot('C05','c02-0.35')
+def _(s): pl(s,'house_wide'); a=act(s,'dan',px=(1080,1190),ppm=430,yaw=-15,emo='happy',pose='call',look='cam'); a.hold(0,'R',PR.phone); p=act(s,'penny',px=(1420,1205),ppm=430,yaw=-30,emo='happy',pose='wave',look='dan'); a.do('c02:What',emo='curious'); p.jump(.3); p.jump(1.0); fr(s,a,1.9,1.75,dx=.06,dy=.04)
+@shot('C06','c03-0.45')
+def _(s): a=drv(s,'d_nite',emo='worried',pose='call',look='cam'); a.hold(0,'R',PR.phone); a.do('c03:could',emo='sad',look='down'); a.do('c03:Help',emo='hurt',look='cam'); mod(a,lambda q,t:q.__setitem__('mopen',max(q['mopen'],.18*abs(math.sin(t*3))*(t>s.T('c03:Help'))))); fr(s,a,1.25,1.0); s.prop(frost(.4)); breath(a)
+@shot('C07',"c03:organ-1.1")
+def _(s): pl(s,'shop_bench'); a=act(s,'waltw','pop',yaw=-15,emo='proud',pose='highR'); a.hold(0,'R',lambda c,*k:(c.drawPath(spline([(0,-6),(-16,4),(16,4)],True,.05),stroke(INK,5)),c.drawPath(spline([(0,-6),(-16,4),(16,4)],True,.05),stroke('d8dfea',2.6)),c.drawPath(spline([(0,-6),(0,-10),(4,-13),(6,-9)],False),stroke(INK,5)),c.drawPath(spline([(0,-6),(0,-10),(4,-13),(6,-9)],False),stroke('d8dfea',2.6)))); fr(s,a,1.9,1.75); s.grade(sepia=.2); s.sfx(.1,'organ',-10)
+@shot('C08',"c03:cannot-0.2")
+def _(s): a=drv(s,'d_nite',emo='hurt',pose='call',look='down'); a.hold(0,'R',PR.phone); fr(s,a,1.1,1.0); s.prop(frost(.4)); breath(a)
+@shot('C09','c04-0.25')
+def _(s): a=drv(s,'f_nite',emo='nervous',pose='call',look=(.4,.3)); a.hold(0,'R',PR.phone); a.do('c04:travelling-0.1',emo='frozen',L=(24,10,20,'open',0),dur=.25); a.do('c04:retired',emo='grin'); a.do("c04:see",L=(26,30,14,'open',0),emo='frozen'); fr(s,a,1.6,1.35); s.prop(frost(.4)); breath(a)
+@shot('C10','c05-0.3')
+def _(s): pl(s,'house_wide'); a=act(s,'dan',px=(1080,1190),ppm=430,yaw=-15,emo='wow',pose='call',look='cam'); a.hold(0,'R',PR.phone); p=act(s,'penny',px=(1420,1205),ppm=430,yaw=-30,emo='wow',pose='cheer',look='cam'); p.jump(.4); a.do('c05:Send',emo='happy'); fr(s,a,1.75,1.6,dx=.06,dy=.04)
+@shot('C11','c06-0.4')
+def _(s): a=drv(s,emo='frozen',pose='holdR',look='cam'); a.hold(0,'R',PR.phone); a.do('c06:Wonderful-0.1',emo='dry',look='down',dur=.4); fr(s,a,1.45,1.3); s.prop(frost(.4)); s.prop(snow(50,20,70)); s.sfx(.1,'phone_down',-10)
+@shot('C12','c07-0.6')
+def _(s): pl(s,'lot_high'); s.cam(0,.5,.53,1.2); s.cam(0,.5,.55,1.4,dur=s.dur); s.prop(snow(200,big=1.2)); s.prop(dark(.24),'top'); s.sfx(0,'wind',-9)
+@shot('C13',"c07:windows-0.3")
+def _(s): a=drv(s,emo='tired',pose='chest2',look='down'); shiver(a); fr(s,a,1.6,1.4); s.prop(frost(lambda t:.3+.75*smooth(t/2.4))); breath(a); s.prop(dark(.18),'mid'); s.sfx(.1,'ice',-6)
+@shot('C14',"c07:somebody-0.35")
+def _(s): a=drv(s,'d_nite',emo='curious',look=(-.4,.9)); shiver(a,.3); a.do(.7,emo='scared',dur=.15); fr(s,a,1.15,1.0); s.prop(frost(.7)); breath(a); s.prop(dark(.2),'mid'); s.sfx(.6,'dread',-6)
+@shot('C15','c08-0.4')
+def _(s): a=mir(s,'smug',look='cam',alpha=0); a.do(0,alpha=1,dur=.5); a.do("c08:little",emo='gentle',hroll=7); a.do("c08:think",emo='smug',pose='shrug')
+@shot('C16','c09-0.25')
+def _(s): a=drv(s,'d_nite',emo='scared',pose='chest2',look=(-.35,.9)); shiver(a,.3); a.do("c09:quiet",emo='sad'); fr(s,a,1.15,1.0); s.prop(frost(.7)); breath(a); s.prop(dark(.2),'mid')
+@shot('C17',"c09:waiting-0.2")
+def _(s): a=mir(s,'warm',yaw=-10,m=1.5,m1=1.25,pose='crossed',look='cam')
+@shot('C18','c10-0.25')
+def _(s): a=mir(s,'gentle',yaw=6,m=1.2,m1=.95,pose='pointR',look='cam'); a.do('c10:Sitting-0.2',emo='grin',pose='mid')
+@shot('C19','c11-0.3')
+def _(s): a=drv(s,emo='sleepclosed',pose='chest2',look='down',hroll=10,hpitch=8); fr(s,a,1.6,1.4); s.prop(frost(.8)); breath(a,2.6); s.prop(dark(.25),'mid')
