@@ -40,6 +40,7 @@ def audio():
     for k,l in D.items():
         if k=='_end': continue
         p=f'{W}/vof/{k}.wav'
+        p2=f'{W}/vof2/{k}.wav'; p=p2 if os.path.exists(p2) else p   # emotional pass, already in the old timing
         if os.path.exists(p): x=rd(p); i=int(l['start']*SR); vo[i:i+len(x)]+=x[:N-i]
         else: print('no vo',k)
     I={e['name']:e for e in json.load(open(f'{W}/sfx/INDEX.json'))}; miss=set(); C=json.load(open(f'{W}/notes/cues.json')) if os.path.exists(f'{W}/notes/cues.json') else {}
