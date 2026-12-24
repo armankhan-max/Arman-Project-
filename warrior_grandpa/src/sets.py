@@ -596,7 +596,7 @@ def ridge(sk='night'):
     sky(sk); box(0, 60, -14, 400, 300, .3, mat('2f4a4a', 'grass', scale=.1, c2='24394a'), 0); g = mat('4a7a48', 'grass', scale=.6, c2='35603f'); ball(0, 0, -6, 1, g, (26, 9, 6), seg=64)
     if sk == 'night':
         st = mat('ffffff', emit=8); [ball(R.uniform(-150, 150), 190, R.uniform(4, 110), R.uniform(.12, .34), st, seg=8) for i in range(260)]; ball(38, 180, 62, 9, mat('fff6d8', emit=5))
-        [box(x, y, -13.7, 2.4, 2, 1.6, mat('1f2640'), 0) or box(x, y - 1.05, -13.2, .8, .1, .6, mat('ffcf6a', emit=16), 0) for x, y in [(R.gauss(-6, 24), R.uniform(34, 100)) for i in range(75)]]
+        [(box(x, y, -13.7, 2.6, 2, 1.7, mat('3a4468'), 0), prism(x, y, -12.0, 3.0, 2.4, 1.3, mat('2a3154'), .1), [box(x + q * .65, y - 1.05, -13.1, .62, .1, .7, mat('ffcf6a', emit=9), 0) for q in (-1, 1)]) for x, y in [(R.gauss(-6, 24), R.uniform(34, 100)) for i in range(75)]]
     for i in range(300): cyl(R.uniform(-12, 12), R.uniform(-5, 2), R.uniform(-.55, -.25), .03, R.uniform(.35, .6), mat('5a8f55', rough=.9), r2=.003, rot=(R.uniform(-.3, .3), R.uniform(-.3, .3), 0), bev=0, v=5)
     tree(-7.5, 1.5, -.5, 1.4, '3f6b45'); fence(4, 1.5, 11, .5, -.55, c='b9a487')
 
