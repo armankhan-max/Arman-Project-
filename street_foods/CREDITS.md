@@ -5,3 +5,7 @@
 ## Dragon's Breath thumbnail
 - Cup and cereal balls: own 3D render (`dragon_scene.py`), not a photo
 - Smoke: "smoke-puff-on-black" and "mystic-white-smoke" from burst.shopify.com
+
+## Nitrogen ice cream thumbnail
+- Ice cream cone photo: "ice-cream-cone-with-two-scoops" from burst.shopify.com, cut out (hand and napkin removed)
+- Smoke: same two Burst photos as above, added in the edit

@@ -1,8 +1,10 @@
-"""Thumbnail: Dragon's Breath cup + nitrogen gas zoom circle + arrow + DON'T INHALE  ->  python3 thumbnail_dragon.py"""
-import os, math, numpy as np
+"""Thumbnail: nitrogen gas zoom circle + arrow + DON'T INHALE
+python3 thumbnail_dragon.py            -> Dragon's Breath cup
+python3 thumbnail_dragon.py icecream   -> nitrogen ice cream cone"""
+import sys, os, math, numpy as np
 from PIL import Image, ImageDraw, ImageFilter, ImageFont, ImageEnhance, ImageOps
 D=os.path.dirname(os.path.abspath(__file__)); A=D+'/assets/dragon/'; W,H=1920,1080
-FONT=D+'/../.claude/skills/make-video/fonts/Anton-Regular.ttf'; RED=(232,22,40)
+FONT=D+'/../.claude/skills/make-video/fonts/Anton-Regular.ttf'; RED=(232,22,40); ICE='icecream' in sys.argv[1:]
 rng=np.random.default_rng(4)
 
 def smoke(n,crop,flip=False,lo=16,gain=1.25,fade=(.25,.25,.25,.25)):
@@ -43,9 +45,10 @@ for _ in range(46):
     o=Image.new('RGBA',(W,H)); ImageDraw.Draw(o).ellipse((cx-r,cy-r,cx+r,cy+r),fill=c+(int(rng.uniform(22,80)),)); bk.alpha_composite(o)
 bg.alpha_composite(bk.filter(ImageFilter.GaussianBlur(5)))
 
+def lift(im): return im.point(lambda v:int(236*(v/255)**.76)) if ICE else im               # lift the dark chocolate, keep the vanilla detail
 # --- cup with vapor behind, over and in front of it
-cup=Image.open(A+'cup.png').convert('RGBA'); cup=Image.merge('RGBA',(*pop(cup.convert('RGB')).split(),cup.getchannel('A')))
-box=cup.getbbox(); cup=cup.crop(box); cw=800; cup=cup.resize((cw,int(cup.height*cw/cup.width)),Image.LANCZOS); X,Y=62,196
+cup=Image.open(A+('icecream.png' if ICE else 'cup.png')).convert('RGBA'); cup=Image.merge('RGBA',(*pop(lift(cup.convert('RGB'))).split(),cup.getchannel('A')))
+box=cup.getbbox(); cup=cup.crop(box); cw=800; cup=cup.resize((cw,int(cup.height*cw/cup.width)),Image.LANCZOS); X,Y=(62,150) if ICE else (62,196)
 im=bg; CX0=X+cw//2
 gas(im,fog(1100,620,1),CX0,250,1150,.55)                                                   # behind the cup
 gas(im,S41,CX0-190,170,760,.95); gas(im,S41f,CX0+230,190,700,.85); gas(im,S36,CX0-250,560,900,.6); gas(im,S36f,CX0+330,560,900,.7)
@@ -54,11 +57,14 @@ gas(im,S41,CX0-40,250,620,.75); gas(im,S41f,CX0+250,330,520,.6)                 
 gas(im,fog(700,300,2),CX0-300,570,620,.5); gas(im,fog(700,300,3),CX0+290,585,640,.5)        # spilling over the rim
 gas(im,S36,CX0-300,620,760,.9); gas(im,S36f,CX0+330,640,820,.9)
 gas(im,fog(1300,460,5),CX0-120,1060,1500,.6); gas(im,fog(1300,460,6),CX0+260,1110,1500,.6); gas(im,S41,CX0-330,900,760,.75); gas(im,S41f,CX0+330,910,800,.7)
+if ICE: gas(im,S41,CX0+40,200,560,.55)     # more gas on top
 im=im.convert('RGB'); f=np.clip((x-900)/320,0,1)*.45; im=Image.fromarray((np.asarray(im)*(1-f[...,None])).astype(np.uint8)).convert('RGBA')
 
 # --- zoom circle full of nitrogen gas
-CX,CY,R=1420,690,352; SX,SY=600,372; r0=88; z=R*4
-m=Image.open(A+'macro.png').convert('RGBA'); m=Image.merge('RGBA',(*pop(m.convert('RGB')).split(),m.getchannel('A'))).resize((z,z),Image.LANCZOS)
+CX,CY,R=1420,690,352; SX,SY=(610,215) if ICE else (600,372); r0=88; z=R*4
+m=Image.open(A+('icecream.png' if ICE else 'macro.png')).convert('RGBA')
+if ICE: m=m.crop((40,-20,640,580)); m=Image.merge('RGBA',(*lift(m.convert('RGB')).split(),m.getchannel('A')))
+m=Image.merge('RGBA',(*pop(m.convert('RGB')).split(),m.getchannel('A'))).resize((z,z),Image.LANCZOS)
 c=Image.new('RGBA',(z,z),(9,27,46,255)); gas(c,fog(900,700,8),z*.5,z*.25,z*1.3,.6); gas(c,S41f,z*.30,z*.30,z*.85,.9)
 c.paste(m,(0,int(z*.27)),m)                                                                 # balls low, gas above
 gas(c,S41,z*.56,z*.30,z*.98,1); gas(c,S41f,z*.36,z*.40,z*.8,.85); gas(c,fog(900,400,9),z*.5,z*.62,z*1.2,.45)
@@ -82,4 +88,5 @@ d.line(pts+pts[:2],fill='white',width=30,joint='curve'); d.polygon(pts,fill=RED+
 o=Image.new('RGBA',(W*2,H*2)); d=ImageDraw.Draw(o); fo=ImageFont.truetype(FONT,372); t="DON'T INHALE"; sw=30
 l,tp,r,bt=d.textbbox((0,0),t,font=fo,stroke_width=sw); d.text((W*2-50-r,46-tp),t,font=fo,fill='white',stroke_width=sw,stroke_fill=RED+(255,))
 o=o.resize((W,H),Image.LANCZOS); im.alpha_composite(shadow(o,14,8,.85)); im.alpha_composite(o)
-im=im.convert('RGB'); im.save(D+'/thumbnail_dragon_1920x1080.png'); im.resize((1280,720),Image.LANCZOS).save(D+'/thumbnail_dragon_1280x720.png')
+n=D+'/thumbnail_'+('nitrogen_icecream' if ICE else 'dragon')
+im=im.convert('RGB'); im.save(n+'_1920x1080.png'); im.resize((1280,720),Image.LANCZOS).save(n+'_1280x720.png')
