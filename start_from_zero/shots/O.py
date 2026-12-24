@@ -40,7 +40,7 @@ def _(s): a=drv(s,emo='dry',look=(0,-.7)); a.do('o06:makes',look='cam',emo='smug
 def _(s): pl(s,'lot_wide'); s.cam(0,.47,.5,1.5); s.cam(0,.5,.45,1.05,dur=s.dur); s.prop(snow(190)); s.sfx(0,'boom',-12)
 @shot('O16',"o07:No-0.15")
 def _(s): # money, house, job vanish
-    s.color_bg('2a2458','5a3f78'); a=act(s,'waltc',px=(1152,1250),ppm=600,emo='worried',pose='mid',look=(-.8,.1)); t1,t2,t3=[s.T(f'o07:{w}') for w in('money','house','job')]
+    s.color_bg('2a2458','5a3f78'); a=act(s,'waltc',px=(1152,1620),ppm=600,emo='worried',pose='mid',look=(-.8,.1)); t1,t2,t3=[s.T(f'o07:{w}') for w in('money','house','job')]
     def item(x,y,sc,fn,t0): 
         def f(c,t):
             if t>t0+.22: 
@@ -51,7 +51,7 @@ def _(s): # money, house, job vanish
         s.prop(f,'mid'); s.sfx(t0+.2,'pop',-5)
     item(560,520,17,lambda c,t:PR.stack(c,100,20,6),t1)
     def hs(c,t): p=poly([(-14,12),(-14,-4),(14,-4),(14,12)]); ol(c,p,'e9dcb8'); shd(c,p,3,1); r=poly([(-18,-3),(0,-19),(18,-3)]); ol(c,r,'c8432f'); rr(c,-4,1,8,11,.6,'7a4a5a',.8); rr(c,7,0,5,5,.4,'ffd87a',.7)
-    item(1152,330,13,hs,t2); item(1740,520,17,lambda c,t:wrench(c),t3)
+    item(1152,345,10,hs,t2); item(1740,520,17,lambda c,t:wrench(c),t3)
     a.do(t2-.1,look=(0,.9),dur=.2); a.do(t3-.1,look=(.8,.1),dur=.2); a.do(t3+.35,emo='sad',pose='shrug',look='cam'); s.cam(0,.5,.5,1.12); s.cam(0,.5,.5,1.2,dur=s.dur)
 @shot('O17',"o07:Just-0.12")
 def _(s):

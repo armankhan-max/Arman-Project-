@@ -5,7 +5,7 @@ SOFT=('sad','tender','epic','cry','cold','whisper'); os.makedirs(W+'/vof',exist_
 old={d['id']:d for d in json.load(open(W+'/vof/lines.json'))} if os.path.exists(W+'/vof/lines.json') else {}
 for l in json.load(open(W+'/vo/lines.json')):
     if l['id'] not in IDS: continue
-    src=f"{W}/vo/{l['id']}.wav"; dst=f"{W}/vof/{l['id']}.wav"; tp=TEMPO if l['spk']=='NARR' else 1+(TEMPO-1)*.5; tp=tp if l['id'] not in('g08','l08','l09') else 1.; sig=[os.path.getmtime(src),tp,3]
+    src=f"{W}/vo/{l['id']}.wav"; dst=f"{W}/vof/{l['id']}.wav"; tp=TEMPO if l['spk']=='NARR' else 1+(TEMPO-1)*.5; tp=tp if l['id'] not in('g08','l08','l09') else 1.; tp=.8 if l['id']=='n10' else tp; sig=[os.path.getmtime(src),tp,3]
     if old.get(l['id'],{}).get('sig')==sig and os.path.exists(dst): O.append(old[l['id']]); continue
     x,sr=sf.read(src,always_2d=True); G=.46 if l['note'] in SOFT else .36; n=len(x); h=int(.01*sr); m=np.abs(x).max(1); r=np.sqrt((x[:n//h*h].mean(1).reshape(-1,h)**2).mean(1)); q=r<max(r.max()*10**(-28/20),2e-4); cuts=[]; i=0
     while i<len(q):
