@@ -159,7 +159,7 @@ def build():
     S('d4', None, 'living', [a('kid6', 420, 1000, 1.45, mood='smile', yaw=10, pose='idle'), a('kid9', 900, 1000, 1.45, mood='strain', yaw=10, pose='arms0', cr=.12, y_=0, keys=K((0, dict(jy=0)),)), a('teen', 1420, 1000, 1.4, D=dict(T=140, L=125), mood='worry', yaw=-10, pose='arms0', cr=.2)], L2R)
     S('d5', None, 'yard_low', [a('kid6', 300, 1010, 1.8, mood='smile', yaw=45, walk=2.6, keys=K((0, dict(x=1500, dur=3, ez='lin')),))], W, fx=lambda t, d: p.hspeed(10, .3))
     S('d5', 'climb', 'patch', [lambda t, d: r.part(r.thick(r.P((960, 1200), (960, -100)), 60), '8d6138', 8), a('kid6', 960, 900, 1.8, mood='determined', yaw=0, pose='panic', shadow=0, keys=K((.2, dict(y=780, fy=-.3)), (.5, dict(y=640, fy=-.9, by=-.3)), (.8, dict(y=520, by=-.9)),))], UP)
-    S('d5', 'sleep', 'bed', [a('kid6', 700, 860, 1.7, mood='sleep', yaw=10, rot=-78, shadow=0, pose='stand')], IN, fx=lambda t, d: p.zzz(560, 560, t))
+    S('d5', 'sleep', 'bed', [lambda t, d: bed_back(), a('kid6', 1010, 850, 1.7, mood='sleep', yaw=10, rot=-84, shadow=0, pose='stand'), lambda t, d: bed_front(t)], IN, fx=lambda t, d: p.zzz(720, 500, t))
     S('d6', None, 'laundry', [a('mom', 560, 1010, 1.6, pose='carry', mood='smile', yaw=45, holdf='sweater', keys=K(('puts', dict(pose='reach')), ('washing', dict(holdf=None, pose='hips', mood='proud')),))], IN)
     S('d6', 'machine.', 'laundry', [a('mom', 420, 1010, 1.6, pose='hips', mood='shock', yaw=45, keys=K((.5, dict(pose='cover', mood='scared')),)), lambda t, d: washer_shake(t)], (960, 560, 1.1, 960, 600, 1.4), shake=((0, 16, 3.0), (.5, 26, 2.0), (1.0, 30, 1.5)))
     S('d7', None, 'laundry', [a('mom', 960, hy=430, s=2.3, pose='lift', mood='scream', yaw=0, keys=K((.2, dict(pose='carry', holdf='sweater', fy=.5)), ('thing', dict(pose='talk2')),))], FAST, shake=((.1, 14, 1.2),), fx=F(lambda t, d: p.lines(960, 430, 380, 760, 16, 12, a=.5, ph=t)))
@@ -404,7 +404,7 @@ def build():
     S('q4', None, 'ridge', [a(G, 820, 960, 1.1, yaw=170, hat=1), a('teen', 1080, 960, 1.1, yaw=-170, D=dict(cost='knit'), hat=1), goose(1280, 960, .9, -1, angry=0)], (960, 640, 1.3, 960, 480, 1.0), sh=1, over=lambda t, d: r.C.drawColor(0x00000000), fade=.9)
 
     # ============================================================== SOUP
-    S('r1', None, 'living', [lambda t, d: with_(p.armchair, 480, 1010, 1.5), a(G, 480, 1010, 1.4, pose='sit', mood='sleep', yaw=12, tilt=10, hdy=10), lambda t, d: with_(lambda: p.armchair(False), 480, 1010, 1.5), a('mom', 1400, 1010, 1.45, d=-1, yaw=25, mood='dry', pose='chin', holdf='phone', gy=.8), a('teen', 1130, 1010, 1.4, yaw=20, mood='smile')], L2R, fx=lambda t, d: p.zzz(640, 540, t))
+    S('r1', None, 'living', [lambda t, d: with_(p.armchair, 940, 1010, 1.75), a(G, 940, 1010, 1.45, pose='sit', mood='sleep', yaw=12, tilt=10, hdy=10), lambda t, d: with_(lambda: p.armchair(False), 940, 1010, 1.75), a('mom', 1640, 1010, 1.45, d=-1, yaw=25, mood='dry', pose='chin', holdf='phone', gy=.8), a('teen', 1360, 1010, 1.4, yaw=20, mood='smile')], L2R, fx=lambda t, d: p.zzz(1090, 480, t))
     S('r1', "There's", 'kit_table', ['FG', lambda t, d: (r.ground_shadow(1290, 846, 130, .35), with_(p.pie, 1290, 800, 1.5))], IN)
     S('r2', None, 'kit_table', [goose(560, 905, 1.75, 1, walk=1.6, keys=K((0, dict(x=880, dur=.7, ez='lin')), ('bumps', dict(ext=.6, walk=0, dur=.12)),)), 'FG', lambda t, d: with_(p.pie, 1290 + 330 * ease((t - T_('falls')) / .5), 800 + 640 * max(0, t - T_('falls')) ** 2 * 2.4, 1.5, 60 * ease((t - T_('falls')) / .6))], W, shake=(('bumps', 18, .3),), fx=boom(960, 740, 'bumps', .7))
     S('r3', None, 'kit_cu2', [lambda t, d: with_(p.pie, 240, -200 + 860 * clamp((t - T_('catches') + .3) / .3), 1.7, 20 - 20 * clamp((t - T_('catches') + .3) / .3)) if t < T_('catches') else None, a('mom', 1010, hy=440, s=2.1, d=-1, yaw=25, mood='dry', pose='chin', hold='phone', holdf=None, gy=.9, bx=.35, by=.05, fx=.3, fy=.9, keys=K(('catches-.12', dict(fx=1.05, fy=.25, fa=0, fk='grip', holdf='spoonM', dur=.12)),)), lambda t, d: with_(p.pie, 240, 660 + 26 * sin((t - T_('catches')) * 20) * max(0, 1 - 2 * (t - T_('catches'))), 1.7) if t >= T_('catches') else None], IN, fx=boom(240, 700, 'catches', 1.1), shake=(('catches', 24, .4),))
@@ -495,12 +495,24 @@ def snowman(t):
         r.part(r.ell(0, -90, 118, 108), 'f7faff', 7, .22); r.part(r.ell(0, -260, 88, 84), 'f7faff', 7, .22); r.part(r.ell(0, -390, 66, 64), 'f7faff', 7, .22); [r.C.drawPath(r.ell(x, -404, 8, 10), r.pt(r.INK)) for x in (-20, 24)]; r.part(r.P((4, -392), (70, -380), (4, -374), close=True), 'f08a2a', 5); r.ln(6, (-16, -358), (4, -366 if q > 0 else -352, 26, -358)); r.part(r.rr(-62, -346, 124, 26, 12), 'd8452b', 5.5); r.part(r.rr(-46, -496, 92, 62, 6), '3a2f4a', 6); r.part(r.rr(-70, -446, 140, 16, 6), '3a2f4a', 6)
         for s in (-1, 1): r.ln(9, (s * 80, -270), (s * 170, -330), c='6b4128')
     p.puff(1250, 890, (q - .5) / .7, 1.6, c='ffffff')
+def bed_back():
+    r.part(r.rr(350, 520, 60, 560, 24), '7a4a30', 9, .15); r.part(r.rr(380, 850, 1160, 190, 30), 'e9e2f2', 9, .12); r.part(r.rr(405, 700, 300, 190, 80), 'f7f2ff', 9, .2)
+
+
+def bed_front(t):
+    b = 7 * sin(t * 2.2)
+    r.part(r.P((905, 1000), (880, 860, 925, 760 - b), (1010, 700 - b, 1150, 742 - b), (1330, 770, 1545, 800), (1580, 900, 1555, 1010), close=True), 'b8483e', 9, .16)
+    for i in range(4): r.ln(7, (1010 + i * 140, 742 + i * 12), (1000 + i * 142, 1004), c='e0a860')
+    r.part(r.P((900, 1000), (872, 860, 918, 752 - b), (960, 728 - b, 985, 738 - b), (945, 860, 968, 1000), close=True), 'f3e6d0', 8, .1)
+    r.part(r.rr(370, 990, 1210, 70, 20), '7a4a30', 9, .15); r.part(r.rr(1545, 700, 56, 400, 22), '7a4a30', 9, .15)
+
+
 def clip_soup(t, d):
     r.part(r.rr(560, 90, 800, 1050, 24), 'b07a45', 10, .05); r.part(r.rr(620, 190, 680, 1000, 10), 'fffdf4', 7, .02); r.part(r.rr(820, 50, 280, 100, 20), 'c3c9d4', 9, .1)
     pts = {'s': [(150, 40), (60, -10, 40, 60), (40, 110, 110, 120), (180, 140, 150, 200), (110, 250, 30, 200)]}
     g = r.pt('2f3f9a', 20)
     def pth(q, x): c_ = r.sk.Path(); c_.addPath(r.P(*q), x, 380); r.C.drawPath(c_, g)
-    pth(pts['s'], 660); pth([(110, 80), (20, 80, 25, 150), (30, 225, 110, 215), (185, 205, 180, 145), (172, 75, 110, 80)], 830); pth([(30, 80), (20, 215, 95, 215), (165, 210, 165, 85), (160, 160, 180, 220)], 1010); pth([(35, 85), (40, 300)], 1170); pth([(38, 120), (90, 60, 125, 130), (130, 215, 40, 200)], 1170)
+    pth(pts['s'], 640); pth([(110, 80), (20, 80, 25, 150), (30, 225, 110, 215), (185, 205, 180, 145), (172, 75, 110, 80)], 795); pth([(30, 80), (20, 215, 95, 215), (165, 210, 165, 85), (160, 160, 180, 220)], 955); pth([(35, 85), (40, 300)], 1110); pth([(38, 120), (90, 60, 125, 130), (130, 215, 40, 200)], 1110)
     for i in (0, 1):
         q = ease((t - .08 - i * .55) / .32)
         if q > 0: r.ln(16, (680, 680 + i * 44), (680 + 580 * q, 670 + i * 44 + 6 * sin(q * 9)), c='d8302a')
