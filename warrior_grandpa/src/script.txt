@@ -32,7 +32,7 @@ a17|narr|dry|The mailman still throws the letters over the fence.|.7
 b1|narr|n|At five, Saturday means soup.|.2
 b2|narr|n|The pot is bigger than you are. The spoon is as long as a broom.|.2
 b3|gramps|n|Left. Right. Over the top. Never the same way twice.|.25
-b4|kid|n|Why?|.2
+b4|kid|n|But why?|.2
 b5|gramps|dry|Soup gets bored.|.35
 b6|narr|n|Then, he starts throwing tomatoes.|.35
 b7|gramps|n|Every one that lands in the pot is lunch. Every one that doesn't, is your shirt.|.3
