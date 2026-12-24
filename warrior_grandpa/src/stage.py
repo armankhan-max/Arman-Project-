@@ -33,15 +33,15 @@ def bgimg(name):
 # ---------------------------------------------------------------- timeline
 class Line: pass
 LINES, ORDER, TOTAL = {}, [], 0
-SPK = []; AMP = None; WID = None
+SPK = []; AMP = AMPS = WID = None
 
 
 def load(words=f'{W_}/words.json', amp=f'{W_}/amp.npy'):
     """words.json: [{id,who,em,text,start,dur,words:[[s,e,w]..]}]"""
-    global TOTAL, AMP, WID
+    global TOTAL, AMP, WID, AMPS
     for o in json.load(open(words))['lines']:
         l = Line(); l.__dict__.update(o); LINES[l.id] = l; ORDER.append(l)
-    TOTAL = json.load(open(words))['total']; a = np.load(amp); AMP, WID = a[0], a[1]
+    TOTAL = json.load(open(words))['total']; a = np.load(amp); AMP, WID = a[0], a[1]; AMPS = np.convolve(AMP, np.hanning(17) / np.hanning(17).sum(), 'same')
 
 
 def nrm(w): return ''.join(c for c in w.lower() if c.isalnum())
@@ -112,27 +112,45 @@ def a(who, x, y=None, s=1, hy=None, d=1, pose='stand', mood='neutral', yaw=25, k
 
 
 EZ = {'back': back, 'lin': lambda t: clamp(t), 'out': outq, 'ease': ease, 'in': lambda t: clamp(t) ** 2.2, 'cut': lambda t: 1.0 if t > 0 else 0}
+GRIP = ('spoonM', 'spoon', 'spoonB', 'spoonL', 'stir', 'ladle', 'cane', 'broom', 'broom9', 'broom1', 'ridebroom', 'sword', 'swordF', 'baguette', 'baguettS', 'lantern', 'clip', 'note', 'phone', 'letters', 'needles', 'tuba', 'drum')
+BALL = ('tomato', 'apple', 'snowball', 'dodge')
+def hkind(kind, prop): return 'grip' if prop in GRIP else 'ball' if prop in BALL else kind
+
+
+def arc(x0, y0, x1, y1, e, front):
+    """a hand travels on an arc around its shoulder, not on a straight line"""
+    r0, r1 = hypot(x0, y0), hypot(x1, y1); a0, a1 = atan2(y0, x0), atan2(y1, x1); d = (a1 - a0 + pi) % (2 * pi) - pi
+    if abs(d) > 2.4: mid = 0 if front else pi; z = (a0 + d / 2 - mid + pi) % (2 * pi) - pi; d = d if abs(z) < pi / 2 else d - copysign(2 * pi, d)
+    w = clamp((min(r0, r1) - .12) / .25); r_ = lerp(r0, r1, e); r_ = min(r_, max(r0, r1) + .1); a_ = a0 + d * e; return lerp(lerp(x0, x1, e), r_ * cos(a_), w), lerp(lerp(y0, y1, e), r_ * sin(a_), w)
+
+
 def state(A, t):
     v = dict(A['base']); Q = dict(r.POSES[A['pose']]); Q.update({k: q for k, q in A['ex'].items() if k in Q}); M = dict(r.MOODS[A['mood']]); disc = dict(fk=Q.pop('fk'), bk=Q.pop('bk'), hold=A['hold'], holdf=A['holdf'], hat=A['hat'], walk=A['walk']); sq = 0; wph = A['wphase'] + 0.0; last = 0; wk = A['walk']
+    HV = {'f': np.array(r.HP[hkind(disc['fk'], disc['holdf'])], float), 'b': np.array(r.HP[hkind(disc['bk'], disc['hold'])], float)}
     for t0, k in A['K']:
         if t < t0: break
         wph += (t0 - last) * wk; last = t0
-        dur = k.get('dur', .24); ez = EZ[k.get('ez', 'back')]; e = ez((t - t0) / dur); em = ease((t - t0) / min(.18, dur))
+        dur = k.get('dur', .32 if 'pose' in k else .26); ez = EZ[k.get('ez', 'back')]; lg = min(1, dur / .28); at_ = lambda lag: ez((t - t0 - lag * lg) / dur); e = at_(0); ea = at_(.03); ew = at_(.07); em = ease((t - t0) / min(.18, dur))      # body leads, then arm, wrist, fingers
+        N = {}
         if 'pose' in k:
-            N = r.POSES[k['pose']]; Q = {q: lerp(Q[q], N[q], e) for q in Q}; disc['fk'], disc['bk'] = N['fk'], N['bk']; u = (t - t0) / .3
+            N = dict(r.POSES[k['pose']]); disc['fk'], disc['bk'] = N.pop('fk'), N.pop('bk'); u = (t - t0) / .3
             if 0 < u < 1 and k.get('sq', 1): sq += .045 * sin(u * 2 * pi)
-        for q in Q:
-            if q in k: Q[q] = lerp(Q[q], k[q], e)
+        N.update({q: k[q] for q in Q if q in k})
+        for s_ in 'fb':
+            if s_ + 'x' in N or s_ + 'y' in N: Q[s_ + 'x'], Q[s_ + 'y'] = arc(Q[s_ + 'x'], Q[s_ + 'y'], N.pop(s_ + 'x', Q[s_ + 'x']), N.pop(s_ + 'y', Q[s_ + 'y']), ea, s_ == 'f')
+        for q, z in N.items(): Q[q] = lerp(Q[q], z, ew if q in ('fa', 'ba') else ea if q in ('tilt', 'hdx', 'hdy', 'fe', 'be') else e)
         if 'mood' in k: N = r.MOODS[k['mood']]; M = {q: lerp(M[q], N[q], em) for q in M}
         for q in NUM:
             if q in k: v[q] = lerp(v[q], k[q], e)
         for q in ('hold', 'holdf', 'hat', 'fk', 'bk'):
             if q in k: disc[q] = k[q]
+        for s_, h_ in (('f', 'holdf'), ('b', 'hold')):
+            if 'pose' in k or s_ + 'k' in k or h_ in k: HV[s_] = HV[s_] + (np.array(r.HP[hkind(disc[s_ + 'k'], disc[h_])]) - HV[s_]) * ease((t - t0 - .05 * lg) / max(.1, dur * .8))
         if 'walk' in k: wk = k['walk']; disc['walk'] = wk
-    wph += (t - last) * wk; Q['sq'] += sq; return v, Q, M, disc, wph
+    wph += (t - last) * wk; Q['sq'] += sq; disc['HV'] = HV; return v, Q, M, disc, wph
 
 
-HOLD = {'spoon': lambda: (r.C.rotate(-58), p.spoon(150)), 'spoonB': lambda: (r.C.rotate(-70), p.spoon(90, 8, bowl=.8)), 'spoonL': lambda: (r.C.rotate(-24), p.spoon(330, 13, bowl=1.7)), 'stir': lambda: (r.C.rotate(-Q_ANG[0] + 5), r.part(r.thick(r.P((-60, 0), (150, 0)), 14), 'c88a4e', 5, .3), r.part(r.ell(152, 3, 20, 7), 'e0562f', 0, sh=False)), 'ladle': lambda: (r.C.rotate(-100), p.spoon(110)),
+HOLD = {'spoon': lambda: (r.C.rotate(-58), p.spoon(150)), 'spoonB': lambda: (r.C.rotate(-70), p.spoon(90, 8, bowl=.8)), 'spoonL': lambda: (r.C.rotate(-24), p.spoon(330, 13, bowl=1.7)), 'spoonM': lambda: (r.C.rotate(-Q_ANG[0]), p.spoon(170, 13, bowl=1.7)), 'stir': lambda: (r.C.rotate(-Q_ANG[0] + 5), r.part(r.thick(r.P((-60, 0), (150, 0)), 14), 'c88a4e', 5, .3), r.part(r.ell(152, 3, 20, 7), 'e0562f', 0, sh=False)), 'ladle': lambda: (r.C.rotate(-100), p.spoon(110)),
         'lid': lambda: p.lid(.82, 2), 'lidN': lambda: p.lid(.82, 0), 'lidD': lambda: p.lid(.86, 7), 'lidS': lambda: p.lid(.8, 4, .45), 'cane': lambda: (r.C.rotate(-Q_ANG[0]), r.C.translate(20, 46), p.cane()), 'broom': lambda: p.broom(380), 'broom9': lambda: p.broom(420, 9), 'broom1': lambda: p.broom(400, 1), 'sword': lambda: (r.C.rotate(-62), p.sword()), 'swordF': lambda: p.sword(), 'baguette': lambda: (r.C.rotate(-64), p.baguette()), 'baguettS': lambda: (r.C.rotate(-70), p.baguette(110)), 'apple': lambda: (r.C.translate(16, -12), p.apple()), 'tomato': lambda: (r.C.translate(22, -10), p.tomato(1.1)), 'tray': lambda: p.tray(.9), 'trayS': lambda: p.tray(.5), 'clip': lambda: (r.C.rotate(-Q_ANG[0]), r.C.translate(14, -26), p.clipb()), 'note': lambda: (r.C.rotate(-Q_ANG[0]), r.C.translate(20, -20), p.notebook()), 'phone': lambda: (r.C.rotate(-Q_ANG[0] + 8), r.C.translate(10, -24), p.phone()), 'letters': lambda: (r.C.rotate(-Q_ANG[0]), r.C.translate(10, -10), p.letters()), 'lantern': lambda: (r.C.rotate(-Q_ANG[0] + 5 * sin(r.T * 3)), r.C.translate(8, 14), p.lantern()), 'cup': lambda: 0, 'snowball': lambda: (r.C.translate(24, -6), p.snowball()), 'sweater': lambda: (r.C.rotate(-Q_ANG[0]), r.C.translate(-10, 40), p.sweater(0, .72)), 'pie': lambda: (r.C.rotate(-Q_ANG[0]), r.C.translate(20, -40), p.pie(.8)), 'dodge': lambda: (r.C.translate(30, 0), p.dodge()), 'needles': lambda: (r.C.rotate(-Q_ANG[0]), r.ln(6, (-34, -34), (22, 10), c='d5d8de'), r.ln(6, (34, -34), (-18, 12), c='d5d8de')), 'steto': lambda: p.steto(), 'tuba': lambda: (r.C.rotate(-Q_ANG[0]), p.tuba()), 'drum': lambda: (r.C.rotate(-Q_ANG[0]), p.drum()), 'corn': lambda: 0, 'thread': lambda: 0}
 Q_ANG = [0]
 
@@ -154,7 +172,10 @@ def draw_actor(A, t, gt):
     if on: talk, wide = float(AMP[min(i, len(AMP) - 1)]), float(WID[min(i, len(WID) - 1)])
     ph = (gt + sd * .37) % (2.6 + sd % 3 * .5); M['blink'] = 1 - .97 * max(0, 1 - abs(ph - .1) / .09) if ph < .25 else 1
     yaw = v['yaw'] + 1.6 * sin(gt * 1.1 + sd); jig = 1.1 * sin(gt * 1.7 + sd) + (talk * 3.2 * sin(gt * 9) if on else 0); M['bh'] += .28 * talk; pitch = v['pitch'] - talk * 3
-    if on: Q['fy'] -= talk * .05; Q['hdy'] -= talk * 3
+    g_ = float(AMPS[min(i, len(AMPS) - 1)]) if on else 0; free = 0 if ds['holdf'] or ds['hold'] else 1; D['_fh'], D['_bh'] = ds['HV']['f'].copy(), ds['HV']['b'].copy()      # living hands: slow drift, gesture beats, fingers never frozen
+    Q['fx'] += .012 * sin(gt * 1.3 + sd); Q['fy'] += .012 * sin(gt * 1.05 + sd * 2) - g_ * .07 * (.5 + .5 * sin(gt * 4.6 + sd)) * (.4 + .6 * free); Q['bx'] += .01 * sin(gt * 1.15 + sd * 3); Q['by'] += .01 * sin(gt * .95 + sd) - g_ * .035 * (.5 + .5 * sin(gt * 4.6 + sd - .9)) * free; Q['fa'] += free * (2.5 * sin(gt * 1.2 + sd) + g_ * 11 * sin(gt * 4.6 + sd - .8)); Q['ba'] += free * (2 * sin(gt * 1.1 + sd + 2) + g_ * 7 * sin(gt * 4.6 + sd - 1.6)); Q['hdy'] -= g_ * 2.5
+    for h_, p_ in ((D['_fh'], ds['holdf']), (D['_bh'], ds['hold'])):
+        if not p_: h_[[1, 5, 9, 13]] += [(3.2 + 5 * g_) * sin(gt * (1.4 + 2.2 * g_) + sd + j * .55) for j in range(4)]; h_[[2, 6, 10, 14]] += [2.6 * sin(gt * 1.4 + sd + j * .55 - .5) for j in range(4)]
     C = r.C; LEAN[0] = Q['lean'] + v['rot']; C.save(); C.translate(v['x'] + v['jx'], v['y'] + v['jy']);
     if A['shadow']: g = v['jy']; r.ground_shadow(-v['jx'] * 0, -g + 4 * v['s'], 92 * v['s'] * D['W'] / 130 * (1 - min(.5, abs(g) / 900)), .34 * (1 - min(.7, abs(g) / 600)))
     C.scale(v['s'] * A['d'], v['s']);
@@ -203,7 +224,7 @@ def frame(c, gt):
     for st, am, du in s['shk']:
         q = (t - st) / du
         if 0 <= q < 1: jx += am * (1 - q) ** 2 * sin(t * 71); jy += am * (1 - q) ** 2 * cos(t * 83)
-    c.clear(0xFF140A22); c.save(); m = .72; zb = 1 + (z - 1) * m; c.translate(960 + jx * .7, 540 + jy * .7); c.scale(zb, zb); c.translate(-(960 + (cx - 960) * m), -(540 + (cy - 540) * m)); q = sk.SamplingOptions(sk.FilterMode.kLinear, sk.MipmapMode.kNone)
+    c.clear(0xFF140A22); c.save(); m = .72; zb = 1 + (z - 1) * m; ox, oy = 960 + jx * .7 - zb * (960 + (cx - 960) * m), 540 + jy * .7 - zb * (540 + (cy - 540) * m); c.translate(clamp(ox, 1920 - zb * 2016, zb * 96), clamp(oy, 1080 - zb * 1134, zb * 54)); c.scale(zb, zb); q = sk.SamplingOptions(sk.FilterMode.kLinear, sk.MipmapMode.kNone)
     img = bgimg(s['bg']); c.drawImage(img, -96, -54, q); c.restore()
     r.light(e['lx'], e['sh'], e['shc'], e['rim'])
     def world(): c.translate(960 + jx, 540 + jy); c.scale(z, z); c.translate(-cx, -cy)

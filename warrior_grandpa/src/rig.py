@@ -373,29 +373,87 @@ def ik(ax, ay, bx, by, l1, l2, s):
     return ax + l1 * cos(a2), ay + l1 * sin(a2), ax + d * cos(a), ay + d * sin(a)
 
 
-def limb(pts, w, c, w2=None, amt=.3):
-    (x0, y0), (x1, y1), (x2, y2) = pts; ux, uy, vx, vy = x0 - x1, y0 - y1, x2 - x1, y2 - y1; t = .5 + .48 * clamp(((ux * vx + uy * vy) / ((hypot(ux, uy) * hypot(vx, vy)) or 1) + .25) / .7); p = P((x0, y0), (lerp(x1, x0, t), lerp(y1, y0, t)), (x1, y1, lerp(x1, x2, t), lerp(y1, y2, t)), (x2, y2)); part(thick(p, w), c, 6, amt)
+def bone(a, b, R, n=9):
+    """a fleshed bone: outline of a segment whose half-width is R(u), with round ends"""
+    dx, dy = b[0] - a[0], b[1] - a[1]; L = hypot(dx, dy) or .01; th = atan2(dy, dx); ux, uy = dx / L, dy / L; p = sk.Path(); q = []
+    for i in range(n + 1): u = i / n; w = R(u); q.append((a[0] + dx * u + uy * w, a[1] + dy * u - ux * w))
+    w = R(1); q += [(b[0] + w * cos(th + k), b[1] + w * sin(th + k)) for k in (-1.15, -.75, -.38, 0, .38, .75, 1.15)]
+    for i in range(n, -1, -1): u = i / n; w = R(u); q.append((a[0] + dx * u - uy * w, a[1] + dy * u + ux * w))
+    w = R(0); q += [(a[0] + w * cos(th + k), a[1] + w * sin(th + k)) for k in (1.95, 2.35, 2.75, pi, 3.53, 3.93, 4.33)]
+    p.moveTo(*q[0]); [p.lineTo(*z) for z in q[1:]]; p.close(); return p
 
 
-def hand(x, y, a, kind, skin, s=1, flip=1):
-    """a: direction the hand points (deg)"""
-    C.save(); C.translate(x, y); C.rotate(a); C.scale(s, s * flip); w = 13
-    def f(*p, w=w): q = P(*p); C.drawPath(q, pt(INK, w + 10)); C.drawPath(q, pt(skin, w))
-    if kind == 'fist' or kind == 'grip':
-        part(rr(-6, -21, 38, 42, 16), skin, 5.5, .22); [ln(4, (14, -9 + i * 11), (31, -9 + i * 11)) for i in range(3)]; f((4, -14), (22, -17, 24, -6), w=12)
-    elif kind == 'open':
-        for i, b in enumerate((-32, -10, 12, 32)): r = radians(b); L = (36, 43, 41, 33)[i]; f((14 + 8 * cos(r), 8 * sin(r) * 1.6), (14 + L * cos(r), L * sin(r)))
-        f((4, -12), (6, -34)); part(ell(9, 0, 20, 20), skin, 0); C.drawPath(P((-6, -16), (-14, 0, -6, 16)), pt(skin, 8)); ln(4, (4, 8), (12, 12, 20, 4), a=.5)
-    elif kind == 'point':
-        f((16, -8), (54, -10)); part(rr(-6, -20, 34, 40, 15), skin, 5.5); [ln(4, (12, 0 + i * 10), (27, 0 + i * 10)) for i in range(2)]; f((2, -14), (14, -26), w=12)
-    elif kind == 'flat':
-        for i in range(4): f((14, -12 + i * 8), (44 - abs(i - 1.2) * 4, -11 + i * 8), w=11)
-        f((2, -12), (18, -28), w=12); part(ell(9, 0, 19, 19), skin, 0)
-    elif kind == 'thumb':
-        part(rr(-6, -18, 36, 38, 15), skin, 5.5); f((8, -14), (10, -42), w=14); [ln(4, (14, -4 + i * 10), (29, -4 + i * 10)) for i in range(2)]
-    else:   # relax
-        for i in range(4): f((14, -11 + i * 7.5), (32, -11 + i * 7.5, 36 - abs(i - 1) * 3, -2 + i * 7), w=11)
-        f((4, -12), (20, -24, 26, -16), w=11); part(ell(9, 0, 19, 18), skin, 0)
+def limb(pts, w, c, leg=False, amt=.3):
+    """two bones and a real joint: upper segment, muscle on the lower one, narrow wrist / ankle, crease inside the bend"""
+    p0, p1, p2 = pts
+    if leg: up = bone(p0, p1, lambda u: w * (.56 - .1 * u + .02 * sin(pi * u))); lo = bone(p1, p2, lambda u: w * (.46 - .1 * u + .055 * sin(pi * min(1, u * 1.7))))
+    else: up = bone(p0, p1, lambda u: w * (.51 - .075 * u + .035 * sin(pi * u))); lo = bone(p1, p2, lambda u: w * (.435 - .105 * u + .06 * sin(pi * min(1, u * 1.75))))
+    p = sk.Op(up, lo, sk.PathOp.kUnion_PathOp) or up; part(p, c, 6, amt)
+    ax, ay, bx, by = p0[0] - p1[0], p0[1] - p1[1], p2[0] - p1[0], p2[1] - p1[1]; la, lb = hypot(ax, ay) or 1, hypot(bx, by) or 1; ax, ay, bx, by = ax / la, ay / la, bx / lb, by / lb; cs = clamp(ax * bx + ay * by, -1, 1); bend = pi - acos(cs)
+    if bend > .5 and min(la, lb) > w * .4:
+        mx, my = ax + bx, ay + by; m = hypot(mx, my) or 1; mx, my = mx / m, my / m; hf = max(.35, sin(acos(cs) / 2)); d = min(w * .46 / hf, min(la, lb) * .9); k = clamp((bend - .5) / .7)
+        ln(4.5, (p1[0] + mx * d, p1[1] + my * d), (p1[0] + mx * (d - w * .3 * k) + my * 2, p1[1] + my * (d - w * .3 * k) - mx * 2))
+        if bend > 1: ln(3.2, (p1[0] - mx * w * .3 - my * w * .16, p1[1] - my * w * .3 + mx * w * .16), (p1[0] - mx * w * .37, p1[1] - my * w * .37, p1[0] - mx * w * .3 + my * w * .16, p1[1] - my * w * .3 - mx * w * .16), a=.5)
+
+
+# ---- hand skeleton.  x: wrist -> fingertips, -y: thumb side, z: palm normal.  4 fingers of 3 bones each + thumb of 3 bones
+MCP = [(25, -12.4, 27, 6.4), (28, -4.2, 30, 6.6), (27, 4.2, 28, 6.4), (23, 12, 22, 5.8)]       # knuckle x, y, finger length, half width
+#  each finger: spread, flex at the 3 joints;  thumb: angle out, bend 1, bend 2, lift over the palm; roll offset
+HP = {
+    'open': [-24, 6, 10, 8, -8, 2, 8, 6, 7, 4, 9, 8, 23, 9, 14, 10, 58, 14, 10, 0, 0],
+    'relax': [-7, 12, 20, 12, -2, 18, 26, 16, 3, 24, 30, 18, 9, 30, 32, 20, 32, 14, 12, .25, 20],
+    'flat': [-5, 4, 6, 4, -1, 2, 5, 4, 3, 3, 6, 4, 8, 6, 8, 6, 40, 16, 8, .15, 14],
+    'fist': [0, 84, 100, 58, 0, 88, 100, 58, 0, 90, 100, 58, 0, 92, 98, 56, 34, 44, 44, 1.0, 8],
+    'grip': [0, 74, 92, 56, 0, 80, 94, 56, 0, 84, 94, 56, 0, 86, 94, 54, 34, 40, 40, .95, 8],
+    'point': [-3, 3, 5, 3, 0, 82, 98, 58, 0, 86, 100, 58, 0, 90, 98, 56, 34, 38, 42, 1.0, 14],
+    'thumb': [0, 84, 100, 58, 0, 88, 100, 58, 0, 90, 100, 58, 0, 92, 98, 56, 84, 4, -8, .1, 8],
+    'ball': [-14, 30, 38, 26, -4, 28, 38, 28, 5, 32, 40, 28, 14, 38, 42, 28, 56, 26, 20, .6, 0]}
+
+
+def hand(x, y, a, kind, skin, s=1, side=1, by=0, rx=0):
+    """a: direction the hand points (deg). kind: name or a vector like HP. side 1 = far/right arm, -1 = near/left: decides which way the palm faces"""
+    H = HP[kind] if isinstance(kind, str) else kind; ca, sa = cos(radians(a)), sin(radians(a))
+    level = 180 * (1 - ease((ca + (.55 if side > 0 else -.35)) / .4 + .5)) if sa < .45 else 180 * (1 - ease((ca + .02) / .5 + .5))      # forearm roll keeps the thumb up
+    hang = lerp(150, 28, clamp(by * 2.2 + .1)) if side > 0 else lerp(24, 150, clamp(-by * 2.2 - .1)); roll = radians(lerp(level, hang, ease((sa - .55) / .33)) + H[20] * (1 if side > 0 else -1) + rx)
+    cr, sr = cos(roll), sin(roll); pj = lambda px, py, pz: (px, py * cr - side * pz * sr, py * sr + side * pz * cr); palmview = side * cr
+    C.save(); C.translate(x, y); C.rotate(a); C.scale(s, s); full = sk.Path(); O = 6; items = []
+    for i, (mx, my, L, w) in enumerate(MCP):
+        sp, f1, f2, f3 = H[i * 4:i * 4 + 4]; q = [(mx, my, 0)]; ang = 0; c_, s_ = cos(radians(sp)), sin(radians(sp))
+        for l, f in ((.44, f1), (.31, f2), (.25, f3)): ang += f; r_ = L * l; X, Y, Z = q[-1]; k = cos(radians(ang)); q.append((X + r_ * k * c_, Y + r_ * k * s_, Z + r_ * sin(radians(ang))))
+        q = [pj(*z) for z in q]; zz = sum(z[2] for z in q[1:]) / 3; items.append((zz if f1 > 42 else max(zz, -1.2 + .01 * i), q, w, f1, i))
+    out, b1, b2, lift = H[16:20]; q = [(0, -9, 1)]; ang = -out
+    for l, f, z in ((15, 0, 6), (12, b1, 9), (10, b2, 4)): ang += f; X, Y, Z = q[-1]; q.append((X + l * cos(radians(ang)), Y + l * sin(radians(ang)), Z + z * lift))
+    q = [pj(*z) for z in q]; items.append((q[-1][2] + (9 * lift if palmview > 0 else -9 * lift), q, 6.2, 0, 4))
+    def digit(q, w, f1, i):
+        nonlocal full
+        p = P(*[(z[0], z[1]) for z in q]); C.drawPath(p, pt(INK, 2 * w + O)); g = pt(skin, 2 * w); C.drawPath(p, g); o = sk.Path(); g.getFillPath(p, o); full = sk.Op(full, o, sk.PathOp.kUnion_PathOp) or full
+        if i == 4: C.drawPath(P((q[0][0] - 4, q[0][1] + 3), (q[1][0], q[1][1])), pt(skin, 2 * w)); j = 2
+        else:
+            if f1 < 55: C.drawPath(P((q[0][0] - 9, q[0][1]), (q[0][0] + 2.5, q[0][1])), pt(skin, 2 * w - .5))
+            j = 2
+        x0, y0, x1, y1 = q[j - 1][0], q[j - 1][1], q[j + 1][0], q[j + 1][1]; d = hypot(x1 - x0, y1 - y0)
+        if d > 9: nx, ny = -(y1 - y0) / d, (x1 - x0) / d; ln(2.2, (q[j][0] - nx * w * .5, q[j][1] - ny * w * .5), (q[j][0] + (x1 - x0) / d * 1.6, q[j][1] + (y1 - y0) / d * 1.6, q[j][0] + nx * w * .5, q[j][1] + ny * w * .5), a=.38)      # joint crease
+    items.sort(key=lambda z: z[0]); hh = lambda v: copysign(hypot(v * cr, 7.5 * sr), v * cr if abs(cr) > .02 else v)
+    pl = [(-16, -9.5), (-4, -10.5), (8, -16), (20, -18.5), (29, -14), (33, -4), (32, 6), (27, 16), (14, 17), (0, 13), (-16, 9.5)]; pv = sorted([z for z in pl if z[1] < 0]), sorted([z for z in pl if z[1] >= 0], reverse=True); pp = blob([(X, hh(Y)) for X, Y in pv[0] + pv[1]]); C.drawPath(pp, pt(INK, 11))
+    for z, q, w, f1, i in items: C.drawPath(P(*[(k[0], k[1]) for k in q]), pt(INK, 2 * w + 11))      # one clean outer contour
+    for z, q, w, f1, i in items:
+        if z < -1.5: digit(q, w, f1, i)
+    C.drawPath(pp, pt(INK, O)); C.drawPath(pp, pt(skin)); full = sk.Op(full, pp, sk.PathOp.kUnion_PathOp) or full
+    if palmview < -.15:       # back of the hand: knuckles
+        for z, q, w, f1, i in items:
+            if i < 4:
+                X, Y = q[0][0], q[0][1]; k = clamp(f1 / 70)
+                if k > .5: o = ell(X + 1, Y, w + 1.2, w + .6); C.drawPath(o, pt(INK, O)); C.drawPath(o, pt(skin))
+        if min(it[3] for it in items if it[4] < 4) > 30: C.drawPath(P((2, hh(-11)), (24, hh(-14)), (27, 0), (24, hh(13)), (2, hh(11)), close=True), pt(skin))
+        for z, q, w, f1, i in items:
+            if i < 4: X, Y = q[0][0], q[0][1]; k = clamp(f1 / 70); ln(2.6, (X - 2.5 - k, Y - w * .4), (X + 1.8, Y, X - 2.5 - k, Y + w * .4), a=.4 + .3 * k) if k > .55 else None
+    elif palmview > .3 and min(it[3] for it in items if it[4] < 4) < 50: ln(2.4, (6, hh(-9)), (15, 0, 6, hh(9)), a=.32); ln(2.2, (20, hh(-9)), (15, hh(2), 17, hh(11)), a=.28)
+    for z, q, w, f1, i in items:
+        if z >= -1.5: digit(q, w, f1, i)
+    if palmview < -.15:      # knuckles of straight fingers sit on top
+        for z, q, w, f1, i in items:
+            if i < 4 and f1 <= 42: X, Y = q[0][0], q[0][1]; ln(2.4, (X - 3, Y - w * .42), (X + 1.6, Y, X - 3, Y + w * .42), a=.42)
+    if SHA > 0: q = sk.Path(full); q.offset(LX * 5 * ca - 6 * sa, -LX * 5 * sa - 6 * ca); C.clipPath(full, True); C.clipPath(q, sk.ClipOp.kDifference, True); g = pt(SHC); g.setBlendMode(sk.BlendMode.kMultiply); g.setAlphaf(SHA * .85); C.drawPaint(g)
     C.restore()
 
 
@@ -470,19 +528,26 @@ def body(D, Q, yaw, o, talk, wide, gx, gy, hold=None, holdf=None, pre=None, hat=
     wd = W * (1 - .16 * abs(by)); hd = H * (1 - .14 * abs(by))
     # legs
     def leg(xf, yf, s, af):
-        hx0 = hxp + s * hd * .24; LS = (L - 12) * .5; kx, ky, fx, fy = ik(hx0, hy + 4, xf, yf - 20, LS, LS, (-1 if by > .3 else 1 if by < -.3 else -s)); limb([(hx0, hy + 2), (kx, ky), (fx, fy)], 42 if L > 80 else 38, D['legs'], amt=.28); shoe(fx, yf - 4 if not wspd else fy + 10, af, D['shoe'], .92 if L > 80 else .82)
+        hx0 = hxp + s * hd * .24; LS = (L - 12) * .5; kx, ky, fx, fy = ik(hx0, hy + 4, xf, yf - 20, LS, LS, (-1 if by > .3 else 1 if by < -.3 else -s)); limb([(hx0, hy + 2), (kx, ky), (fx, fy)], 44 if L > 80 else 39, D['legs'], leg=True, amt=.28); shoe(fx, yf - 4 if not wspd else fy + 10, af, D['shoe'], .92 if L > 80 else .82)
     if not noleg: leg(lf, lfy, 1, afs[0]); leg(lb, lby, -1, afs[1])
     C.save(); C.translate(hxp, hy); C.rotate(Q['lean']); C.scale(1 + Q['sq'] * .5, 1 - Q['sq'])
+    if wspd:      # arms swing against the legs, elbows bend more when running
+        for k, q in (('f', pi), ('b', 0)):
+            hw = clamp((Q[k + 'y'] - .55) / .25)
+            if hw > 0: Q[k + 'x'] += hw * (.34 * min(1.2, wspd) * cos(ph + q) + .06); Q[k + 'y'] -= hw * (.05 + .34 * max(0, wspd - .7) + .1 * max(0, cos(ph + q))); Q[k + 'a'] += hw * (-34 * min(1.3, wspd) * cos(ph + q) - 40 * max(0, wspd - .7))
     def shoulder(s): return (s * (wd * .5 - 14) - by * 4, -Tl + 28 + br * .4)
     def arm(s, front):
         k = 'f' if front else 'b'; sx0, sy0 = shoulder(s); tx, ty = sx0 + Q[k + 'x'] * A * 2 * .98, sy0 + Q[k + 'y'] * A * 2 * .98
-        ex, ey, wx, wy = ik(sx0, sy0, tx, ty, A, A, Q[k + 'e']); sl = D['top'] if D['cost'] not in ('overall',) else D['top'];
+        ad = atan2(ty - sy0, tx - sx0); hg = ease((sin(ad) - .88) / .08); es = Q[k + 'e']; es = lerp(es, (clamp(by * 5 - .6, -1, 1) if front else clamp(1 + by * 4 + .8, -1, 1)), hg if (es > .5 if front else es < -.5) else 0)      # hanging elbows point back / out
+        ex, ey, wx, wy = ik(sx0, sy0, tx, ty, A, A, es); sl = D['top'] if D['cost'] not in ('overall',) else D['top'];
         if D['cost'] == 'mail': sl = 'd63a30'
-        cw = 46 if A > 75 else 40; ang = Q[k + 'a']; fnh = hold if not front else holdf
+        cw = 47 if A > 75 else 41; ang = Q[k + 'a']; fnh = hold if not front else holdf
         fnh and fnh('under', wx, wy, ang)
         limb([(sx0, sy0), (ex, ey), (wx, wy)], cw, sl); a = atan2(wy - ey, wx - ex)
-        if D['cost'] in ('knit', 'mail', 'cardi', 'jacket', 'track'): C.save(); C.translate(wx, wy); C.rotate(degrees(a)); part(rr(-14, -cw / 2 - 2, 20, cw + 4, 8), darker(sl, .86), 5); C.restore()
-        hand(wx + 12 * cos(radians(ang)), wy + 12 * sin(radians(ang)), ang, D.get('_' + k + 'k', 'relax'), D['skin'], 1.0 if A > 75 else .88, 1 if (cos(radians(ang)) >= 0) else -1)
+        fa_ = degrees(a); lim = 78 if D.get('_' + k + 'k') in ('flat', 'point') else 52; rel = (ang - fa_ + 180) % 360 - 180; ha = fa_ + clamp(rel, -lim, lim)      # wrists only bend so far
+        ck = D['cost'] in ('knit', 'mail', 'cardi', 'jacket', 'track'); hs = .98 if A > 75 else .84; hx_, hy_ = wx + 14 * hs * cos(radians(ha)), wy + 14 * hs * sin(radians(ha)); hv = D.get('_' + k + 'h')
+        hand(hx_, hy_, ha, hv if hv is not None else D.get('_' + k + 'k', 'relax'), D['skin'], hs, s, by)
+        C.save(); C.translate(wx, wy); C.rotate(degrees(a)); ch = cw * (.36 if ck else .345) + (3 if ck else 0); part(rr(-13 if ck else -7, -ch, 19 if ck else 12, ch * 2, 7), darker(sl, .86 if ck else .93), 5); C.restore()
         fnh and fnh('over', wx + 12 * cos(radians(ang)), wy + 12 * sin(radians(ang)), ang)
     fs, bs = (1, -1)
     if D.get('long'): part(blob([(-88, -Tl - 130), (-112, -Tl - 40), (-98, -Tl + 60), (-40, -Tl + 84), (40, -Tl + 84), (98, -Tl + 60), (112, -Tl - 40), (88, -Tl - 130)]), darker(D['hair'], .84), 6)

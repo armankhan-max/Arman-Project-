@@ -81,7 +81,7 @@ G = 'gramps'
 
 # ================================================================== HOOK / BIRTH
 def build():
-    S('h1', None, 'yard', [a(G, 1080, 985, 1.25, d=-1, pose='cane', mood='dry', holdf='cane'), a('kid6', 780, 985, 1.2, mood='happy', keys=K((.6, dict(pose='wave'))))], IN)
+    S('h1', None, 'yard', [a(G, 1210, 985, 1.25, d=-1, pose='cane', mood='dry', holdf='cane'), a('kid6', 740, 985, 1.2, mood='happy', keys=K((.6, dict(pose='wave'))))], IN)
     S('h1', 'secretly', 'patch', [goose(1330, 960, 1.35, -1, ext=.6, wing=1, beak=.8), a('kid3', 700, 970, 1.6, pose='guard', mood='determined', holdf='lid', yaw=50)], FAST)
     S('h1', 'warrior', 'street_up', [linda(960, 300, 160, 1060, 300, 430, 'lin'), lambda t, d: with_(p.bigdoor, 960, 1130, 1.5, -4), a('teen', 640, 1120, 1.75, pose='brace', mood='strain', yaw=50)], FAST, fx=rays(.4), shake=((0, 14, 1.4),))
     S('h1', 'no', 'living', [a('teen', 960, hy=470, s=1.8, pose='shrug', mood='dry', yaw=5)], IN)
@@ -355,7 +355,7 @@ def build():
     S('o4', None, 'street_up', [linda(960, 380, 50, 960, 395, 85, 'lin', roll=1), a('pip', 860, 1010, 1.45, yaw=40, mood='happy', pose='reach', keys=()), goose(1130, 1010, 1.25, -1, down=.75, angry=0, chew=1)], (960, 620, 1.35, 960, 560, 1.05))
     S('o5', None, 'fair_suncu', [a('teen', 420, hy=560, s=2.0, yaw=45, mood='wow', pose='idle', gy=-.5), a(G, 1130, hy=480, s=2.2, d=-1, yaw=20, mood='serious', hat=1, keys=K(('turns', dict(yaw=-70, mood='shock', dur=.35, ez='ease')),))], IN, sh=1)
     S('o5', 'You', 'fair_suncu', [a('teen', 560, hy=560, s=2.1, yaw=45, mood='think', pose='idle', gy=-.8, keys=K(('reach', dict(pose='reach', fx=.7, fy=-.45, dur=.6, ez='ease')), ('take', dict(yaw=0, mood='shock')),)), a(G, 1200, hy=460, s=2.2, d=-1, yaw=-75, mood='shock', hat=1)], FAST, sh=1)
-    S('o6', None, 'fair_sun', [a('teen', 700, 1010, 1.8, yaw=55, mood='determined', walk=3.4, lean=24, pose='sneak', keys=K((0, dict(x=1300, dur=1.4, ez='lin')),))], L2R, fx=lambda t, d: p.hspeed(22, .55), shake=((0, 8, 1.6),))
+    S('o6', None, 'fair_sun', [a('teen', 700, 1010, 1.8, yaw=55, mood='determined', walk=3.0, lean=20, cr=.16, pose='stand', fk='fist', bk='fist', keys=K((0, dict(x=1300, dur=1.4, ez='lin')),))], L2R, fx=lambda t, d: p.hspeed(22, .55), shake=((0, 8, 1.6),))
     S('o7', None, 'fair_suncu2', [a('teen', 960, hy=460, s=2.6, yaw=5, mood='serious', pose='stand', keys=K(('breath', dict(mood='closed', pose='breath', lean=-16, dur=1.0, ez='ease')),))], FAST, sh=1)
     S('o8', None, 'fair_sun', [a('teen', 760, 1130, 2.1, yaw=25, mood='scream', pose='roar', keys=K(('MOVE', dict(lean=26, hdx=22)),))], FAST, fx=F(sh(980, 520, 0, n=7), rays(.55, 'ffe0a8', 900, 540)), shake=((0, 34, 1.6), ('MOVE', 46, 1.4)), sh=1)
     S('o9', None, 'street_up', [linda(960, 360, 100, 960, 380, 150, 'lin', roll=1.2)], IN, shake=((0, 40, 1.6),))
@@ -407,7 +407,7 @@ def build():
     S('r1', None, 'living', [lambda t, d: with_(p.armchair, 480, 1010, 1.5), a(G, 480, 1010, 1.4, pose='sit', mood='sleep', yaw=12, tilt=10, hdy=10), lambda t, d: with_(lambda: p.armchair(False), 480, 1010, 1.5), a('mom', 1400, 1010, 1.45, d=-1, yaw=25, mood='dry', pose='chin', holdf='phone', gy=.8), a('teen', 1130, 1010, 1.4, yaw=20, mood='smile')], L2R, fx=lambda t, d: p.zzz(640, 540, t))
     S('r1', "There's", 'kit_table', [lambda t, d: with_(p.pie, 1290, 660, 1.5), 'FG', lambda t, d: with_(p.pie, 1290, 622, 1.5)], IN)
     S('r2', None, 'kit_table', [goose(560, 1010, 1.6, 1, walk=1.6, keys=K((0, dict(x=860, dur=.7, ez='lin')), ('bumps', dict(ext=.6, walk=0, dur=.12)),)), 'FG', lambda t, d: with_(p.pie, 1290 + 330 * ease((t - T_('falls')) / .5), 622 + 640 * max(0, t - T_('falls')) ** 2 * 2.4, 1.5, 60 * ease((t - T_('falls')) / .6))], W, shake=(('bumps', 18, .3),), fx=boom(960, 740, 'bumps', .7))
-    S('r3', None, 'kit_cu2', [lambda t, d: with_(p.pie, 520, -200 + 800 * clamp((t - T_('catches') + .3) / .3), 1.7, 20) if t < T_('catches') else None, a('mom', 1010, hy=440, s=2.1, d=-1, yaw=25, mood='dry', pose='chin', hold='phone', holdf=None, gy=.9, bx=.35, by=.05, fx=.3, fy=.9, keys=K(('catches-.12', dict(fx=1.05, fy=.25, fa=0, fk='grip', holdf='spoonL', dur=.12)),)), lambda t, d: with_(p.pie, 470, 580 + 26 * sin((t - T_('catches')) * 20) * max(0, 1 - 2 * (t - T_('catches'))), 1.7) if t >= T_('catches') else None], IN, fx=boom(480, 640, 'catches', 1.1), shake=(('catches', 24, .4),))
+    S('r3', None, 'kit_cu2', [lambda t, d: with_(p.pie, 240, -200 + 860 * clamp((t - T_('catches') + .3) / .3), 1.7, 20 - 20 * clamp((t - T_('catches') + .3) / .3)) if t < T_('catches') else None, a('mom', 1010, hy=440, s=2.1, d=-1, yaw=25, mood='dry', pose='chin', hold='phone', holdf=None, gy=.9, bx=.35, by=.05, fx=.3, fy=.9, keys=K(('catches-.12', dict(fx=1.05, fy=.25, fa=0, fk='grip', holdf='spoonM', dur=.12)),)), lambda t, d: with_(p.pie, 240, 660 + 26 * sin((t - T_('catches')) * 20) * max(0, 1 - 2 * (t - T_('catches'))), 1.7) if t >= T_('catches') else None], IN, fx=boom(240, 700, 'catches', 1.1), shake=(('catches', 24, .4),))
     S('r4', None, 'living_cu', [a('teen', 960, hy=450, s=2.4, yaw=20, mood='shock', keys=K(('Where', dict(mood='worry')),))], IN)
     S('r5', None, 'kit_cu2', [a('mom', 960, hy=440, s=2.4, d=-1, yaw=15, mood='dry', pose='chin', hold='phone', gy=.7, bx=.35, by=.05, keys=K(('looks', dict(yaw=60, mood='smug', gy=0)),))], IN)
     S('r5', 'Grandpa2', 'living', [lambda t, d: with_(p.armchair, 960, 1190, 2.5), a(G, 960, 1190, 2.4, pose='sit', mood='sleep', yaw=8, tilt=8, hdy=6, keys=K(('opens', dict(mood='smug', tilt=0)),)), lambda t, d: with_(lambda: p.armchair(False), 960, 1190, 2.5)], FAST, sh=.9)
@@ -506,7 +506,7 @@ def clip_soup(t, d):
         if q > 0: r.ln(16, (680, 680 + i * 44), (680 + 580 * q, 670 + i * 44 + 6 * sin(q * 9)), c='d8302a')
     q0 = ease((t - .08) / .32); q1 = ease((t - .63) / .32); X = 680 + 580 * (q1 if t > .55 else q0); Y = 680 + 44 * (t > .55)
     with at(X + 20, Y - 10, -50): r.part(r.rr(0, -13, 260, 26, 6), 'f2b01e', 6); r.part(r.P((0, -13), (-34, 0), (0, 13), close=True), 'f6e0b8', 5);
-    r.hand(X + 200, Y - 120, 150, 'grip', 'e8b48c', 3.2)
+    r.hand(X + 200, Y - 120, 150, 'grip', 'e8b48c', 3.0, -1)
 def glasses_goose(t, d):
     x, y = 820 + 58 * 3.2 + 45, 1120 - 238 * 3.2 + 30; q = back((t - T_('Gerald') + .2) / .3)
     if t > T_('Gerald') - .2:
