@@ -1,0 +1,180 @@
+# Credits
+
+## Music (required credit)
+Music by Kevin MacLeod (incompetech.com), licensed under Creative Commons: By Attribution 4.0
+https://creativecommons.org/licenses/by/4.0/
+
+Tracks: Aftermath, Anguish, Ghost Story, Gloom Horizon, Heartbreaking, Lightless Dawn, Oppressive Gloom, Ossuary 1: A Beginning, Spacial Harvest, Static Motion, Unseen Horrors
+
+Sound effects: synthesized for this video.
+
+## Maps
+NASA GIBS Blue Marble / VIIRS Black Marble / ASTER GDEM (NASA/METI), public domain.
+
+## Photos
+- `abakan_range_green_ridges_sat_2024.jpg`: Satellite view of same mountains in June 2024: green valleys, snow on ridges — NASA LP DAAC HLS via GIBS (Sentinel-2) — Free/open (NASA HLS; "S" scenes contain modified Copernicus Sentinel data 2024, "L" = USGS Landsat PD) — https://gibs.earthdata.nasa.gov/wms/epsg4326/best/wms.cgi
+- `abakan_range_mountains_sat_2024.jpg`: Satellite view of remote forested mountain valleys near Lykov homestead area, some clouds, Sept 2024 — NASA LP DAAC HLS via GIBS (Sentinel-2) — Free/open (NASA HLS; "S" scenes contain modified Copernicus Sentinel data 2024, "L" = USGS Landsat PD) — https://gibs.earthdata.nasa.gov/wms/epsg4326/best/wms.cgi
+- `alaska_permafrost_tundra_aerial.jpg`: NASA ABoVE aerial view, ALASKA permafrost landscape (not Siberia) — NASA Goddard — Public domain (NASA) — https://images-assets.nasa.gov/image/GSFC_20171208_Archive_e000002/GSFC_20171208_Archive_e000002~orig.jpg
+- `anthrax_colonies_petri_dish.jpg`: White Bacillus anthracis (Pasteur strain) colonies on red blood agar — CDC / Courtesy of Larry Stauffer, Oregon State Public Health Laboratory — Public domain (CDC PHIL, credit CDC) — https://phil.cdc.gov/Details.aspx?pid=1897
+- `anthrax_fox_tracks_snow.jpg`: iNaturalist photo 178299074 of Vulpes lagopus — no rights reserved — CC0 1.0 — https://www.inaturalist.org/observations/106166249
+- `anthrax_mammoth_skeleton.jpg`: Mounted woolly mammoth skeleton with curved tusks in a museum hall (portrait) — Smithsonian National Museum of Natural History — CC0 1.0 — https://www.gbif.org/occurrence/1316963599
+- `anthrax_reindeer_closeup.jpg`: iNaturalist photo 212194479 of Rangifer tarandus — no rights reserved — CC0 1.0 — https://www.inaturalist.org/observations/125140731
+- `anthrax_reindeer_herd_2.jpg`: iNaturalist photo 549642067 of Rangifer tarandus — (c) Oleg Kosterin, some rights reserved (CC BY) — CC BY 4.0 — https://www.inaturalist.org/observations/304871826
+- `anthrax_reindeer_skull_2.jpg`: iNaturalist photo 338231540 of Rangifer tarandus sibiricus — (c) Илья Руденко, some rights reserved (CC BY) — CC BY 4.0 — https://www.inaturalist.org/observations/192643686
+- `anthrax_rods_purple_micrograph.jpg`: Micrograph: dense purple rod-shaped Bacillus anthracis — CDC — Public domain (CDC PHIL, credit CDC) — https://phil.cdc.gov/Details.aspx?pid=2226
+- `anthrax_spores_sem_closeup.jpg`: SEM, colourised purple: Bacillus anthracis (Sterne strain) spores, 31,207x — CDC / Laura Rose; Janice Haney Carr — Public domain (CDC PHIL, credit CDC) — https://phil.cdc.gov/Details.aspx?pid=10123
+- `asteroid_impact_earth_art_don_davis.jpg`: PAINTING: giant asteroid striking Earth, seen from space (far bigger than Tunguska) — Don Davis / NASA — Public domain (NASA) — https://images-assets.nasa.gov/image/ARC-1991-AC91-0193/ARC-1991-AC91-0193~orig.jpg
+- `asteroids_bombarding_early_earth_art.jpg`: ARTWORK: early Earth bombarded by asteroids — NASA Goddard — Public domain (NASA) — https://images-assets.nasa.gov/image/GSFC_20171208_Archive_e000888/GSFC_20171208_Archive_e000888~orig.jpg
+- `aurora_okhotsk_iss_2020.jpg`: ISS: green-purple aurora on horizon off Russian far-east coast, March 2020 — NASA / ISS crew — Public domain (NASA) — https://images-assets.nasa.gov/image/iss062e102315/iss062e102315~orig.jpg
+- `aurora_russia_cities_iss_2021.jpg`: ISS: aurora and city lights looking north over Russia, Jan 2021 — NASA / ISS crew — Public domain (NASA) — https://images-assets.nasa.gov/image/iss064e023203/iss064e023203~orig.jpg
+- `aurora_russia_kazakhstan_iss_2019.jpg`: ISS: faint aurora on horizon over moonlit snowy Russia/Kazakhstan, March 2019 — NASA / ISS crew — Public domain (NASA) — https://images-assets.nasa.gov/image/iss059e001224/iss059e001224~orig.jpg
+- `baikal_ice_melting_from_iss_2014.jpg`: ISS photo of sunlit patchy melting ice on Lake Baikal, 2014 — NASA / ISS crew — Public domain (NASA) — https://assets.science.nasa.gov/content/dam/science/esd/eo/images/imagerecords/83000/83646/ISS039-E-014821_lrg.jpg
+- `baikal_whole_frozen_iss_2020.jpg`: ISS oblique photo: entire frozen Lake Baikal and curved horizon, robotic arm at top, March 2020 — NASA / ISS crew — Public domain (NASA) — https://images-assets.nasa.gov/image/iss062e140314/iss062e140314~orig.jpg
+- `barnaul_night_winter_iss_2026.jpg`: ISS night photo: lights of Barnaul, Siberia in dark snowy landscape, Jan 2026 — NASA / ISS crew — Public domain (NASA) — https://images-assets.nasa.gov/image/iss074e0044122/iss074e0044122~orig.jpg
+- `batagaika_crater_closeup_2016.jpg`: Landsat close-up (2.5x upscaled): tadpole-shaped Batagaika crater in green hills, June 2016 — NASA Earth Observatory / Landsat (USGS) — Public domain (NASA) — https://assets.science.nasa.gov/content/dam/science/esd/eo/images/imagerecords/90000/90104/batagaika_oli_2016159_lrg.jpg
+- `batagay_region_taiga_sat_2024.jpg`: Satellite view of Batagay region, Yana river valley (left) and hills, May 2024 — NASA LP DAAC HLS via GIBS (Sentinel-2) — Free/open (NASA HLS; "S" scenes contain modified Copernicus Sentinel data 2024, "L" = USGS Landsat PD) — https://gibs.earthdata.nasa.gov/wms/epsg4326/best/wms.cgi
+- `craters_forest_tundra.jpg`: iNaturalist photo 564641876 of Betula nana — (c) Oleg Kosterin, some rights reserved (CC BY) — CC BY 4.0 — https://www.inaturalist.org/observations/312716511
+- `craters_tundra_lake.jpg`: iNaturalist photo 562101938 of Betula nana — (c) Oleg Kosterin, some rights reserved (CC BY) — CC BY 4.0 — https://www.inaturalist.org/observations/311382516
+- `craters_tundra_mountains.jpg`: iNaturalist photo 562530023 of Betula nana — (c) Oleg Kosterin, some rights reserved (CC BY) — CC BY 4.0 — https://www.inaturalist.org/observations/311608473
+- `flight593_cockpit.jpg`: ARC-1993-AC93-0533-1 — NASA Ames / Dominic Hart — Public domain (NASA) — https://images.nasa.gov/details/ARC-1993-AC93-0533-1
+- `gen_amazar_river_1908.jpg`: Rieka Amazarʺ. Versta 162-ia — education association, moscow — Public domain (pre-1931 work) — https://www.loc.gov/item/2018682728/
+- `gen_birch_forest_1.jpg`: View from Trans-Siberian Railway, birch forest near Kansk, Russia — brumfield, william craft — No known restrictions on publication (LoC Brumfield Collection) — https://www.loc.gov/item/2018681835/
+- `gen_chikan_valley_1930.jpg`: Vershina reki Chikan — troit︠s︡kiĭ, v. n. — No known copyright restrictions, free to use and reuse (Library of Congress / World Digital Library statement) — https://www.loc.gov/item/2018685286/
+- `gen_forest_fire_1908.jpg`: Liesnoĭ pozharʺ vblizi stantsii Mogochi. Versta 177-ia — education association, moscow — Public domain (pre-1931 work) — https://www.loc.gov/item/2018682745/
+- `gen_river_village_1921.jpg`: Derevnia na beregu reki — karatanov, dmitriĭ innokentʹevich — Public domain (pre-1931 work) — https://www.loc.gov/item/2018686237/
+- `gen_taiga_from_train.jpg`: View from Trans-Siberian Railway east of Krasnoiarsk; larch, pine, and birch trees, near Kosogor, Russia — brumfield, william craft — No known restrictions on publication (LoC Brumfield Collection) — https://www.loc.gov/item/2018681832/
+- `gen_taiga_winter_road_1908.jpg`: Doroga-zimnikʺ vʺ taĭgie — education association, moscow — Public domain (pre-1931 work) — https://www.loc.gov/item/2018682924/
+- `gen_ussuri_train_1899.jpg`: [A train on the Ussuri line of the Trans-Siberian railway, between Vladivostok and Khabarovsk, Russia] — pray, eleanor lord — Public domain (pre-1931 work, LoC: no known restrictions) — https://www.loc.gov/item/2003652649/
+- `gen_yakutsk_street_1890.jpg`: Ulitsa v IAkutske — Unknown (Library of Congress / WDL) — Public domain (pre-1931 work) — https://www.loc.gov/item/2018685113/
+- `khamar_daban_snow_baikal_sat_2024.jpg`: Satellite view: snowy Khamar-Daban ridges and south shore of Lake Baikal (top), patchy lake ice, April 2024 — NASA LP DAAC HLS via GIBS (Sentinel-2) — Free/open (NASA HLS; "S" scenes contain modified Copernicus Sentinel data 2024, "L" = USGS Landsat PD) — https://gibs.earthdata.nasa.gov/wms/epsg4326/best/wms.cgi
+- `kolyma_dalstroi_conference.jpg`: Partiĭnaia konferentsiia Dal'stroia — Unknown (Library of Congress / WDL) — No known copyright restrictions, free to use and reuse (Library of Congress / World Digital Library statement) — https://www.loc.gov/item/2018688069/
+- `kolyma_nagaev_bay_construction.jpg`: Stroitel'stvo v bukhte Nagaeva — Unknown (Library of Congress / WDL) — No known copyright restrictions, free to use and reuse (Library of Congress / World Digital Library statement) — https://www.loc.gov/item/2018688066/
+- `kolyma_nagaevo_street.jpg`: Ulitsa poselka Nagaevo — Unknown (Library of Congress / WDL) — No known copyright restrictions, free to use and reuse (Library of Congress / World Digital Library statement) — https://www.loc.gov/item/2018688064/
+- `kolyma_river_mouth_ice_2019.jpg`: Landsat: dark Kolyma River water flowing into Arctic sea ice, June 2019 — NASA Earth Observatory / Landsat (USGS) — Public domain (NASA) — https://assets.science.nasa.gov/content/dam/science/esd/eo/images/imagerecords/145000/145272/kolymariver_oli_2019167_lrg.jpg
+- `kolyma_sevlag_hospital.jpg`: TSentral'naia bol'nitsa Sevlaga — Unknown (Library of Congress / WDL) — No known copyright restrictions, free to use and reuse (Library of Congress / World Digital Library statement) — https://www.loc.gov/item/2018688067/
+- `kolyma_stone_ruins_fog.jpg`: iNaturalist photo 426584349 of Salix krylovii — (c) Maria Khoreva, some rights reserved (CC BY) — CC BY 4.0 — https://www.inaturalist.org/observations/239510909
+- `kolyma_susuman_mountains_sat_2024.jpg`: Satellite view of bare Kolyma highland ridges and river valleys near Susuman, Sept 2024 — NASA LP DAAC HLS via GIBS (Sentinel-2) — Free/open (NASA HLS; "S" scenes contain modified Copernicus Sentinel data 2024, "L" = USGS Landsat PD) — https://gibs.earthdata.nasa.gov/wms/epsg4326/best/wms.cgi
+- `kuzbass_mezhdurechensk_mines_sat_2024.jpg`: Satellite view of Mezhdurechensk area: open-pit coal mines and forested hills, Sept 2024 — NASA LP DAAC HLS via GIBS (Sentinel-2) — Free/open (NASA HLS; "S" scenes contain modified Copernicus Sentinel data 2024, "L" = USGS Landsat PD) — https://gibs.earthdata.nasa.gov/wms/epsg4326/best/wms.cgi
+- `lykov_clearing.jpg`: iNaturalist photo 744640204 of Pinus sibirica — (c) Oleg Kosterin, some rights reserved (CC BY) — CC BY 4.0 — https://www.inaturalist.org/observations/405402410
+- `lykov_forest_1.jpg`: iNaturalist photo 601765336 of Picea obovata — (c) Valentin Kosterin, some rights reserved (CC BY) — CC BY 4.0 — https://www.inaturalist.org/observations/331686514
+- `lykov_forest_trail_2.jpg`: iNaturalist photo 602948720 of Picea obovata — (c) Valentin Kosterin, some rights reserved (CC BY) — CC BY 4.0 — https://www.inaturalist.org/observations/332260817
+- `lykov_log_house_uimon.jpg`: Dom Ognevykh, selo Nizhniĭ Uĭmon — nagorskai︠a︡, natalii︠a︡ nikolaevna — Public domain (pre-1931 work) — https://www.loc.gov/item/2018688389/
+- `lykov_old_believers_1.jpg`: Staroobriadtsy — Unknown (Library of Congress / WDL) — Public domain (pre-1931 work) — https://www.loc.gov/item/2018685163/
+- `lykov_old_believers_2.jpg`: Staroobriadtsy — Unknown (Library of Congress / WDL) — Public domain (pre-1931 work) — https://www.loc.gov/item/2018685164/
+- `lykov_old_believers_3.jpg`: Zabaĭkal'skie staroobriadtsy — Unknown (Library of Congress / WDL) — Public domain (pre-1931 work) — https://www.loc.gov/item/2018687485/
+- `lykov_taiga_river.jpg`: iNaturalist photo 741080512 of Pinus sibirica — (c) Oleg Kosterin, some rights reserved (CC BY) — CC BY 4.0 — https://www.inaturalist.org/observations/403615745
+- `meteor_streak_night_sky_2025.jpg`: 30-second exposure: meteor streak in night sky (USA, not Siberia) — NASA / Bill Ingalls — Public domain (NASA) — https://images-assets.nasa.gov/image/NHQ202508030001/NHQ202508030001~orig.jpg
+- `nazino_burning_stumps.jpg`: Szhiganie pneĭ — Unknown (Library of Congress / WDL) — No known copyright restrictions, free to use and reuse (Library of Congress / World Digital Library statement) — https://www.loc.gov/item/2018685552/
+- `nazino_burnt_forest.jpg`: Gari — Unknown (Library of Congress / WDL) — No known copyright restrictions, free to use and reuse (Library of Congress / World Digital Library statement) — https://www.loc.gov/item/2018685546/
+- `nazino_clearing_forest.jpg`: Raskorchevka — Unknown (Library of Congress / WDL) — No known copyright restrictions, free to use and reuse (Library of Congress / World Digital Library statement) — https://www.loc.gov/item/2018685547/
+- `nazino_cutter_boat.jpg`: Kater otdela trudovykh poseleniĭ "Burevestnik" — Unknown (Library of Congress / WDL) — No known copyright restrictions, free to use and reuse (Library of Congress / World Digital Library statement) — https://www.loc.gov/item/2018685527/
+- `nazino_deportation_album.jpg`: Pereselenie nachalos': pogruzka v poezd; spetspereselentsy na barzhe, plyvushcheĭ po reke; vygruzka — Unknown (Library of Congress / WDL) — No known copyright restrictions, free to use and reuse (Library of Congress / World Digital Library statement) — https://www.loc.gov/item/2018685497/
+- `nazino_dugouts.jpg`: Pervye vremennye zemlianki — Unknown (Library of Congress / WDL) — No known copyright restrictions, free to use and reuse (Library of Congress / World Digital Library statement) — https://www.loc.gov/item/2018685566/
+- `nazino_katorga_at_work_1906.jpg`: Katorzhane na rabote — shinkman, isaiah aronovich — Public domain (pre-1931 work) — https://www.loc.gov/item/2018684960/
+- `nazino_katorga_two_guards_1906.jpg`: Dva okhrannika s katorzhaninom na fone tiuremnogo poseleniia — shinkman, isaiah aronovich — Public domain (pre-1931 work) — https://www.loc.gov/item/2018684983/
+- `nazino_katorga_watchtower_1906.jpg`: Storozhevaia vyshka — shinkman, isaiah aronovich — Public domain (pre-1931 work) — https://www.loc.gov/item/2018684974/
+- `nazino_kennan_barge_1885.jpg`: Party of exiles and convicts embarking on river barge at Tumen [i.e., Tiumen], western Siberia — George Kennan papers, Library of Congress — Public domain (1885-86) — https://www.loc.gov/pictures/item/99615467/
+- `nazino_kennan_convicts_resting.jpg`: Party of hard-labour convicts resting on the road near Tomsk, 1885 — George Kennan papers, Library of Congress — Public domain (1885-86) — https://tile.loc.gov/storage-services/service/pnp/ppmsc/01200/01296v.jpg
+- `nazino_kennan_hard_labor_convicts.jpg`: A group of hard-labor convicts (common criminals) in Siberia — George Kennan papers, Library of Congress — Public domain (1885-86) — https://www.loc.gov/pictures/item/99615460/
+- `nazino_kennan_women_exiles.jpg`: [Group of female exiles and their children standing in front of log barracks] — George Kennan papers, Library of Congress — Public domain (1885-86) — https://www.loc.gov/pictures/item/99615466/
+- `nazino_komendatura.jpg`: Zdanie uchastkovoĭ komendatury — Unknown (Library of Congress / WDL) — No known copyright restrictions, free to use and reuse (Library of Congress / World Digital Library statement) — https://www.loc.gov/item/2018685504/
+- `nazino_logging.jpg`: Zagotovka lesomaterialov. Novokuskovskaia komendatura — Unknown (Library of Congress / WDL) — No known copyright restrictions, free to use and reuse (Library of Congress / World Digital Library statement) — https://www.loc.gov/item/2018685765/
+- `nazino_logjam.jpg`: Zalom na reke Urne — Unknown (Library of Congress / WDL) — No known copyright restrictions, free to use and reuse (Library of Congress / World Digital Library statement) — https://www.loc.gov/item/2018685518/
+- `nazino_mud_road.jpg`: Rasputitsa na taezhnoĭ doroge — Unknown (Library of Congress / WDL) — No known copyright restrictions, free to use and reuse (Library of Congress / World Digital Library statement) — https://www.loc.gov/item/2018685535/
+- `nazino_narym_taiga.jpg`: Narymskaia taĭga — Unknown (Library of Congress / WDL) — No known copyright restrictions, free to use and reuse (Library of Congress / World Digital Library statement) — https://www.loc.gov/item/2018685749/
+- `nazino_ob_river_meanders_sat_2024.jpg`: Satellite close view centred on Nazino: brown Ob River meanders, sandbars, islands, swamp, Sept 2024 — NASA LP DAAC HLS via GIBS (Sentinel-2) — Free/open (NASA HLS; "S" scenes contain modified Copernicus Sentinel data 2024, "L" = USGS Landsat PD) — https://gibs.earthdata.nasa.gov/wms/epsg4326/best/wms.cgi
+- `nazino_settlers_village_1.jpg`: Poselok spetspereselentsev — Unknown (Library of Congress / WDL) — No known copyright restrictions, free to use and reuse (Library of Congress / World Digital Library statement) — https://www.loc.gov/item/2018685500/
+- `nazino_settlers_village_2.jpg`: Obshchiĭ vid poselka spetspereselentsev — Unknown (Library of Congress / WDL) — No known copyright restrictions, free to use and reuse (Library of Congress / World Digital Library statement) — https://www.loc.gov/item/2018685502/
+- `nazino_steamboat.jpg`: Parokhod na reke — Unknown (Library of Congress / WDL) — No known copyright restrictions, free to use and reuse (Library of Congress / World Digital Library statement) — https://www.loc.gov/item/2018685520/
+- `nazino_vasyugan_river.jpg`: Reka Vasiugan — Unknown (Library of Congress / WDL) — No known copyright restrictions, free to use and reuse (Library of Congress / World Digital Library statement) — https://www.loc.gov/item/2018685525/
+- `sea_of_okhotsk_cloud_streets_winter_2023.jpg`: MODIS: icy cloud streets blowing off snow-covered Sakhalin/Russia over the Sea of Okhotsk, Dec 2023 — NASA Earth Observatory / MODIS — Public domain (NASA) — https://assets.science.nasa.gov/content/dam/science/esd/eo/images/imagerecords/152000/152272/streetclouds_russia_tmo_2023362_lrg.jpg
+- `siberian_arctic_fire_front_closeup_2024.jpg`: Close-up of the same fire front and smoke, July 2024 — NASA Earth Observatory / Landsat (USGS) — Public domain (NASA) — https://assets.science.nasa.gov/content/dam/science/esd/eo/images/imagerecords/153000/153087/arcticfireszm_oli_20240710_lrg.jpg
+- `siberian_arctic_fire_smoke_2024.jpg`: Landsat view of tundra/forest fire front with thick white smoke, Siberian Arctic, July 2024 — NASA Earth Observatory / Landsat (USGS) — Public domain (NASA) — https://assets.science.nasa.gov/content/dam/science/esd/eo/images/imagerecords/153000/153087/arcticfires_oli_20240710_lrg.jpg
+- `tunguska_epicenter_landsat_2024.jpg`: Landsat view of Tunguska epicentre area today: green taiga, pale bogs, July 2024 — NASA Earth Observatory / Landsat (USGS) — Public domain (NASA) — https://assets.science.nasa.gov/content/dam/science/esd/eo/images/imagerecords/154000/154488/russia_tunguskablast_oli_20240706_lrg.jpg
+- `tunguska_evenki_chum_1.jpg`: Nakana. Tungusy (ėvenki). Letniĭ chum — obshchestvo izuchenii︠a︡ proizvoditel'nykh sil vostochnoĭ sibiri. tungusskai︠a︡ ėkspedit︠s︡ii︠a, khoroshikh, pavel pavlovich — No known copyright restrictions, free to use and reuse (Library of Congress / World Digital Library statement) — https://www.loc.gov/item/2018688616/
+- `tunguska_evenki_reindeer_trek.jpg`: Tuturskie tungusy. Reka Tutura. Kochevka na oleniakh — Unknown (Library of Congress / WDL) — Public domain (pre-1931 work) — https://www.loc.gov/item/2018688518/
+- `tunguska_evenki_winter_chum.jpg`: Erbagochen. Tungusy. Zimniĭ chum — khoroshikh, pavel pavlovich, obshchestvo izuchenii︠a︡ proizvoditel'nykh sil vostochnoĭ sibiri — No known copyright restrictions, free to use and reuse (Library of Congress / World Digital Library statement) — https://www.loc.gov/item/2018688624/
+- `tunguska_fallen_trees_1929.jpg`: Tunguska Ereignis-1.jpg — Leonid Kulik, the expedition to the Tunguska event — Public domain — https://commons.wikimedia.org/wiki/File:Tunguska_Ereignis-1.jpg
+- `tunguska_flattened_trees_kulik_1929.jpg`: Black-and-white photo of flattened, scorched trees at Tunguska, Kulik expedition, May 1929 — Leonid Kulik expedition, 1929 (via NASA Earth Observatory) — Public domain (1929 Soviet expedition photo; NASA EO republished, underlying rights not stated by NASA) — https://assets.science.nasa.gov/content/dam/science/esd/eo/images/imagerecords/154000/154488/original_af4f669b5645bbb3381c53aa765890d6.jpg
+- `tunguska_kulik_stamp_1958.jpg`: 1958 CPA 2196.jpg — Post of USSR — Public domain — https://commons.wikimedia.org/wiki/File:1958_CPA_2196.jpg
+- `tunguska_river_uchami.jpg`: Reka Nizhniaia Tunguska u faktorii Uchami — obshchestvo izuchenii︠a︡ proizvoditel'nykh sil vostochnoĭ sibiri. tungusskai︠a︡ ėkspedit︠s︡ii︠a, khoroshikh, pavel pavlovich — No known copyright restrictions, free to use and reuse (Library of Congress / World Digital Library statement) — https://www.loc.gov/item/2018688630/
+- `tunguska_swamps_1930.jpg`: Тунгус метеорит Топи Тунгуски до14сент1930 ВС1931.JPG — Не указан в перво источнике, неизвестен. — Public domain — https://commons.wikimedia.org/wiki/File:%D0%A2%D1%83%D0%BD%D0%B3%D1%83%D1%81_%D0%BC%D0%B5%D1%82%D0%B5%D0%BE%D1%80%D0%B8%D1%82_%D0%A2%D0%BE%D0%BF%D0%B8_%D0%A2%D1%83%D0%BD%D0%B3%D1%83%D1%81%D0%BA%D0%B8_%D0%B4%D0%BE14%D1%81%D0%B5%D0%BD%D1%821930_%D0%92%D0%A11931.JPG
+- `tunguska_taiga_sat_2024.jpg`: Satellite view centred on Tunguska blast site: endless green taiga, few clouds, June 2024 — NASA LP DAAC HLS via GIBS (Landsat) — Free/open (NASA HLS; "S" scenes contain modified Copernicus Sentinel data 2024, "L" = USGS Landsat PD) — https://gibs.earthdata.nasa.gov/wms/epsg4326/best/wms.cgi
+- `tunguska_three_evenki.jpg`: Ilimpeia. Tri tungusa — obshchestvo izuchenii︠a︡ proizvoditel'nykh sil vostochnoĭ sibiri. tungusskai︠a︡ ėkspedit︠s︡ii︠a, khoroshikh, pavel pavlovich — No known copyright restrictions, free to use and reuse (Library of Congress / World Digital Library statement) — https://www.loc.gov/item/2018688570/
+- `verkhoyansk_mountains_snow_2001.jpg`: MODIS: snow-covered Verkhoyansk Mountains and Yakutia, Nov 2001, some streaky haze — NASA Earth Observatory / MODIS — Public domain (NASA) — https://assets.science.nasa.gov/content/dam/science/esd/eo/images/imagerecords/1000/1955/Verkhoyansk_2001317_lrg.jpg
+- `yamal_tundra_autumn_lakes_sat_2024.jpg`: Satellite view of rust-brown Yamal tundra dotted with thaw lakes, Sept 2024 — NASA LP DAAC HLS via GIBS (Sentinel-2) — Free/open (NASA HLS; "S" scenes contain modified Copernicus Sentinel data 2024, "L" = USGS Landsat PD) — https://gibs.earthdata.nasa.gov/wms/epsg4326/best/wms.cgi
+- `yamal_tundra_snow_melt_lakes_sat_2024.jpg`: Satellite view of Yamal tundra: white snow-filled gullies and round thaw lakes, June 2024 — NASA LP DAAC HLS via GIBS (Landsat) — Free/open (NASA HLS; "S" scenes contain modified Copernicus Sentinel data 2024, "L" = USGS Landsat PD) — https://gibs.earthdata.nasa.gov/wms/epsg4326/best/wms.cgi
+- `heli_201503120132HQ.jpg`: NASA photo, public domain (NASA image ID in the file name)
+- `heli_201503120119HQ.jpg`: NASA photo, public domain (NASA image ID in the file name)
+- `heli_NHQ201806030038.jpg`: NASA photo, public domain (NASA image ID in the file name)
+- `heli_201207010013HQ.jpg`: NASA photo, public domain (NASA image ID in the file name)
+- `lykov_dark_taiga_1.jpg`: iNaturalist photo 478591773 of Picea obovata — (c) Valentin Kosterin, some rights reserved (CC BY) — CC BY 4.0 — https://www.inaturalist.org/observations/266371711
+
+## Video clips
+- `114`: Mixkit Stock Video Free License — https://mixkit.co/free-stock-video/x-114/
+- `1610`: Mixkit Stock Video Free License — https://mixkit.co/free-stock-video/x-1610/
+- `1612`: Mixkit Stock Video Free License — https://mixkit.co/free-stock-video/x-1612/
+- `18312`: Mixkit Stock Video Free License — https://mixkit.co/free-stock-video/x-18312/
+- `1961`: Mixkit Stock Video Free License — https://mixkit.co/free-stock-video/x-1961/
+- `2572`: Mixkit Stock Video Free License — https://mixkit.co/free-stock-video/x-2572/
+- `2740`: Mixkit Stock Video Free License — https://mixkit.co/free-stock-video/x-2740/
+- `28342`: Mixkit Stock Video Free License — https://mixkit.co/free-stock-video/x-28342/
+- `3147`: Mixkit Stock Video Free License — https://mixkit.co/free-stock-video/x-3147/
+- `3317`: Mixkit Stock Video Free License — https://mixkit.co/free-stock-video/x-3317/
+- `3352`: Mixkit Stock Video Free License — https://mixkit.co/free-stock-video/x-3352/
+- `3361`: Mixkit Stock Video Free License — https://mixkit.co/free-stock-video/x-3361/
+- `3370`: Mixkit Stock Video Free License — https://mixkit.co/free-stock-video/x-3370/
+- `3404`: Mixkit Stock Video Free License — https://mixkit.co/free-stock-video/x-3404/
+- `3438`: Mixkit Stock Video Free License — https://mixkit.co/free-stock-video/x-3438/
+- `3458`: Mixkit Stock Video Free License — https://mixkit.co/free-stock-video/x-3458/
+- `3459`: Mixkit Stock Video Free License — https://mixkit.co/free-stock-video/x-3459/
+- `3461`: Mixkit Stock Video Free License — https://mixkit.co/free-stock-video/x-3461/
+- `3775`: Mixkit Stock Video Free License — https://mixkit.co/free-stock-video/x-3775/
+- `3957`: Mixkit Stock Video Free License — https://mixkit.co/free-stock-video/x-3957/
+- `3963`: Mixkit Stock Video Free License — https://mixkit.co/free-stock-video/x-3963/
+- `40102`: Mixkit Stock Video Free License — https://mixkit.co/free-stock-video/x-40102/
+- `4059`: Mixkit Stock Video Free License — https://mixkit.co/free-stock-video/x-4059/
+- `4124`: Mixkit Stock Video Free License — https://mixkit.co/free-stock-video/x-4124/
+- `4132`: Mixkit Stock Video Free License — https://mixkit.co/free-stock-video/x-4132/
+- `4148`: Mixkit Stock Video Free License — https://mixkit.co/free-stock-video/x-4148/
+- `4257`: Mixkit Stock Video Free License — https://mixkit.co/free-stock-video/x-4257/
+- `4366`: Mixkit Stock Video Free License — https://mixkit.co/free-stock-video/x-4366/
+- `4396`: Mixkit Stock Video Free License — https://mixkit.co/free-stock-video/x-4396/
+- `4423`: Mixkit Stock Video Free License — https://mixkit.co/free-stock-video/x-4423/
+- `4733`: Mixkit Stock Video Free License — https://mixkit.co/free-stock-video/x-4733/
+- `4767`: Mixkit Stock Video Free License — https://mixkit.co/free-stock-video/x-4767/
+- `4779`: Mixkit Stock Video Free License — https://mixkit.co/free-stock-video/x-4779/
+- `50861`: Mixkit Stock Video Free License — https://mixkit.co/free-stock-video/x-50861/
+- `5294`: Mixkit Stock Video Free License — https://mixkit.co/free-stock-video/x-5294/
+- `86`: Mixkit Stock Video Free License — https://mixkit.co/free-stock-video/x-86/
+- `ia_storm2`: Approaching Thunderstorm — C. E. Price — http://creativecommons.org/licenses/publicdomain/ — https://archive.org/details/C.E.PriceApproachingThunderstorm
+- `ia_storm3`: Low Clouds On The Horizon — C. E. Price — http://creativecommons.org/licenses/publicdomain/ — https://archive.org/details/C.E.PriceLowCloudsOnTheHorizon
+- `ia_stormclouds`: Stormy Day 3 (Wide Screen) — C. E. Price — http://creativecommons.org/licenses/publicdomain/ — https://archive.org/details/StormyDay3WS
+- `lcc_snowwoods`: Mountains Stock Footage — Little Cloud Cinema — http://creativecommons.org/publicdomain/mark/1.0/ — https://archive.org/details/LittlecloudcinemaMountains
+- `nps_archskate`: Winter Scenes in Glacier, 1920s-1930s (Glacier National Park, NPS video) — NPS — Public domain (US National Park Service) — https://archive.org/details/nps-video-glac-winter-scenes-in-glacier-1920s-1930s
+- `nps_auroracabin`: Aurora Timelapse over Slaven's Roadhouse (Yukon - Charley Rivers National Preserve, NPS video) — NPS/Sean Tevebaugh — Public domain (US National Park Service) — https://archive.org/details/nps-video-yuch-aurora-timelapse-over-slaven-s-roadhouse
+- `nps_bearfield`: Grizzly #211 in Lamar Valley (Yellowstone National Park, NPS video) — NPS/Neal Herbert — Public domain (US National Park Service) — https://archive.org/details/nps-video-yell-grizzly-211-in-lamar-valley
+- `nps_bisonclose`: Bison in Snow (close up) (Yellowstone National Park, NPS video) — NPS/Neal Herbert — Public domain (US National Park Service) — https://archive.org/details/nps-video-yell-bison-in-snow-close-up
+- `nps_bisonstorm`: Bison in Snow (Yellowstone National Park, NPS video) — NPS/Neal Herbert — Public domain (US National Park Service) — https://archive.org/details/nps-video-yell-bison-in-snow
+- `nps_cloudsea`: Lookout Mountain Cloud Inversion Time Lapse (Chickamauga & Chattanooga National Military Park, NPS video) — NPS — Public domain (US National Park Service) — https://archive.org/details/nps-video-chch-lookout-mountain-cloud-inversion-time-lapse
+- `nps_deadsnow`: Winter Forest Scene (Grand Canyon National Park, NPS video) — NPS Video: Blum, Wells, and Wang — Public domain (US National Park Service) — https://archive.org/details/nps-video-grca-winter-forest-scene
+- `nps_fire1`: Conducting a Prescribed Fire B-Roll Video (Grand Canyon National Park, NPS video) — NPS/M.Quinn — Public domain (US National Park Service) — https://archive.org/details/nps-video-grca-conducting-a-prescribed-fire-b-roll-video
+- `nps_fire2`: Conducting a Prescribed Fire B-Roll Video (Grand Canyon National Park, NPS video) — NPS/M.Quinn — Public domain (US National Park Service) — https://archive.org/details/nps-video-grca-conducting-a-prescribed-fire-b-roll-video
+- `nps_fogridge`: Morning Fog — National Park Service — Public domain (US National Park Service) — https://archive.org/details/nps-video-yell-minute-out-in-it-morning-fog
+- `nps_fogtrees`: Fog in Redwood Trees (Redwood National and State Parks, NPS video) — NPS: Liam Carey-Rand — Public domain (US National Park Service) — https://archive.org/details/nps-video-redw-fog-in-redwood-trees
+- `nps_headlamp`: 2015 Yukon Quest at Slaven's Roadhouse (Yukon - Charley Rivers National Preserve, NPS video) — NPS/Dev Dharm Khalsa & Stacia Backensto — Public domain (US National Park Service) — https://archive.org/details/nps-video-yuch-2015-yukon-quest-at-slaven-s-roadhouse
+- `nps_ice2`: Minute Out In It: Frazil Ice on the Colorado River (Arches National Park, NPS video) — NPS/Neal Herbert — Public domain (US National Park Service) — https://archive.org/details/nps-video-arch-minute-out-in-it-frazil-ice-on-the-colorado-river
+- `nps_ice3`: Minute Out In It: Frazil Ice on the Colorado River (Arches National Park, NPS video) — NPS/Neal Herbert — Public domain (US National Park Service) — https://archive.org/details/nps-video-arch-minute-out-in-it-frazil-ice-on-the-colorado-river
+- `nps_lantern`: True Heart of Winter (Abridged) (Denali National Park & Preserve, NPS video) — NPS Video — Public domain (US National Park Service) — https://archive.org/details/nps-video-dena-true-heart-of-winter-abridged
+- `nps_plow`: Spring Plowing (wing truck) (Yellowstone National Park, NPS video) — NPS/Neal Herbert — Public domain (US National Park Service) — https://archive.org/details/nps-video-yell-spring-plowing-wing-truck
+- `nps_plowblow`: Spring Plowing (blower) (Yellowstone National Park, NPS video) — NPS/Neal Herbert — Public domain (US National Park Service) — https://archive.org/details/nps-video-yell-spring-plowing-blower
+- `nps_snowblow`: Snow Blowing (Yellowstone National Park, NPS video) — NPS/Neal Herbert — Public domain (US National Park Service) — https://archive.org/details/nps-video-yell-snow-blowing
+- `nps_snowbranch`: Snow Falling on Branch (Yellowstone National Park, NPS video) — NPS/Neal Herbert — Public domain (US National Park Service) — https://archive.org/details/nps-video-yell-snow-falling-on-branch
+- `nps_snowpine`: Snow Falling (Yellowstone National Park, NPS video) — NPS/Neal Herbert — Public domain (US National Park Service) — https://archive.org/details/nps-video-yell-snow-falling
+- `nps_snowtrail`: Let's Take a Winter Walk (Tallgrass Prairie National Preserve, NPS video) — NPS — Public domain (US National Park Service) — https://archive.org/details/nps-video-tapr-let-s-take-a-winter-walk
+- `nps_standalone`: 2015 Yukon Quest at Slaven's Roadhouse (Yukon - Charley Rivers National Preserve, NPS video) — NPS/Dev Dharm Khalsa & Stacia Backensto — Public domain (US National Park Service) — https://archive.org/details/nps-video-yuch-2015-yukon-quest-at-slaven-s-roadhouse
+- `nps_sunclouds`: B-Roll: Clouds Over Mountain Peaks at Sunset (Rocky Mountain National Park, NPS video) — NPS — Public domain (US National Park Service) — https://archive.org/details/nps-video-romo-b-roll-clouds-over-mountain-peaks-at-sunset
+- `nps_tentwoods`: Prince William Forest Park B-Roll package (Prince William Forest Park, NPS video) — NPS — Public domain (US National Park Service) — https://archive.org/details/nps-video-prwi-prince-william-forest-park-b-roll-package
+- `nps_tundra`: Moments in Nature II (Noatak National Preserve, NPS video) — NPS/Julia Schock — Public domain (US National Park Service) — https://archive.org/details/nps-video-noat-moments-in-nature-ii
+- `nps_walk4`: Public domain (US National Park Service) — https://archive.org/details/nps-video-yuch-walking-the-yukon-quest-route
+- `nps_wolfeyes`: Wolf Gets a Closeup with a Remote Camera (Glacier Bay National Park & Preserve, NPS video) — NPS / T. Lewis — Public domain (US National Park Service) — https://archive.org/details/nps-video-glba-wolf-gets-a-closeup-with-a-remote-camera
