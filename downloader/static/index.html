@@ -1,0 +1,172 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Video Downloader</title>
+<link rel="icon" href="data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'><rect width='32' height='32' rx='7' fill='%23111'/><path d='M16 7v13m-6-6 6 6 6-6M9 25h14' stroke='%23ffd21f' stroke-width='3' fill='none' stroke-linecap='round' stroke-linejoin='round'/></svg>">
+<style>
+:root{--bg:#ffd21f;--ink:#141204;--soft:#5b4d00;--card:#fffdf2;--line:#e4dcb4;--mute:#6b6545;--pick:#141204;--on-pick:#ffd21f;--bad:#9c1c0c}
+@media (prefers-color-scheme:dark){:root{--bg:#15140e;--ink:#fbf6dc;--soft:#b9b28d;--card:#211f16;--line:#3a3727;--mute:#aaa482;--pick:#ffd21f;--on-pick:#141204;--bad:#ff9a86}}
+*{box-sizing:border-box;margin:0}
+body{background:var(--bg);color:var(--ink);font:500 17px/1.45 "Avenir Next","Segoe UI Variable Text","Segoe UI",system-ui,sans-serif;min-height:100vh;padding:clamp(28px,9vh,96px) 20px 48px}
+main{max-width:660px;margin:0 auto}
+h1{font-size:clamp(38px,8.6vw,68px);line-height:.98;letter-spacing:-.035em;font-weight:800;text-wrap:balance}
+.sub{color:var(--soft);margin:16px 0 28px;max-width:46ch}
+button,input{font:inherit;color:inherit}
+:focus-visible{outline:3px solid var(--ink);outline-offset:3px}
+form{display:flex;gap:8px;background:var(--card);border-radius:16px;padding:8px}
+form:focus-within{box-shadow:0 0 0 3px var(--ink)}
+input{flex:1;min-width:0;border:0;background:none;padding:14px 12px;font-size:18px;outline:0}
+.go{border:0;border-radius:10px;background:var(--pick);color:var(--on-pick);font-weight:700;padding:0 24px;min-height:52px;cursor:pointer}
+.go:disabled{opacity:.6;cursor:default}
+#msg{min-height:26px;margin:12px 4px 0;font-weight:600}
+#msg.bad{color:var(--bad)}
+#out{background:var(--card);border-radius:16px;margin-top:12px;padding:20px}
+.head{display:flex;gap:16px;align-items:center}
+.head img{width:132px;height:88px;object-fit:cover;border-radius:8px;background:var(--line);flex:none}
+.head h2{font-size:18px;line-height:1.3;font-weight:700;overflow:hidden;display:-webkit-box;-webkit-line-clamp:2;-webkit-box-orient:vertical;overflow-wrap:anywhere}
+.head p,.row small{color:var(--mute);font-size:15px}
+#items{display:flex;gap:8px;overflow-x:auto;margin-top:16px;padding:4px}
+#items button{border:0;padding:0;background:var(--line);border-radius:8px;width:60px;height:60px;overflow:hidden;flex:none;cursor:pointer;font-weight:700}
+#items button[aria-pressed=true]{box-shadow:0 0 0 3px var(--ink)}
+#items img{width:100%;height:100%;object-fit:cover;display:block}
+fieldset{border:0;padding:0;margin-top:20px;min-width:0}
+legend{font-weight:700;margin-bottom:8px;padding:0}
+.rows{display:grid;grid-template-columns:repeat(auto-fill,minmax(140px,1fr));gap:8px}
+.row{position:relative;border:2px solid var(--line);border-radius:10px;padding:10px 14px;cursor:pointer;display:block}
+.row input{position:absolute;opacity:0;inset:0;padding:0}
+.row b{display:block;font-size:19px;font-weight:750;font-variant-numeric:tabular-nums}
+.row:hover{border-color:var(--mute)}
+.row:has(:checked){background:var(--pick);border-color:var(--pick);color:var(--on-pick)}
+.row:has(:checked) small{color:inherit}
+.row:has(:focus-visible){outline:3px solid var(--ink);outline-offset:3px}
+#save{position:relative;overflow:hidden;width:100%;margin-top:20px;border:0;border-radius:12px;min-height:60px;background:var(--pick);color:var(--on-pick);font-weight:750;font-size:19px;cursor:pointer;font-variant-numeric:tabular-nums}
+#save[data-busy]{background:var(--line);color:var(--ink);cursor:default}
+#bar{position:absolute;inset:0;background:#ffd21f;transform-origin:left;transform:scaleX(0);transition:transform .35s linear}
+#save[data-busy] span{position:relative}
+@media (prefers-color-scheme:dark){#bar{background:#6b5600}}
+#save:not([data-busy]) #bar{display:none}
+footer{color:var(--soft);font-size:15px;margin-top:24px;max-width:60ch}
+[hidden]{display:none!important}
+@media (max-width:480px){form{flex-direction:column}.head img{width:92px;height:92px}}
+@media (prefers-reduced-motion:reduce){#bar{transition:none}}
+</style>
+</head>
+<body>
+<main>
+  <h1>Paste a link. Pick a quality. Save it.</h1>
+  <p class="sub" id="lbl">Works with YouTube videos and Shorts, and Instagram reels and posts.</p>
+  <form id="f">
+    <input id="url" type="text" inputmode="url" autocomplete="off" autocapitalize="off" spellcheck="false" aria-label="Video link" aria-describedby="lbl" autofocus>
+    <button class="go" id="go">Find video</button>
+  </form>
+  <p id="msg" role="status"></p>
+
+  <section id="out" hidden>
+    <div class="head">
+      <img id="pic" alt="">
+      <div><h2 id="title"></h2><p id="by"></p></div>
+    </div>
+    <div id="items" role="group" aria-label="Videos in this post" hidden></div>
+    <fieldset><legend>Video (MP4)</legend><div class="rows" id="video"></div></fieldset>
+    <fieldset><legend>Sound only</legend><div class="rows" id="audio"></div></fieldset>
+    <button id="save" type="button"><i id="bar"></i><span id="saveText"></span></button>
+  </section>
+
+  <footer>Only save videos you made or have permission to use.</footer>
+</main>
+<script>
+const $ = id => document.getElementById(id);
+let found = null, item = 0, choice = null, busy = false, turn = 0;
+
+const mb = n => n ? (n >= 1e9 ? (n / 1e9).toFixed(1) + " GB" : Math.max(1, Math.round(n / 1e6)) + " MB") : "";
+const time = s => { s = Math.round(s); const h = Math.floor(s / 3600), m = Math.floor(s % 3600 / 60), x = String(s % 60).padStart(2, "0");
+  return h ? `${h}:${String(m).padStart(2, "0")}:${x}` : `${m}:${x}`; };
+const name = c => ({ best: "Best", mp3: "MP3", m4a: "M4A" })[c] || c + "p";
+const say = (t, bad) => { $("msg").textContent = t; $("msg").className = bad ? "bad" : ""; };
+
+async function call(path, body) {
+  let r;
+  try { r = await fetch(path, body && { method: "POST", headers: { "Content-Type": "application/json" }, body: JSON.stringify(body) }); }
+  catch { throw new Error("Can't reach the downloader. Check that it's still running."); }
+  const data = await r.json().catch(() => ({}));
+  if (!r.ok) throw new Error(data.error || "Something went wrong. Try again.");
+  return data;
+}
+
+async function find() {
+  const url = $("url").value.trim();
+  if (!url) { say("Paste a video link first.", true); $("url").focus(); return; }
+  if (busy) return;
+  const mine = ++turn;
+  $("out").hidden = true; $("go").disabled = true; say("Finding the video…");
+  try {
+    const data = await call("/api/lookup", { url });
+    if (mine !== turn) return;
+    found = data; item = 0; choice = null; say(""); draw(); $("out").hidden = false;
+  } catch (e) { if (mine === turn) say(e.message, true); }
+  finally { if (mine === turn) $("go").disabled = false; }
+}
+
+function option(id, note) {
+  const l = document.createElement("label"); l.className = "row";
+  const i = document.createElement("input"); i.type = "radio"; i.name = "q"; i.value = id; i.checked = id === choice; i.disabled = busy;
+  i.onchange = () => { choice = id; label(); };
+  const b = document.createElement("b"); b.textContent = name(id);
+  const s = document.createElement("small"); s.textContent = note;
+  l.append(i, b, s); return l;
+}
+
+function draw() {
+  const v = found.items[item], ids = v.options.map(o => o.id);
+  if (![...ids, "mp3", "m4a"].includes(choice)) choice = ids.includes("720") ? "720" : ids[0];
+  $("title").textContent = v.title;
+  $("by").textContent = [v.by, v.duration && time(v.duration)].filter(Boolean).join(", ");
+  $("pic").hidden = false; $("pic").onerror = () => $("pic").hidden = true;
+  $("pic").src = `/api/thumb/${found.id}/${item}`;
+  $("video").replaceChildren(...v.options.map(o => option(o.id, mb(o.size) || "Size not listed")));
+  $("audio").replaceChildren(option("mp3", "Plays anywhere"), option("m4a", "Fastest"));
+  $("items").hidden = found.items.length < 2;
+  $("items").replaceChildren(...found.items.map((_, n) => {
+    const b = document.createElement("button"); b.type = "button"; b.setAttribute("aria-pressed", n === item); b.ariaLabel = "Video " + (n + 1);
+    const p = new Image(); p.alt = ""; p.src = `/api/thumb/${found.id}/${n}`; p.onerror = () => b.textContent = n + 1;
+    b.append(p); b.onclick = () => { if (!busy) { item = n; draw(); } }; return b;
+  }));
+  label();
+}
+
+const label = () => { if (!busy) $("saveText").textContent = "Download " + name(choice); };
+
+function setBusy(on) {
+  busy = on; $("save").toggleAttribute("data-busy", on); $("save").setAttribute("aria-disabled", on); $("go").disabled = on;
+  document.querySelectorAll("[name=q]").forEach(i => i.disabled = on);
+  $("bar").style.transform = "scaleX(0)"; label();
+}
+
+$("save").onclick = async () => {
+  if (busy) return;
+  setBusy(true); say(""); $("saveText").textContent = "Starting…";
+  try {
+    const { job } = await call("/api/download", { id: found.id, item, choice });
+    for (;;) {
+      const j = await call("/api/job/" + job);
+      if (j.state === "error") throw new Error(j.error);
+      $("bar").style.transform = `scaleX(${j.percent / 100})`;
+      if (j.state === "ready") {
+        const a = document.createElement("a"); a.href = "/api/file/" + job; a.download = ""; document.body.append(a); a.click(); a.remove();
+        say("Done. Your file is saving to your downloads."); break;
+      }
+      $("saveText").textContent = j.state === "finishing" ? "Almost done…" : j.state === "waiting" ? "Starting…"
+        : `${Math.floor(j.percent)}%` + (j.speed ? `, ${(j.speed / 1e6).toFixed(1)} MB/s` : "");
+      await new Promise(r => setTimeout(r, 400));
+    }
+  } catch (e) { say(e.message, true); }
+  finally { setBusy(false); }
+};
+
+$("f").onsubmit = e => { e.preventDefault(); find(); };
+$("url").addEventListener("paste", () => setTimeout(find));
+</script>
+</body>
+</html>
