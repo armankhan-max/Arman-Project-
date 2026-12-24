@@ -1,0 +1,186 @@
+# FORMAT  id | SPEAKER | acting note | line     ((beat)) = silence
+# Mechanic: the jacket pays its WEARER whenever someone lies to them. The bigger the lie, the bigger the bill.
+# Viewer (and hero) think size = how bad the lie is. Pop reveals: it pays what it COSTS the person to say it.
+
+## A  HOOK - school bleachers, sunset after a football game. YOU (16, jacket) and NORA (16)
+a01|CHASE|teasing, leaning over from the row behind|So are you two, like, a thing?
+a02|NORA|way too fast, nervous laugh, then small and to her shoes|What? No! Ew. We're just friends.
+a03|NARR|low, curious, leaning in|Your jacket pocket crinkles.
+a04|NARR|quiet amazement, slowing down|It's a hundred dollar bill. That pocket was empty when you sat down.
+a05|NARR|letting a friend in on a secret|See, every time somebody lies to you, you get paid.
+a06|NARR|playful, quick, explaining the game|Little lie, one dollar. The bigger the lie, the bigger the bill.
+a07|NARR|amused, then a small puzzled "huh" at the end|And your best friend just paid you a hundred bucks.
+a08|NARR|straight to the viewer, mischievous, genuinely asking|So what if you got money every time someone lied to you?
+
+## B  HOW IT STARTED
+b01|NARR|settling in, fond of this memory|Okay, back up three weeks. It's your sixteenth birthday, and your grandpa gives you his old jacket. It smells like cough drops and burnt toast.
+b02|POP|gruff and warm, hiding a tiny smile|It's a good jacket. Pays for itself.
+b03|NARR|easy shrug, not suspicious at all|You figure that's just something old people say.
+b04|NARR|dry scene setting, mild dread|Monday. The cafeteria.
+b05|YOU|suspicious but polite, peering at the tray|What is it?
+b06|DOT|flat, bored, twentieth time today|It's chicken.
+b07|NARR|puzzled, noticing something odd|Crinkle. One dollar.
+b08|YOU|squinting, testing her|Is it, though?
+b09|DOT|sweet smile, clear threat underneath|It's chicken, hon.
+b10|NARR|deadpan, case closed|That's two. You have the salad.
+b11|COACH|yelling across a field, cheerful|Last lap!
+b12|COACH|yelling again, bluffing hard|Okay, this one's the last lap!
+b13|COACH|desperate yelling, voice cracking|Final one! I swear on my mother!
+b14|NARR|adding it up, dry, tiny pause before the mother|A dollar. Another dollar. And five for the mother.
+b15|NARR|storytelling, setting up the joke|In English, Mr. Bell makes you count hands. Who finished the book? Twenty six hands go up.
+b16|NARR|pleased with the math, tossing it off|You make twenty five dollars.
+b17|NARR|fond, softer, smiling without noticing it|The one honest hand is Nora's. She read it twice. She's lived across the street since second grade, and she's still mad about the ending.
+b18|NARR|brisk, kid running an experiment|So you test it. Commercials don't pay. Neither does the weatherman. It has to be a live human being, lying to you. But the phone counts.
+b19|REP|fake cheery phone voice, dead inside|I'm going to transfer you to someone who can help!
+b20|NARR|satisfied, pocketing it|Five bucks.
+b21|NARR|fun fact between friends, enjoying the last part|Scientists once filmed strangers chatting for ten minutes. About sixty percent of them lied. And a lot of them had no idea, until they watched the tape.
+b22|NARR|smug, patting the pocket|You don't need the tape. You've got the jacket.
+b23|NARR|warm, the jokes ease off|There's only one person who never pays you. Pop. Your grandpa.
+b24|NARR|warm, unhurried, dry on the clocks|He's raised you since you were four, in the apartment over his repair shop. There are thirty clocks down there, and no two of them agree.
+b25|YOU|hopeful, fishing for a compliment|How's my hair?
+b26|POP|not looking up from his screwdriver|Like you lost a bet.
+b27|NARR|checking the pocket, mildly let down|Nothing.
+b28|YOU|proud first time cook, holding a spoon|How's my soup?
+b29|POP|long chew, then completely honest|I've had worse. In the army.
+b30|NARR|laughing a little, giving up|Nothing. Not one cent.
+b31|NARR|nostalgic, smiling at the memory|When you were five, he used to ask if you'd brushed your teeth.
+b32|KID|tiny proud liar, much too loud|Yep!
+b33|NARR|smiling, setting up his line|And he'd pat that same jacket, and he'd say,
+b34|POP|younger, delighted, sharing a private joke|Well, what do you know. Ice cream money.
+b35|NARR|proud and completely wrong|You figured you were just a really good liar.
+
+## C  BUSINESS
+c01|NARR|building energy, confessing the last bit|So it's a dollar here, a five there. Then one Sunday you walk into an open house, for the free cookies.
+c02|AGENT|bright realtor sing song, over thumping drums|The neighbors are super quiet.
+c03|NARR|eyebrow going up|Twenty.
+c04|YOU|innocent, mouth half full, pointing at the carpet|What's that stain?
+c05|AGENT|much too quick, still smiling|What stain?
+c06|NARR|oh, now we're interested|Fifty.
+c07|AGENT|smile frozen, voice an inch too high|And nobody's ever died in here!
+c08|NARR|slow, uneasy, feeling the bill|A hundred.
+c09|NARR|whispered, spooked, trying not to laugh|You both look at the closet.
+c10|NARR|deadpan, very quiet|You put the cookie back.
+c11|NARR|cocky, sure he has cracked it|So now you think you've got it figured out. Small bills are for small lies. Big bills are for the bad ones.
+c12|NARR|gleeful, rubbing his hands together|So you go where the bad ones are.
+c13|FISHERMAN|proud, slow country drawl|Fish was this big.
+c14|FISHERMAN|prouder, correcting himself|No, this big!
+c15|FISHERMAN|fully carried away, half believing it|Took two men and a dog!
+c16|NARR|impressed and dry|Thirty five dollars, for one fish.
+c17|GYMGUY|hugely friendly, straining through a clenched smile|And you can cancel any time!
+c18|NARR|stunned, then noticing the twitch|A hundred dollars. His eye twitches when he says it.
+c18b|NARR|quick, shameless, already out the door|You tour four more gyms.
+c19|NARR|puzzled, then waving it away too easily|Then come the bleachers, and that hundred from Nora. You figure it was for the ew.
+c20|NARR|snowballing, can't believe it himself|By November there's nineteen thousand dollars stuffed inside a dead television in Pop's shop.
+c21|NARR|having fun, then a small odd note|You buy sneakers. You buy a scooter. Pop looks at the scooter for a while, and doesn't ask.
+c21b|NARR|big and reckless, showing off|Then you rent the whole roller rink, on a Friday night, for everybody at school.
+c22|NARR|wry, seeing right through it|And all of a sudden, everybody's known you forever.
+c23|CHASE|loud buddy voice, arm around your neck|Bro, I voted for you for class president!
+c24|YOU|flat, not even annoyed|I didn't run.
+c25|NARR|cool fact, getting cocky at the end|Most people can spot a lie about fifty four percent of the time. A coin gets fifty. You get every single one.
+c26|NARR|quiet, wincing at himself|And you're still the dumbest person in that building.
+c27|NARR|soft, regret creeping in|Nora shows up three hours early to help you hang the lights.
+c27b|NORA|too casual, hoping he'll notice|I was bored.
+c27c|NARR|rueful, almost scolding him|Fifty bucks. You don't even look up from the disco ball.
+
+## D  THE PARTY
+d01|CHASE|shouting over loud music, hyped|Do the thing! Do the jacket thing!
+d02|NARR|fast, a bit ashamed of how fun it was|You've been telling people it's a magic trick. Somebody tells you a lie, and you pull out the money. It kills.
+d03|YOU|showing off for the crowd, big grin|Nora! Get over here! Tell them what we are!
+d04|NORA|caught off guard, small|What?
+d05|YOU|laughing, not seeing her face at all|Come on, just say it! Like on the bleachers!
+d06|NORA|quiet, trying to smile through it|We're just friends.
+d07|NARR|hyped on top, hollow underneath|A hundred. The whole rink loses its mind.
+d08|YOU|laughing hard, drunk on the attention|Again!
+d09|NORA|smaller, the smile is gone|We're just friends.
+d10|CROWD|gleeful chant, no idea it hurts|Again! Again! Again!
+d11|NARR|slow, ashamed, forcing himself to say it|You make her say it five times. You're laughing, and you're waving the money over your head.
+d11b|NARR|quiet, sick about it now|It never crosses your mind to wonder why it's always a hundred.
+d12|NARR|very quiet, eyes on her|It crosses Nora's.
+d13|NORA|working it out, voice starting to shake|It only pays when somebody's lying. That's how it works, right?
+d14|NORA|humiliated, barely holding back tears|So now you know. Now everybody knows.
+d15|YOU|grin gone, panicking, chasing after her|Nora, wait. Nora! We're still friends, right?
+d16|NORA|calm, final, heartbroken|No. We're not.
+d17|NARR|slow, dreading it|You check your pocket.
+d18|NARR|almost a whisper, gutted|Nothing.
+d19|NARR|tired, emptied out|You walk home. You lock the bathroom door, and you tell the mirror,
+d20|YOU|voice cracking, furious at himself, near tears|I don't care. I don't even care.
+d21|NARR|low, caught red handed|A hundred dollars.
+d22|NARR|bitter little breath of a laugh|Turns out that counts, too.
+
+## E  POP
+e01|NARR|noticing something wrong, careful|When you come out, Pop's at the kitchen table in his good shirt. He's got one good shirt. It's for funerals and doctors.
+e02|YOU|careful, forgetting his own night|What'd the doctor say?
+e03|NARR|slow, watching him|He looks at you. Then he looks at the jacket, and he takes his time about it.
+e04|POP|gentle, steady, a little too steady|Clean bill of health, kiddo. I'm fine.
+e05|NARR|cold dread, hardly any breath|It doesn't crinkle this time.
+e06|NARR|rising, scared, tumbling over the words|The pocket swells up like a fist. The button shoots off. Hundreds hit the kitchen floor, and they keep coming.
+e07|NARR|hushed, doing awful math|Ten thousand dollars. From the one man who never paid you a cent.
+e08|YOU|tiny, five years old again|Pop?
+e09|POP|soft, can't look at him, turning away|Soup's on the stove.
+e10|NARR|very gentle, letting the silence sit|Nobody picks up the money. You sit there with your feet in it, and you eat your soup.
+e11|NARR|quiet, reading it slowly|That night you find the letter, in the drawer with the watch batteries. It's his heart. Surgery's on Thursday.
+e12|NARR|it lands, voice drops away|It's dated the day before he gave you the jacket.
+
+## F  HOSPITAL ROOM
+f01|NARR|tender, a little lost|Wednesday night. He looks small in that bed. You don't know when he got small.
+f01b|NARR|gentle, practical, taking care of him|The room's freezing, so you take off the jacket and lay it over him.
+f02|YOU|quiet, afraid of the answer|Are you scared?
+f03|POP|simple, honest, no drama|Terrified.
+f04|YOU|hurt, holding it down|Then why'd you tell me you were fine?
+f05|POP|ashamed, tender, picking at the blanket|I couldn't get the words out, kiddo. I figured the jacket could tell you.
+f06|NARR|stunned, barely voiced|You stop breathing.
+f07|YOU|whisper, disbelieving, eyes wide|You know about the jacket?
+f08|POP|dry weak chuckle, enjoying this|Whose jacket do you think it is?
+f09|KID|distant echo, tiny proud liar|Yep!
+f10|POP|distant echo, younger, delighted|Ice cream money.
+f11|NARR|laughing through tears|Every ice cream he ever bought you. You paid for it.
+f12|POP|fond, wheezy laugh|You were a terrible liar. We ate like kings.
+f13|POP|laugh fades, careful, needs to know|My turn. If tomorrow goes bad, are you gonna be okay?
+f14|YOU|swallowing hard, trying to sound grown up|Yeah. I'll be okay.
+f15|NARR|whisper, voice breaking|The pocket on his chest gets so heavy, he has to hold it with both hands. He doesn't look inside. He just pats it, like he used to.
+f16|POP|after a while, digging in his wallet|I spent all of mine, over the years. Except this one.
+f17|POP|remembering, smiling, far away|Church picnic, nineteen seventy one. Some fella asks your grandmother if we're going steady.
+f18|YOU|soft, leaning in|What'd she say?
+f19|POP|smiling, eyes wet, still tickled by it|She said, we're just friends.
+f20|NARR|barely breathing, handling something fragile|It's a hundred dollar bill. He's carried it so long, it's gone soft, like cloth.
+f21|POP|plain and kind, explaining a simple repair|You figured big lie, big money, right? So did I. But it's what it costs them to say it.
+f22|NARR|realizing, devastated, slow|A hundred dollars. Five times.
+f23|POP|gruff, loving, pointing at your pocket|Took me two years to go and ask her about it. You've got a phone.
+
+## G  WAITING
+g01|NARR|flat, exhausted, just reporting|Thursday. They wheel him away, and a nurse hands you the jacket and a plastic bag.
+g01b|NARR|listing it, then stopping cold|His glasses. His watch. And eleven thousand dollars.
+g01c|NARR|quiet, throat tight|That's yours. That's what it cost you to say you'd be okay.
+g01d|NARR|numb, a kid out of ideas|You brought the rest from home. It's almost forty thousand, in a school backpack, in case there's somebody you can pay.
+g02|NARR|weary, dry, no smile|There isn't. There's a vending machine.
+g03|NARR|honest, stripped down|You text Nora. You write a joke, and you delete it. Then you just write, I'm sorry. Pop's in surgery.
+g04|NARR|soft hope, warming on each detail|Two hours later, the elevator opens. She's got two hot chocolates, and two different shoes.
+g05|NORA|out of breath, badly pretending|I was just, um, in the neighborhood.
+g06|NARR|smiling, choked up|Twenty dollars. The neighborhood is forty miles away.
+g07|YOU|raw, rushing to get it out|I made you say it five times. In front of everybody. I'm so sorry.
+g08|NORA|honest, tired, not cruel|You were such a jerk.
+g09|NARR|accepting it, small nod|Nothing. She means it.
+g10|NARR|warm, touched, nearly smiling|Then she gives you the cup with more marshmallows.
+g11|NARR|tension climbing, one long breath|Four hours go by. The doors swing open, and there's a doctor walking straight at you, and you can't read her face.
+g12|DOCTOR|calm, professional, kind|He did great. He's going to be fine.
+g13|NARR|cold fear, remembering the kitchen|Fine. You've heard that one before.
+g14|NARR|terrified, slow, stalling|You don't want to check. You really don't want to check. You put your hand in the pocket.
+g15|NARR|one held breath, then it breaks open|Empty.
+g16|NARR|crying and laughing at once|You cry so hard, the doctor thinks you heard her wrong.
+g17|DOCTOR|flustered, warm, hurrying to reassure|No, no, he's fine! He's fine!
+g18|NARR|whispered, overjoyed, hardly believing it|Still nothing.
+
+## H  HOME
+h01|NARR|bright, lighter, enjoying the secret|The hospital gets a shoebox with no name on it. It covers everything Pop owes, in hundreds, and fives, and about four pounds of ones.
+h02|CHASE|phone voice, overly chummy, wants something|Bro! We should totally hang out!
+h03|NARR|amused, completely over it|One dollar. You hang up.
+h04|NARR|warm, happy to have him back|Pop's home by Christmas. First thing he does is look at your hair.
+h05|POP|stronger now, delighted with himself|Lost another bet, huh?
+h06|NARR|smiling, savoring it|Nothing. Not one cent.
+h07|NARR|soft, present, night air|And then one night you're back on the bleachers. It's cold, so you put the jacket around Nora.
+h08|CHASE|same teasing as the start, leaning over|So are you two, like, a thing yet?
+h09|YOU|too casual, badly hiding a grin|Us? Nah. We're just friends.
+h10|NORA|hears the crinkle, suspicious, delighted|What was that?
+h11|NARR|grinning, enjoying his embarrassment|She reaches into the pocket. You look at your shoes.
+h11b|NORA|soft, teasing, trying not to beam|Ew.
+h12|NARR|warm, slow, straight to the viewer|So, if you got money every time someone lied to you, who would pay you the most?
