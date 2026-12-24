@@ -1,0 +1,219 @@
+# id | speaker | emotion | text | pause after (s)
+h1|narr|hook|What if your grandpa was secretly training you to be a warrior, and you had no idea?|.45
+h2|narr|n|You're nine minutes old.|.25
+h3|narr|n|Your grandpa leans over the crib, and puts a wooden spoon in your hand.|.3
+h4|narr|n|A nurse reaches in to take it away.|.1
+h5|narr|dry|You block her.|.45
+h6|narr|n|She tries from the left. You block that too.|.4
+h7|gramps|n|Hm. Good. Elbow up.|.3
+h8|mom|worried|Dad? Why does my baby have a spoon?|.25
+h9|gramps|dry|Soup.|.35
+h10|mom|angry|He doesn't even have teeth!|.2
+h11|gramps|dry|Soup doesn't need teeth.|.35
+h12|narr|dry|She can't argue with that. She's very tired.|.35
+h13|narr|hook|You're nine minutes old, and your training has already started.|.7
+a1|narr|n|At three, your mom starts working on Saturdays. So every Saturday, you go to Grandpa's farm, up on Fennel Hill.|.25
+a2|narr|dry|Grandpa grows tomatoes. He knits. He naps. He walks like a man made of old furniture.|.25
+a3|narr|dry|Nobody on earth looks less dangerous.|.4
+a4|narr|n|On your very first Saturday, he points across the yard.|.15
+a5|gramps|n|Breakfast is in there.|.3
+a6|narr|dry|Between you and breakfast, there is a goose.|.7
+a7|narr|dry|His name is Gerald. Gerald hates everyone.|.7
+a8|narr|n|Grandpa hands you the lid of a trash can.|.2
+a9|gramps|n|Keep it between you and him. And don't turn around.|.35
+a10|narr|dry|You turn around.|.3
+a11|kid|shout|Aaaah! Grandpa! He bit my butt!|.25
+a12|gramps|dry|Told you.|.4
+a13|narr|n|So you practice. Every Saturday. Lid up. Feet apart. Eyes on the goose.|.25
+a14|narr|n|By summer, he only gets your shoes. By fall, he gets nothing.|.35
+a15|narr|slow|And one cold morning, Gerald looks at you. He looks at the lid. And he steps aside.|.35
+a16|kid|soft|Thank you, Gerald.|.4
+a17|narr|dry|The mailman still throws the letters over the fence.|.7
+b1|narr|n|At five, Saturday means soup.|.2
+b2|narr|n|The pot is bigger than you are. The spoon is as long as a broom.|.2
+b3|gramps|n|Left. Right. Over the top. Never the same way twice.|.25
+b4|kid|n|But why?|.2
+b5|gramps|dry|Soup gets bored.|.35
+b6|narr|n|Then, he starts throwing tomatoes.|.35
+b7|gramps|n|Every one that lands in the pot is lunch. Every one that doesn't, is your shirt.|.3
+b8|narr|dry|On your first day, lunch is mostly shirt.|.35
+b9|mom|shout|Dad! He's covered in blood!|.2
+b10|gramps|dry|Tomatoes.|.35
+b11|narr|dry|That's Grandpa's answer to everything.|.3
+b12|narr|n|So you keep swinging. One tomato. Then three. Then six at once, from behind, while you're yawning.|.3
+b13|narr|excited|By spring, he throws a whole basket across the kitchen.|1.1
+b14|narr|n|Not one drop on your shirt.|.25
+b15|narr|n|Grandpa tastes the soup.|.45
+b16|gramps|dry|Needs salt.|.6
+c1|narr|hook|Quick question. Who would you rather fight? Gerald, or Gerald's mom? Tell me in the comments.|.3
+c2|narr|dry|And be careful what you say. Gerald can read.|.7
+d1|narr|n|At six, Grandpa knits you a sweater for Christmas. It's red. It's itchy. And it weighs about as much as the turkey.|.25
+d2|kid|worried|Grandpa? Why is it so heavy?|.2
+d3|gramps|dry|Good wool.|.35
+d4|narr|n|Every Christmas, you get a new one. And every Christmas, it's a little bit heavier.|.2
+d5|narr|n|You get used to it. You run in it. You climb in it. You sleep in it.|.25
+d6|narr|n|Then one day, Mom puts it in the washing machine.|1.0
+d7|mom|shout|What is in this thing?!|.25
+d8|gramps|dry|Really good wool.|.6
+e1|narr|n|At seven, your job is to call the cow in for supper. Her name is Duchess, and she lives on the far side of the valley.|.25
+e2|kid|soft|Duchess?|.3
+e3|gramps|n|Louder. She's a cow, not a librarian.|.2
+e4|kid|excited|Duchess!|.25
+e5|gramps|n|From your boots.|.3
+e6|kid|shout|Duchess!!|.35
+e7|narr|dry|A bird falls off the fence.|.35
+e8|narr|n|So you practice. Louder, every single Saturday. And by fall, you take one deep breath.|.45
+e9|kid|scream|DUCHESS! COME HOME!|.6
+e10|narr|excited|The windows shake. The hay falls off the wagon. And over the hill comes Duchess.|.35
+e11|narr|dry|With forty other cows, from three other farms.|.35
+e12|gramps|dry|Hm. Little quieter next time.|.7
+f1|narr|n|At eight, you meet the scarecrow.|.3
+f2|narr|n|He stands in the tomato patch, on a pole that spins, with one long arm on each side.|.2
+f3|gramps|n|Go on. Give him a push.|.25
+f4|narr|n|You push the left arm. He spins all the way around, and the right arm slaps you in the back of the head.|.45
+f5|kid|angry|Ow! Why does he hit back?!|.2
+f6|gramps|n|Everybody hits back. Duck.|.35
+f7|narr|n|Push. Spin. Bonk. Push. Spin. Bonk. Push. Spin. Duck.|.35
+f8|narr|n|By August, you can hit him twenty times in a row, and all he ever hits is the wind.|.5
+f9|narr|slow|Then one night, you sleep over at Grandpa's. You wake up thirsty. You look out the window.|.45
+f10|narr|whisper|The pole is empty.|.7
+f11|narr|whisper|And way up on the ridge, something in a straw hat is walking. Slowly. Back and forth. With a lantern.|.4
+f12|kid|whisper|Grandpa! Grandpa! The scarecrow is walking around!|.3
+f13|narr|dry|But you can hear him snoring, right through the door.|.7
+f14|narr|n|In the morning, the scarecrow is back on his pole. There's fresh mud on his boots.|.3
+f15|kid|worried|Grandpa? He was walking.|.3
+f16|gramps|dry|He gets stiff.|.35
+f17|narr|dry|So for the next seven years, you believe that scarecrows need to stretch.|.7
+g1|narr|n|At nine, there are donuts. Grandpa hangs them on strings, from the trees, all the way down the hill road.|.2
+g2|gramps|n|You can eat every one you catch. No hands.|.25
+g3|narr|n|He gives you a broomstick. Then, he gives you the cow.|.35
+g4|narr|dry|The first time, you miss the donut, you miss the cow, and you hit the mailbox.|.6
+g5|narr|excited|By October, you ride Duchess down that hill at full gallop, and come out at the bottom with nine donuts on one stick!|.25
+g6|kid|excited|Nine! I got nine!|.3
+g7|narr|dry|A man driving by slows down. He looks at you. He looks at the cow. Then he rolls up his window, and drives a little faster.|.7
+i1|narr|slow|At eleven, a storm comes over Fennel Hill. A big one. The wind rips the latch right off the barn.|.25
+i2|gramps|shout|The door! Hold the door!|.25
+i3|narr|excited|You throw your shoulder against it. The wind throws you back.|.2
+i4|teen|shout|I can't! It's too strong!|.3
+i5|narr|slow|Then Grandpa is right next to you. His shoulder against yours. He isn't even raising his voice.|.3
+i6|gramps|soft|Don't push it. You'll never beat the wind. Just don't move.|.4
+i7|narr|slow|So you stop pushing. You plant your feet. And you don't move.|.35
+i8|narr|slow|Not for one minute. For four hours.|.6
+i9|narr|soft|When the sun comes up, the barn is still there. Behind you, Duchess is asleep. Gerald is asleep, on top of Duchess.|.35
+i10|narr|soft|Grandpa puts his hand on your head. He doesn't say anything.|.5
+i11|narr|soft|It's the longest speech he's ever given you.|.8
+j1|narr|n|At thirteen, it snows so hard that school is closed. Down in the village, there's a snowball fight. Fourteen kids, against you.|.3
+j2|teen|n|That's fine. I brought my lid.|.35
+j3|narr|excited|What happens next takes forty seconds. Block. Block. Duck. Everybody hits back, so you duck again.|.3
+j4|narr|n|Then you breathe in, from your boots.|.45
+j5|teen|scream|CHARGE!!|.45
+j6|narr|dry|Fourteen kids run away. Two parents run away. A snowman falls over.|.4
+j7|narr|n|Only one girl is still standing there. Her name is Nora. She's eating a snowball.|.3
+j8|nora|n|Okay. I want to be on his team.|.35
+j9|narr|dry|You figure anybody could do it. They probably just don't eat enough soup.|.7
+k1|narr|n|At fifteen, you start high school. You still wear the sweater.|.25
+k2|narr|n|In gym class, Coach Dunn wants to weigh everybody. You step on the scale.|.2
+k3|narr|dry|The scale gives up.|.6
+k4|coach|worried|Son, what are you made of?|.25
+k5|teen|n|It's good wool.|.35
+k6|narr|excited|Then it's dodgeball. The whole other team throws at once. Twelve balls!|.2
+k7|narr|n|You don't have your lid. So you use a lunch tray.|1.3
+k8|coach|shout|Where did you learn that?!|.25
+k9|teen|dry|Soup.|.35
+k10|narr|dry|Coach writes the word soup on his clipboard. He underlines it. Twice.|.4
+k11|narr|n|On Friday, a fencing champion visits the school. He hands you a sword, just to be nice.|.25
+k12|narr|n|You've never held a sword before. It feels like a very small spoon.|.35
+k13|narr|excited|Left. Right. Over the top!|.6
+k14|narr|dry|His sword is now in the basketball hoop.|.35
+k15|champ|worried|Who are you?|.35
+k16|narr|n|The only person who isn't surprised is Nora. She's been taking notes since the snowball.|.25
+k17|nora|n|What exactly do you do on Saturdays?|.2
+k18|teen|n|I help my grandpa make soup.|.25
+k19|nora|dry|I'm coming.|.7
+l1|narr|n|Saturday morning. Seven o'clock. Nora meets Gerald.|.6
+l2|nora|scream|Why is it running at me?!|.15
+l3|teen|shout|Lid up! Don't turn around!|.25
+l4|narr|dry|She turns around.|.6
+l5|narr|n|In the kitchen, she tries to lift the spoon. She cannot lift the spoon.|.3
+l6|narr|n|In the garden, she pushes the scarecrow.|.7
+l7|narr|dry|By noon, she's lying in the tomatoes, covered in soup and feathers, reading her notes.|.3
+l8|nora|n|Okay. A shield. A sword. A lance. A war horse.|.2
+l9|teen|dry|That's a cow.|.25
+l10|nora|excited|A war cry! And a sweater that weighs forty pounds! Dude. This isn't chores. This is how you train a warrior!|.3
+l11|teen|laugh|Ha ha ha! It's not a warrior thing. It's a tomato thing.|.35
+l12|narr|slow|So she grabs one loose thread on your sleeve. And she pulls.|.4
+l13|narr|slow|The wool comes off. And underneath, there are ten thousand little steel rings.|.5
+l14|teen|worried|That's not wool.|.4
+l15|gramps|serious|No. It isn't.|.4
+l16|narr|slow|Grandpa is standing behind you. He isn't leaning on his cane. He isn't even bent.|.6
+m1|narr|slow|He walks into the tomato patch, grabs the scarecrow's pole, and pulls it like a lever.|.9
+m2|nora|whisper|No. Way.|.4
+m3|narr|slow|Stone steps. Torches. And at the bottom, a long row of armor. The last one is your size.|.4
+m4|gramps|serious|Every valley has somebody who stands watch. Nobody knows who. That's the job.|.35
+m5|narr|n|There are paintings on the wall. A woman with a trash can lid. A man on a cow. And in every single one, there's a goose.|.4
+m6|teen|worried|Wait. The scarecrow, up on the ridge. That was you?|.25
+m7|gramps|serious|Fifty years. Every night.|.3
+m8|teen|excited|But I heard you snoring!|.25
+m9|gramps|dry|That was Gerald.|.5
+m10|teen|angry|Why didn't you just tell me?!|.45
+m11|gramps|soft|If I told you to be a warrior, you'd have learned how to fight. I told you to help with the soup. So you learned how to help.|.6
+m12|narr|soft|You don't have an answer for that.|.5
+m13|gramps|n|One last test. Tomorrow is the Harvest Fair. Knock this hat off my head, before sundown.|.25
+m14|teen|n|That's it? A hat?|.3
+m15|narr|dry|He smiles. You've never seen him smile like that before. It's a little scary.|.8
+n1|narr|excited|The Harvest Fair fills the whole village. There's a pie table, and a brass band. And at the very top of Church Street, on a wooden wagon, there's Big Linda.|.3
+n2|narr|dry|Big Linda is a pumpkin. She weighs four thousand pounds.|.35
+n3|narr|n|Grandpa sits down on a bench, and tips his hat.|.15
+n4|gramps|n|Go on, then.|.35
+n5|narr|excited|You throw an apple. He leans.|.4
+n6|narr|n|You swing a baguette. He blocks it, with a smaller baguette.|.35
+n7|narr|n|You drop out of a tree. He moves the bench.|.6
+n8|narr|excited|You charge in on Duchess. He's borrowed a faster cow.|.4
+n9|lady|n|Lovely evening, Walter!|.15
+n10|gramps|n|Evening, Dorothy.|.35
+n11|narr|n|It's almost sundown. You're out of breath. And his hat hasn't moved one inch.|.2
+n12|teen|worried|How are you so fast?!|.3
+n13|gramps|dry|Tomatoes.|.5
+n14|narr|slow|And then, at the very top of Church Street, something goes crack.|.9
+o1|narr|slow|Big Linda starts to roll.|.4
+o2|narr|excited|Slowly, at first. And then, not slowly.|.35
+o3|narr|excited|At the bottom of the hill, three hundred people are listening to the band. Nobody is looking up.|.25
+o4|narr|slow|And right in the middle of the street, there's a little girl, feeding a goose.|.45
+o5|narr|slow|Grandpa turns his head. And his hat is right there. You could reach out and take it.|.3
+o6|narr|hook|You're already running.|.4
+o7|narr|slow|One breath. From your boots.|.5
+o8|teen|scream|EVERYBODY OFF THE STREET! MOVE!|.4
+o9|narr|excited|Every window on Church Street shakes. The band stops. Three hundred heads turn around. And three hundred people move!|.25
+o10|narr|slow|All except one. The little girl is frozen. And Gerald stands in front of her, with his wings wide open. He doesn't turn around.|.3
+o11|narr|excited|You rip the big wooden door off the cider barn. You slide in front of them. You plant your feet.|.3
+o12|pip|worried|Are you gonna push it?|.3
+o13|teen|soft|No. I'm just not gonna move.|1.3
+o14|narr|excited|Your boots cut two lines into the street. The door cracks. Your sweater rips open, and ten thousand steel rings catch the light!|.2
+o15|teen|shout|I can't hold it!|.35
+o16|narr|slow|And then, there's a shoulder next to yours.|.45
+o17|gramps|soft|Don't push.|.35
+o18|teen|soft|Just don't move.|.4
+o19|narr|excited|Then another shoulder. Nora. Then Coach Dunn. The mailman. The pie lady. The whole brass band!|.15
+o20|nora|scream|HOLD THE DOOR!!|.35
+o21|narr|hook|Three hundred people. Just one door.|.5
+o22|narr|slow|And Big Linda stops.|.7
+o23|narr|soft|One inch from the pie table.|.5
+o24|narr|dry|Nobody breathes. Gerald walks up to the pumpkin. And he bites it.|1.8
+p1|narr|soft|You look down. There's a straw hat, lying in the street.|.3
+p2|teen|soft|Your hat. It fell off.|.3
+p3|gramps|soft|Would you look at that.|.4
+p4|gramps|soft|You had me, back on that bench. I was looking the other way. Why didn't you take it?|.35
+p5|teen|soft|Somebody needed help.|.7
+p6|gramps|soft|Hm. Good.|.5
+p7|narr|soft|That's the second longest speech he's ever given you.|.8
+q1|narr|soft|That night, the whole village eats pumpkin soup. And up on the ridge, two people in straw hats walk back and forth. Slowly. With a lantern.|.4
+q2|teen|soft|Does it ever get lonely up here?|.7
+q3|gramps|soft|It did.|.7
+q4|narr|soft|Down in the valley, the lights go out, one by one. Everybody's asleep. Nobody knows who's watching. That's the job.|1.0
+r1|narr|n|Next Saturday, your mom comes to pick you up. Grandpa's asleep in his chair. There's a pie on the edge of the table.|.25
+r2|narr|n|Gerald bumps the table. The pie falls.|.25
+r3|narr|slow|And your mom, without even looking up from her phone, catches it. On a wooden spoon.|.8
+r4|teen|worried|Mom? Where did you learn that?|.5
+r5|narr|slow|She looks at Grandpa. Grandpa opens one eye.|.6
+r6|mom|dry|Soup.|1.2
+s1|narr|hook|If you made it this far, hit subscribe. Your training has already started. Elbow up.|1.8
