@@ -6,10 +6,12 @@ import mimetypes
 import os
 import re
 import shutil
+import socket
 import tempfile
 import threading
 import time
 import uuid
+import webbrowser
 from concurrent.futures import ThreadPoolExecutor
 from urllib.parse import parse_qs, urlparse
 
@@ -292,7 +294,36 @@ def api_file(key):
                      mimetype=mimetypes.guess_type(job["file"])[0] or "application/octet-stream")
 
 
+def free_port(host):
+    for port in range(8000, 8020):
+        with socket.socket() as s:
+            if os.name != "nt":
+                s.setsockopt(socket.SOL_SOCKET, socket.SO_REUSEADDR, 1)
+            try:
+                s.bind((host, port))
+                return port
+            except OSError:
+                continue
+    raise SystemExit("No free port between 8000 and 8019. Set PORT to another number.")
+
+
+def open_when_ready(port):
+    """Opening the page before the server is up shows 'refused to connect'."""
+    for _ in range(120):
+        try:
+            socket.create_connection(("127.0.0.1", port), timeout=1).close()
+        except OSError:
+            time.sleep(0.5)
+            continue
+        webbrowser.open(f"http://127.0.0.1:{port}")
+        return
+
+
 if __name__ == "__main__":
-    port = int(os.environ.get("PORT", 8000))
-    print(f"\n  Open http://localhost:{port}\n")
-    app.run(host=os.environ.get("HOST", "127.0.0.1"), port=port, threaded=True)
+    host = os.environ.get("HOST", "127.0.0.1")
+    port = int(os.environ.get("PORT") or free_port(host))
+    print(f"\n  Ready. Open this on the same computer:  http://127.0.0.1:{port}"
+          "\n  Keep this window open while you use the site.\n", flush=True)
+    if os.environ.get("OPEN_BROWSER") == "1":
+        threading.Thread(target=open_when_ready, args=(port,), daemon=True).start()
+    app.run(host=host, port=port, threaded=True)

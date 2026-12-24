@@ -9,7 +9,12 @@ You need [Python 3.10+](https://www.python.org/downloads/). Everything else inst
 - **Windows:** double-click `start.bat`
 - **Mac / Linux:** `sh start.sh`
 
-Then open http://localhost:8000.
+The page opens by itself when it's ready. Keep the black window open while you use it.
+
+## If it says "refused to connect"
+
+The downloader isn't running. The `127.0.0.1` / `localhost` link only works on the computer where
+you started it, and only while its window is open. It won't open on a phone or another computer.
 
 ## If it says "asking this computer to sign in"
 
@@ -25,7 +30,7 @@ You can also point `COOKIES_FILE` at an exported `cookies.txt`. Never commit tha
 
 | Variable | Default | What it does |
 |---|---|---|
-| `PORT` | `8000` | Port to use |
+| `PORT` | first free from `8000` | Port to use |
 | `HOST` | `127.0.0.1` | `0.0.0.0` lets phones on your Wi-Fi open it |
 
 ## Good to know
