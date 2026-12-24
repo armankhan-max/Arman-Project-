@@ -194,7 +194,7 @@ def plan():
     # ---------------------------------------------------------------- 4 CURRYWURST
     item(ls(51), 4, 'BERLIN', 'CURRYWURST', '1949')
     old(ls(52), 'PostwarG_2', 60, label='BERLIN · AFTER THE WAR', label_at='berlin')
-    old(w(52, 'food'), 'PostwarG_2', 100, rot=1.6)
+    old(w(52, 'food'), 'PostwarG_2', 80, rot=1.6)
     case(w(52, 'and'), 'SEPTEMBER 1949', [('NAME', 'HERTA HEUWER', 'herta'), ('JOB', 'RUNS A SNACK STAND', 'running')], stamp='BERLIN', stamp_at='snack')
     vid(ls(53), 'cooking-sausages-over-fire', ss=1.0)
     toon(w(53, 'ketchup'), 'saucemix', k_at=0.0, c_at='curry', m_at=99, note='from British soldiers', note_at='british')
@@ -202,7 +202,7 @@ def plan():
     photo(w(54, 'chopped'), 'currywurst_07', bg='blur')
     old(w(54, 'workers'), 'PostwarG_2', 568, label='REBUILDING THE CITY', label_at='rebuilding')
     vid(ls(55), 'cheering-crowd', ss=1.0)
-    big(ls(56), [('TRADEMARKED', WHITE, 120), ('"CHILLUP"', RED, 270, 'chillup')], bg='cream', outline=False)
+    big(ls(56), [('TRADEMARKED', WHITE, 120), ('"CHILLUP"', YEL, 270, 'chillup')], bg='maroon')
     photo(w(56, 'food'), 'currywurst_02', bg='pixel', label='KRAFT WANTED THE RIGHTS', label_at='rights')
     big(w(56, 'she', 1), [('SHE SAID', WHITE, 140), ('NO.', RED, 330, 'down')], bg='maroon')
     big(ls(57), [('BEFORE SHE DIED', WHITE, 120), ('1999', YEL, 270, '1999')], bg='navy')
