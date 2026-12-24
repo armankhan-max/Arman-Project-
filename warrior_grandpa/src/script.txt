@@ -111,6 +111,10 @@ j6|narr|dry|Fourteen kids run away. Two parents run away. A snowman falls over.|
 j7|narr|n|Only one girl is still standing there. Her name is Nora. She's eating a snowball.|.3
 j8|nora|n|Okay. I want to be on his team.|.35
 j9|narr|dry|You figure anybody could do it. They probably just don't eat enough soup.|.7
+x1|narr|hook|Quick training break. Do you want to make this kind of animation?|.2
+x2|narr|n|Check the first link in the description. Or the first comment.|.25
+x3|narr|n|It's my PDF guide, and it's on sale. The sale ends January thirty-first.|.3
+x4|narr|dry|And hit subscribe. Gerald is watching you.|0.71739
 k1|narr|n|At fifteen, you start high school. You still wear the sweater.|.25
 k2|narr|n|In gym class, Coach Dunn wants to weigh everybody. You step on the scale.|.2
 k3|narr|dry|The scale gives up.|.6

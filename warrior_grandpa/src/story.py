@@ -255,6 +255,11 @@ def build():
     S('j9', None, 'snow_st', [a('teen', 780, 1010, 1.65, D=k13, yaw=20, mood='smile', pose='shrug', holdf=None), a('nora', 1180, 1010, 1.65, d=-1, yaw=20, mood='dry', pose='crossed')], IN, fx=snow)
 
     # ============================================================== AGE 15 — SCHOOL
+    # ---- the short message in the middle
+    S('x1', None, 'yard', [a(G, 800, 1010, 1.7, yaw=20, mood='smile', pose='cane', holdf='cane', keys=K(('Do', dict(mood='grin', yaw=5)),)), goose(1330, 1010, 1.7, -1, keys=K(('animation', dict(ext=.2)),))], FAST)
+    S('x2', None, 'yard_cu', [a(G, 700, hy=440, s=2.2, yaw=12, mood='happy', pose='pointlow', keys=K(('Or', dict(mood='grin', yaw=22)),))], IN, fx=lambda t, d: cta_arrow(t))
+    S('x3', None, 'yard_cu2', [a(G, 560, hy=470, s=2.0, yaw=28, mood='smug', pose='point', keys=K(('sale', dict(mood='grin')),))], IN, fx=lambda t, d: cta_book(t))
+    S('x4', None, 'yard_fallcu', [goose(620, 1010, 3.0, 1, angry=.2, keys=K(('Gerald', dict(angry=1, ext=.15)),))], IN, fx=lambda t, d: cta_sub(t))
     S('k1', None, 'hall', [a('teen', 480, 1010, 1.55, yaw=35, mood='smile', walk=1.4, keys=K((0, dict(x=1060, dur=3.6, ez='lin')),)), *crowd((180, 1500, 1760), 960, 1.35, ['dry', 'think', 'wow'], 0)], W)
     S('k1', 'sweater', 'hall_cu', [a('teen', 960, hy=460, s=2.3, yaw=10, mood='proud', pose='hips')], (960, 800, 1.15, 960, 520, 1.1))
     S('k2', None, 'gym', [*crowd((240, 430, 1530, 1740), 930, 1.2, ['bored', 'dry'], 0), a('coach', 760, 1000, 1.4, yaw=25, mood='serious', pose='write', hold=None, holdf='clip'), lambda t, d: with_(p.scale, 1180, 1000, 1.3)], IN)
@@ -495,6 +500,36 @@ def snowman(t):
         r.part(r.ell(0, -90, 118, 108), 'f7faff', 7, .22); r.part(r.ell(0, -260, 88, 84), 'f7faff', 7, .22); r.part(r.ell(0, -390, 66, 64), 'f7faff', 7, .22); [r.C.drawPath(r.ell(x, -404, 8, 10), r.pt(r.INK)) for x in (-20, 24)]; r.part(r.P((4, -392), (70, -380), (4, -374), close=True), 'f08a2a', 5); r.ln(6, (-16, -358), (4, -366 if q > 0 else -352, 26, -358)); r.part(r.rr(-62, -346, 124, 26, 12), 'd8452b', 5.5); r.part(r.rr(-46, -496, 92, 62, 6), '3a2f4a', 6); r.part(r.rr(-70, -446, 140, 16, 6), '3a2f4a', 6)
         for s in (-1, 1): r.ln(9, (s * 80, -270), (s * 170, -330), c='6b4128')
     p.puff(1250, 890, (q - .5) / .7, 1.6, c='ffffff')
+FACE = r.sk.Typeface.MakeFromFile('/usr/share/fonts/opentype/inter/Inter-ExtraBold.otf')
+def txt(s, x, y, z, c='fffaf0', o=None, w=0):
+    f = r.sk.Font(FACE, z); f.setEdging(r.sk.Font.Edging.kSubpixelAntiAlias); b = r.sk.TextBlob.MakeFromString(s, f); x -= f.measureText(s) / 2
+    if o: q = r.pt(o, w); q.setStrokeJoin(r.sk.Paint.kRound_Join); r.C.drawTextBlob(b, x, y, q)
+    r.C.drawTextBlob(b, x, y, r.pt(c))
+
+
+def cta_arrow(t):
+    q = back(clamp(t / .3)); y = 26 * abs(sin(t * 4.2)); two = t > T_('Or')
+    with at(1390, 330, -3, q): r.part(r.rr(-330, -100, 660, 200, 40), 'e8463a' if not two else '3f7fd0', 11, .12); txt('FIRST LINK' if not two else 'FIRST COMMENT', 0, 32, 92 if not two else 66)
+    with at(1390, 560 + y, 0, q): r.part(r.P((-60, -60), (60, -60), (60, 130), (150, 130), (0, 320), (-150, 130), (-60, 130), close=True), 'ffc83a', 11, .16)
+
+
+def cta_book(t):
+    q = back(clamp((t - T_('PDF') + .25) / .35)); s = t - T_('sale') + .1
+    if q > 0:
+        with at(1330, 560, 5 + 1.5 * sin(t * 2), q):
+            r.part(r.rr(-262, -345, 540, 720, 18), 'fffaf0', 10, .05); r.part(r.rr(-290, -370, 540, 720, 22), 'd8432f', 11, .12); r.part(r.rr(-290, -370, 60, 720, 20), '9c2b22', 8)
+            txt('ANIMATION', 10, -225, 66); txt('GUIDE', 10, -135, 92, 'ffd34a'); txt('PDF', 10, 300, 70)
+            with at(20, 90, 0, 1.05): r.part(r.P((-92, -110), (120, 10), (-92, 130), close=True), 'fffaf0', 11, .1)
+    if s > 0:
+        with at(1590, 800, -8, back(clamp(s / .3)) * (1 + .03 * sin(t * 6))): r.part(r.rr(-185, -120, 370, 240, 60), 'ffd34a', 11, .12); txt('SALE', 0, 12, 112, '3a1c4a'); txt('ends Jan 31', 0, 78, 54, '3a1c4a')
+
+
+def cta_sub(t):
+    q = back(clamp((t - .15) / .35)); k = t - T_('subscribe') - .25; dn = 1 - .1 * sin(pi * clamp(k / .25)); on = k > .12
+    with at(1360, 400, 0, q * dn): r.part(r.rr(-370, -95, 740, 190, 48), 'e0262e' if not on else '7d8392', 12, .14); txt('SUBSCRIBE' if not on else 'SUBSCRIBED', 0, 34, 98 if not on else 88)
+    if 0 < k - .1 < .4: p.lines(1360, 400, 420, 420 + 300 * (k - .1), 16, 10 * (1 - (k - .1) * 2.4), a=1 - (k - .1) * 2.4, ph=.1)
+
+
 def bed_back():
     r.part(r.rr(350, 520, 60, 560, 24), '7a4a30', 9, .15); r.part(r.rr(380, 850, 1160, 190, 30), 'e9e2f2', 9, .12); r.part(r.rr(405, 700, 300, 190, 80), 'f7f2ff', 9, .2)
 
