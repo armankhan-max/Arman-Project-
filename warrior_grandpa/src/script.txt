@@ -194,8 +194,8 @@ o16|narr|slow|And then, there's a shoulder next to yours.|.45
 o17|gramps|soft|Don't push.|.35
 o18|teen|soft|Just don't move.|.4
 o19|narr|excited|Then another shoulder. Nora. Then Coach Dunn. The mailman. The pie lady. The whole brass band!|.15
-o20|nora|scream|HOLD!!|.35
-o21|narr|hook|Three hundred people. One door.|.5
+o20|nora|scream|HOLD THE DOOR!!|.35
+o21|narr|hook|Three hundred people. Just one door.|.5
 o22|narr|slow|And Big Linda stops.|.7
 o23|narr|soft|One inch from the pie table.|.5
 o24|narr|dry|Nobody breathes. Gerald walks up to the pumpkin. And he bites it.|1.8
