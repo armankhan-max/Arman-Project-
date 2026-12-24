@@ -1,0 +1,107 @@
+<!DOCTYPE html>
+<html lang="en"><head><meta charset="utf-8">
+<title>Moonhead studio</title>
+<meta name="claude:search" content="Sales page for Moonhead, a skill pack that lets an AI agent turn one topic into a narrated cartoon film. New Year price through January 31.">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<meta name="description" content="Type a topic. Your AI agent makes the whole cartoon: story, voices, rooms, animation, music.">
+<script>
+/* ---------- SHOP SETTINGS: change only these lines ---------- */
+var SHOP = {
+  checkout: "",                      // your payment link, e.g. "https://yourname.gumroad.com/l/moonhead"
+  email: "",                         // your support email, shown at the bottom (optional)
+  dealPrice: 79,                     // price until the deal ends
+  fullPrice: 119,                    // price after the deal
+  dealEnds: "2027-02-01T00:00:00Z"   // end of January 31, UTC
+};
+/* ------------------------------------------------------------ */
+</script>
+<link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Dela+Gothic+One&family=Figtree:wght@400;600;800&display=swap" rel="stylesheet">
+<style>
+:root{--bg:#fbf9fe;--ink:#241540;--soft:#5b4c78;--line:#d9cfe6;--card:#efe9f7;--teal:#0f5a58;--orange:#f0783c;color-scheme:light}
+@media(prefers-color-scheme:dark){:root:not([data-theme=light]){--bg:#1b1030;--ink:#f6f1ff;--soft:#c3b5dd;--line:#43335f;--card:#2a1b47;color-scheme:dark}}
+:root[data-theme=dark]{--bg:#1b1030;--ink:#f6f1ff;--soft:#c3b5dd;--line:#43335f;--card:#2a1b47;color-scheme:dark}
+*{box-sizing:border-box}html{scroll-behavior:smooth;scroll-padding-top:76px}
+body{margin:0;background:var(--bg);color:var(--ink);font:400 18px/1.6 Figtree,system-ui,sans-serif}
+h1,h2{font-family:"Dela Gothic One",Figtree,sans-serif;font-weight:400;line-height:1.08;margin:0;text-wrap:balance}h2{font-size:clamp(30px,4.6vw,56px)}
+h3{font-size:21px;font-weight:800;line-height:1.3;margin:0 0 6px}p{margin:0 0 14px}a{color:inherit}img,video{display:block;max-width:100%}
+.in{width:min(1160px,100% - 40px);margin-inline:auto}section{padding:clamp(64px,9vw,120px) 0}
+nav{position:sticky;top:0;z-index:5;background:var(--bg);border-bottom:1px solid var(--line)}nav .in{display:flex;align-items:center;gap:26px;height:64px}
+nav b{font:400 22px "Dela Gothic One",sans-serif;margin-right:auto}nav a{text-decoration:none;font-weight:600;font-size:16px}
+.btn{display:inline-block;background:var(--orange);color:#241540;font-weight:800;text-decoration:none;border:0;border-radius:12px;padding:15px 26px;font-size:18px;font-family:inherit;cursor:pointer;text-align:center}
+.btn:hover{filter:brightness(1.08)}:focus-visible{outline:3px solid #2aa39d;outline-offset:3px}nav .btn{padding:10px 18px;font-size:16px}
+.film{position:relative;background:#140b26}.film video{width:100%;height:min(62vh,56.25vw);object-fit:cover;object-position:50% 38%}
+.snd{position:absolute;right:max(20px,calc(50% - 580px));bottom:22px;background:#fff;color:#241540}
+.lead{display:grid;grid-template-columns:1.35fr 1fr;gap:28px 64px;align-items:end;padding:44px 0 72px}.lead h1{font-size:clamp(38px,6.2vw,80px)}.lead p{font-size:20px}
+.till{font-weight:600;color:var(--soft);font-size:16px;margin:14px 0 0;font-variant-numeric:tabular-nums}
+.teal{background:var(--teal);color:#fff}.steps{display:grid;grid-template-columns:1fr 1fr;gap:56px;align-items:center;margin-top:44px}
+.paste{background:#fff;color:#241540;border-radius:16px;padding:26px 28px;font-weight:600;font-size:19px}.paste mark{background:#fbd0b4;color:inherit;border-radius:5px;padding:1px 6px}
+ol{margin:0;padding-left:26px}ol li{margin-bottom:18px;padding-left:6px}ol li::marker{font-weight:800}
+.shots{display:grid;grid-template-columns:repeat(6,1fr);gap:14px;margin-top:44px}.shots img{width:100%;height:100%;object-fit:cover;border-radius:12px;aspect-ratio:16/9}
+.shots img:nth-child(-n+2){grid-column:span 3}.shots img:nth-child(n+3){grid-column:span 2}
+.pack{display:grid;grid-template-columns:1fr 1fr;gap:0 64px;margin-top:36px}.pack div{border-top:1px solid var(--line);padding:22px 0}.pack p{color:var(--soft);margin:0}
+.need{background:var(--card)}.need .in{display:grid;grid-template-columns:1fr 1.3fr;gap:32px 64px}.need li{margin-bottom:12px}.need ul{margin:0;padding-left:22px}
+.buy{background:var(--orange);color:#241540}.buy .in{display:grid;grid-template-columns:1fr 1fr;gap:40px 64px;align-items:center}.buy img{border-radius:18px}
+.price{font:400 clamp(72px,12vw,140px)/1 "Dela Gothic One",sans-serif;margin:18px 0 10px}.buy .btn{background:#241540;color:#fff;font-size:20px;padding:18px 34px}
+.count{display:flex;gap:22px;margin:18px 0 26px;font-variant-numeric:tabular-nums}.count b{display:block;font-size:32px;line-height:1.1}.count span{font-weight:600;font-size:16px}
+details{border-top:1px solid var(--line);padding:20px 0}details:last-child{border-bottom:1px solid var(--line)}summary{font-weight:800;font-size:20px;cursor:pointer}details p{margin:12px 0 0;max-width:68ch;color:var(--soft)}
+footer{background:#241540;color:#e9e0fa;padding:56px 0;font-size:16px}footer .in{display:flex;flex-wrap:wrap;gap:16px 40px;justify-content:space-between}footer p{max-width:62ch;margin:0 0 8px}
+[hidden]{display:none!important}
+@media(max-width:820px){nav .hide{display:none}.lead,.steps,.pack,.need .in,.buy .in{grid-template-columns:minmax(0,1fr)}.lead{padding:32px 0 56px}.film video{height:auto;aspect-ratio:4/3.4}.shots{gap:10px}.shots img:nth-child(n){grid-column:span 3}.shots img:nth-child(1){grid-column:span 6}.shots img:nth-child(8){display:none}}
+@media(prefers-reduced-motion:reduce){html{scroll-behavior:auto}}
+</style></head><body>
+<nav><div class="in"><b>Moonhead</b><a class="hide" href="#how">How it works</a><a class="hide" href="#pack">What you get</a><a class="hide" href="#questions">Questions</a><a class="btn" data-buy="Get it" href="#price">Get it</a></div></nav>
+<main>
+<div class="film"><video id="v" src="img/opening.mp4" poster="img/trio.jpg" muted playsinline loop preload="auto" aria-label="The first thirty seconds of the example film"></video><button class="btn snd" id="snd" type="button">Play with sound</button></div>
+<div class="in lead"><h1>Type a topic. Get a cartoon.</h1><div><p>Moonhead is a skill pack for Claude Code and Codex. Your AI agent writes the story, acts the voices, lights the rooms and animates the people. The film above was made with it.</p><a class="btn" data-buy="Get Moonhead for $" data-price href="#price">Get Moonhead</a><p class="till" data-deal>New Year price through January 31</p></div></div>
+
+<section class="teal" id="how"><div class="in"><h2>This is all you type</h2><div class="steps"><div class="paste">Read SKILL.md in this folder and follow it.<br>Topic: <mark>What if you could hear what your dog thinks?</mark><br>Length: 1 minute.<br>Send me only the finished video.</div>
+<ol><li><h3>Open the folder in your AI agent</h3>Save it as your own private GitHub repo, or keep it on your computer. The guide shows every click.</li><li><h3>Paste, and change the topic</h3>No camera, no drawing, no microphone, no editing program.</li><li><h3>Come back to a finished MP4</h3>1080p, with voices, music and sound effects mixed. Want a change? Say which second.</li></ol></div></div></section>
+
+<section><div class="in"><h2>Eleven minutes of film, from one pack</h2><div class="shots"><img src="img/shop.jpg" alt="A boy visits his grandfather's radio repair shop"><img src="img/waiting.jpg" alt="Two friends cry with relief in a hospital waiting room"><img src="img/classroom.jpg" alt="A classroom full of raised hands" loading="lazy"><img src="img/crowd.jpg" alt="A crowd under party lights at a roller rink" loading="lazy"><img src="img/hospital.jpg" alt="Grandfather and grandson in a hospital room at night" loading="lazy"><img src="img/kitchen.jpg" alt="A birthday in a red and green kitchen" loading="lazy"><img src="img/lake.jpg" alt="A fisherman tells a tall tale on a misty lake" loading="lazy"><img src="img/pop.jpg" alt="The grandfather, close up" loading="lazy"></div></div></section>
+
+<section id="pack" style="padding-top:0"><div class="in"><h2>What you get</h2><div class="pack">
+<div><h3>The skill</h3><p>The instructions your agent follows, from the first line of the story to the final mix.</p></div>
+<div><h3>The animation engine</h3><p>Characters with real bones, planted feet, moving two-tone shadows and lip-sync to every word.</p></div>
+<div><h3>64 finished camera angles</h3><p>16 places, from a school field to a lake in the fog. Your agent can build new ones too.</p></div>
+<div><h3>17 synthetic voices</h3><p>A narrator, a grandfather, teenagers, a small kid. Describe a new voice and it makes one.</p></div>
+<div><h3>56 sounds and 12 music cues</h3><p>Free to use in published videos. The music needs a credit in your description, and the text is ready.</p></div>
+<div><h3>The whole example film</h3><p>Script, voices and the code of all 293 shots, to learn from or to borrow.</p></div>
+<div><h3>The PDF guide</h3><p>Steps for Claude Code and Codex, a page on better topics, and ten ways to save your credits.</p></div>
+<div><h3>Your language</h3><p>A prompt that translates the guide into any language. Films can be voiced in ten.</p></div></div></div></section>
+
+<section class="need"><div class="in"><h2>Check this before you buy</h2><ul><li>You need Claude Code or Codex on a paid plan. A normal ChatGPT or Claude chat cannot render a film.</li><li>It runs in the agent's cloud or on your own Linux machine with 16 GB of memory. Windows needs WSL. Macs are not tested yet.</li><li>The first run downloads about 9 GB of free voice models.</li><li>Films take hours, not seconds. Our 11½ minute film took about 15 hours with breaks. Start with one minute.</li></ul></div></section>
+
+<section class="buy" id="price"><div class="in"><div><h2><span data-deal>New Year price</span><span data-after hidden>One price, yours to keep</span></h2><div class="price">$<span data-now>79</span></div>
+<p data-deal><b>Through January 31.</b> From February 1 it costs $<span data-full>119</span>.</p>
+<div class="count" data-deal aria-label="Time left"><div><b id="d">0</b><span>days</span></div><div><b id="h">0</b><span>hours</span></div><div><b id="m">0</b><span>minutes</span></div></div>
+<a class="btn" data-buy="Buy Moonhead" href="#price">Buy Moonhead</a><p id="note" style="margin-top:16px">One payment. The pack and the PDF guide arrive as downloads.</p></div><img src="img/tree.jpg" alt="Grandfather and grandson beside a small Christmas tree"></div></section>
+
+<section id="questions"><div class="in"><h2 style="margin-bottom:36px">Questions</h2>
+<details><summary>Do I need to know how to code?</summary><p>No. You paste one paragraph and the agent runs the code. You do need to open a folder or a GitHub repo in Claude Code or Codex, and the guide walks you through that.</p></details>
+<details><summary>Can I put the films on YouTube and earn from them?</summary><p>Yes, the films are yours to publish and monetise, for yourself or for clients. YouTube has its own rules about AI and repetitive content, so read them. We can't promise views or income.</p></details>
+<details><summary>Will every film look the same?</summary><p>They share one style: round heads, ink outlines, textured rooms. Stories, characters, places and voices are yours to change.</p></details>
+<details><summary>Are there other costs?</summary><p>Only your AI plan. The voices, the 3D rooms and the render use free tools. Longer films use more of your plan, and on a small plan you may have to wait for the limit to reset.</p></details>
+<details><summary>Which languages can the voices speak?</summary><p>English, Spanish, French, German, Italian, Portuguese, Russian, Chinese, Japanese and Korean. Our example is in English.</p></details>
+<details><summary>May I share the pack?</summary><p>With the people who work on your films, in a private repo, yes. Please don't publish or resell the pack.</p></details></div></section>
+</main>
+<footer><div class="in"><div><p>Moonhead was built with AI coding tools and started from an open-source skill, credited in the pack. It is not affiliated with Anthropic or OpenAI.</p><p>Music in the clip: original.</p></div><a id="mail" hidden href="#">Contact</a></div></footer>
+<script>
+(function(){
+var $=function(q){return [].slice.call(document.querySelectorAll(q))},end=Date.parse(SHOP.dealEnds);
+function tick(){
+  var left=end-Date.now(),on=left>0,p=on?SHOP.dealPrice:SHOP.fullPrice;
+  $('[data-deal]').forEach(function(e){e.hidden=!on});$('[data-after]').forEach(function(e){e.hidden=on});
+  $('[data-now]').forEach(function(e){e.textContent=p});$('[data-full]').forEach(function(e){e.textContent=SHOP.fullPrice});
+  $('[data-buy]').forEach(function(e){e.textContent=e.dataset.buy+('price' in e.dataset?p:'')});
+  if(on){d.textContent=Math.floor(left/864e5);h.textContent=Math.floor(left/36e5)%24;m.textContent=Math.floor(left/6e4)%60}
+}
+var d=document.getElementById('d'),h=document.getElementById('h'),m=document.getElementById('m');tick();setInterval(tick,15000);
+if(/^https:\/\//.test(SHOP.checkout)){$('[data-buy]').forEach(function(e){e.href=SHOP.checkout})}
+else{var b=document.querySelector('.buy .btn');b.hidden=true;document.getElementById('note').textContent='Checkout opens soon.'}
+if(SHOP.email){var a=document.getElementById('mail');a.hidden=false;a.href='mailto:'+SHOP.email;a.textContent=SHOP.email}
+var v=document.getElementById('v'),s=document.getElementById('snd');
+if(!matchMedia('(prefers-reduced-motion:reduce)').matches){var q=v.play();if(q)q.catch(function(){})}
+s.onclick=function(){if(v.muted||v.paused){if(v.muted)v.currentTime=0;v.muted=false;v.play();s.textContent='Mute'}else{v.muted=true;s.textContent='Play with sound'}};
+})();
+</script></body></html>
