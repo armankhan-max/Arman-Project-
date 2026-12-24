@@ -84,7 +84,6 @@ f05|NARR|cold|L'ambulance. Les couloirs. Les chaises en plastique. Et cette horl
 f06|DOC|soft|Léo ? Son cœur est très fatigué. On va faire en sorte qu'il n'ait pas mal. Mais il va falloir être courageux.
 f08|NARR|tense|C'est là que tu remarques quelqu'un, sur la chaise d'à côté. C'est Mathis.
 f09|MATHIS|soft|Mon petit frère est au troisième étage. Ça fait deux ans. C'est pour ça, l'école d'infirmiers.
-f10|NARR|sad|Tu ouvres la bouche pour demander pardon. Et rien ne sort. Maintenant, tu sais exactement ce que Nora a ressenti.
 f11|MATHIS|soft|Va le voir, ton grand-père. Ne reste pas là. Va.
 ## G
 g01|NARR|tender|La chambre est bleue. Une machine compte les secondes. Et il est là, tout petit, dans ce grand lit.

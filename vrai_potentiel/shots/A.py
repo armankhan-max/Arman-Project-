@@ -26,10 +26,10 @@ def _(s):
 @shot('A11',"a07:nuit-0.35")
 def _(s): pl(s,'street_n_wide'); cp(s,(0,.5,.4,1.7),(s.dur,.5,.45,1.4)); s.prop(rain(1.,120),'screen'); s.prop(lambda c,t:c.drawRect(sk.Rect.MakeWH(1920,1080),fill('ff3030' if int(t*3.2)%2 else '3060ff',.13)),'screen'); s.sfx(.1,'wind',-6); s.sfx(.2,'dread',-10); s.grade(sat=.75)
 @shot('A12',"a07:Tes-0.15")
-def _(s): pl(s,'wait_wide'); k=act(s,'leo5','seat2',cast=mk('leo5',outfit='pj',top='7cb8ea',pants='7cb8ea'),sit=.45,yaw=0,emo='scared',pose='lap',look='down',speaker='-'); shiver(k,.8); cz(s,.44,.56,1.1,1.75,.40,.60); s.grade(sat=.7,tint=(.85,.92,1.1)); s.sfx(.2,'clock',-8)
+def _(s): pl(s,'wait_wide'); k=act(s,'leo5','seat3',cast=mk('leo5',outfit='pj',top='7cb8ea',pants='7cb8ea'),sit=.45,yaw=0,emo='scared',pose='lap',look='down',speaker='-'); shiver(k,.8); cz(s,.44,.56,1.1,1.75,.46,.60); s.grade(sat=.7,tint=(.85,.92,1.1)); s.sfx(.2,'clock',-8)
 @shot('A13',"a07:lui-0.35")
 def _(s):
-    pl(s,'wait_wide'); k=act(s,'leo5','seat2',cast=mk('leo5',outfit='pj',top='7cb8ea',pants='7cb8ea'),sit=.45,yaw=25,emo='hurt',pose='lap',speaker='-',look='papij'); p=act(s,'papij','corridor',yaw=-40,emo='worried',speaker='-'); p.walk(0,2.6,'stand_mid',turn=-45); shiver(k,.7); cz(s,.5,.52,1.2,1.35); s.grade(sat=.8,tint=(.9,.95,1.06)); s.sfx(0,'steps',-6)
+    pl(s,'wait_wide'); k=act(s,'leo5','seat3',cast=mk('leo5',outfit='pj',top='7cb8ea',pants='7cb8ea'),sit=.45,yaw=25,emo='hurt',pose='lap',speaker='-',look='papij'); p=act(s,'papij','corridor',yaw=-40,emo='worried',speaker='-'); p.walk(0,2.6,'stand_mid',turn=-45); shiver(k,.7); cz(s,.5,.52,1.2,1.35); s.grade(sat=.8,tint=(.9,.95,1.06)); s.sfx(0,'steps',-6)
 @shot('A14',"a07:tremblais-0.3")
 def _(s): k=C(s,'wait_cu','leo5','hurt','chest2',1.15,1.05,cast=mk('leo5',outfit='pj',top='7cb8ea',pants='7cb8ea'),yaw=0,speaker='-',y=1400,look='down'); shiver(k,1.2); s.grade(sat=.8,tint=(.9,.95,1.06)); s.sfx(.1,'sniff',-8)
 @shot('A15',"a07:pose-0.35")
@@ -58,12 +58,12 @@ def _(s): b=C(s,'class_board','bell','neutral','holdR',1.7,1.6,yaw=20,look=(.6,.
 def _(s):
     pl(s,'kitchen_wide'); p=act(s,'papi','seat_r',sit=.45,yaw=-35,emo='happy',pose='clasp',look='you',speaker='-'); a=act(s,'you','seat_l',sit=.45,yaw=35,emo='warm',pose='lap',look='down',speaker='-'); P2(s,1152,850,4.2,lambda c,t:cake(c,t,1.),'front'); s.prop(night(.22),'top'); cz(s,.5,.5,1.1,1.35,.5,.53); p.laugh(.6,1.8); s.sfx(.1,'match',-10)
 @shot('A24',"a12:fermes-0.35")
-def _(s): a=C(s,'kitchen_cu_l','you','gentle','lap',1.2,1.05,yaw=10,look='down',speaker='-',dy=.06); a.do('a12:fermes',emo='closed'); P2(s,1210,1235,9,lambda c,t:cake(c,t,1.),'front'); s.light(tint=(1.1,.95,.78)); s.prop(night(.3),'back')
+def _(s): a=C(s,'kitchen_cu_l','you','gentle','lap',1.2,1.05,yaw=10,look='down',speaker='-',dy=.06); a.do('a12:fermes',emo='closed'); P2(s,1210,1190,5.6,lambda c,t:tcake(c,t,1.),'front'); s.light(tint=(1.1,.95,.78)); s.prop(night(.3),'back')
 @shot('A25','a13-0.15')
 def _(s): a=C(s,'kitchen_cu_l','you','closed','clasp',.98,.88,yaw=6,dy=.04); s.light(tint=(1.12,.95,.76)); s.prop(night(.35),'back'); s.prop(motes(26,k=.6),'screen')
 @shot('A26','a14-0.2')
 def _(s):
-    a=C(s,'kitchen_cu_l','you','closed','lap',1.35,1.3,yaw=8,dy=.05,speaker='-'); T=s.T('a14:souffles'); a.do(T-.15,emo='shock',mopen=.4,mw=.4,lid=1,lean=9); a.do(T+.7,emo='closed',mopen=0,lean=0); v=K((T+.25,1),(T+.6,0)); P2(s,1210,1235,9,lambda c,t:cake(c,t,v),'front'); s.light(fn=lambda t:dict(tint=tuple(lerp(b,a_,v(t)) for a_,b in zip((1.1,.95,.78),(.42,.46,.8))))); s.prop(night(lambda t:.3+.4*(1-v(t))),'back'); s.sfx(T-.05,'blow',-2)
+    a=C(s,'kitchen_cu_l','you','closed','lap',1.35,1.3,yaw=8,dy=.05,speaker='-'); T=s.T('a14:souffles'); a.do(T-.15,emo='shock',mopen=.4,mw=.4,lid=1,lean=9); a.do(T+.7,emo='closed',mopen=0,lean=0); v=K((T+.25,1),(T+.6,0)); P2(s,1210,1190,5.6,lambda c,t:tcake(c,t,v),'front'); s.light(fn=lambda t:dict(tint=tuple(lerp(b,a_,v(t)) for a_,b in zip((1.1,.95,.78),(.42,.46,.8))))); s.prop(night(lambda t:.3+.4*(1-v(t))),'back'); s.sfx(T-.05,'blow',-2)
 @shot('A27',"a14:quelque-0.3")
 def _(s):
-    a=C(s,'kitchen_cu_l','you','closed','lap',1.35,1.12,yaw=8,dy=.05,speaker='-'); P2(s,1210,1235,9,lambda c,t:cake(c,t,0),'front'); s.light(tint=(.42,.46,.8)); s.prop(night(.7),'back'); T=s.T("a14:s'allume"); a.do(T-.1,emo='wow',look='cam'); eyes(s,a,K((T-.1,0),(T+.3,1))); s.prop(wash(K((T,0),(T+.25,.55),(T+.9,.12),(s.dur-.4,.12),(s.dur,1))),'screen'); s.sfx(T-.05,'bulb_on',-3); s.sfx(T,'rise',-6); aura(s,a,K((T,0),(T+.5,.35)),r=1.)
+    a=C(s,'kitchen_cu_l','you','closed','lap',1.35,1.12,yaw=8,dy=.05,speaker='-'); P2(s,1210,1190,5.6,lambda c,t:tcake(c,t,0),'front'); s.light(tint=(.42,.46,.8)); s.prop(night(.7),'back'); T=s.T("a14:s'allume"); a.do(T-.1,emo='wow',look='cam'); eyes(s,a,K((T-.1,0),(T+.3,1))); s.prop(wash(K((T,0),(T+.25,.55),(T+.9,.12),(s.dur-.4,.12),(s.dur,1))),'screen'); s.sfx(T-.05,'bulb_on',-3); s.sfx(T,'rise',-6); aura(s,a,K((T,0),(T+.5,.35)),r=1.)

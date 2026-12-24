@@ -409,7 +409,7 @@ def render_shot(d,path,scale=1.):
     s=Shot(d,d['f0']/FPS,d['f1']/FPS); W_,H_=int(1920*scale),int(1080*scale); surf=sk.Surface(1920,1080); small=sk.Surface(W_,H_) if scale!=1 else None
     for i in range(-10,0): # settle hair springs
         s.frame(sk.Surface(8,8).getCanvas(),0) if i%5==0 else None
-    tmp=path+'.tmp.mp4'; q=['-crf','13','-preset','faster'] if scale==1 else ['-crf','24','-preset','veryfast']
+    tmp=path+'.tmp.mp4'; q=['-vf','hqdn3d=1.5:1.5:4:4','-crf','19.5','-preset','veryfast','-tune','animation','-aq-mode','3','-maxrate','9M','-bufsize','18M','-g','96','-colorspace','bt709','-color_primaries','bt709','-color_trc','bt709'] if scale==1 else ['-crf','24','-preset','veryfast']
     pr=subprocess.Popen(['ffmpeg','-v','error','-y','-f','rawvideo','-pix_fmt','rgba','-s',f'{W_}x{H_}','-r',str(FPS),'-i','-','-c:v','libx264','-threads','1',*q,'-pix_fmt','yuv420p',tmp],stdin=subprocess.PIPE)
     for f in range(d['f0'],d['f1']):
         t=(f-d['f0'])/FPS; c=surf.getCanvas(); c.clear(sk.ColorBLACK); s.frame(c,t); finish(surf,s,f); o=surf

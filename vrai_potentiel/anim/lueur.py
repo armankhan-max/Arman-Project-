@@ -142,7 +142,7 @@ _actor0=Shot.actor
 def _actor(s,name,at=None,**k):
     if isinstance(at,str) and 'seat' in at:
         X,Y,Z=s.mark(at); a=_actor0(s,name,(X,Y,0.),**dict(k,sit=Z)); a.slot={'r1':2,'r2':1}.get(at[:2],0) if s.pname=='class_front' else 0; return a
-    if getattr(s,'pname','')=='class_front': k.setdefault('layer',1)
+    if getattr(s,'pname','')=='class_front' or (k.get('px') is not None and str(getattr(s,'pname','')).startswith(('kitchen_noon','kitchen_wide'))): k.setdefault('layer',1)
     return _actor0(s,name,at,**k)
 Shot.actor=_actor
 LOOKS['noras']=LOOKS['starnora']
@@ -330,3 +330,5 @@ def flowgold(x,y,z):
         c.restore()
     return f
 def chalk(c,act=None,h=None,ang=0): rr(c,-1.4,-9,2.8,11,1,'ffffff',1)
+def tcake(c,t,lit):
+    r=sk.Rect.MakeLTRB(-400,-6,400,120); c.drawRect(r,fill('8a4a2a')); c.drawRect(sk.Rect.MakeLTRB(-400,-6,400,3),fill('b5683a')); c.drawLine(-400,-6,400,-6,stroke(INK,1.3)); c.drawLine(-400,3,400,3,stroke(INK,.8)); cake(c,t,lit)

@@ -56,7 +56,7 @@ def _(s): pl(s,'phare_wide'); s.prop(beam(1560,400),'front'); cz(s,.54,.46,1.1,1
 def _(s): # the narrator steps into his own light
     pl(s,'phare_mid',blur=2); p=act(s,'papij',px=(1152,1330),ppm=430,yaw=0,emo='gentle',speaker='NARR'); p.do("k14:toujours",emo='happycry',tear=.4); aura(s,p,K((0,0),(1.4,1.)),r=1.9); p.tr['alpha'].v0=0; p.do(.1,alpha=1,dur=1.1); s.light(tint=(1.12,1.,.8)); fr(s,p,1.9,1.2); s.prop(motes(90,k=K((0,0),(1.5,1)),sz=1.3),'screen'); s.sfx(.1,'grow',-6)
 @shot('K27',"k14:Depuis-0.3")
-def _(s): pl(s,'wait_wide'); p=act(s,'papi','stand_mid',yaw=-55,emo='gentle',pose='reach',speaker='-'); k=act(s,'leo5','seat2',yaw=30,emo='shy',pose='lap',speaker='-',look='papi'); s.grade(sepia=.3); aura(s,k,K((0,.2),(s.dur,1.)),r=1.4); cz(s,.47,.55,1.35,1.75,.43,.58); s.prop(motes(50,k=.8),'screen'); s.sfx(.1,'clock',-12)
+def _(s): pl(s,'wait_wide'); p=act(s,'papi',(.15,2.75,0),yaw=-50,emo='gentle',pose='rest',lean=-6,speaker='-'); k=act(s,'leo5','seat3',yaw=30,emo='shy',pose='lap',speaker='-',look='papi'); s.grade(sepia=.3); aura(s,k,K((0,.2),(s.dur,1.)),r=1.4); cz(s,.47,.55,1.35,1.75,.43,.58); s.prop(motes(50,k=.8),'screen'); s.sfx(.1,'clock',-12)
 @shot('K28','k15-0.35')
 def _(s):
     pl(s,'class_front'); p=act(s,'leo10s',(0,2.6,0),yaw=0,emo='gentle',speaker='-',look=(.6,-.6)); k=act(s,'petitj',(.75,2.45,0),yaw=-30,emo='wow',speaker='-',scale=1.35,look=(-.5,1.)); pot(s,p,'papij',pose='wide',emo='happy',k=K((0,0),(1.2,1)),scale=K((0,1.3),(s.dur,1.95)),dy=.35,motes=2.4); cp(s,(0,.5,.54,1.75),(s.dur,.5,.46,1.03)); s.prop(motes(100,k=K((0,.3),(2,1)),sz=1.5),'screen'); s.sfx(.1,'boom',-4); s.sfx(.1,'grow',0); s.sfx(1.2,'sparkle',-4); s.prop(wash(K((s.dur-1.2,.0),(s.dur,1.))),'screen'); p.do(1.6,emo='happycry',look='cam')

@@ -5,7 +5,7 @@ import skia as sk
 from PIL import Image,ImageDraw
 from concurrent.futures import ProcessPoolExecutor
 def one(a):
-    n,_,t=a.partition(':'); d=S[n]; L=(d['f1']-d['f0'])/24
+    n,_,t=a.partition(':'); n=n if n in S else next(iter(S)); d=S[n]; L=(d['f1']-d['f0'])/24
     try: im=still(d,[min(float(t) if t else L*.65,L-.05)],3)[0]; return n,L,bytes(im.resize(640,360).encodeToData(sk.kJPEG,90))
     except Exception as e: return n,L,repr(e)[-110:]
 load_shots(sys.argv[1]); S={d['name']:d for d in ST.SHOTS}

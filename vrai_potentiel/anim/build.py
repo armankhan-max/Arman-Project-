@@ -70,7 +70,10 @@ def audio():
     e=np.abs(vo).max(1); hop=480; e=e[:len(e)//hop*hop].reshape(-1,hop).max(1); e=(e>.02).astype(float); k=np.ones(25)/25; e=np.convolve(e,np.ones(17),'same')>0; g=np.convolve(e.astype(float),k,'same'); g=np.repeat(g,hop); g=np.pad(g,(0,N-len(g)),'edge')[:N]
     duck=C.get('duck',-9); base=C.get('bed',-7); mu*=(10**((base+duck*g)/20))[:,None].astype('float32')
     mix=vo+fx+mu; sf.write(f'{W}/build/mix_raw.wav',mix,SR,subtype='FLOAT'); sf.write(f'{W}/build/vo_only.wav',vo,SR,subtype='FLOAT'); sf.write(f'{W}/build/fx_only.wav',fx,SR,subtype='FLOAT'); sf.write(f'{W}/build/mu_only.wav',mu,SR,subtype='FLOAT')
-    subprocess.run(['ffmpeg','-v','error','-y','-i',f'{W}/build/mix_raw.wav','-af','acompressor=threshold=-16dB:ratio=2.2:attack=8:release=160,loudnorm=I=-14:TP=-1.5:LRA=13,alimiter=limit=0.80:level=disabled','-ar','48000',f'{W}/build/mix.wav'],check=True); print('audio ok',N/SR)
+    import re as _re
+    cp='acompressor=threshold=-18dB:ratio=1.8:attack=10:release=200'
+    e=subprocess.run(['ffmpeg','-hide_banner','-nostdin','-i',f'{W}/build/mix_raw.wav','-af',cp+',ebur128=framelog=quiet','-f','null','-'],capture_output=True,text=True).stderr; I=float(_re.findall(r'I:\s+(-?[\d.]+) LUFS',e)[-1]); g=-14.3-I
+    subprocess.run(['ffmpeg','-v','error','-y','-i',f'{W}/build/mix_raw.wav','-af',f'{cp},volume={g:.2f}dB,aresample=192000,alimiter=limit=0.84:level=disabled:attack=3:release=80,aresample=48000','-ar','48000',f'{W}/build/mix.wav'],check=True); print('audio ok',N/SR,'gain',round(g,1))
 def mux(out,scale=1.):
     ds=load_shots(); open(f'{W}/build/list.txt','w').write(''.join(f"file '{SEG}/{scale}_{d['name']}.mp4'\n" for d in ds)); T=ds[-1]['f1']/FPS
     subprocess.run(['ffmpeg','-v','error','-y','-f','concat','-safe','0','-i',f'{W}/build/list.txt','-c','copy',f'{W}/build/v.mp4'],check=True)

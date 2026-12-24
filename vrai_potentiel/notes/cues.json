@@ -122,7 +122,7 @@
 "from": "d05:fredonne-0.4",
 "to": "d05:arrete+0.1",
 "offset": 0,
-"gain": 2,
+"gain": -4,
 "in": 0.3,
 "out": 0.25
 },
@@ -291,10 +291,28 @@
 {
 "name": "nora_i",
 "from": "i19:chanter",
-"to": "j01:arrete+0.05",
+"to": "i20-0.1",
 "offset": 0,
-"gain": 4,
+"gain": -2,
 "in": 0.02,
+"out": 0.5
+},
+{
+"name": "nora_i",
+"from": "i20-0.6",
+"to": "i20:Et#2-0.2",
+"offset": 2.873,
+"gain": -5,
+"in": 0.5,
+"out": 0.5
+},
+{
+"name": "nora_i",
+"from": "i20:Et#2-0.7",
+"to": "j01:arrete+0.05",
+"offset": 8.4,
+"gain": -3,
+"in": 0.5,
 "out": 0.12
 },
 {
@@ -302,16 +320,16 @@
 "from": "i19:chanter",
 "to": "j01:arrete+0.25",
 "offset": 0,
-"gain": 8,
+"gain": 0,
 "in": 0.02,
-"out": 0.2
+"out": 0.12
 },
 {
 "name": "nora_d",
 "from": "j04:puis",
 "to": "j06.end+1.4",
 "offset": 0,
-"gain": 2,
+"gain": -5,
 "in": 0.8,
 "out": 1.6
 },
@@ -327,10 +345,19 @@
 {
 "name": "nora_k",
 "from": "k02.end+0.1",
-"to": "k05-0.3",
+"to": "k03-0.05",
 "offset": 0,
-"gain": 6,
+"gain": 0,
 "in": 0.02,
+"out": 0.5
+},
+{
+"name": "nora_k",
+"from": "k03-0.6",
+"to": "k05-0.3",
+"offset": 3.212,
+"gain": -6,
+"in": 0.5,
 "out": 1.6
 },
 {
@@ -354,10 +381,19 @@
 {
 "name": "nora_k",
 "from": "k14-0.8",
-"to": "l03.end+1.7",
+"to": "l03.end+0.1",
 "offset": 0,
-"gain": 6,
+"gain": -6,
 "in": 0.8,
+"out": 0.5
+},
+{
+"name": "nora_k",
+"from": "l03.end-0.5",
+"to": "l03.end+1.9",
+"offset": 33.587,
+"gain": 2,
+"in": 0.5,
 "out": 1.6
 },
 {

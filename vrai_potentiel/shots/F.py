@@ -21,7 +21,7 @@ def _(s): pl(s,'street_n_wide'); s.cam(0,.4,.5,1.6); s.cam(0,.62,.5,1.6,dur=s.du
 @shot('F10',"f05:Les-0.2")
 def _(s): pl(s,'wait_wide'); a=act(s,'you','corridor',yaw=0,emo='scared',speaker='-'); a.walk(0,2.4,'stand_mid',run=True); cz(s,.56,.5,1.25,1.4); s.sfx(0,'steps',-2); s.grade(sat=.75,tint=(.9,.96,1.08))
 @shot('F11',"f05:chaises-0.35")
-def _(s): pl(s,'wait_wide'); a=act(s,'you','seat2',yaw=0,emo='sad',pose='knees',look='down',speaker='-'); cz(s,.44,.52,1.2,1.5,.40,.56); s.grade(sat=.7,tint=(.88,.95,1.08))
+def _(s): pl(s,'wait_wide'); a=act(s,'you','seat3',yaw=0,emo='sad',pose='knees',look='down',speaker='-'); cz(s,.44,.52,1.2,1.5,.46,.56); s.grade(sat=.7,tint=(.88,.95,1.08))
 @shot('F12',"f05:horloge-0.35")
 def _(s): pl(s,'wait_cu',blur=4); P2(s,1152,560,9.5,wclock,'front'); cz(s,.5,.44,1.15,1.3); [s.sfx(i+.02,'tick',-2) for i in range(int(s.dur)+1)]; s.grade(sat=.75,tint=(.9,.96,1.08))
 @shot('F13','f06-0.25')
@@ -32,9 +32,7 @@ def _(s): a=C(s,'wait_cu','you','hurt','rest',1.2,1.05,yaw=14,look=(.3,.4),speak
 def _(s): pl(s,'wait_wide'); a=act(s,'you','seat2',yaw=0,emo='sad',pose='knees',look='down',speaker='-'); m=act(s,'mathis','seat3',yaw=0,emo='sad',pose='knees',look='down',speaker='-'); a.do('f08:quelquun' if 0 else 'f08:cote-0.5',look='mathis',yaw=25,emo='curious'); m.do("f08:C'est#2",look='you',yaw=-25); cz(s,.47,.52,1.3,1.65); s.grade(sat=.8,tint=(.92,.97,1.05)); s.sfx(.2,'clock',-8)
 @shot('F16','f09-0.2')
 def _(s): m=C(s,'wait_cu','mathis','sad','knees',1.4,1.1,yaw=-12,look='down'); m.do("f09:deux",look=(-.3,.1),emo='tired'); m.do("f09:C'est",look='cam',emo='gentle'); s.grade(sat=.88)
-@shot('F17','f10-0.25')
-def _(s): a=C(s,'wait_cu','you','ashamed','rest',1.3,1.05,yaw=16,look=(.4,0),speaker='-'); T=s.T('f10:ouvres'); a.do(T,mopen=.3,mw=.7); a.do('f10:rien',mopen=.02,emo='hurt',look='down'); s.grade(sat=.85)
-@shot('F18',"f10:Nora-1.1")
-def _(s): n=C(s,'rink_cu_l','nora','hurt','holdR',1.05,.95,hold=mic,yaw=0,speaker='-',look='down'); s.grade(sat=.5); s.prop(night(.35),'back')
+
+
 @shot('F19','f11-0.2')
 def _(s): m,a=D(s,'wait_cu','mathis','you','gentle','hurt','reach','rest',m=1.75,m1=1.6); m.do("f11:Ne",emo='determined'); m.do('f11:Va#2',emo='gentle',pose='pushR'); a.do('f11:Va#2',emo='determined',yaw=40); s.sfx("f11:Va#2",'cloth',-6)

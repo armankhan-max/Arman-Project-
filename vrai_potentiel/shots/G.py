@@ -25,10 +25,10 @@ def _(s): a=LCU(s,'ashamed',1.3,1.2,speaker='-'); a.do(.2,look='down')
 def _(s): pl(s,'shop_cu_bench',blur=5); P2(s,1290,1010,4.3,lambda c,t:boat(c,t),'back'); p=act(s,'popmid',px=(660,1560),ppm=560,yaw=38,emo='proud',pose='work',speaker='-'); p.hold(0,'R',PR.screwdriver); cz(s,.47,.5,1.1,1.25); s.grade(sepia=.24); s.sfx(.3,'ratchet',-8); s.prop(motes(40,k=.6),'screen')
 @shot('G09',"g06:Il-0.25")
 def _(s):
-    pl(s,'phare_far'); P2(s,lambda t:700+55*t,lambda t:960+9*math.sin(t*1.6),2.0,lambda c,t:(c.rotate(3*math.sin(t*1.3)),c.save(),c.clipRect(sk.Rect.MakeLTRB(-300,-300,300,6)),boat(c,t),c.restore()),'front'); cz(s,.42,.62,1.25,1.4); s.sfx(0,'waves',-6); s.sfx(.8,'gull',-12)
+    pl(s,'phare_far'); P2(s,lambda t:700+55*t,lambda t:1085+9*math.sin(t*1.6),2.0,lambda c,t:(c.rotate(3*math.sin(t*1.3)),c.save(),c.clipRect(sk.Rect.MakeLTRB(-300,-300,300,6)),boat(c,t),c.restore()),'front'); cz(s,.42,.62,1.25,1.4); s.sfx(0,'waves',-6); s.sfx(.8,'gull',-12)
 @shot('G10',"g06:vendu-0.35")
 def _(s):
-    pl(s,'shop_cu_bench',blur=5); T=.55; p=act(s,'popmid',px=(700,1560),ppm=560,yaw=30,emo='gentle',pose='pockets',look=(.6,.2),speaker='-'); k=act(s,'leo5',px=(330,1500),ppm=560,yaw=40,emo='shy',look='popmid',speaker='-'); P2(s,lambda t:1400+900*smooth((t-.3)/2.2),1010,4.3,lambda c,t:boat(c,t),'back'); p.do('g06:semaine',look='leo5',yaw=-30,emo='warm'); cz(s,.42,.5,1.15,1.25); s.grade(sepia=.24); s.sfx(.3,'drag',-4)
+    pl(s,'shop_cu_bench',blur=5); T=.55; p=act(s,'popmid',px=(700,1560),ppm=560,yaw=30,emo='gentle',pose='pockets',look=(.6,.2),speaker='-'); k=act(s,'leo5',px=(300,1330),ppm=560,yaw=40,emo='shy',look='popmid',speaker='-'); P2(s,lambda t:1400+900*smooth((t-.3)/2.2),1010,4.3,lambda c,t:boat(c,t),'back'); p.do('g06:semaine',look='leo5',yaw=-30,emo='warm'); cz(s,.42,.5,1.15,1.25); s.grade(sepia=.24); s.sfx(.3,'drag',-4)
 @shot('G11','g07-0.3')
 def _(s): a=LCU(s,'cry',1.3,.98,look='down'); a.do("g07:Tu",look=(-.4,.1)); a.do("g07:cause",look='down',emo='cry'); a.sob('g07:cause',s.dur,.9); s.sfx(.1,'sniff',-6)
 @shot('G12','g08-0.4')
@@ -50,7 +50,7 @@ def _(s): p=PCU(s,'gentle',1.4,1.2); aura(s,p,.6,r=1.2); p.do('g11:cuisine',emo=
 @shot('G18',"g11:trois-0.35")
 def _(s): pl(s,'kitchen_wide'); p=act(s,'papij',(1.55,1.55,0),yaw=-35,emo='gentle',pose='rest',speaker='-',R=(16,-26,8,'grip',0),cast=LOOKS['papi']); k=act(s,'leo5',(.98,1.5,0),yaw=20,emo='shy',speaker='-',cast=mk('leo5',leg=26,torso=46,sw=20,ww=21),look='papij'); shiver(k,.5); cz(s,.63,.55,1.45,1.75); s.grade(sepia=.12); aura(s,k,.4,r=1.1); s.sfx(.1,'clock',-10); s.sfx(.2,'door',-10)
 @shot('G19',"g11:Et-0.35")
-def _(s): pl(s,'kitchen_cu_r',blur=4); p=act(s,'papi',px=(830,1560),ppm=560,yaw=35,emo='gentle',pose='reach',lean=16,speaker='-'); k=act(s,'leo5',px=(1420,1500),ppm=560,yaw=-25,emo='shy',speaker='-',look='papi'); k.do(.8,emo='warm'); p.hold(0,'R',lambda c,*a:sock(c,1.1,'e2557a')); cz(s,.49,.56,1.2,1.35); s.grade(sepia=.12); s.sfx(.4,'cloth',-8)
+def _(s): pl(s,'kitchen_cu_r',blur=4); p=act(s,'papi',px=(830,1560),ppm=560,yaw=35,emo='gentle',pose='reach',lean=16,speaker='-'); k=act(s,'leo5',px=(1330,1330),ppm=560,yaw=-25,emo='shy',speaker='-',look='papi'); k.do(.8,emo='warm'); p.hold(0,'R',lambda c,*a:sock(c,1.1,'e2557a')); cz(s,.49,.56,1.2,1.35); s.grade(sepia=.12); s.sfx(.4,'cloth',-8)
 @shot('G20','g12-0.3')
 def _(s): a=LCU(s,'cry',1.3,1.1,speaker='-'); a.do(.2,emo='happycry',tear=1,smile=.1,low=.3); s.sfx(.2,'sniff',-8)
 @shot('G21',"g12:De-0.3")
@@ -73,7 +73,7 @@ def _(s): p=PCU(s,'gentle',1.25,1.0); p.do("g16:Va",emo='determined',look='cam',
 @shot('G29','g17-0.3')
 def _(s): hands(s,lambda t:0,z0=1.15,z1=1.35); s.sfx(.3,'cloth',-8); s.sfx(1.,'monitor',-10)
 @shot('G30',"g17:petit-0.35")
-def _(s): pl(s,'bedroom_wide'); p=act(s,'papi','stand',yaw=-50,emo='gentle',pose='reach',speaker='-',cast=LOOKS['popmid'] if 0 else LOOKS['papi']); k=act(s,'leo5','seat_bed',yaw=25,emo='shy',pose='reachL',speaker='-',look='papi'); k.do(1.5,emo='sleepclosed'); cz(s,.46,.5,1.25,1.5); s.prop(night(.3),'back'); s.grade(sepia=.15); [s.sfx(s.T('g17:trois')+.35*i,'heart',-6) for i in range(3)]
+def _(s): pl(s,'bedroom_wide'); p=act(s,'papi','stand',yaw=-50,emo='gentle',pose='clasp',speaker='-',cast=LOOKS['popmid'] if 0 else LOOKS['papi']); k=act(s,'leo5','seat_bed',yaw=25,emo='shy',pose='reachL',speaker='-',look='papi'); k.do(1.5,emo='sleepclosed'); cz(s,.46,.5,1.25,1.5); s.prop(night(.3),'back'); s.grade(sepia=.15); [s.sfx(s.T('g17:trois')+.35*i,'heart',-6) for i in range(3)]
 @shot('G31',"g17:Ca-0.3")
 def _(s): p=PCU(s,'gentle',1.2,1.0,speaker='-'); p.do('g17:je',emo='warm',look='cam'); p.nod('g17:je',1,5)
 P1=lambda T:(lambda t:math.exp(-((t-T)/.22)**2))

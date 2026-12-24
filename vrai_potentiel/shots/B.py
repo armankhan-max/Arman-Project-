@@ -8,10 +8,10 @@ def _(s): a=C(s,'street_wide','you','wow',m=1.15,m1=1.0,blur=9,yaw=5,speaker='-'
 def _(s):
     pl(s,'street_wide'); a=act(s,'you','you',yaw=175,emo='wow',speaker='-',layer=1); A=ppl(s,['walk2','walk3','walk4','pop'],101,yaw=lambda i:(70,-60,-40,20)[i]); G=['starnora','chef','boulang','infirmier']; [pot(s,q,G[i],pose=['up','highR','cheer','wide'][i],emo='happy',k=K((.15*i,0),(.15*i+.7,1)),scale=2.5,seed=i,motes=.6) for i,q in enumerate(A)]; A[0].walk(0,s.dur+2,'walk3'); A[1].walk(0,s.dur+2,'walk1'); cp(s,(0,.40,.56,1.75),(s.dur,.5,.44,1.04)); s.sfx(0,'boom',-4); s.sfx(.2,'rise',-8); s.prop(motes(50),'screen')
 @shot('B04','b03-0.25')
-def _(s): a=C(s,'shop_cu_bench','boulang','angry','holdR',1.6,1.5,yaw=-15,hold=bread,speaker='-',look=(-.6,.1)); a.do('b03:humeur',emo='disgust',look='cam'); s.sfx(.2,'doorbell',-8)
+def _(s): a=C(s,'cafe_cu_dot','boulang','angry','holdR',1.6,1.5,yaw=-15,hold=bread,speaker='-',look=(-.6,.1)); a.do('b03:humeur',emo='disgust',look='cam'); s.sfx(.2,'doorbell',-8)
 @shot('B05',"b03:Championne-0.25")
 def _(s):
-    a=C(s,'shop_cu_bench','boulang','angry','crossed',2.0,1.85,yaw=0,speaker='-',dy=-.05); pot(s,a,'boulang',pose='run',emo='yell',k=K((0,0),(.25,1)),scale=1.7,dx=.05,dy=.3,hold=glove,anim=lambda q,t:(q['handR'].__setitem__(2,10+30*max(0,math.sin(t*9))),q['handL'].__setitem__(2,10+30*max(0,-math.sin(t*9))),q['handR'].__setitem__(1,4),q['handL'].__setitem__(1,4),q.__setitem__('twist',14*math.sin(t*9)))); s.sfx(.3,'kick',-6); s.sfx(.75,'kick',-6); s.sfx(1.2,'ding',-6); s.shake(.35,8,.3)
+    a=C(s,'cafe_cu_dot','boulang','angry','crossed',2.0,1.85,yaw=0,speaker='-',dy=-.05); pot(s,a,'boulang',pose='run',emo='yell',k=K((0,0),(.25,1)),scale=1.7,dx=.05,dy=.3,hold=glove,anim=lambda q,t:(q['handR'].__setitem__(2,10+30*max(0,math.sin(t*9))),q['handL'].__setitem__(2,10+30*max(0,-math.sin(t*9))),q['handR'].__setitem__(1,4),q['handL'].__setitem__(1,4),q.__setitem__('twist',14*math.sin(t*9)))); s.sfx(.3,'kick',-6); s.sfx(.75,'kick',-6); s.sfx(1.2,'ding',-6); s.shake(.35,8,.3)
 @shot('B06',"b03:Le-0.2")
 def _(s):
     pl(s,'street_wide'); a=act(s,'facteur','walk2',yaw=80,emo='neutral',pose='holdR',speaker='-'); a.hold(0,'R',dossier); a.walk(0,s.T('b03:cogne'),'pop',turn=150); T=s.T('b03:cogne')+.05; a.do(T,lean=-12,emo='shock',dur=.1); a.do(T+.35,lean=0,emo='ashamed',yaw=10,pose='scratch'); cz(s,.54,.54,1.7,1.9); s.sfx(T-.05,'clunk',-1); s.shake(T,12,.3); s.sfx(0,'steps',-10)

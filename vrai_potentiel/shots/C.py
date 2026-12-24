@@ -55,6 +55,6 @@ def _(s):
 @shot('C25','c15-0.3')
 def _(s): pl(s,'rink_wide'); m=act(s,'mathis','chase',yaw=10,emo='ashamed',speaker='-',look='down'); a=act(s,'you','nora',yaw=-40,emo='worried',speaker='-',look='mathis'); cz(s,.46,.52,1.25,1.45); s.prop(night(.45),'back'); s.grade(sat=.5); s.sfx(.1,'wind',-8)
 @shot('C26','c16-0.3')
-def _(s): m=C(s,'bedroom_cu','mathis','gentle','holdboth',1.6,1.4,yaw=-14,hold=dossier,look='down',speaker='-'); m.do("c16:envoye",emo='happy',look='up',pose='chest2'); flame(s,m,.9,r=.16,dy=-.6); s.grade(sepia=.12); s.sfx(.2,'paper',-4)
+def _(s): m=C(s,'bedroom_cu','mathis','gentle','holdboth',1.6,1.4,yaw=-14,hold=dossier,look='down',speaker='-'); m.do("c16:envoye",emo='happy',look='up',pose='chest2'); flame(s,m,.9,r=.14,dy=-.47); s.grade(sepia=.12); s.sfx(.2,'paper',-4)
 @shot('C27','c17-0.3')
 def _(s): m=C(s,'bedroom_cu','mathis','sad','holdboth',1.6,1.35,yaw=10,hold=dossier,look='down',speaker='-'); T=s.T('c17:retire'); m.do(T,emo='closed',pose='holdlow'); s.prop(night(.5),'back'); s.light(tint=(.6,.65,.95)); s.sfx(T,'paper',0); s.fade(s.dur-.45,s.dur,0,1)

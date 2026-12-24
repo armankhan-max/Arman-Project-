@@ -1,7 +1,7 @@
 from lueur import *
 @shot('O01',0.0)
 def _(s):
-    pl(s,'cafe_counter'); a=act(s,'odette','dot',yaw=-12,emo='tired',pose='holdR',speaker='-'); a.hold(0,'R',fries); a.do('o01:Odette-0.2',emo='gentle',look='you'); b=act(s,'crs','you',cast=crowd_look(5),yaw=160,emo='neutral',layer=1,speaker='-'); b.do(.6,R=(-2,-8,34,'open',0)); cz(s,.47,.46,1.12,1.42); s.fade(0,.9,1,0); s.sfx(.2,'sizzle',-10); s.sfx(1.2,'chatter',-16)
+    pl(s,'cafe_counter'); a=act(s,'odette','dot',yaw=-12,emo='tired',pose='holdR',speaker='-'); a.hold(0,'R',fries); a.do('o01:Odette-0.2',emo='gentle',look='crs'); b=act(s,'crs','you',cast=crowd_look(5),yaw=160,emo='neutral',layer=1,speaker='-'); b.do(.6,R=(-2,-8,34,'open',0)); cz(s,.47,.46,1.12,1.42); s.fade(0,.9,1,0); s.sfx(.2,'sizzle',-10); s.sfx(1.2,'chatter',-16)
 @shot('O02',"o01:trente-0.35")
 def _(s): a=C(s,'cafe_cu_dot','odette','tired','wipe',1.5,1.25,yaw=8,speaker='-'); a.do('o01:cantine-0.2',pose='holdlow',emo='sad',look='down'); s.sfx(.1,'sniff',-14)
 @shot('O03','o02-0.15')
