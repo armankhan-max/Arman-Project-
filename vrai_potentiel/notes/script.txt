@@ -1,0 +1,164 @@
+## O
+o01|NARR|tense|Regarde cette femme. Elle s'appelle Odette. Ça fait trente et un ans qu'elle sert des frites, à la cantine de ton lycée.
+o02|NARR|epic|Maintenant, regarde derrière elle.
+o03|NARR|epic|Tu la vois ? Cette silhouette de lumière, immense, avec une baguette à la main ? C'est Odette, aussi. C'est la cheffe d'orchestre qu'elle aurait pu devenir.
+o04|NARR|tense|Tout le monde en a une. La boulangère. Le facteur. La fille du dernier rang. Une lumière dorée, qui montre tout ce qu'ils portent en eux.
+o05|NARR|soft|Personne ne la voit. Personne. Sauf toi.
+o06|NARR|sad|Au début, tu croiras que c'est un cadeau. Ensuite, tu briseras quelqu'un avec. Et un soir, dans une chambre d'hôpital, tu supplieras le ciel de te le reprendre.
+o07|NARR|epic|Alors. Et si tu pouvais voir le vrai potentiel des gens ?
+o08|NARR|soft|Reste avec moi jusqu'au bout. Parce qu'il y a une lumière que tu ne verras pas. Et c'est la plus importante de toutes.
+## A
+a01|NARR|neutral|Tu t'appelles Léo. Tu as dix-sept ans, des notes moyennes, une taille moyenne, et un vrai talent pour passer inaperçu.
+a03|NARR|warm|Tu vis avec ton grand-père. Papi Jo. Il a soixante-dix-huit ans, il cherche ses lunettes douze fois par jour, et la plupart du temps, elles sont sur son nez.
+a04|PAPI|fun|Qui a encore volé mes lunettes ?
+a05|LEO|dry|Tu les portes, Papi.
+a06|PAPI|fun|Ah. Il est malin, ce voleur.
+a07|NARR|sad|Il t'élève depuis que tu as cinq ans. Depuis la nuit de l'accident. Tes parents ne sont pas rentrés. C'est lui qui est venu te chercher à l'hôpital. Et comme tu tremblais, il a posé sa veste orange sur tes épaules.
+a08|NARR|tender|Elle te tombait jusqu'aux pieds. Tu ne l'as plus jamais quittée. Tu as juste grandi dedans.
+a09|NARR|neutral|Au lycée, c'est plus simple. Personne n'attend rien de toi. Surtout pas Monsieur Bellier.
+a10|BELL|cold|Encore au fond de la classe, Léo. Vous n'irez pas bien loin, vous savez.
+a11|NARR|sad|Il ne l'a même pas dit méchamment. C'était ça, le pire. Il l'a dit comme on annonce la météo.
+a12|NARR|soft|Alors le soir de ton anniversaire, devant le gâteau un peu brûlé de Papi Jo, tu fermes les yeux. Et tu fais un vœu.
+a13|LEO|whisper|Je voudrais voir ce que les gens valent vraiment.
+a14|NARR|tense|Tu souffles. Les bougies s'éteignent. Et quelque part, quelque chose s'allume.
+## B
+b01|NARR|tense|Le lendemain matin, tu sors dans la rue. Et tu t'arrêtes net.
+b02|NARR|epic|Derrière chaque passant, il y a un géant de lumière.
+b03|NARR|fun|La boulangère, toujours de mauvaise humeur ? Championne du monde de boxe. Le facteur, qui se cogne dans toutes les portes ? Danseur étoile.
+b04|NARR|sad|Et l'homme qui dort devant la gare, celui que tout le monde enjambe ? Derrière lui, tu vois des ponts, des tours, une ville entière. Il aurait pu être architecte.
+b09|NARR|epic|La lumière ne montre pas ce que les gens vont devenir. Elle montre ce qu'ils pourraient devenir. Entre les deux, il y a toute une vie.
+b11|NARR|neutral|Un midi, à la cantine, tu oses poser la question. Odette, vous n'avez jamais voulu faire de la musique ?
+b12|ODETTE|sad|La musique ? Oh, mon petit. J'y pensais tous les jours, à ton âge. Mais c'est trop tard, maintenant.
+b13|NARR|sad|Trop tard. Et juste après ces deux mots, tu vois sa lumière baisser. D'un seul coup.
+b14|NARR|tense|Tu aurais dû comprendre, ce jour-là. Ce ne sont pas les années qui éteignent les gens. Ce sont les phrases.
+## C
+c01|NARR|sarc|Quelqu'un de sage aurait gardé ce secret pour lui. Mais toi, tu as dix-sept ans.
+c03|NARR|fun|Tu dis à ton voisin de table ce que tu vois derrière lui. Le lendemain, ils sont trois à t'attendre. La semaine d'après, ils sont quarante.
+c04|LINA|fun|Et moi, Léo ? Dis-moi ! Moi, je serai quoi ?
+c05|NARR|warm|Pour la première fois de ta vie, les gens connaissent ton prénom. On rit à tes blagues. Même aux mauvaises. Surtout aux mauvaises.
+c06|NARR|tense|Et puis un vendredi soir, à la fête du lycée, la musique s'arrête. Et la foule s'ouvre en deux. C'est Mathis.
+c07|NARR|cold|Mathis, c'est le roi du lycée. Beau, bruyant, et cruel quand il s'ennuie. Pendant trois ans, il t'a appelé le fantôme.
+c08|MATHIS|angry|Alors, le fantôme ? Vas-y, dis-leur ! Je serai champion du monde, c'est ça ?
+c09|NARR|tender|Tu regardes derrière lui. Et tu vois un homme en blouse blanche, assis au bord d'un lit. Il tient la main d'un malade. C'est un infirmier. Et c'est la plus belle lumière de toute la salle.
+c11|NARR|cold|Mais tout le monde te regarde. Et tu te souviens de chaque fois où il t'a appelé le fantôme. Alors, tu souris.
+c12|LEO|cold|Champion ? Non. Toi, Mathis, tu changeras des draps à l'hôpital. Toute ta vie.
+c13|NARR|sarc|La salle explose de rire. Et tu trouves ça délicieux. Pendant à peu près quatre secondes.
+c14|NARR|sad|Parce que Mathis, lui, ne rit pas. Il est devenu tout pâle. Et derrière lui, l'homme en blouse blanche lâche la main qu'il tenait. Et il s'éteint.
+c15|NARR|whisper|Complètement.
+c16|NARR|sad|Tu ne pouvais pas le savoir. Ce matin-là, en cachette, Mathis avait envoyé son dossier pour l'école d'infirmiers.
+c17|NARR|cold|Le lendemain, il l'a retiré.
+## D
+d01|NARR|tender|Et puis, il y a Nora.
+d02|NARR|soft|Nora, c'est la fille du dernier rang. Elle parle si peu que parfois, Monsieur Bellier la note absente.
+d03|NARR|epic|Mais sa lumière à elle, elle ne tient pas dans la classe. Elle traverse le plafond.
+d04|NARR|epic|C'est une femme, sur une scène. Devant elle, cent mille personnes. Elle chante. Et cent mille personnes pleurent.
+d05|NARR|soft|Un soir, tu la trouves sur les gradins du stade. Elle fredonne, toute seule, tout bas. Quand elle te voit, elle s'arrête.
+d06|NORA|small|Tu n'as rien entendu. D'accord ?
+d07|LEO|soft|C'était beau.
+d08|NORA|sad|Arrête. À la maison, quand je chante, mon père monte le son de la télé.
+d10|NARR|tense|Alors tu cherches comment l'aider. Mais tu ne lui dis rien, à elle. Tu en parles à un copain. Qui en parle à tout le monde.
+d11|NARR|tense|Et le samedi, à la fête, quelqu'un pousse Nora au milieu de la piste, et lui met un micro dans la main.
+d12|LINA|fun|Allez, Nora ! Chante ! Il paraît que tu es une star !
+d13|NARR|tense|Elle te cherche des yeux. Elle comprend que ça vient de toi. Elle ouvre la bouche. Et rien ne sort.
+d14|NARR|cold|Un rire. Puis deux. Puis toute la salle.
+d15|NORA|cry|C'était la seule chose qui était à moi, Léo.
+d16|NARR|sad|Elle s'enfuit. Et sa lumière, cette lumière qui traversait les plafonds, tient maintenant dans le creux d'une main.
+d17|NARR|whisper|Et puis, plus rien.
+## E
+e01|NARR|sad|Cette nuit-là, tu rentres chez toi. Tu fermes la porte de la salle de bain. Et tu fais enfin la seule chose que tu évites depuis le début.
+e02|NARR|tense|Tu te regardes dans le miroir.
+e03|NARR|whisper|Derrière toi, il n'y a rien.
+e04|NARR|sad|Pas une lueur. Pas une étincelle. Tu fermes les yeux, tu les rouvres. Rien.
+e05|LEO|cry|Allez. S'il te plaît. Il doit bien y avoir quelque chose.
+e06|NARR|sad|La boulangère a une lumière. L'homme de la gare a une lumière. Et toi, qui les vois toutes, tu es le seul être humain sur Terre qui n'en a pas.
+e07|NARR|cold|Monsieur Bellier avait raison.
+e08|PAPI|tender|Léo ? Tu ne dors pas, mon grand ?
+e09|LEO|cry|C'est rien, Papi. Va te coucher.
+e10|NARR|sad|Tu n'ouvres pas la porte. Si tu l'avais ouverte, tu aurais vu que sa lumière, à lui, tremblait.
+## F
+f01|NARR|soft|Il y a une chose que tu refuses de t'avouer. Tu as regardé toute la ville. Mais lui, tu ne l'as jamais regardé.
+f02|NARR|sad|Tu avais trop peur. Peur de voir tout ce qu'il aurait pu être, sans toi.
+f03|NARR|tense|Le mardi suivant, tu rentres du lycée. Il y a deux bols sur la table. La soupe est encore chaude. Et Papi Jo est par terre.
+f04|LEO|panic|Papi ? Papi ! Papi, réponds-moi !
+f05|NARR|cold|L'ambulance. Les couloirs. Les chaises en plastique. Et cette horloge, qui fait semblant d'avancer.
+f06|DOC|soft|Léo ? Son cœur est très fatigué. On va faire en sorte qu'il n'ait pas mal. Mais il va falloir être courageux.
+f08|NARR|tense|C'est là que tu remarques quelqu'un, sur la chaise d'à côté. C'est Mathis.
+f09|MATHIS|soft|Mon petit frère est au troisième étage. Ça fait deux ans. C'est pour ça, l'école d'infirmiers.
+f10|NARR|sad|Tu ouvres la bouche pour demander pardon. Et rien ne sort. Maintenant, tu sais exactement ce que Nora a ressenti.
+f11|MATHIS|soft|Va le voir, ton grand-père. Ne reste pas là. Va.
+## G
+g01|NARR|tender|La chambre est bleue. Une machine compte les secondes. Et il est là, tout petit, dans ce grand lit.
+g02|PAPI|soft|Ah, te voilà. Dis-moi, mon grand. Tu n'as pas vu mes lunettes ?
+g03|LEO|cry|Elles sont sur ton nez, Papi.
+g04|PAPI|soft|Toujours aussi malin, ce voleur.
+g05|NARR|epic|Alors tu prends une grande respiration. Et pour la première fois de ta vie, tu regardes derrière lui.
+g06|NARR|sad|Tu sais déjà ce que tu vas trouver. Papi Jo avait construit un bateau. Vingt ans de dimanches, dans son atelier. Il devait faire le tour du monde. Il l'a vendu la semaine où tu es arrivé.
+g07|LEO|cry|C'est ma faute. Tu aurais pu voir le monde entier. Et tu es resté dans une cuisine, à cause de moi.
+g08|PAPI|tender|Regarde mieux.
+g09|NARR|epic|Alors tu regardes mieux. Et derrière lui, il n'y a pas de bateau. Il n'y a pas d'océan.
+g10|NARR|tender|Il y a un vieil homme, qui tient la main d'un petit garçon. Un petit garçon perdu dans une veste orange.
+g11|PAPI|tender|Le monde entier, mon grand, il est entré dans ma cuisine à trois heures du matin. Il avait cinq ans. Et il avait froid aux pieds.
+g12|NARR|epic|Il n'a pas raté sa vie. De toute la ville, il est le seul à être devenu exactement aussi grand que sa lumière.
+g13|LEO|cry|Papi, moi, je n'en ai pas. J'ai regardé. Derrière moi, il n'y a rien.
+g14|PAPI|tender|Tu te souviens du phare, au bord de la mer ?
+g15|PAPI|tender|Un phare, Léo, ça ne voit jamais sa propre lumière. Jamais. Il se croit tout seul, dans le noir. Il voit seulement les bateaux qui rentrent.
+g16|PAPI|soft|Alors arrête de te chercher. Va rallumer les autres.
+g17|NARR|sad|Il prend ta main. Quand tu étais petit, il la serrait trois fois, pour t'endormir. Toujours trois. Ça voulait dire, je suis là.
+g18|NARR|whisper|Une fois.
+g19|NARR|whisper|Deux fois.
+g20|NARR|cry|Tu attends la troisième.
+g21|NARR|cry|Sa lumière ne s'est pas éteinte. Je veux que tu le saches. Elle est juste passée, de sa main, à la tienne.
+## H
+h01|NARR|sad|Après, la maison est devenue très grande.
+h03|NARR|cry|Tu retrouves une paire de ses lunettes dans le frigo. Et tu ris. Et puis, tu ne ris plus du tout.
+h04|NARR|soft|Pendant neuf jours, tu ne sors pas. Le dixième, dans la poche intérieure de la veste orange, celle que tu n'ouvres jamais, tu trouves une photo.
+h05|NARR|tender|C'est toi, à cinq ans, avec lui. Et derrière vous, il y a le phare. Allumé en plein jour.
+h06|NARR|epic|Alors tu remets la veste. Tu ouvres la porte. Et tu sors.
+## I
+i01|NARR|soft|Tu commences par Mathis.
+i02|LEO|sad|Je t'ai menti, devant tout le monde. Ce que j'ai vu derrière toi, c'était la plus belle lumière de la salle. Tu tenais la main de quelqu'un. Et cette personne n'avait plus peur.
+i03|NARR|tender|Mathis ne répond pas. Il regarde ses mains. Longtemps. Comme s'il les voyait pour la première fois.
+i04|MATHIS|cry|Mon frère, il dit toujours ça. Que quand je suis là, il a moins peur.
+i05|NARR|epic|Et derrière lui, tout au fond du noir, une étincelle.
+i06|NARR|warm|Ensuite, Odette. Tu poses sur son comptoir une vieille baguette d'orchestre, trouvée au marché.
+i07|ODETTE|cry|Mais enfin, j'ai cinquante-huit ans, mon petit.
+i08|LEO|tender|Dans dix ans, vous en aurez soixante-huit. Avec, ou sans la musique.
+i09|NARR|tender|Elle rit. Elle s'essuie les yeux avec son tablier. Et ce soir-là, dans la cantine vide, trente et un ans de silence se mettent à danser.
+i10|NARR|sad|Et puis, il reste Nora.
+i12|NORA|cold|Qu'est-ce que tu veux, encore ?
+i13|LEO|sad|Te demander pardon. Ce que j'ai vu en toi, je l'ai raconté à tout le monde. Sauf à toi.
+i14|LEO|tender|La première fois que je t'ai vraiment vue, Nora, j'ai dû lever la tête. Tellement c'était grand.
+i15|NORA|cry|Et maintenant ? Tu vois quoi, maintenant ?
+i16|NARR|tense|Tu regardes. Et il n'y a rien. C'est tout noir. Tu pourrais mentir.
+i17|LEO|tender|Maintenant, je ne vois rien. Mais je reste.
+i18|NARR|tender|Et tu t'assois à côté d'elle. Tu ne dis plus un mot. Une minute. Dix minutes. Une heure.
+i19|NARR|whisper|Et dans le noir, tout bas, elle se met à chanter.
+i20|NARR|epic|Pas pour cent mille personnes. Pour une seule. Et sa lumière remonte. Elle dépasse les gradins. Et pendant une seconde, on y voit comme en plein jour.
+## J
+j01|NARR|tense|Et c'est là que tout s'arrête.
+j02|NARR|sad|D'un coup, la lumière disparaît. Pas seulement la sienne. Toutes. Il ne reste que des gens ordinaires, sous un ciel ordinaire.
+j03|LEO|panic|Non. Non, non, non. Pas maintenant.
+j04|NARR|soft|Et puis, tu regardes Nora. Elle a les yeux fermés, le nez tout rouge à cause du froid. Et elle chante.
+j05|NARR|epic|Et tu te rends compte que tu n'as plus besoin de la voir. Tu sais qu'elle est là.
+j06|NARR|tender|C'était ça, le vrai pouvoir. Ce n'était pas de voir la lumière. C'était d'y croire, quand plus personne ne la voit.
+## K
+k01|NARR|soft|Dix ans plus tard.
+k02|NARR|epic|Une scène immense. Une femme aux cheveux rouges s'avance vers le micro. Et devant elle, cent mille personnes retiennent leur souffle.
+k03|NARR|tender|À l'hôpital, au troisième étage, un infirmier s'assoit au bord d'un lit. Il prend la main d'un enfant. Et l'enfant n'a plus peur.
+k04|NARR|fun|Dans une petite salle des fêtes, une dame de soixante-huit ans lève sa baguette. Les trompettes jouent complètement faux. C'est magnifique.
+k05|NARR|soft|Et toi ?
+k06|NARR|warm|Toi, tu n'es pas devenu célèbre. Tu es dans une salle de classe. La même. Sauf que maintenant, tu es de l'autre côté du bureau.
+k07|NARR|soft|Ce matin, il y a un petit nouveau, au dernier rang. Il ne lève même pas les yeux.
+k08|KID|sad|Laissez tomber, monsieur. Moi, je ne vaux rien.
+k09|NARR|tender|Tu t'approches de lui. Tu enlèves ta vieille veste orange. Et tu la poses sur ses épaules. Elle lui tombe jusqu'aux pieds.
+k10|PROF|tender|On m'a dit la même chose, un jour. Ici même. Et tu sais quoi ? Ils se trompaient.
+k11|NARR|tense|Alors l'enfant lève la tête. Et ses yeux s'agrandissent. Ce n'est pas toi qu'il regarde. Il regarde derrière toi.
+k12|KID|whisper|Monsieur, c'est quoi, cette lumière ?
+k13|NARR|epic|Tu te retournes. Et bien sûr, tu ne vois rien. Un phare ne voit jamais sa propre lumière.
+k14|NARR|cry|Mais moi, je la vois. Je l'ai toujours vue. Depuis cette nuit-là, à trois heures du matin, quand tu avais cinq ans, et froid aux pieds.
+k15|PAPI|tender|Elle est immense, mon grand.
+## L
+l01|NARR|soft|Et toi, qui m'écoutes. Il y a quelqu'un, tout près de toi, dont la lumière est en train de baisser. Tu sais très bien de qui je parle.
+l02|NARR|tender|Tu n'as pas besoin d'un pouvoir. Appelle cette personne. Ce soir. Et dis-lui ce que tu vois.
+l03|NARR|tender|Et si personne ne te l'a jamais dit, à toi, alors c'est moi qui te le dis. Elle est là. Juste derrière toi.
+l04|PAPI|fun|Bon. Quelqu'un a vu mes lunettes ?

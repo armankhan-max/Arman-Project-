@@ -1,0 +1,3 @@
+b phare wide,mid,far 10
+b bleach two_n,cu_l_n,cu_r_n 10
+b scene front,mid,back 8

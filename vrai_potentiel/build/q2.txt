@@ -1,0 +1,6 @@
+b bleach two_n,cu_l_n,cu_r_n 8
+b street wide,n_wide 8
+a bath mirror,front 12
+a wait wide,cu 12
+a bedroom wide,cu 12
+a shop bench,cu_bench 12

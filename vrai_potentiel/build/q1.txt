@@ -1,0 +1,5 @@
+a hosp wide,cu_pop,cu_you,hands 12
+b bleach two,cu_r 8
+a kitchen wide,cu_l,cu_r,noon 12
+b scene front,mid 8
+b phare wide,mid,far 8

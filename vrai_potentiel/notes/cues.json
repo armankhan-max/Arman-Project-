@@ -1,0 +1,437 @@
+{
+"music": [
+{
+"name": "Enchanted Valley",
+"from": "o01-0.9",
+"to": "o05",
+"offset": 0,
+"gain": 0,
+"in": 0.8,
+"out": 1.6
+},
+{
+"name": "Touching Moments Two - Higher",
+"from": "o05",
+"to": "o08.end+0.6",
+"offset": 0,
+"gain": 1,
+"in": 0.8,
+"out": 1.6
+},
+{
+"name": "Wholesome",
+"from": "a01-0.3",
+"to": "a07-0.2",
+"offset": 0,
+"gain": -3,
+"in": 0.8,
+"out": 1.6
+},
+{
+"name": "At Rest",
+"from": "a07-0.2",
+"to": "a09-0.2",
+"offset": 70,
+"gain": 0,
+"in": 0.8,
+"out": 1.6
+},
+{
+"name": "Lost Time",
+"from": "a09-0.2",
+"to": "a12-0.4",
+"offset": 40,
+"gain": -2,
+"in": 0.8,
+"out": 1.6
+},
+{
+"name": "Promising Relationship",
+"from": "a12-0.4",
+"to": "a14.end+0.5",
+"offset": 0,
+"gain": 1,
+"in": 0.8,
+"out": 1.6
+},
+{
+"name": "Inspired",
+"from": "b01-0.3",
+"to": "b04-0.3",
+"offset": 0,
+"gain": -1,
+"in": 0.8,
+"out": 1.6
+},
+{
+"name": "Healing",
+"from": "b04-0.3",
+"to": "b11-0.4",
+"offset": 60,
+"gain": -1,
+"in": 0.8,
+"out": 1.6
+},
+{
+"name": "Sad Trio",
+"from": "b11-0.4",
+"to": "b14.end+0.8",
+"offset": 60,
+"gain": 0,
+"in": 0.8,
+"out": 1.6
+},
+{
+"name": "Funkorama",
+"from": "c01-0.2",
+"to": "c06:musique+0.6",
+"offset": 10,
+"gain": -1,
+"in": 0.8,
+"out": 1.6
+},
+{
+"name": "Disco Medusae",
+"from": "c06:vendredi",
+"to": "c14-0.1",
+"offset": 20,
+"gain": -7,
+"in": 0.8,
+"out": 1.6
+},
+{
+"name": "Anguish",
+"from": "c14+0.3",
+"to": "c17.end+0.9",
+"offset": 80,
+"gain": 1,
+"in": 0.8,
+"out": 1.6
+},
+{
+"name": "Dreamer",
+"from": "d01-0.2",
+"to": "d05-0.2",
+"offset": 0,
+"gain": -1,
+"in": 0.8,
+"out": 1.6
+},
+{
+"name": "nora_d",
+"from": "d05:fredonne-0.4",
+"to": "d05:arrete+0.1",
+"offset": 0,
+"gain": 2,
+"in": 0.3,
+"out": 0.25
+},
+{
+"name": "Touching Moments One - Pulse",
+"from": "d06+0.2",
+"to": "d11-0.3",
+"offset": 0,
+"gain": -1,
+"in": 0.8,
+"out": 1.6
+},
+{
+"name": "Disco Medusae",
+"from": "d11-0.3",
+"to": "d13-0.1",
+"offset": 90,
+"gain": -7,
+"in": 0.8,
+"out": 1.6
+},
+{
+"name": "Despair and Triumph",
+"from": "d13:rien+0.3",
+"to": "d17.end+1.0",
+"offset": 130,
+"gain": 0,
+"in": 0.8,
+"out": 1.6
+},
+{
+"name": "Long Note Two",
+"from": "e01-0.4",
+"to": "e08-0.6",
+"offset": 30,
+"gain": 1,
+"in": 0.8,
+"out": 1.6
+},
+{
+"name": "Reawakening",
+"from": "e08-0.4",
+"to": "e10.end+0.8",
+"offset": 60,
+"gain": 0,
+"in": 0.8,
+"out": 1.6
+},
+{
+"name": "Long Note Two",
+"from": "f01-0.3",
+"to": "f03:Papi-0.3",
+"offset": 200,
+"gain": 0,
+"in": 0.8,
+"out": 1.6
+},
+{
+"name": "Anguish",
+"from": "f04.end+0.1",
+"to": "f08-0.3",
+"offset": 140,
+"gain": 0,
+"in": 0.8,
+"out": 1.6
+},
+{
+"name": "Sad Trio",
+"from": "f08-0.3",
+"to": "f11.end+0.9",
+"offset": 100,
+"gain": 0,
+"in": 0.8,
+"out": 1.6
+},
+{
+"name": "At Rest",
+"from": "g01-0.4",
+"to": "g05-0.3",
+"offset": 0,
+"gain": -1,
+"in": 0.8,
+"out": 1.6
+},
+{
+"name": "Sad Trio",
+"from": "g05-0.3",
+"to": "g08-0.7",
+"offset": 150,
+"gain": 1,
+"in": 0.8,
+"out": 1.6
+},
+{
+"name": "Bittersweet",
+"from": "g09-0.3",
+"to": "g13-0.5",
+"offset": 20,
+"gain": 0,
+"in": 0.8,
+"out": 1.6
+},
+{
+"name": "Touching Moments Two - Higher",
+"from": "g13-0.3",
+"to": "g17.end+0.8",
+"offset": 40,
+"gain": 1,
+"in": 0.8,
+"out": 1.6
+},
+{
+"name": "Promising Relationship",
+"from": "g21-1.4",
+"to": "g21.end+3.2",
+"offset": 0,
+"gain": 3,
+"in": 0.8,
+"out": 1.6
+},
+{
+"name": "Reawakening",
+"from": "h03-0.2",
+"to": "h04-0.3",
+"offset": 110,
+"gain": 0,
+"in": 0.8,
+"out": 1.6
+},
+{
+"name": "Memory Lane",
+"from": "h04-0.3",
+"to": "h06.end+0.8",
+"offset": 0,
+"gain": -1,
+"in": 0.8,
+"out": 1.6
+},
+{
+"name": "Touching Moments One - Pulse",
+"from": "i01-0.3",
+"to": "i06-0.5",
+"offset": 0,
+"gain": 0,
+"in": 0.8,
+"out": 1.6
+},
+{
+"name": "Frost Waltz",
+"from": "i06-0.4",
+"to": "i10-0.4",
+"offset": 50,
+"gain": 0,
+"in": 0.8,
+"out": 1.6
+},
+{
+"name": "At Rest",
+"from": "i12.end+0.2",
+"to": "i18.end+0.3",
+"offset": 120,
+"gain": -4,
+"in": 0.8,
+"out": 1.6
+},
+{
+"name": "nora_i",
+"from": "i19:chanter",
+"to": "j01:arrete+0.05",
+"offset": 0,
+"gain": 4,
+"in": 0.02,
+"out": 0.12
+},
+{
+"name": "nora_ipad",
+"from": "i19:chanter",
+"to": "j01:arrete+0.25",
+"offset": 0,
+"gain": 8,
+"in": 0.02,
+"out": 0.2
+},
+{
+"name": "nora_d",
+"from": "j04:puis",
+"to": "j06.end+1.4",
+"offset": 0,
+"gain": 2,
+"in": 0.8,
+"out": 1.6
+},
+{
+"name": "Reawakening",
+"from": "j05-0.2",
+"to": "j06.end+1.6",
+"offset": 60,
+"gain": -1,
+"in": 0.8,
+"out": 1.6
+},
+{
+"name": "nora_k",
+"from": "k02.end+0.1",
+"to": "k05-0.3",
+"offset": 0,
+"gain": 6,
+"in": 0.02,
+"out": 1.6
+},
+{
+"name": "Memory Lane",
+"from": "k05+0.2",
+"to": "k09-0.5",
+"offset": 20,
+"gain": -1,
+"in": 0.8,
+"out": 1.6
+},
+{
+"name": "Healing",
+"from": "k09-0.5",
+"to": "k13:Un-0.2",
+"offset": 300,
+"gain": 0,
+"in": 0.8,
+"out": 1.6
+},
+{
+"name": "nora_k",
+"from": "k14-0.8",
+"to": "l03.end+1.7",
+"offset": 0,
+"gain": 6,
+"in": 0.8,
+"out": 1.6
+},
+{
+"name": "Wholesome",
+"from": "l04.end+1.0",
+"to": "l04.end+5.5",
+"offset": 0,
+"gain": -4,
+"in": 0.8,
+"out": 1.6
+}
+],
+"ambience": [
+{
+"name": "birds",
+"from": "b01-0.2",
+"to": "b09-0.3",
+"gain": -30
+},
+{
+"name": "chatter",
+"from": "a09-0.2",
+"to": "a11.end",
+"gain": -34
+},
+{
+"name": "chatter",
+"from": "b11-0.3",
+"to": "b14.end",
+"gain": -34
+},
+{
+"name": "crowd",
+"from": "c06-0.2",
+"to": "c14-0.2",
+"gain": -36
+},
+{
+"name": "cricket",
+"from": "d05-0.3",
+"to": "d08.end+0.3",
+"gain": -34
+},
+{
+"name": "cricket",
+"from": "i10-0.5",
+"to": "k01-0.6",
+"gain": -32
+},
+{
+"name": "wind",
+"from": "i10-0.5",
+"to": "j06.end+0.8",
+"gain": -36
+},
+{
+"name": "waves",
+"from": "k14-0.4",
+"to": "l04.end+5",
+"gain": -34
+},
+{
+"name": "chatter",
+"from": "k05",
+"to": "k09",
+"gain": -38
+},
+{
+"name": "crowd",
+"from": "k02-0.4",
+"to": "k02.end",
+"gain": -32
+}
+],
+"duck": -8,
+"bed": -3
+}

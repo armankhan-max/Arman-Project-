@@ -1,0 +1,60 @@
+from lueur import *
+ED=lambda s,b=1:s
+@shot('C01','c01-0.35')
+def _(s): a=C(s,'class_cu','you','smug','clasp',1.45,1.25,yaw=-8,speaker='-'); a.do('c01:Mais',emo='grin',look='cam',pose='chin'); eyes(s,a,.6); s.sfx('c01:toi','ding',-8)
+@shot('C02','c03-0.25')
+def _(s):
+    a,b=D(s,'class_front','you','marcus','smug','curious','pointR','lap',m=1.9,blur=8,k1=dict(speaker='-'),k2=dict(speaker='-')); pot(s,b,'marcus',pose='holdboth',emo='proud',k=K((0,.0),(.6,1)),scale=1.4,dx=.35,dy=.25,hold=pan_); a.wob(0,s.dur,'mopen',.25,5); b.do('c03:derriere',emo='wow')
+
+
+@shot('C05',"c03:lendemain-0.3")
+def _(s): pl(s,'class_front'); a=act(s,'you','walk',yaw=0,emo='nervous',pose='rest',speaker='-'); B=ppl(s,[(-.9,2.6,0),(.9,2.6,0),(.45,3.1,0)],181,yaw=lambda i:(60,-60,-20)[i],emo=['happy','wow','grin'],pose=['clasp','reach','cheer'],look='you'); [blab(b,0,9) for b in B]; cz(s,.5,.55,1.35,1.5); s.sfx(0,'chatter',-8)
+@shot('C06',"c03:quarante-0.55")
+def _(s): pl(s,'class_front'); a=act(s,'you','walk',yaw=0,emo='frozen',pose='chest2',speaker='-'); B=ppl(s,[(-1.0,2.5,0),(1.0,2.5,0),(-.55,2.9,0),(.55,2.9,0),(-1.5,3.0,0),(1.5,3.0,0),(0,3.4,0),(-1.9,3.7,0),(1.9,3.7,0),(-.9,3.8,0),(.9,3.8,0)],191,yaw=lambda i:(55 if i%2==0 else -55) if i<6 else 0,emo=['happy','laugh','wow','yell'],pose=['reach','cheer','wave','clasp'],look='you'); [blab(b,0,9) for b in B]; s.cam(0,.5,.52,1.25); s.cam(0,.5,.5,1.45,dur=s.dur); s.sfx(0,'crowd',-6); s.shake(.1,8,.4)
+@shot('C07','c04-0.1')
+def _(s): a=C(s,'class_front','lina','happy','clasp',1.25,1.05,blur=9,yaw=-10); a.do("c04:Dis",emo='wow',pose='chest2',look='cam'); a.do('c04:Moi#2',emo='laugh',lean=8); s.sfx(.1,'pop',-10)
+@shot('C08','c05-0.25')
+def _(s):
+    pl(s,'cafe_wide'); a=act(s,'you','table1',yaw=20,emo='happy',pose='hips',speaker='-') if 0 else act(s,'you',px=(1152,1230),ppm=430,yaw=0,emo='happy',pose='wave',speaker='-'); B=ppl(s,[(620,1240),(1690,1240),(880,1190),(1430,1190)],201,yaw=lambda i:(50,-50,35,-35)[i],emo=['happy','laugh','warm','grin'],pose=['wave','cheer','rest','clasp'],look='you',ppm=430); [blab(b,0,9) for b in B[:2]]; a.order=5; cz(s,.5,.56,1.15,1.3); s.sfx(0,'chatter',-8)
+@shot('C09',"c05:On-0.2")
+def _(s):
+    a=C(s,'cafe_wide','you','grin','shrug',1.9,1.7,blur=8,yaw=-6,speaker='-'); blab(a,0,1.); B=ppl(s,[(700,1560),(1640,1560)],211,yaw=lambda i:(45,-45)[i],emo='laugh',pose='tummy',ppm=600); [b.laugh(.4,9) for b in B]; a.do(1.2,emo='proud',pose='hips'); s.sfx(.5,'crowd_laugh',-6)
+@shot('C10',"c05:Surtout-0.2")
+def _(s): a=C(s,'cafe_wide','you','smug','shrug',1.15,1.05,blur=9,yaw=0,look='cam',speaker='-'); a.do('c05:mauvaises#2',emo='dry'); s.sfx('c05:mauvaises#2','trombone',-10)
+CR=['crowd1','crowd2','crowd3','crowd4']
+@shot('C11','c06-0.4')
+def _(s): pl(s,'rink_wide'); B=ppl(s,CR+['far1','far2','c4'],221,yaw=lambda i:(i%3-1)*40,emo=['happy','laugh','grin'],pose=['cheer','up','wave']); a=act(s,'you','you',yaw=20,emo='happy',pose='cheer',speaker='-'); [b.wob(0,9,'bob',3,2.1,i) for i,b in enumerate(B+[a])]; cp(s,(0,.5,.5,1.05),(s.dur,.52,.56,1.35)); T=s.T('c06:arrete'); s.sfx(0,'pop_music',-6); s.sfx(T,'tape_eat',-4); [b.do(T,pose='rest',emo='curious',yaw=-50) for b in B]
+@shot('C12',"c06:foule-0.3")
+def _(s): pl(s,'rink_mid'); B=ppl(s,CR+['c4'],231,yaw=lambda i:(60,50,-50,-60,-60)[i],emo='shock',pose='rest'); B[1].walk(.1,1.,(-1.9,3.4,0)); B[2].walk(.1,1.,(2.0,3.6,0)); m=act(s,'mathis',(.1,5.2,0),yaw=0,emo='smug',pose='pockets',speaker='-'); m.walk(.4,s.dur+.6,(.1,1.6,0)); cz(s,.5,.5,1.1,1.35); s.sfx(.5,'steps',-2); s.sfx('c06:Mathis','sting',-6)
+@shot('C13','c07-0.25')
+def _(s): m=C(s,'rink_cu_l','mathis','smug','hips',1.5,1.3,yaw=-6,speaker='-'); m.do('c07:Beau',emo='grin',pose='scratch',look=(.6,.3)); m.do('c07:bruyant',emo='laugh',look='cam'); m.do("c07:cruel",emo='suspicious',pose='crossed')
+@shot('C14',"c07:Pendant-0.25")
+def _(s):
+    pl(s,'class_front'); a=act(s,'you',(-.45,2.6,0),yaw=-20,emo='sad',pose='pockets',look='down',speaker='-'); m=act(s,'mathis',(.55,2.7,0),yaw=-50,emo='laugh',pose='pointR',look='you',speaker='-'); B=ppl(s,[(1.3,3.1,0),(1.0,3.5,0)],241,yaw=-40,emo='laugh'); m.laugh(0,9); [b.laugh(0,9) for b in B]; cz(s,.5,.55,1.4,1.55); s.grade(sat=.55,tint=(.92,.95,1.08)); s.sfx(.2,'crowd_laugh',-8)
+@shot('C15','c08-0.15')
+def _(s): m=C(s,'rink_cu_l','mathis','angry','pointR',1.4,1.15,yaw=16,look=(.3,0)); m.do("c08:dis",emo='yell',pose='wide'); m.do("c08:Je",emo='smug',pose='self',look='cam'); m.do("c08:c'est",emo='grin'); s.shake('c08:Vas',6,.4)
+@shot('C16','c09-0.3')
+def _(s): a=C(s,'rink_cu_r','you','neutral',m=1.2,m1=1.0,yaw=-10,look=(-.4,.4),speaker='-'); a.do('c09:vois',emo='wow'); eyes(s,a,K((.4,0),(1.,1))); s.sfx('c09:vois','rise',-10)
+@shot('C17',"c09:homme-0.3")
+def _(s): m=C(s,'rink_cu_l','mathis','suspicious','crossed',2.1,1.8,yaw=6,speaker='-',dy=-.06,x=1000); pot(s,m,'infirmier',pose='reach',emo='gentle',k=K((0,0),(.7,1)),scale=1.5,dx=.55,dy=.2,yaw=35,sit=30,extra_back=bedpat,motes=1.3); s.sfx(.1,'grow',-6); s.sfx(.2,'heart',-10)
+@shot('C18',"c09:C'est-0.25")
+def _(s): pl(s,'rink_wide'); m=act(s,'mathis','chase',yaw=30,emo='neutral',pose='crossed',speaker='-'); a=act(s,'you','nora',yaw=-40,emo='wow',speaker='-',look='mathis'); B=ppl(s,CR,221,yaw=0,emo='curious'); [flame(s,b,.5,r=.13,dy=-.62) for b in B]; pot(s,m,'infirmier',pose='reach',emo='gentle',k=1,scale=2.6,dx=-.2,yaw=35,motes=1.5); cp(s,(0,.52,.55,1.5),(s.dur,.48,.46,1.1)); s.sfx(.2,'sparkle',-8)
+@shot('C19','c11-0.3')
+def _(s): a=C(s,'rink_cu_r','you','nervous',m=1.5,m1=1.2,yaw=0,speaker='-',look=(-.8,0)); a.do(.7,look=(.8,0)); a.do("c11:souviens",emo='hurt',look='down'); a.do("c11:chaque",emo='angry'); a.do("c11:Alors",emo='smug',look='cam',lid=.35); s.sfx("c11:Alors",'dread',-6); s.light(fn=lambda t:dict(tint=(1.,.9-.15*smooth(t/s.dur),1.)))
+@shot('C20','c12-0.15')
+def _(s): a=C(s,'rink_cu_r','you','smug','crossed',1.35,1.1,yaw=-14,look=(-.35,0)); a.do('c12:Non',emo='dry'); a.do('c12:Toi',R=(-2,-6,42,'point',0),emo='suspicious'); a.do("c12:Toute",emo='smug',pose='shrug')
+@shot('C21','c13-0.15')
+def _(s): pl(s,'rink_mid'); a=act(s,'you','you',yaw=0,emo='grin',pose='hips',speaker='-'); B=ppl(s,CR+['c4','nora'],221,yaw=lambda i:(i%3-1)*35,emo='laugh',pose=['tummy','pointR','cheer']); [b.laugh(0,9) for b in B]; cz(s,.48,.5,1.15,1.45); s.sfx(0,'crowd_laugh',0); s.shake(0,8,.5)
+@shot('C22',"c13:delicieux-0.35")
+def _(s): a=C(s,'rink_cu_r','you','proud','hips',1.25,1.1,yaw=6,speaker='-'); T=s.T('c13:quatre'); a.do(T,emo='curious',look=(-.7,0)); a.do(T+.7,emo='worried',pose='rest'); s.sfx(T,'tick',-4); s.sfx(T+.4,'tick',-4); s.sfx(T+.8,'tick',-4)
+@shot('C23','c14-0.25')
+def _(s): m=C(s,'rink_cu_l','mathis','frozen',m=1.4,m1=1.15,yaw=8,speaker='-'); m.do(0,emo='blank',dur=.05); m.do('c14:pale',emo='hurt'); s.grade(sat=.75); s.sfx(.1,'heart',-4); s.sfx(1.2,'heart',-4)
+@shot('C24',"c14:derriere-0.35")
+def _(s):
+    m=C(s,'rink_cu_l','mathis','hurt','rest',2.1,1.8,yaw=6,speaker='-',dy=-.06,x=1000,look='down'); T=s.T("c14:s'eteint"); pot(s,m,'infirmier',pose='rest',emo='sad',k=flick(K((T-1.2,.95),(T,.6),(T+.45,0)),.7),scale=1.5,dx=.55,dy=.2,yaw=20,extra_back=lambda c,t:bedpat(c,t) if t<T-.7 else None); embers(s,m,T+.1,44); s.prop(night(K((T,0),(T+.6,.4))),'back'); s.sfx(T,'bulb_pop',-2)
+@shot('C25','c15-0.3')
+def _(s): pl(s,'rink_wide'); m=act(s,'mathis','chase',yaw=10,emo='ashamed',speaker='-',look='down'); a=act(s,'you','nora',yaw=-40,emo='worried',speaker='-',look='mathis'); cz(s,.46,.52,1.25,1.45); s.prop(night(.45),'back'); s.grade(sat=.5); s.sfx(.1,'wind',-8)
+@shot('C26','c16-0.3')
+def _(s): m=C(s,'bedroom_cu','mathis','gentle','holdboth',1.6,1.4,yaw=-14,hold=dossier,look='down',speaker='-'); m.do("c16:envoye",emo='happy',look='up',pose='chest2'); flame(s,m,.9,r=.16,dy=-.6); s.grade(sepia=.12); s.sfx(.2,'paper',-4)
+@shot('C27','c17-0.3')
+def _(s): m=C(s,'bedroom_cu','mathis','sad','holdboth',1.6,1.35,yaw=10,hold=dossier,look='down',speaker='-'); T=s.T('c17:retire'); m.do(T,emo='closed',pose='holdlow'); s.prop(night(.5),'back'); s.light(tint=(.6,.65,.95)); s.sfx(T,'paper',0); s.fade(s.dur-.45,s.dur,0,1)

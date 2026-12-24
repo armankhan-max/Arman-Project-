@@ -1,0 +1,97 @@
+"""all sound effects, synthesised (numpy). python sfx/make.py"""
+import numpy as np, soundfile as sf, scipy.signal as ss, json, os
+SR=48000; W=os.path.dirname(os.path.abspath(__file__)); R=np.random.default_rng(5); O={}
+t_=lambda d:np.arange(int(d*SR))/SR
+nz=lambda d:R.standard_normal(int(d*SR))
+def bp(x,a,b,o=2): return ss.sosfilt(ss.butter(o,[a,min(b,23000)],'bp',fs=SR,output='sos'),x)
+def lp(x,a,o=2): return ss.sosfilt(ss.butter(o,a,'lp',fs=SR,output='sos'),x)
+def hp(x,a,o=2): return ss.sosfilt(ss.butter(o,a,'hp',fs=SR,output='sos'),x)
+def swp(d,f0,f1,p=1.): q=t_(d)/d; f=f0+(f1-f0)*q**p; return np.sin(2*np.pi*np.cumsum(f)/SR)
+def sq(f,d): return np.sign(np.sin(2*np.pi*f*t_(d)))
+def tone(f,d,dec=6,h=(1,)): q=t_(d); return sum(a*np.sin(2*np.pi*f*(i+1)*q)*np.exp(-q*dec*(1+.5*i)) for i,a in enumerate(h))
+def env(x,a=.005,r=.05): n=len(x); e=np.ones(n); A=min(n,int(a*SR)); B=min(n,int(r*SR)); e[:A]*=np.linspace(0,1,A); e[-B:]*=np.linspace(1,0,B); return x*e
+def ex(d,k): return np.exp(-t_(d)*k)
+def mix(d,*L):
+    o=np.zeros(int(d*SR)+1)
+    for t,x,g in L: i=max(0,int(t*SR)); x=x[:max(0,len(o)-i)]; o[i:i+len(x)]+=x*g
+    return o
+def rev(x,s=.5,w=.25): n=int(s*SR); ir=R.standard_normal(n)*np.exp(-np.arange(n)/n*6); ir=bp(ir,200,6000); ir/=np.sqrt((ir**2).sum()); return np.concatenate([x,np.zeros(n)])+w*ss.fftconvolve(np.concatenate([x,np.zeros(n)]),ir)[:len(x)+n]
+def lfo(d,f,a=0,ph=0): return 1+a*np.sin(2*np.pi*f*t_(d)+ph)
+def slow(d,rate): n=int(d*rate)+3; return np.interp(np.arange(int(d*SR))/SR*rate,np.arange(n),R.random(n))
+def S(n,x,pk=.8): x=np.asarray(x,float); O[n]=x/(np.abs(x).max()+1e-9)*pk
+def loop(x,f=.6): n=int(f*SR); y=x[:-n].copy(); r=np.linspace(0,1,n); y[:n]=x[:n]*np.sqrt(r)+x[-n:]*np.sqrt(1-r); return y
+thud=lambda f=90,d=.25,k=18: np.sin(2*np.pi*np.cumsum(f*(1+1.6*np.exp(-t_(d)*50)))/SR)*ex(d,k)
+clk=lambda f=2500,d=.03,k=220: bp(nz(d),f*.6,f*1.5)*ex(d,k)
+bell=lambda f,d=1.2,k=4: sum(a*np.sin(2*np.pi*f*r*t_(d))*ex(d,k*(1+.4*i)) for i,(r,a) in enumerate(((1,1),(2.76,.5),(5.4,.25),(8.9,.1))))
+# --- ambiences
+def wind(d): return bp(nz(d),180,900)*(.35+slow(d,.8))+.5*bp(nz(d),900,1500,3)*slow(d,1.1)**2
+S('wind',loop(wind(13)),.6)
+S('waves',loop(sum(lp(nz(14),1400)*np.clip(np.sin(2*np.pi*(t_(14)/p+h)),0,1)**1.6*g for p,h,g in((4.6,0,1),(6.1,.4,.8)))+.12*hp(nz(14),2500)*slow(14,.5)),.7)
+def voices(d,n,f0=(110,240)):
+    o=np.zeros(int(d*SR)); q=t_(d)
+    for i in range(n): f=R.uniform(*f0)*(1+.08*(slow(d,3)-.5)); s=ss.sawtooth(2*np.pi*np.cumsum(f)/SR); g=np.clip(np.sin(2*np.pi*R.uniform(2.2,4)*q+R.uniform(0,6)),0,1)*(slow(d,1)>.45); F=R.uniform(400,900); o+=bp(s,F*.7,F*1.5)*lp(g,20)+.5*bp(s,F*2.4,F*3.2)*lp(g,20)
+    return o
+S('crowd',loop(voices(11,14)+.3*bp(nz(11),300,1500)),.5)
+def ha(f,n,d=.17): return np.concatenate([env(bp(ss.sawtooth(2*np.pi*f*(1-.03*i)*t_(d)),500,1600)*ex(d,9)+.4*bp(nz(d),800,3000)*ex(d,14),.02,.04)*(1-.07*i) for i in range(n)])
+S('crowd_laugh',rev(mix(3.4,*[(R.uniform(0,.9),ha(R.uniform(120,330),R.integers(6,12),R.uniform(.14,.2)),R.uniform(.4,1)) for _ in range(16)]),.5,.3))
+S('washer',loop((bp(nz(9),60,420)*(.6+.4*np.sin(2*np.pi*1.1*t_(9)))+.25*np.sin(2*np.pi*58*t_(9))+.3*lp(nz(9),1200)*np.clip(np.sin(2*np.pi*1.1*t_(9)),0,1)**3)),.5)
+S('washer_mad',loop(mix(7.9,(0,bp(nz(7.9),50,300)*.5,1),*[(i*.21+R.uniform(-.02,.02),thud(R.uniform(60,110),.2,16)+.25*bp(nz(.2),900,3000)*ex(.2,28),R.uniform(.6,1.2)) for i in range(37)])),.8)
+S('purr',loop(lp(nz(6),500)*(.5+.5*np.sin(2*np.pi*24*t_(6)))*lfo(6,.8,.3)+.35*np.sin(2*np.pi*96*t_(6))),.6)
+S('night',loop(.3*bp(nz(10),200,700)*slow(10,.6)+.03*np.sin(2*np.pi*3800*t_(10))*(np.sin(2*np.pi*13*t_(10))>0)*(np.sin(2*np.pi*.7*t_(10))>.2)),.35)
+S('birds',mix(4.6,*[(R.uniform(0,4.2),env(swp(R.uniform(.07,.16),R.uniform(2600,3800),R.uniform(2800,4600)),.01,.03),R.uniform(.3,.8)) for _ in range(22)]),.35)
+S('car_drive',loop(lp(ss.sawtooth(2*np.pi*np.cumsum(62+4*slow(10,1))/SR),420)+.5*bp(nz(10),90,700)),.55)
+S('engine_run',loop(lp(ss.sawtooth(2*np.pi*48*t_(5)),600)*(.7+.3*np.sin(2*np.pi*24*t_(5)))+.35*bp(nz(5),200,1600)*(.5+.5*np.sin(2*np.pi*24*t_(5)))),.6)
+S('tape_hiss',loop(.6*hp(nz(8),2500)+.05*np.sin(2*np.pi*60*t_(8))),.18)
+S('monitor',mix(6,*[(i*1.2,env(tone(880,.14,2),.005,.04),1) for i in range(5)]),.4)
+S('clock',mix(5.9,*[(i*.5,(clk(3200 if i%2 else 2500)[:1400]),1) for i in range(12)]),.5)
+S('dial',mix(2.2,*[(i*.23,env(np.sin(2*np.pi*a*t_(.15))+np.sin(2*np.pi*b*t_(.15)),.004,.02),.5) for i,(a,b) in enumerate(((697,1209),(770,1336),(852,1477),(941,1336),(697,1477),(770,1209),(852,1336)))]),.4)
+S('key_beep',env(np.sin(2*np.pi*770*t_(.12))+np.sin(2*np.pi*1336*t_(.12)),.004,.02),.4)
+S('beep',env(np.sin(2*np.pi*480*t_(.35))+np.sin(2*np.pi*620*t_(.35)),.005,.03),.4)
+# --- voices of things
+rg=lambda:(tone(1960,1.15,1.6,(1,.3))+tone(2480,1.15,1.6,(1,.3)))*(np.sin(2*np.pi*22*t_(1.15))>-.2)
+S('ring',rev(rg(),.4,.2),.6); S('buzz',env(lp(sq(155,.55),900)*(.7+.3*np.sin(2*np.pi*31*t_(.55))),.02,.08),.6)
+S('ding',bell(1320,1.4,3.6),.6); S('doorbell',mix(1.4,(0,bell(2100,.8,6),1),(.13,bell(2640,.9,6),.8),(.24,bell(2100,.8,7),.5)),.5); S('bike_bell',mix(1.1,*[(i*.07,bell(2600,.5,9),1-.08*i) for i in range(8)]),.45)
+S('church_bell',rev(bell(290,3.2,1.2),1.2,.4),.6); S('sleigh',mix(2.6,*[(i*.16,hp(bell(R.uniform(3600,4800),.16,26)+.3*nz(.16)*ex(.16,40),2500),.8 if i%2 else .5) for i in range(15)]),.4)
+S('sparkle',rev(mix(1.1,*[(i*.06,bell(f,.7,7),.7) for i,f in enumerate((1568,1976,2349,3136,3951))]),.8,.4),.45)
+S('pop',env(swp(.09,320,980)*ex(.09,24),.002,.02),.7); S('whoosh',env(bp(nz(.55),400,2600)*np.sin(np.pi*t_(.55)/.55)**2,.02,.1),.7); S('rise',env(swp(.7,300,900)*.6+bp(nz(.7),600,2500)*.2,.05,.15),.5)
+S('grow',env((swp(.45,90,210)+.4*swp(.45,180,420))*np.sin(np.pi*t_(.45)/.45),.02,.1),.7); S('boom',rev(thud(55,1.1,4)+.3*lp(nz(1.1),400)*ex(1.1,6),.7,.3),.9)
+S('clunk',mix(.4,(0,thud(130,.2,24),1),(0,clk(1700,.05,120),.8),(.07,clk(1200,.05,120),.4))); S('click',mix(.12,(0,clk(3200),1),(.05,clk(2200),.6))); S('switch',mix(.3,(0,clk(1500,.05,130),1),(0,thud(110,.2,26),.9)))
+S('tick',clk(3000),.5); S('lock',mix(.5,(0,clk(1400,.06,90),1),(.16,clk(900,.08,70),1),(.16,thud(140,.15,30),.8)))
+ratch=lambda n,g=.055:mix(n*g+.1,*[(i*g,clk(2300,.03,190),.8+.2*(i%2)) for i in range(n)])
+S('ratchet',ratch(9)); S('key_turn',mix(.7,(0,ratch(4,.05),.7),(.3,clk(1500,.05,100),1))); S('buckle',mix(.3,(0,clk(2600,.05,120),1),(.05,clk(1700,.05,110),.9),(.05,thud(200,.1,40),.5)))
+S('key_drop',mix(.8,*[(a,bell(f,.4,14),g) for a,f,g in((0,2900,1),(.08,3400,.7),(.15,2600,.55),(.2,3800,.35))]),.55); S('coin',mix(.7,(0,bell(3100,.5,11),1),(.09,bell(3900,.5,12),.6)),.45)
+S('cash',mix(1.2,(0,ratch(4,.04),.6),(.18,bell(2350,1,5),1),(.2,clk(900,.1,50),.6)),.6)
+S('paper',mix(.8,*[(i*.1+R.uniform(0,.05),hp(nz(.09),2400)*ex(.09,35),R.uniform(.5,1)) for i in range(7)]),.5); S('cash_fly',mix(1.7,*[(i*.055,bp(nz(.06),1500,6000)*ex(.06,50),R.uniform(.4,1)) for i in range(28)]),.5)
+S('pen',mix(1.1,*[(i*.17,env(bp(nz(.14),2400,6000)*np.sin(np.pi*t_(.14)/.14),.01,.02),R.uniform(.6,1)) for i in range(6)]),.35); S('book',mix(.3,(0,thud(120,.2,28),1),(0,lp(nz(.12),1500)*ex(.12,40),.7)),.6)
+S('steps',mix(3.4,*[(i*.42,thud(140,.12,40)+.4*bp(nz(.12),500,2400)*ex(.12,50),.8+.2*(i%2)) for i in range(8)]),.5)
+S('snowsteps',mix(3.6,*[(i*.45,env(bp(nz(.2),900,4200)*(.4+np.abs(slow(.2,60)))*np.sin(np.pi*t_(.2)/.2),.01,.04),.8+.2*(i%2)) for i in range(8)]),.5)
+S('door',mix(.9,(0,env(swp(.4,260,330)*lfo(.4,33,.8),.05,.1),.15),(.42,thud(95,.35,14),1),(.42,clk(900,.08,60),.6))); S('car_door',mix(.7,(0,thud(85,.4,13),1),(0,bp(nz(.15),300,1500)*ex(.15,30),.8),(.05,clk(1600,.05,90),.4)))
+S('creak',env(bp(ss.sawtooth(2*np.pi*np.cumsum(90+60*slow(.8,7))/SR),500,2400)*(.3+slow(.8,9)),.05,.2),.4); S('rope',env(bp(ss.sawtooth(2*np.pi*np.cumsum(45+35*slow(1.4,6))/SR),300,1500)*(.3+slow(1.4,8)),.1,.3),.45)
+S('drag',env(bp(nz(1.8),150,900)*(.4+.6*np.clip(np.sin(2*np.pi*1.6*t_(1.8)),0,1)),.05,.3),.6); S('cloth',env(bp(nz(.5),700,3500)*slow(.5,14)**1.5,.04,.15),.45); S('hug',mix(.7,(0,env(bp(nz(.6),300,1800)*slow(.6,9),.05,.2),.6),(.05,thud(80,.3,14),1)),.5); S('bean',env(bp(nz(1.1),1200,5200)*slow(1.1,18)**2*np.linspace(1,.2,int(1.1*SR)),.03,.2),.5)
+S('ice',mix(1.6,*[(R.uniform(0,1.3)**1.1,bell(R.uniform(2600,6200),.2,26),R.uniform(.2,.8)) for _ in range(34)]),.35); S('snore',mix(2.6,(0,env(bp(ss.sawtooth(2*np.pi*62*t_(1.1)),150,900)*(.6+.4*np.sin(2*np.pi*26*t_(1.1))),.3,.25),1),(1.4,env(bp(nz(1.),500,1800)*.35,.2,.5),1)),.45)
+S('heart',mix(1.8,*[(i*.85+j,thud(62,.25,16),g) for i in range(2) for j,g in((0,1),(.2,.7))]),.9); S('sting',rev(sum(lp(ss.sawtooth(2*np.pi*f*t_(.9)),1600)*ex(.9,4) for f in(110,155.6,220)),.6,.3),.6); S('dread',env(sum(np.sin(2*np.pi*f*t_(3.2)*(1+.002*np.sin(2*np.pi*.4*t_(3.2)))) for f in(55,58.3,82.4,116.5))+.3*bp(nz(3.2),100,300),.6,1.4),.6)
+S('gasp',env(bp(nz(.4),900,4200)*np.linspace(.2,1,int(.4*SR))**1.5,.04,.05),.45); S('sniff',mix(.8,(0,env(bp(nz(.18),1500,5200),.03,.05),1),(.33,env(bp(nz(.26),1300,4800),.04,.06),.9)),.4); S('whisper',mix(1.6,*[(i*.17,env(bp(nz(.13),1600,5600),.03,.05),R.uniform(.4,1)) for i in range(8)]),.35)
+S('blow',env(bp(nz(.7),500,2600)*np.sin(np.pi*t_(.7)/.7),.05,.2),.5); S('match',mix(1.0,(0,env(hp(nz(.3),2500)*np.linspace(.3,1,int(.3*SR)),.01,.05),1),(.27,env(bp(nz(.7),300,1800)*ex(.7,5),.02,.2),.7)),.5)
+S('munch',mix(1.4,*[(i*.33,bp(nz(.13),700,3800)*ex(.13,24)*(.4+slow(.13,80)),1) for i in range(4)]),.45); S('tummy',env(lp(ss.sawtooth(2*np.pi*np.cumsum(58+46*slow(1.2,6))/SR),380)*(.4+slow(1.2,9)),.08,.25),.38)
+S('knee',mix(.5,(0,clk(1500,.03,150),1),(.06,clk(1100,.04,120),1),(.13,clk(1800,.03,160),.7)),.7); S('kick',mix(.6,(0,thud(100,.35,12),1),(0,bell(310,.5,10),.4),(0,clk(800,.08,50),.7)),.9); S('splash',env(bp(nz(1.2),400,5200)*ex(1.2,4)*(.5+slow(1.2,30)),.01,.3),.7)
+S('chatter',mix(1.0,*[(i*.085,clk(2600,.03,170),.9) for i in range(11)]),.5); S('keys',mix(1.9,*[(R.uniform(0,1.8),clk(R.uniform(1800,3000),.03,190),R.uniform(.4,.9)) for _ in range(15)]),.4); S('sizzle',env(hp(nz(1.6),3500)*(.5+slow(1.6,40)),.05,.5),.3)
+S('boing',env(np.sin(2*np.pi*np.cumsum(190+120*np.sin(2*np.pi*11*t_(.9))*ex(.9,3))/SR)*ex(.9,4),.004,.1),.6); S('trombone',np.concatenate([env(lp(ss.sawtooth(2*np.pi*np.cumsum(f*(1+.012*np.sin(2*np.pi*5.5*t_(d))))/SR),1200),.03,.05) for f,d in((233,.36),(220,.36),(208,.36),(196,1.))]),.4)
+S('tuba',np.concatenate([env(lp(ss.sawtooth(2*np.pi*f*t_(.24)),500),.02,.05) for f in(87.3,65.4,87.3)]),.7); S('party_horn',env(bp(ss.sawtooth(2*np.pi*np.cumsum(430+40*np.sin(2*np.pi*30*t_(.8)))/SR),500,3200),.03,.1),.35)
+def organ(ch,d): return sum(np.sin(2*np.pi*f*r*t_(d))*a for f in ch for r,a in((1,1),(2,.5),(3,.25),(4,.2)))
+S('organ',rev(env(organ((261.6,329.6,392,523.2),1.9),.04,.4),.9,.35),.4); S('accordion',np.concatenate([env(bp(ss.sawtooth(2*np.pi*f*t_(d))+ss.sawtooth(2*np.pi*f*1.006*t_(d)),300,3500),.03,.05) for f,d in((659,.3),(622,.15),(659,.3),(784,.3),(659,.6))]),.35)
+S('pop_music',mix(4,*[(i*.25,thud(70,.18,20),1) for i in range(0,16,2)],*[(i*.25+.125,hp(nz(.05),6000)*ex(.05,60),.35) for i in range(16)],*[(i*.25,env(lp(sq(f,.22),1800),.005,.05),.18) for i,f in enumerate((220,220,330,261,220,196,220,330)*2)]),.35)
+S('radio_on',mix(1.2,(0,env(bp(nz(.8),500,3500)*np.linspace(1,0,int(.8*SR)),.01,.2),.7),(.1,env(swp(.5,1800,500)*.3,.05,.1),.6)),.35)
+S('gull',mix(1.5,*[(a,env(bp(ss.sawtooth(2*np.pi*np.cumsum(np.interp(t_(d),[0,d*.3,d],[1050,1500,900]))/SR),900,4200),.03,.09),g) for a,d,g in((0,.42,1),(.48,.3,.8),(.83,.26,.7),(1.13,.24,.5))]),.45); S('coo',mix(1.4,*[(a,env(np.sin(2*np.pi*np.cumsum(np.interp(t_(d),[0,d/2,d],[330,420,340]))/SR)*lfo(d,24,.5),.05,.08),1) for a,d in((0,.3),(.36,.6),(1.02,.3))]),.45)
+S('flap',mix(.8,*[(i*.09,env(bp(nz(.08),250,1500),.02,.03),1-.08*i) for i in range(8)]),.6); S('cricket',mix(1.8,*[(i*.6+j*.045,env(np.sin(2*np.pi*4300*t_(.03)),.006,.01),1) for i in range(3) for j in range(5)]),.35)
+S('toaster',mix(.7,(0,clk(1500,.05,100),1),(0,env(np.sin(2*np.pi*np.cumsum(420+160*np.sin(2*np.pi*26*t_(.35)))/SR)*ex(.35,11),.002,.05),.5),(.03,bell(1760,.6,8),.6)),.6)
+S('bulb_on',mix(.6,(0,clk(2500),1),(.02,env(np.sin(2*np.pi*120*t_(.5))+.4*np.sin(2*np.pi*240*t_(.5)),.02,.3),.25),(.02,bell(2093,.5,9),.3)),.5); S('bulb_pop',mix(.6,(0,hp(nz(.12),1500)*ex(.12,45),1),(.02,mix(.5,*[(R.uniform(0,.3),bell(R.uniform(3000,6000),.15,30),.5) for _ in range(12)]),1)),.7)
+S('error',mix(.7,(0,env(lp(sq(196,.22),1200),.005,.03),1),(.27,env(lp(sq(147,.36),1200),.005,.05),1)),.4); S('shutter',mix(.25,(0,clk(3500,.03,130),1),(.08,clk(2500,.04,110),.9)),.6)
+S('phone_down',mix(.6,(0,thud(150,.2,24),1),(0,clk(1500,.05,90),.9),(.04,bell(1800,.5,12),.25)),.7); S('bowl',mix(.6,(0,thud(170,.15,30),.8),(0,bell(1150,.5,12),.7)),.6)
+S('engine_start',mix(3.6,*[(i*.13,thud(75,.14,18)+.4*bp(nz(.14),300,2000)*ex(.14,20),.7) for i in range(6)],(.75,lp(ss.sawtooth(2*np.pi*np.cumsum(np.interp(t_(2.8),[0,.35,1.,2.8],[40,125,64,54]))/SR),900)*np.interp(t_(2.8),[0,.1,2.2,2.8],[0,1,.7,0]),.9),(.75,bp(nz(2.8),150,1800)*np.interp(t_(2.8),[0,.1,.6,2.8],[0,1,.4,0]),.5)),.9)
+S('crank',mix(1.5,*[(i*.15,thud(72,.15,16)+.4*bp(nz(.15),300,2000)*ex(.15,18),.9-.06*i) for i in range(9)]),.7); S('sputter',mix(1.8,*[(x,thud(68,.2,14)+.7*bp(nz(.2),150,1400)*ex(.2,16),g) for x,g in((0,.8),(.12,.8),(.25,.7),(.42,1),(.7,.6),(.95,1),(1.35,.5))]),.8)
+S('horn',env(lp(sq(349,.5)+sq(440,.5),1600),.01,.06),.45); S('tyre',env(bp(ss.sawtooth(2*np.pi*np.cumsum(820+90*slow(.7,10))/SR),700,3000)*np.sin(np.pi*t_(.7)/.7),.05,.2),.3); S('rocket',env(lp(nz(3.2),900)*np.interp(t_(3.2),[0,.3,3.2],[.2,1,.4])+.4*np.sin(2*np.pi*52*t_(3.2)),.1,1.),.8)
+S('tape_eat',mix(1.4,(0,env(swp(1.2,900,300)*lfo(1.2,17,.9)*.5+bp(nz(1.2),1500,5000)*slow(1.2,20)*.7,.02,.2),1)),.5); S('rewind',env(np.sin(2*np.pi*np.cumsum(700+900*t_(1.5)/1.5+260*np.sin(2*np.pi*19*t_(1.5)))/SR)*.5+.4*hp(nz(1.5),3000)*lfo(1.5,27,.8),.05,.15),.35)
+idx=[]
+for n,x in O.items():
+    x=np.concatenate([x[:-240],x[-240:]*np.linspace(1,0,240)]) if len(x)>9000 else x; sf.write(f'{W}/{n}.wav',np.stack([x,x],1).astype('float32'),SR); idx.append(dict(name=n,file=f'{n}.wav',dur=round(len(x)/SR,2)))
+json.dump(idx,open(f'{W}/INDEX.json','w')); print(len(idx))
