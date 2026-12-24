@@ -156,7 +156,6 @@ k13|NARR|epic|Four hours and eleven minutes. With forty people listening, laughi
 k14|NARR|tense|And then, at the very end, you stop joking.
 k15|WALT|cold|You called me on my birthday. You took everything I had. And I want you to know something. I'm still here.
 k16|WALT|soft|Now hang up. And go call your mother.
-k17|NARR|neutral|You don't get the money back. Almost nobody does. But that day, a thief with six telephones made exactly zero dollars.
 k18|NARR|neutral|And that afternoon, every family on that sidewalk picks a password. One silly word. If somebody calls you crying, and they don't know the word, you hang up, and you call them back on the number you know.
 k19|NARR|sarc|Pick yours tonight. And not banana. Everybody picks banana.
 ## L
