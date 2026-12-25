@@ -66,7 +66,7 @@ def garden(v):
     spring=v=='spring'; world('#6fb8ee','#ffe9c4',1.0)
     box(0,8,-.1,60,34,.1,mat('#7cb84e','grass',.95,.5,'#5b9a3e'),0); grass(-6,6,-2.6,5,26000,'#7fbf50'); flowers(-6,6,-1.5,5,90)
     hill(-9,24,13,6,4.2,mat('#86b86a','noise',.9,.3)); hill(8,27,17,6,5.2,mat('#79ad74','noise',.9,.3)); hill(0,36,30,6,7,mat('#8fb8a8','noise',.9,.3))
-    tree(1.9,3.0,1.25,leaf='#ffb4cc' if spring else '#5da24f',fruit=None if spring else '#d8202c',n=110,spread=1.7)
+    tree(1.9,3.0,1.25,leaf='#ff86b2' if spring else '#5da24f',fruit=None if spring else '#d8202c',n=110,spread=1.7)
     house(-4.4,7.2,4.4,4,2.6,'#f3dfb8','#c8603c'); fence(-1.6,8,8.6); tree(6.6,8.6,1.1,leaf='#6aae58'); tree(-9,10,1.4,leaf='#5a9a50')
     bench(1.6 if not v=='broken' else 1.6,1.6,broken=v=='broken'); clouds(5,34,(9,15),(-22,22),1.6)
     if spring:
@@ -299,6 +299,6 @@ if __name__=='__main__':
             for cn,(lo,lk,le) in cams.items():
                 p=f"/tmp/claude-0/s/854852166748/scratchpad/w/{'pv' if prev else 'bg'}/{key}_{cn}.png"
                 if not prev and (os.path.exists(p) or key+'_'+cn in SKIP): continue
-                t=time.time(); cam(lo,lk,le); render(p,*((640,360,16) if prev else (1280,720,40) if key+'_'+cn in SOFT else (2112,1188,40)),threads=th); print('OK',key,cn,round(time.time()-t,1),flush=True)
+                t=time.time(); cam(lo,lk,le); render(p,*((640,360,16) if prev else (960,540,22) if key+'_'+cn in SOFT else (1664,936,20)),threads=th); print('OK',key,cn,round(time.time()-t,1),flush=True)
         except Exception as ex:
             import traceback; print('FAIL',key,traceback.format_exc()[-500:],flush=True)

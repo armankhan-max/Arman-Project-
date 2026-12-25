@@ -117,8 +117,8 @@ k = int(.05 * SR); env = np.sqrt(np.maximum(uf(v ** 2, k)[::441], 0)); act = np.
 for i, a in enumerate(act): g += (a - g) * (.10 if a > g else .012); d[i] = g
 duck = np.interp(np.arange(N), np.arange(len(d)) * 441, 1 - .62 * d)
 ir = np.stack([nz(1.0) * ex(1.0, 7) for _ in 'ab'], 1); wet = np.stack([fftconvolve(flt(v, 250, 5000), ir[:, i])[:N] for i in (0, 1)], 1) * .0022
-mus = np.stack([flt(mus[:, i], 40, None) for i in (0, 1)], 1); m = v[:, None] * 1.0 + wet + mus * duck[:, None] * .62 + fxb * (.75 * (1 - .35 * (1 - duck) / .62))[:, None] * 1.0
-m = m[:int(TOT * SR)]; f = int(.8 * SR); m[-f:] *= np.linspace(1, 0, f)[:, None]; sf.write('pre.wav', (m / max(1, np.abs(m).max() / .98)).astype('f4'), SR, subtype='FLOAT'); sf.write('stem_mus.wav', (mus * duck[:, None] * .62).astype('f4'), SR)
+mus = np.stack([flt(mus[:, i], 40, None) for i in (0, 1)], 1); m = v[:, None] * 1.0 + wet + mus * duck[:, None] * .55 + fxb * (.75 * (1 - .35 * (1 - duck) / .62))[:, None] * 1.0
+m = m[:int(TOT * SR)]; f = int(.8 * SR); m[-f:] *= np.linspace(1, 0, f)[:, None]; sf.write('pre.wav', (m / max(1, np.abs(m).max() / .98)).astype('f4'), SR, subtype='FLOAT'); sf.write('stem_mus.wav', (mus * duck[:, None] * .55).astype('f4'), SR)
 j = subprocess.run(['ffmpeg', '-hide_banner', '-i', 'pre.wav', '-af', 'loudnorm=I=-14:TP=-1.5:LRA=11:print_format=json', '-f', 'null', '-'], capture_output=True, text=True).stderr; j = json.loads(j[j.rindex('{'):])
 subprocess.run(['ffmpeg', '-v', 'error', '-y', '-i', 'pre.wav', '-af', f"loudnorm=I=-14:TP=-1.5:LRA=11:measured_I={j['input_i']}:measured_TP={j['input_tp']}:measured_LRA={j['input_lra']}:measured_thresh={j['input_thresh']}:offset={j['target_offset']}:linear=true,alimiter=limit=.84:level=false", '-ar', '48000', 'mix.wav'], check=True)
 json.dump(sorted(set(used)), open('tracks.json', 'w')); print('mix ok', j['input_i'], TOT)

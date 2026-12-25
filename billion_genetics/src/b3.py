@@ -192,7 +192,7 @@ def tree(x,y,s=1,trunk='#7a4b32',leaf='#5da24f',fruit=None,n=60,spread=1.5):
     for a,l in((40,1.3),(-45,1.2),(10,1.4)): o=cyl(x+math.sin(math.radians(a))*l*s*.45,y,1.6*s,.12*s,l*s,mat(trunk,'wood'),.06*s,rot=(0,a,0))
     for i in range(n):
         a=R.uniform(0,6.28); r=R.uniform(.2,1)*spread*s; z=2.9*s+R.uniform(-.7,1.1)*s*(1.2-r/(spread*s)*.6)
-        sph(x+math.cos(a)*r,y+math.sin(a)*r*.7,z,R.uniform(.28,.52)*s,mat(R.choice([leaf,shade(leaf,1.18),shade(leaf,.86)]),'noise',.8,3),rough=.03)
+        sph(x+math.cos(a)*r,y+math.sin(a)*r*.7,z,R.uniform(.28,.52)*s,(mat(R.choice([leaf,'#ff9cc0','#ffa8ca']),'plain',.85,e=.3) if leaf[:3]=='#ff' else mat(R.choice([leaf,shade(leaf,1.18),shade(leaf,.86)]),'noise',.8,3)),rough=.03)
     if fruit:
         for i in range(60):
             a=R.uniform(3.4,6.0); r=R.uniform(.3,1.25)*spread*s; sph(x+math.cos(a)*r,y+math.sin(a)*r-.3*s,2.6*s+R.uniform(-.6,1.3)*s,.055*s,mat(fruit,rough=.2),sub=2)

@@ -5,7 +5,7 @@ from scipy.signal import butter, sosfilt, resample_poly
 from script import L
 from cast import CAST
 SR = 44100; FPS = 24; T0 = 2.4
-TEMPO = dict(N=.955, K=.9, L=.9, T=.97, P=.96)
+TEMPO = dict(N=.945, K=.9, L=.9, T=.97, P=.96, O=.92)
 CUT = json.load(open('cut.json')) if os.path.exists('cut.json') else {}   # id -> [start, end] seconds in raw file
 def trim(x, sr, th=-42):
     k = int(sr * .01); e = np.sqrt(np.maximum(uf(x ** 2, k), 0)); r = 20 * np.log10(e / (np.percentile(e, 97) + 1e-9) + 1e-9); i = np.where(r > th)[0]; a, b = max(0, i[0] - int(.04 * sr)), min(len(x), i[-1] + int(.10 * sr)); return x[a:b]
@@ -24,7 +24,7 @@ def load(l):
     if not os.path.exists(p): return None
     x, sr = sf.read(p); x = x if x.ndim == 1 else x.mean(1)
     if l['id'] in CUT: a, b = CUT[l['id']]; x = x[int(a * sr):int(b * sr) if b else None].copy(); f = int(.03 * sr); x[-f:] *= np.linspace(1, 0, f)
-    x = squeeze(trim(x, sr), sr); sf.write('/tmp/claude-0/s/854852166748/scratchpad/w/_a.wav', x, sr); hpv = 75 if l['spk'] in 'NGPORT' else 130
+    x = squeeze(trim(x, sr), sr); sf.write('_a.wav', x, sr); hpv = 75 if l['spk'] in 'NGPORT' else 130
     af = f"highpass=f={hpv},equalizer=f=260:t=q:w=1:g=-1.5,equalizer=f=3600:t=q:w=1.2:g=2,acompressor=threshold=-22dB:ratio=2.6:attack=8:release=140:makeup=1,atempo={TEMPO.get(l['spk'], .98)}"
     y = np.frombuffer(subprocess.run(['ffmpeg', '-v', 'error', '-i', '_a.wav', '-af', af, '-ar', str(SR), '-ac', '1', '-f', 'f32le', '-'], capture_output=True).stdout, 'f4').astype(float)
     k = int(SR * .03); e = np.sqrt(np.maximum(uf(y ** 2, k), 0)); y *= .115 / np.sqrt((e[e > e.max() * .12] ** 2).mean()); f = int(.012 * SR); y[:f] *= np.linspace(0, 1, f); y[-f * 3:] *= np.linspace(1, 0, f * 3); return y
@@ -33,7 +33,7 @@ def main():
     for l in L:
         y = load(l)
         if y is None: y = np.zeros(int(SR * max(.7, len(l['tts']) / 15.5)))
-        g = l['gap']; tl.append(dict(id=l['id'], spk=l['spk'], a=round(t, 3), b=round(t + len(y) / SR, 3), sec=l['sec'])); parts.append(y); t += len(y) / SR + g
+        g = l['gap'] * 1.25; tl.append(dict(id=l['id'], spk=l['spk'], a=round(t, 3), b=round(t + len(y) / SR, 3), sec=l['sec'])); parts.append(y); t += len(y) / SR + g
     tot = tl[-1]['b'] + 4.5; v = np.zeros(int(tot * SR) + SR); vis = np.zeros((int(tot * FPS) + 48, 2), 'f4')
     for q, y in zip(tl, parts):
         i = int(q['a'] * SR); v[i:i + len(y)] += y; pk = None

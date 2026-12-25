@@ -174,7 +174,7 @@ S('073', 1, 'salon_w', ch('marcel', 960, s=2.7, hy=510, pose='heart', emo='tende
 S('074', .8, 'bedroom_dawn_b', inbed('gabpj', 'sleep>happy@.6', '#4f8f9a'), blur=5, fin=.6)
 S('074', .9, 'bedroom_dawn_w', ch('gabpj', 1000, y=1000, s=1.2, pose='up', emo='laugh', f=.2), cam1=(1.1, 1000, 580), fx=lambda c, X: (sparkles(c, X, 1000, 520, 500, 330), clockface(c, 330, 330, .62, 4, 0)))
 S('075', 1, 'bedroom_dawn_w', ch('mereS', 700, y=1000, s=1.12, pose='up', emo='happy', f=.3), ch('filleS', 1160, y=1000, s=1.15, pose='up', emo='laugh', f=-.3), cam1=(1.08, 940, 580))
-S('075', .9, 'lab_w', ch('cherch2', 660, s=1.55, hy=440, pose='talk', emo='awe', f=.5), ch('cherch', 1280, s=1.55, hy=430, pose='point', emo='happy', f=-.4), blur=3)
+S('075', .9, 'lab_w', ch('cherch2', 660, s=1.55, hy=440, pose='talk', emo='awe', f=.5), ch('cherch', 1280, s=1.55, hy=430, pose='point', emo='happy', f=-.4, flip=False), blur=3)
 def years(c, X):
     clockface(c, 960, 430, 1.35, X.t * 5)
     for i in range(5):
@@ -293,7 +293,7 @@ S('130', 1, 'corridor_w', ch('diallo', 1120, s=1.7, hy=420, pose='talk2', emo='s
 S('131', 1, 'corridor_w', ch('camille', 960, s=2.4, hy=480, pose='talk2', emo='cry', f=.35), blur=12, shake=.35, cam1=(1.15, 960, 480))
 S('132', 1, 'surgery_w', inbed('gabgown', 'closed', '#4aa8a8', s=1.35, y=560, talk=False), blur=7, cam1=(1.12, 960, 560), fx=lambda c, X: monitorline(c, 1240, 240, 600, X.T * .7, col='#ff8a6a'))
 S('132', 1, lambda c, X: bokeh(c, X.T, '#14103a', '#3a1a5a', '#6a5ae0'), fx=lambda c, X: (dna(c, 960, 540, 2300, 200, X.T * .6, gold=(9, 17, 26, 35), ang=-8)), cam=(1.3, 960, 540), cam1=(1.05, 960, 540), tint=('#a01030', (.0, .28)))
-S('133', 1, 'surgery_w', ch('diallo', 1130, s=1.75, hy=430, pose='point>talk2@.5', emo='angry>worry@.6', f=-.5), ch('radio', 560, s=1.6, hy=440, pose='hold', emo='scared', f=.5), blur=5, shake=.35)
+S('133', 1, 'surgery_w', ch('diallo', 1260, s=1.75, hy=430, pose='point>talk2@.5', emo='angry>worry@.6', f=-.5), ch('radio', 480, s=1.6, hy=440, pose='hold', emo='scared', f=.5), blur=5, shake=.35)
 S('134', 1, 'surgery_w', ch('radio', 960, s=2.3, hy=480, pose='heart', emo='worry>sad@.4', f=.35), blur=12)
 S('134', .8, 'surgery_w', ch('diallo', 960, s=2.4, hy=490, pose='sad>cover@.45', emo='shock>sad@.5', f=-.2), blur=13, cam1=(1.12, 960, 490), tint=('#0a0a3a', (0, .25)))
 def ringpanels(c, X):

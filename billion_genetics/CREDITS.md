@@ -8,7 +8,7 @@ Timbres de référence, corpus ouverts distribués dans `kyutai/tts-voices` :
 Ce sont des voix de synthèse ; aucune personne réelle n'a prononcé ce texte.
 
 ## Musique
-@@MUSIC@@
+Titres : « Anxiety », « Bittersweet », « Carefree », « Comfortable Mystery 4 », « Deep Haze », « Dreamy Flashback », « Easy Lemon », « Echoes of Time v2 », « Enchanted Valley », « Eternal Hope », « Frost Waltz », « Heartbreaking », « Heartwarming », « Impact Lento », « Inspired », « Investigations », « Long Note Two », « Lost Time », « Magic Scout - Cottages », « Mesmerize », « Reawakening », « Sneaky Adventure », « Teller of the Tales », « The Descent », « Touching Moments Four - Melody », « Touching Moments One - Pulse », « Touching Moments Two - Higher », « Water Lily », « Wholesome ».
 
 Kevin MacLeod (incompetech.com) – Licensed under Creative Commons: By Attribution 4.0
 https://creativecommons.org/licenses/by/4.0/ (extraits raccourcis, niveaux ajustés)
