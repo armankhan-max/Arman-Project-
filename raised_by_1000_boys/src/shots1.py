@@ -1,0 +1,182 @@
+from film import *
+from sprites import *
+import sprites as sp
+Q=[]
+def s(at,off,scene,chars=(),**k): Q.append(Shot(at,off,scene,chars,**k))
+def bedpts(n=60,seed=1):   # boys sitting on bunks
+    o=[]; r=random.Random(seed)
+    for sd in(-1,1):
+        for j in range(6):
+            for z in(.45,1.55,2.65,3.7):
+                if r.random()<.72: o.append((sd*(2.95+r.uniform(-.1,.1)),1.2+j*2.05+r.uniform(-.4,.5),z+.2))
+    return o
+FL=lambda n=6,m=5,seed=1,y0=4.5,y1=11.5,w=2.2: grid(-w,w,y0,y1,n,m,.18,seed)
+HALL=[(math.cos(a)*r,4+math.sin(a)*r*.9,.33+.55*k) for k in range(6) for r in (4.6+k*1.0,) for a in [math.pi*(i+.5+(.25 if k%2 else 0))/(11+k*2) for i in range(11+k*2)]]
+BAL=[(-2.6,4.2,2.9),(2.7,4.3,3.3),(0,4.0,4.9),(-4.6,4.8,5.0),(4.9,4.9,5.6),(-2.4,4.2,6.8),(2.5,4.2,7.2),(-5.2,5.2,7.6),(5.6,5.4,8.0),(0,4.2,9.0),(-3.2,4.8,9.2),(3.4,4.8,9.6),(-1.2,4.8,11.2),(1.7,4.8,11.6),(-5.0,5.8,10.4),(5.4,5.8,10.8)]
+BALP=[(x+dx,y-.95,z+.08) for x,y,z in BAL for dx in(-.8,0,.75)]
+mo=motes(); HAPPY=('happy','grin','laugh','smirk'); SAD=('sad','worry','cry','sad'); SH=('shock','scared','awe')
+def armsgag(*a): return a
+# ================= COLD OPEN
+s('a1',-.35,'kitchen.close',[C('bug',-.25,1.7,R='hold',L='hold',rp='book',ex=[(0,'neutral'),(.3,'confused'),(1.1,'happy')],look=lambda t:0 if 0 else (0,0) ) if 0 else C('bug',-.25,1.7,R='hold',L='hold',rp='book',ex=[(0,'neutral'),(.35,'awe'),(1.2,'happy')])],fr=('bug','ms'),mv='in',draw=[mo])
+s('a1','end+.12','kitchen.wide',[C('stick',-1.3,2.3,yaw=.5,ex='shock',rp='stick',R='stickup'),C('cereal',1.1,3.0,yaw=-.4,ex='shock',L='hold',R=(-8,0,'open',170),lp='bowl'),C('dex',2.2,3.0,yaw=-.6,ex='shock',L='up'),C('tiny',-2.1,1.6,yaw=.7,ex='shock'),C('prof',-.65,3.1,yaw=.1,ex='shock',R='face'),C('bug',.0,1.5,yaw=-.2,ex='confused',R='hold',L='hold',rp='book',look=(.6,0))],mv='snap')
+s('a1','end+.85','bunk.wide',[Crowd(bedpts(),ex=SH,seed=2,yaw=0),Crowd(FL(),ex=SH,seed=9,yaw=0)],mv='snap')
+s('a2',-.05,'kitchen.close',[C('stick',-.1,1.4,yaw=.25,ex='scared',look=(.7,0),R='mouth',L='rest',sweat=1)],fr=('stick','cu'),mv='in+hand',dim=.25)
+s('a3',-.1,'bunk.wide',[Crowd(bedpts(),ex=HAPPY,seed=2,L=('rest','up','rest'),R=('wave','up','rest')),Crowd(FL(6,5),ex=HAPPY,seed=9,act='bounce',R=('up','cheer','rest','hips')),C('bug',0,2.4,ex='grin',L='hips',R='hips')],mv='pull')
+s('a3','burp','bunk.low',[C('bug',.1,2.6,yaw=.2,ex='yell',L='chest',R='out',act='bounce'),C('cereal',1.35,3.0,yaw=-.5,ex='awe',L='hold',R='thumb'),C('stick',-1.0,3.2,yaw=.5,ex='laugh',R='cheer')],fr=(['bug','cereal'],'ms'),draw=[noise_letters('ABCDE',900,520,120)],mv='shake')
+s('a3','drive','street.side',[(lambda t:.2+t*2.6,6.6,0,sp.couch(who=[('bug',dict(ex='grin',R='fwd',L='rest',yaw=.5)),('dex',dict(ex='laugh',R='up',L='rest',yaw=.5))]))],mv='r+hand',fr=(.5,.6,1.25),draw=[mo])
+s('a4',-.05,'street.left',[(lambda t:-6.6+t*1.3,7.4,0,sp.couch(who='dog')),C('bug',-3.7,8.6,ex='shock',yaw=-.4,L='head',R='head')],mv='l+hand',fr=(.42,.6,1.2))
+s('a4','better','street.left',[(lambda t:-3.6+t*.55,6.3,0,sp.couch(who='dog'))],fr=(.40,.62,2.0),mv='snap',draw=[lines(26,'#fff4e2',.5)])
+s('a5',-.1,'bath.wide',[C('bug',-1.35,1.3,yaw=.7,ex=[(0,'flat'),(1.0,'grit')],L='rest',R='out',leg='crouch',lean=-6),(-.1,1.0,0,sp.frog())],mv='in')
+s('a5','lost','yard.wide',[Crowd([(-3.2,3.4,0),(-2.2,4.6,0),(3.0,3.6,0),(2.3,4.9,0),(3.9,5.4,0)],ex=('shock','yell','scared'),L=('up','flail'),R=('face','up'),leg='run',direct=True,seed=4),C('bug',0,2.2,ex='grin',L=(46,-34,'fist',160),R='pump',leg='wide',act='hop')],draw=[poof(420,560,170,.25,cols=('#8fe0ef','#c8f3f8','#5ab8e0'),seed=3),poof(1500,600,190,.7,cols=('#8fe0ef','#c8f3f8','#5ab8e0'),seed=5),poof(1080,300,120,1.05,cols=('#ff9ac0','#ffc4da','#e0709a'),seed=7)],mv='shake')
+s('a5','person','bunk.low',[C('bug',.0,2.2,yaw=.3,ex=[(0,'neutral'),(.9,'worry')],look=(.3,-.5)),Crowd(FL(5,3,3,6,10),ex=('neutral','flat'),seed=3)],fr=('bug','cu'),mv='in')
+s('a6',-.15,'tree.wide',[Crowd(BALP,ex=HAPPY,seed=6,R=('up','rest','cheer'),yaw=0),C('dex',0,3.0,9.1,L='up',R='cheer',ex='grin',act='bounce',shadow=0)],fr=(.5,.30,2.1),mv='in')
+s('a7',-.05,'tree.base',[C('bug',.5,.7,ex='flat',yaw=.05,L='rest',R='rest',blink=0) if 0 else C('bug',.5,.7,ex='flat',yaw=.05)],fr=('bug','ms'),mv='in',draw=[mo])
+s('a7','end+.05','tree.base',[C('bug',.5,.7,ex='shock',yaw=.4,look=(1,0),L='rest',R='face'),(lambda t:2.2,2.2,lambda t:max(0,6-t*16),lambda c,x,y,sc,t,S:(rig.draw(c,CH['dex'],t,x,y,sc/140*1.0,L='flail',R='flail',ex='yell',lean=170) if t<.38 else None))],mv='rumble',fr=(.62,.62,1.15),draw=[poof(1440,800,420,.37,20),flashw(.36,.18)])
+s('a8',-.1,'tree.base',[C('dex',1.1,.6,lean=0,ex='dizzy',L='rest',R='thumb',leg='sit',tilt=12),(lambda t:1.7,1.2,0,lambda c,x,y,sc,t,S:None)],fr=('dex','mf'),mv='shake',draw=[lambda c,t,S:[p_star(c,960+math.cos(t*5+i*1.57)*170,300+math.sin(t*5+i*1.57)*40,24) for i in range(4)]])
+def p_star(c,x,y,R,cc='#ffc93c'):
+    p=[]
+    for i in range(10): a=-math.pi/2+i*math.pi/5; r=R if i%2==0 else R*.45; p.append((x+math.cos(a)*r,y+math.sin(a)*r))
+    sh(c,path(p),cc,4)
+r0=random.Random(3)
+s('a9',-.1,'street.wide',[C(rand_boy(100+i),x,y,yaw=r0.uniform(-.4,.4),ex='happy',R=r0.choice(['wave','rest','up']),alpha=(lambda t,q=.3+r0.random()*1.7: max(.0,min(1,1-(t-q)*3))),shadow=0,sid=0) for i,(x,y,_) in enumerate(grid(-3.2,3.2,-3.2,9,5,5,.2,4,skip=lambda x,y:abs(x)<.9 and y<1))]+[C('cap',0,-2.0,ex=[(0,'happy'),(2.2,'sad')],yaw=0)],mv='in',draw=[mo])
+s('a9','brother','street.wide',[C('cap',0,-2.6,ex='tender',yaw=.1)],fr=('cap','cu'),mv='in',draw=[mo])
+s('a10',-.1,'street.wide',[C('bug',-.55,-2.6,yaw=.5,ex=[(0,'neutral'),(.8,'confused')],L='rest',R='rest',look=(.5,0)),C('cap',.6,-2.6,yaw=-.4,ex=[(0,'neutral'),(1.0,'worry')],look=(-.4,0))],fr=(['bug','cap'],'ms'),mv='push',draw=[mo,bars()])
+s('a10','end+.35','tree.sign',[],mv='push',draw=[mo],tr='flash')
+# ================= HOME
+s('b1',-.1,'tree.wide',[Crowd(BALP,ex=HAPPY,seed=6,R=('wave','up','cheer','rest'),L=('rest','up'),act='bounce',yaw=0),Crowd(grid(-6,6,-4,1.5,9,3,.3,5),ex=HAPPY,seed=12,act='hop',R=('up','wave','rest')),C('bug',0,-7.2,back_=True,L='rest',R='wave')],mv='pull',draw=[motes(20)])
+s('b1','bunk','bunk.wide',[Crowd(bedpts(),ex=HAPPY,seed=2,L=('rest','up'),R=('up','rest'),act='bounce'),Crowd(FL(4,4),ex=HAPPY,seed=21,leg='run',L=('up','flail'),R=('flail','up'))],mv='in')
+s('b1','ladders','tree.wide',[Crowd(BALP,ex=HAPPY,seed=6,yaw=0),*[C(rand_boy(60+i),x,y,lambda t,z=z:z+t*.8,leg='climb',L='reach',R='reach',back_=True,shadow=0) for i,(x,y,z) in enumerate([(-3.1,2.7,.4),(.6,2.45,1.2),(3.3,2.6,.8),(.5,2.5,3.0)])]],fr=(.5,.62,1.7),mv='up')
+s('b1','towel','bath.wide',[C('tiny',.4,1.0,ex='flat',yaw=-.6,R='rest'),C('cereal',1.2,1.3,ex='grit',yaw=-.6)],fr=(.36,.46,1.9),mv='push')
+s('b2',-.05,'bath.wide',[C('bug',-.1,.7,ex='flat',L='wide',R='wide')],fr=('bug','ms'),mv='snap')
+s('b3',-.1,'tree.sign',[C('bug',.42,1.75,yaw=-.7,ex='happy',L='up',R='hips',look=(-.7,0)),C('cap',-2.6,2.3,yaw=.7,ex='tender',R='rest') if 0 else C('tiny',-2.35,1.7,yaw=.6,ex='grin',R='wave')],mv='in',draw=[mo])
+s('b3','except','tree.sign',[],fr=(.46,.62,2.0),mv='push',draw=[sparkle(960,640,1.7,.2)])
+s('b4',-.05,'bunk.low',[Crowd(bedpts(),ex=HAPPY,seed=2),*[C(rand_boy(40+i),-1.2+i*.75,3.6+(i%2)*.8,ex=HAPPY[i%4],R=['wave','up','hips','rest','shrug'][i],yaw=(i-2)*-.15) for i in range(5)]],mv='r',amt=.8)
+s('b4','stick','tree.base',[C('stick',.3,1.0,ex='determined',R=(48,-14,'fist',168),rp='stick',L='hips',yaw=.1)],fr=('stick','mf'),mv='snap',draw=[mo])
+s('b5',-.05,'tree.base',[C('stick',.3,1.0,ex='smirk',R=(24,-6,'fist',165),rp='stick',L='chest',yaw=.25,look=(.8,0))],fr=('stick','cu'),mv='in',draw=[sparkle(1330,470,1.2,.3)])
+s('b6',-.05,'tree.base',[C('bug',-.5,1.0,yaw=.6,ex='awe',L='rest',R='rest'),C('stick',.45,1.0,ex='smirk',R=(48,-14,'fist',168),rp='stick',L='hips',yaw=-.3)],fr=(['bug','stick'],'ms'),mv='in')
+s('b6','cereal','kitchen.wide',[C('cereal',-.4,2.2,ex='sleepy',L=(-4,26,'fist',150),R=[(0,'rest'),(.5,'eat')],lp='bowl',rp='spoon')],fr=('cereal','ms'),mv='snap')
+s('b6','closest','kitchen.close',[C('cereal',-.55,1.7,yaw=.5,ex='sleepy',L='rest',R=[(0,'hold'),(.5,(-20,-2,'fist',170)),(.9,'hold')],rp='spoon'),C('tiny',.15,1.6,ex='shock',yaw=-.4,look=(-.6,-.6))],fr=(['cereal','tiny'],'ms'),mv='in')
+s('b7',-.05,'kitchen.close',[C('tiny',.15,1.4,ex='worry',yaw=-.35,L='chest',R='chest',look=(-.7,-.5))],fr=('tiny','cu'),mv='in')
+s('b8',-.05,'kitchen.close',[C('cereal',-.2,1.5,ex='sleepy',yaw=.3,L='hold',R='eat',rp='spoon',lp='helmet')],fr=('cereal','cu'),mv='in')
+s('b9',-.05,'bunk.low',[C('prof',.1,2.5,ex='smirk',R=[(0,'rest'),(.9,'pointup')],L='hips'),Crowd(FL(4,3,8,5,10),ex=('neutral','happy'),seed=33)],fr=('prof','ms'),mv='snap')
+s('b9','also','bunk.low',[C('prof',.1,2.5,ex=[(0,'smirk'),(.4,'shy')],R='shrug',L='shrug')],fr=('prof','ms'),mv='in')
+s('b10',-.05,'bunk.low',[C('prof',.1,2.3,ex='grin',R='pointup',L='hips',yaw=.1)],fr=('prof','cu'),mv='in')
+s('b11',-.05,'castle.wide',[C('dex',-.3,.2,ex='grin',L='hips',R='hips',yaw=.2)],fr=('dex','mf'),mv='snap')
+s('b11','cast','castle.wide',[C('dex',-.3,.0,ex='happy',L=(20,6,'fist',160),R='rest',yaw=-.3,look=(-.6,.3))],fr=('dex','cu'),mv='in')
+s('b12',-.05,'castle.wide',[C('dex',-.1,.2,ex='yell',L='up',R='cheer',act='hop')],fr=('dex','ms'),mv='shake',draw=[lines(30,'#ffe8a0',.6)])
+s('b13',-.05,'castle.wide',[C('bug',-.6,.2,ex='angry',R=(54,-4,'open',-120),L='hips',yaw=.6),C('dex',.55,.2,ex='shy',L='rest',R='rest',yaw=-.4)],fr=(['bug','dex'],'ms'),mv='snap')
+s('b14',-.15,'kitchen.close',[C('cap',-.2,1.7,ex=[(0,'neutral'),(1.2,'tender')],yaw=.1)],fr=('cap','cu'),mv='push',draw=[mo])
+s('b14','cuts','kitchen.wide',[C('cap',.55,2.9,ex='tender',yaw=.4,L='hold',R='fwd',look=(.4,.6)),C('bug',1.65,2.9,ex='happy',yaw=-.5,L='chest',R='rest',look=(-.4,.4))],fr=(['cap','bug'],'ms'),mv='in')
+s('b14','checks','bunk.low',[C('cap',.55,2.6,ex='determined',yaw=.8,leg='crouch',lean=16,R='fwd',L='rest'),C('bug',-.75,3.1,ex='happy',yaw=.6,L='chest',R='chest')],fr=(['cap','bug'],'mf'),mv='l')
+s('b14','never','kitchen.close',[C('cap',.1,1.4,ex='worry',L='hold',R='rest',look=(-.4,.7))],fr=('cap','ms'),mv='push')
+s('b15',-.05,'kitchen.close',[C('bug',-.5,1.5,yaw=.6,ex='confused',look=(.6,.3)),C('cap',.55,1.5,yaw=-.5,ex=[(0,'neutral'),(1.0,'scared')],L='behind')],fr=(['bug','cap'],'ms'),mv='in')
+s('b15','end+.05','kitchen.close',[C('cap',.4,1.4,yaw=-.2,ex='scared',look=(.9,-.2),L='behind',sweat=1)],fr=('cap','cu'),mv='in')
+s('b16','race','kitchen.wide',[C('cap',-.2,2.0,walk=(3.9,1.2,1.7),leg='run',yaw=.9,ex='grin',L='swing',R='swing'),C('bug',-1.1,1.8,yaw=.8,ex='shock')],mv='r')
+s('b17',-.05,'bunk.low',[C('bug',-1.1,2.6,walk=(2.3,3.2,4),leg='run',yaw=.8,ex='grin',L='swing',R='swing'),C('cap',.0,3.1,walk=(3.6,3.6,4),leg='run',yaw=.8,ex='laugh',L='swing',R='up'),Crowd(bedpts(),ex=HAPPY,seed=2,R=('cheer','up'),act='bounce')],mv='r')
+s('b17','fast','street.side',[C('cap',2.4,8.2,walk=(6.5,8.2,3.2),leg='run',yaw=.9,ex='awe',L='swing',R='swing'),C('bug',2.0,7.6,walk=(8.0,7.6,3.2),leg='run',yaw=.9,ex='grin',L='swing',R='swing')],mv='r+hand',draw=[lines(20,'#fff4e2',.45,.75)],fr=(.5,.55,1.3))
+# ================= RULES
+LV=lambda c,t,S:None
+def lava(c,t,S):   # flat 2D lava washing over the floor, imagination
+    k=ease(t/.5); y0=1080-250*k; c.save()
+    for j,(cc,dy) in enumerate((('#e23b2a',0),('#ff7a2a',38),('#ffc93c',92))):
+        p=skia.Path(); p.moveTo(-20,1100); p.lineTo(-20,y0+dy)
+        for i in range(25): x=i*85; p.quadTo(x-42,y0+dy+math.sin(t*2.2+i*1.3+j)*26-16,x,y0+dy+math.sin(t*2+i*.9+j)*14)
+        p.lineTo(2040,1100); p.close(); c.drawPath(p,F(cc)); 
+        if j==0: c.drawPath(p,K(OL,7))
+    for i in range(7): u=(t*.9+i*.37)%1; oval(c,150+i*270,y0+120-u*120,26*math.sin(u*3.14)+1,26*math.sin(u*3.14)+1,'#ffc93c',4)
+    c.restore()
+s('c1',-.05,'bunk.wide',[C('bug',0,2.6,ex='smirk',R='pointup',L='hips'),Crowd(FL(6,3,4,4.4,8),ex=('determined','neutral'),seed=15,L=('hips','cross'),R=('hips','cross'),yaw=0)],mv='in')
+s('c1','floor','bunk.wide',[C('bug',-.75,3.0,.75,ex='shock',L='up',R='up',leg='tip',shadow=0),C('stick',.8,3.4,.8,ex='scared',R='stickup',rp='stick',L='up',shadow=0),Crowd(bedpts(),ex=SH,seed=2),C('tiny',2.3,2.9,1.7,ex='scared',L='up',R='up',shadow=0)],mv='shake',draw=[lava])
+s('c2',-.05,'bunk.wide',[C('bug',-.0,3.0,.75,ex='confused',yaw=.3,L='shrug',R='shrug',shadow=0)],fr=('bug','ms'),mv='in',draw=[lambda c,t,S:lava(c,t+1,S)])
+s('c3',-.05,'bunk.low',[Crowd(bedpts(),ex=('flat','sleepy','neutral'),seed=2),C('cereal',.6,2.6,.55,ex='sleepy',L='hold',R='eat',lp='bowl',rp='spoon',shadow=0),C('dex',-.7,3.2,.7,ex='flat',L='shrug',R='shrug',shadow=0)],mv='l',draw=[lambda c,t,S:lava(c,t+1,S)])
+s('c4',-.05,'bunk.low',[C('tiny',.2,2.2,.35,ex='grin',R='pointdown',L='cheer',act='hop',shadow=0)],fr=('tiny','ms'),mv='shake',draw=[lambda c,t,S:lava(c,t+1,S),lambda c,t,S:subbtn(c,t)])
+def subbtn(c,t):
+    k=back(min(1,t/.3)); pr=.92 if 1.6<t<1.8 else 1; c.save(); c.translate(1420,820); c.scale(k*pr,k*pr); c.rotate(-4); rr(c,-190,-62,380,124,26,'#e23b3b' if t<1.7 else '#7a7a8a',8); f0=skia.Font(TF,54); tx='SUBSCRIBE' if t<1.7 else 'SUBSCRIBED'; f0.setSize(50); c.drawString(tx,-f0.measureText(tx)/2,18,f0,F('#ffffff')); c.restore()
+s('c5',-.05,'door.wide',[C(rand_boy(3),-.2,1.9,lambda t:max(0,math.sin(t*6.0))*.5,L='rest',R='up',ex='grin',yaw=-.2,leg='tip')],mv='in',draw=[mo])
+s('c5','slap','door.wide',[C('dex',-.2,1.8,lambda t:abs(math.sin(t*4.2))*.62,L='rest',R='up',ex='yell',leg='tip')],mv='shake',draw=[mo])
+s('c5','nobody','door.wide',[C(rand_boy(8),-1.25,1.9,ex='flat',L='shrug',R='shrug',yaw=.3),C('prof',.85,1.9,ex='confused',L='shrug',R='shrug',yaw=-.3)],mv='in')
+s('c5','never','door.wide',[C('bug',-.2,2.2,lambda t:abs(math.sin(t*5.5))*.42,L='rest',R='up',ex='grit',leg='tip')],fr=(.49,.47,1.45),mv='in',draw=[mo])
+s('c6',-.05,'tree.base',[C('stick',.0,.9,ex='awe',R=(48,-20,'fist',170),L='up',rp='stick',act='sway'),Crowd([(-1.9,.6,0),(-1.3,1.5,0),(1.4,1.5,0),(2.0,.6,0)],ex=('awe','wow'),seed=17,yaw=(0,0))],mv='push',draw=[lambda c,t,S:rays(c,t,1240,430)])
+def rays(c,t,x,y,cc='#fff3b0'):
+    for i in range(12): a=i*math.pi/6+t*.4; c.drawPath(path([(x+math.cos(a)*70,y+math.sin(a)*70),(x+math.cos(a-.07)*700,y+math.sin(a-.07)*700),(x+math.cos(a+.07)*700,y+math.sin(a+.07)*700)]),F(cc,.22))
+s('c7',-.05,'tree.base',[Crowd(grid(-2.4,2.6,.6,3.2,6,3,.15,8),ex=('wow','awe'),seed=17,yaw=0,talk=True,R=('face','rest','chest'),L=('rest','chest'),look=(0,-.6)),C('bug',.1,.0,ex='wow',look=(0,-.6))],mv='snap')
+s('c8',-.1,'tree.base',[C('stick',-.5,.9,ex='shy',yaw=.2,L='behind',R='behind',look=(-.8,.3)),C('bug',.55,.9,ex='neutral',yaw=-.4)],fr=(['stick','bug'],'ms'),mv='in',draw=[mo])
+s('c8','punch','tree.base',[C('stick',-.42,.9,ex='grit',yaw=.6,L='rest',R=[(0,'behind'),(.35,(52,8,'fist',-90)),(.75,'rest')],lean=lambda t:6 if .3<t<.8 else 0),C('bug',.5,.9,ex=[(0,'neutral'),(.4,'shock'),(.9,'confused')],yaw=-.4,lean=lambda t:10*math.exp(-(t-.4)*4) if t>.4 else 0)],fr=(['stick','bug'],'ms'),mv='shake',draw=[lambda c,t,S:burst(c,990,640,60,'#ffc93c') if .38<t<.52 else None])
+s('c9',-.05,'tree.base',[C('stick',-.1,.8,ex='shy',yaw=.3,look=(-.9,.2),blush=1,L='behind',R='behind')],fr=('stick','cu'),mv='in',draw=[mo])
+s('c10',-.05,'tree.base',[C('bug',.2,.8,ex='tearsmile',yaw=-.3,L='chest',R='chest',blush=.8)],fr=('bug','cu'),mv='in',draw=[mo,sparkle(1300,330,1,.3)])
+s('c11',-.05,'street.side',[C('bug',1.2,6.8,walk=(2.6,6.8,.8),leg='run',yaw=.8,ex='happy',L='swing',R='swing')],mv='r',fr=(.42,.62,1.35))
+s('c12',-.08,'street.side',[C('bug',2.8,6.8,leg='sit',ex='sob',tears=1,L='knee',R='knee',yaw=.1,tilt=6)],fr=('bug','ms'),mv='shake')
+s('c13',-.05,'street.side',[C('bug',2.6,6.8,leg='sit',ex='sad',L='knee',R='knee',yaw=.5),C('stick',3.7,7.0,ex='awe',yaw=-.7,look=(-.6,.7),L='rest',R='stickup',rp='stick')],fr=(['bug','stick'],'ms'),mv='in')
+s('c14',-.05,'street.side',[C('stick',3.3,6.8,ex='wow',look=(-.2,.6),yaw=-.2,L='face')],fr=('stick','cu'),mv='snap')
+s('c15',-.05,'street.side',[C('bug',2.6,6.8,leg='sit',ex='grit',L='knee',R='knee',yaw=.5),C('cereal',3.55,6.8,ex='sleepy',yaw=-.7,L=[(0,'rest'),(.3,(56,20,'point',-80))],R='hold',rp='bowl',lean=-4)],fr=(['bug','cereal'],'ms'),mv='in')
+s('c16',-.05,'street.side',[C('cereal',3.3,6.8,ex='sleepy',yaw=-.3,L='rest',R='thumb')],fr=('cereal','cu'),mv='in')
+s('c17',-.05,'street.side',[C('bug',3.6,6.5,leg='sit',ex='shock',L='knee',R='knee'),Crowd(grid(.8,7.0,7.3,11.5,8,5,.15,9),ex=('awe','wow','neutral'),seed=40,yaw=(3.6,0),look=(0,.7),act='bounce')],mv='pull')
+s('c18',-.05,'street.side',[C('bug',3.6,6.3,leg='sit',ex='scared',L='knee',R='knee'),Crowd(grid(1.6,5.8,6.9,8.6,6,3,.1,9),ex=('awe','wow'),seed=40,yaw=(3.6,0),look=(0,.7),talk=True,L=('fwd','give'),R=((56,20,'point',-80),'fwd'))],fr=(.5,.56,1.45),mv='in')
+s('c19',-.05,'street.side',[C('bug',3.5,6.4,leg='sit',ex='yell',L='flail',R='flail')],fr=('bug','cu'),mv='shake',draw=[lines(34,'#ffe0c0',.7)])
+s('c20',-.05,'street.side',[C('bug',2.6,6.8,leg='sit',ex=[(0,'neutral'),(1.6,'grit')],L='knee',R='rest',yaw=.5),C('tiny',3.5,6.8,ex='happy',yaw=-.6,L=(44,8,'fist',180),lp='bandaid',R='rest')],fr=(['bug','tiny'],'ms'),mv='in')
+s('c21',-.05,'bunk.low',[C('bug',.1,2.3,ex=[(0,'shock'),(.8,'grin')],R='face',L='rest')],fr=('bug','ms'),mv='in',draw=[item(tooth(),1400,480,560,.3)])
+s('c21','turns','bunk.low',[*[C(n,x,2.9+.2*i,ex=e,R='stickup' if n=='stick' else 'cheer',rp='stick' if n=='stick' else None,L='hips',yaw=0,act='hop') for i,(n,x,e) in enumerate((('stick',-.9,'flat'),('cereal',.0,'sleepy'),('dex',.95,'grin')))]],mv='in',fr=(['stick','cereal','dex'],'ms'),draw=[lambda c,t,S:[wings(c,S,X,t+i) for i,X in enumerate((-.9,0,.95))],sparkle(960,300,2.2,0)])
+def wings(c,S,X,t):
+    x,y,sc,_=S.P(X,3.0,.62); q=sc/100
+    for sd in(-1,1): c.save(); c.translate(x+sd*24*q,y); c.scale(sd*q,q); c.rotate(-14+math.sin(t*16)*12); sh(c,smooth([(0,0),(28,-40),(54,-36),(50,-8),(20,8)]),'#dff3f8',3.4); sh(c,smooth([(2,2),(34,6),(38,24),(14,22)]),'#dff3f8',3.4); c.restore()
+s('c21','dollars','bunk.low',[C('bug',.1,2.3,ex=[(0,'happy'),(.9,'awe'),(1.7,'confused')],L='hold',R='hold',look=(0,.6))],fr=('bug','ms',None,-.05),mv='in',draw=[item(bill(),400,460,400,.0),item(sp.frog(),1500,760,560,.65),item(tooth('#e8d9a8'),1560,330,520,1.35)])
+s('c22',-.05,'kitchen.close',[C('bug',-.1,1.6,ex='neutral',yaw=0,look=(0,-.7)),C('prof',-1.15,2.0,ex='awe',yaw=.7,look=(.6,-.3),R='rest'),C('dex',.95,2.0,ex='awe',yaw=-.7,look=(-.6,-.3)),C('cereal',.45,2.6,ex='sleepy',yaw=-.4,look=(-.4,-.3)),C('stick',-.7,2.6,ex='confused',yaw=.4)],fr=(.44,.52,1.25),mv='push')
+s('c23',-.05,'kitchen.close',[C('prof',-.1,1.5,ex='scared',L='wide',R='hold',rp='diagram',sweat=1,act='tremble')],fr=('prof','ms'),mv='in',dim=.15)
+s('c24',-.05,'kitchen.wide',[C('bug',-.6,1.4,ex='flat',leg='sit'),*[C(rand_boy(70+i),x,y,z,L='fwd' if x<-.6 else 'reach',R='fwd',ex=e,yaw=.6 if x<-.6 else -.6,act='shake',shadow=0) for i,(x,y,z,e) in enumerate([(-1.4,1.7,0,'determined'),(.2,1.7,0,'grit'),(-1.6,2.3,.5,'scared'),(.35,2.3,.55,'determined'),(-1.05,2.8,1.1,'grit'),(-.1,2.8,1.15,'scared'),(-.6,3.2,1.5,'determined')])]],fr=(.41,.47,1.3),mv='hand')
+s('c24','zip','kitchen.close',[C('bug',-.1,1.5,ex='flat',yaw=.35)],fr=('bug','head'),mv='push',draw=[sparkle(960,230,1.2,.1)])
+s('c24','scared','kitchen.close',[C('bug',-.1,1.5,ex='scared',yaw=.2,R=[(0,'rest'),(.4,(40,-40,'point',172)),(1.1,'rest')],look=(.6,-.8))],fr=('bug','ms'),mv='in')
+s('c25',-.05,'bunk.low',[C('bug',.0,2.4,ex='shy',L='pray',R='pray',act='sway',look=(0,-.5))],fr=('bug','ms'),mv='in',draw=[think(1420,300,lambda c,t:crown(c),1.0,.7)])
+def crown(c): sh(c,path([(-70,50),(-80,-40),(-35,5),(0,-65),(35,5),(80,-40),(70,50)]),'#ffc93c',7); [oval(c,x,y,9,9,'#e23b3b',4) for x,y in((-80,-44),(0,-68),(80,-44))]; rr(c,-70,30,140,24,4,'#f0a83c',5)
+s('c25','looked','bunk.wide',[Crowd(FL(6,3,4,3.4,6.5),ex=('confused','flat','neutral'),seed=15,yaw=None,look=(.6,0)),C('stick',-.8,2.7,ex='confused',yaw=.7),C('cereal',.15,2.7,ex='sleepy',yaw=-.7),C('dex',1.0,2.7,ex='confused',yaw=-.8)],mv='in')
+s('c25','built','castle.wide',[C('bug',-.2,1.4,back_=True,L='up',R='up'),Crowd([(-4.4,3.6,0),(-3.3,4.2,0),(4.6,3.0,0),(1.2,4.6,0),(-1.4,4.4,0)],ex=HAPPY,seed=22,R=('wave','up','thumb'),direct=True)],mv='pull',tr='flash')
+s('c26',-.05,'castle.wide',[C('dex',1.7,2.6,ex='yell',L='up',R='pump',act='hop',yaw=.2)],fr=(.70,.66,1.7),mv='rumble',draw=[lambda c,t,S:(poof(S.P(3.3,3.3,1.15)[0],S.P(3.3,3.3,1.15)[1],300,.45,18)(c,t,S)),flashw(.45,.15)])
+s('c27',-.05,'castle.wide',[C('cereal',-2.0,2.2,ex='flat',L='wide',R='wide',leg='walk'),C('stick',-2.0,2.25,.86,ex='yell',L='flail',R='flail',shadow=0),C('bug',.6,1.6,ex='determined',R=(50,-10,'fist',-120),rp='stick',L='hips',yaw=-.7,leg='wide')],mv='in',draw=[lambda c,t,S:dragon(c,S,t)])
+def dragon(c,S,t):
+    x,y,sc,_=S.P(-2.0,2.2,2.0); q=sc/100; c.save(); c.translate(x,y); c.scale(q,q)
+    for s_ in(-1,1): sh(c,path([(s_*18,-42),(s_*34,-74),(s_*4,-52)]),'#ffc93c',4)
+    for i in range(5): sh(c,path([(-58-i*16,30+i*20),(-40-i*14,8+i*22),(-34-i*14,38+i*20)]),'#6cc04a',4)
+    u=(t*1.4)%1; [sh(c,smooth([(60+k*50*u,20-k*4),(80+k*70*u,0),(110+k*80*u,20),(80+k*70*u,42)]),cc,4) for k,cc in((1,'#ff8f3a'),(.55,'#ffe27a'))]; c.restore()
+s('c27','every','castle.wide',[*[C(rand_boy(80+i),x,y,z,ex=e,L='up',R='up',shadow=0,act='bounce') for i,(x,y,z,e) in enumerate([(-3.2,7,4.2,'cry'),(3.2,7,4.2,'scared'),(0,9.5,6.6,'cry'),(-1.55,6.6,2.9,'worry'),(1.55,6.6,2.9,'cry'),(-.5,7,2.42,'scared'),(.5,7,2.42,'worry'),(-2.7,6.9,4.2,'worry'),(2.7,6.9,4.2,'cry')])],C('bug',-.2,1.6,back_=True,L='hips',R='hips')],mv='tiltup',amt=.6)
+s('c28',-.05,'castle.low',[C('cereal',-.1,3.3,ex='sleepy',L='face' if 0 else (-6,-8,'open',160),R='wave')],fr=('cereal','ms'),mv='in')
+s('c29',-.05,'castle.wide',[C('bug',-.3,1.2,ex='determined',L=(46,-40,'open',90),R=(46,-40,'open',-90),leg='walk',yaw=.3),C(rand_boy(5),-.3,1.25,1.42,ex='laugh',L='up',R='up',shadow=0,lean=8)],fr=(.47,.55,1.35),mv='in')
+s('c29','tired','castle.wide',[C('bug',-.3,.6,ex='dizzy',L='rest',R='rest',act='pant',sweat=1,tilt=8),Crowd(grid(-4.5,4.5,2.2,5.2,8,3,.2,6),ex=HAPPY,seed=22,R=('cheer','up','wave'),act='hop')],mv='pull',draw=[confetti()])
+# ================= DOOR + WIND
+s('d1',-.1,'door.wide',[C('bug',.36,2.3,ex='happy',L='rest',R='rest',leg='stand'),C('cap',1.25,2.2,ex='determined',yaw=-.7,L=(48,-26,'fist',150),lp='pencil',R='rest',glove=False,look=(-.6,-.3))],mv='in',draw=[mo],fr=(.58,.52,1.3))
+s('d1','captain','door.wide',[C('bug',.36,2.3,ex='grin',look=(.6,-.9)),C('cap',1.2,2.2,ex='tender',yaw=-.7,L=(46,-26+2,'fist',150),lp='pencil',R='rest',glove=False,look=(-.6,-.2))],fr=(['bug','cap'],'cu'),mv='in',draw=[mo])
+s('d2',-.05,'door.wide',[C('cap',1.0,2.2,ex='tender',yaw=-.4,L='rest',R='rest',look=(-.5,0)),C('bug',.15,2.2,ex='grin',yaw=.5)],fr=(['cap','bug'],'ms'),mv='in',draw=[mo])
+s('d3',-.05,'door.wide',[],fr=(.585,.46,3.0),mv='up',amt=.5,blur=0)
+s('d3','only','door.wide',[],fr=(.385,.50,2.8),mv='push+up',amt=.5,blur=0,draw=[lambda c,t,S:redline(c,t)])
+def redline(c,t): pass
+s('d3','moves','door.wide',[C('bug',-.0,2.1,ex='confused',yaw=.4,look=(.8,.2),L='rest',R='mouth')],fr=('bug','cu'),mv='in')
+s('d4',-.05,'street.wide',[C('bug',-.6,-1.6,ex='neutral',yaw=.4),C('cap',.6,-1.4,ex='happy',yaw=-.3),Crowd(grid(-3.2,3.2,1,10,5,4,.3,7),ex=HAPPY,seed=30,act='bounce')],mv='in',draw=[mo])
+s('d4','wind','street.wide',[],mv='in',draw=[leaves()],fr=(.5,.38,1.35))
+s('d4','thousand','street.wide',[Crowd(grid(-3.4,3.4,-3.4,10,6,6,.3,7),ex=('sad','worry','neutral'),seed=30,yaw=0,look=(-.7,-.4)),C('bug',.1,-4.2,ex='confused',yaw=.2)],mv='in',draw=[leaves()])
+s('d4','stop','street.wide',[C('stick',-.2,-2.5,ex='sad',yaw=-.4,look=(-.6,-.3),L='rest',R='rest',rp='stick')],fr=('stick','cu'),mv='in',draw=[leaves(12)])
+s('d4','end+.3','street.wide',[C('tiny',.2,-2.3,ex='cry',yaw=.4,look=(.6,-.4),L='chest',R='chest')],fr=('tiny','cu'),mv='in',draw=[leaves(12)])
+s('d5',-.1,'street.wide',[C('bug',0,-2.5,ex=[(0,'neutral'),(1.0,'awe')],yaw=-.3,R=(40,-26,'open',165),look=(-.6,-.4))],fr=('bug','cu'),mv='push',draw=[leaves(12)])
+s('d6',-.05,'street.wide',[C('stick',.4,-2.4,ex='flat',yaw=.6,look=(.9,0)),C('bug',-.6,-2.4,ex='confused',yaw=.6)],fr=(['stick','bug'],'ms'),mv='in',draw=[leaves(9)])
+s('d7',-.05,'street.wide',[C('cap',.1,-2.5,ex=[(0,'sad'),(1.5,'worry'),(2.0,'grin')],yaw=-.2,L='hold',R='rest')],fr=('cap','cu'),mv='in',draw=[leaves(9)])
+s('d7','race','street.wide',[C('cap',.8,-1.6,walk=(3.2,14,3),leg='run',yaw=.5,ex='grin',back_=True,L='swing',R='swing'),C('bug',-.5,-2.6,ex='worry',yaw=.5,look=(.7,0))],mv='in',draw=[leaves(6)])
+# ================= BIRTHDAY
+s('e1',-.05,'kitchen.wide',[C('bug',0,1.2,ex='grin',L='cheer',R='cheer',act='hop'),C('stick',-1.4,2.2,ex='happy',R='cheer'),C('dex',-2.0,3.0,ex='laugh',R='up',L='up',act='hop'),C('cap',1.25,3.0,ex='happy',yaw=-.3),C('prof',2.1,3.0,ex='grin',R='up'),C('cereal',.4,3.1,ex='sleepy',R='thumb'),C('tiny',-.9,1.0,ex='grin',L='up',R='up',act='hop')],mv='pull',draw=[confetti(80)],tr='flash')
+s('e2',-.05,'kitchen.close',[C('bug',-.1,1.5,ex=[(0,'shy'),(1.4,'happy')],L='hold',R='hold',rp='book')],fr=('bug','ms',None,.12),mv='in',draw=[think(1440,310,dinner_think,1.15,1.9)])
+s('e2','one','kitchen.close',[C('bug',-.1,1.4,ex='tender',L='pray',R='pray',look=(.3,-.6))],fr=('bug','cu',None,.14),mv='in',draw=[think(1480,330,dinner_think,1.05,-1)])
+s('e2','end+.05','bunk.wide',[Crowd(bedpts(),ex=('worry','sad','scared'),seed=2,yaw=0),Crowd(FL(6,5),ex=('scared','worry','sad'),seed=9,yaw=0,L=('rest','behind'),R=('rest','behind'))],mv='in')
+s('e3',-.05,'bunk.low',[C('stick',-.75,2.6,ex='worry',look=(0,1),L='rest',R='rest',rp='stick'),C('cereal',.15,2.7,ex='sleepy',look=(0,1)),C('dex',1.05,2.7,ex='worry',look=(0,1)),Crowd(FL(6,3,4,4.5,9),ex=('worry','sad'),seed=15,look=(0,1))],fr=(['stick','cereal','dex'],'ms'),mv='down')
+s('e3','shoes','bunk.wide',[*[C(dict(rand_boy(95+i),**({'shoe':rand_boy(95+i)['skin']} if i in(1,3,4,6) else {})),-2.0+i*.62,5.0,ex='worry',look=(0,1)) for i in range(7)]],fr=(.5,.85,2.6),mv='r',blur=2)
+s('e3','else','bunk.low',[C(rand_boy(91),-.4,2.4,ex='shy',yaw=.6,look=(.9,1)),C(rand_boy(92),.55,2.4,ex='confused',yaw=-.3,look=(-.8,1))],fr=([0,1],'ms'),mv='in')
+s('e4',-.05,'kitchen.close',[C('cap',.0,1.5,ex=[(0,'worry'),(.7,'grin')],L='rest',R='shrug',sweat=1)],fr=('cap','ms'),mv='in')
+s('e5',-.05,'street.side',[(3.4,7.0,0,sp.cart(rider=None,fire=False)),C('dex',5.0,7.4,ex='grin',L='hips',R='thumb',yaw=-.4),C('bug',1.9,7.4,ex='flat',yaw=.6)],mv='push',fr=(.5,.62,1.25))
+s('e6',-.05,'street.side',[(3.4,6.6,0,sp.cart(rider='dex',fire=True))],fr=(.46,.58,1.8),mv='rumble',draw=[lines(28,'#ffe8a0',.5)])
+s('e6','end+.0','street.side',[(lambda t:2.4+t*t*26,6.6,0,sp.cart(rider='dex')),C('bug',2.1,8.2,ex='shock',yaw=.7,L='head',R='head')],mv='shake',draw=[lambda c,t,S:poof(S.P(2.0,6.6,.4)[0],S.P(2.0,6.6,.4)[1],300,.1,18)(c,t,S)])
+def flyby(cart_x):  # cart smashing through
+    return cart_x
+s('e7',-.05,'street.left',[(lambda t:-9+t*9,6.8,0,sp.cart(rider='dex'))],mv='shake',draw=[lambda c,t,S:planks(c,t,640,760,.3)])
+def planks(c,t,x,y,t0,seed=2):
+    r=random.Random(seed); u=t-t0
+    if u<0: return
+    for i in range(12): vx,vy,w=r.uniform(-500,900),r.uniform(-900,-300),r.uniform(-500,500); c.save(); c.translate(x+vx*u,y+vy*u+1100*u*u); c.rotate(w*u); sh(c,path([(-11,60),(11,60),(11,-46),(0,-60),(-11,-46)]),'#f4ead8',5); c.restore()
+s('e7','neighbor','yard.wide',[(lambda t:-6+t*8,6.6,0,sp.cart(rider='dex'))],mv='shake',draw=[lambda c,t,S:planks(c,t,900,640,.35,5)])
+s('e7','cow','castle.wide',[(lambda t:-7+t*7.5,3.4,0,sp.cart(rider='dex')),(1.0,3.8,0,sp.cow())],mv='r')
+s('e7','really','castle.wide',[(0,3.0,0,sp.cow(surprised=True))],fr=(.52,.70,2.3),mv='snap',draw=[lines(20,'#fff4e2',.5)])
+s('e8',-.1,'castle.wide',[(0,2.6,0,sp.cow(surprised=True)),(-.1,2.65,1.0,lambda c,x,y,sc,t,S:rig.draw(c,CH['dex'],t,x,y+sc*.03,sc/140,leg='sit',ex='dizzy',R='thumb',L='rest',tilt=10))],mv='in',fr=(.52,.64,1.9))
