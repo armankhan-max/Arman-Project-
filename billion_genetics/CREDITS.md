@@ -34,3 +34,6 @@ Bruitages synthétisés par le code ; décors 3D (Blender/Cycles) et personnages
 | Dizaines de mutations nouvelles à la naissance | PMC6759356 |
 
 Gabriel, Marcel, Camille, Lina et le Dr Diallo sont des personnages de fiction : personne n'est connu pour réunir toutes ces mutations. Vidéo de vulgarisation, pas un avis médical.
+
+## Miniatures
+Police « Lilita One » (SIL Open Font License), via Google Fonts.
