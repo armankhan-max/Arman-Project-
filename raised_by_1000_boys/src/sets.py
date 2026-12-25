@@ -59,7 +59,7 @@ def bigtree_far(x,y):
     for i in range(13):
         a=i*2.4; box((x+math.cos(a)*1.5,y-.9+math.sin(a)*.6,3.0+i*.62),(1.5,1.3,1.1),mat(cs[i%6],.7,kind='wood'),(0,0,(R.random()-.5)*.3)); box((x+math.cos(a)*1.5,y-1.58+math.sin(a)*.6,3.05+i*.62),(.45,.08,.45),mat('#ffd98a',.3,2.2))
     ladder((x-.3,y-2.0,0),(x-.2,y-1.5,3))
-def street(lk,truck_on=False,tables=False,wagon=False):
+def street(lk,truck_on=False,tables=False,wagon=False,ok=False):
     lr(lk); night=lk in('night',); lit=lk in('night','dusk')
     g='#69a552'
     box((0,40,-.1),(220,160,.2),mat(g,.95,kind='grass'),bev=0)
@@ -80,7 +80,7 @@ def street(lk,truck_on=False,tables=False,wagon=False):
             rod((s*5.5,yy+1.6,0),(s*5.5,yy+1.6,1.0),.04,mat('#6b4630')); box((s*5.5,yy+1.6,1.1),(.42,.2,.24),mat(c[2],.4))
     for x in range(-46,47,6): tree(x+R.random()*2,54+R.random()*5,6,R.choice(['#4a9156','#3f8a52','#5b9e4a']),2.4)
     hills()
-    lamp_post(4.4,15,on=lit,hole=not lit)
+    lamp_post(4.4,15,on=lit,hole=not(lit or ok or lk=='morning'))
     if lk!='sunset' and lit:
         for yy in(-2,28): lamp_post(4.4,yy,on=True)
         for yy in(4,21): lamp_post(-3.9,yy,on=True)
@@ -323,7 +323,7 @@ def flashyard():
     rod((-6,5.6,0),(-6,5.6,2.1),.05,mat('#fff4e2')); rod((-1.5,5.6,0),(-1.5,5.6,2.1),.05,mat('#fff4e2')); rod((-6,5.6,2.05),(-1.5,5.6,2.05),.01,mat('#fff4e2'))
     for i,c in enumerate(['#e8573d','#fff6e4','#5a7fc0','#f0c24b']): box((-5.3+i*1.05,5.6,1.7),(.7,.03,.7),mat(c,.95))
 SETS={
- 'street':lambda:street('sunset'),'street_truck':lambda:street('sunset',truck_on=True),'street_night':lambda:street('night',truck_on=True),'street_morning':lambda:street('morning'),
+ 'street':lambda:street('sunset'),'street_ok':lambda:street('sunset',ok=True),'street_truck':lambda:street('sunset',truck_on=True),'street_night':lambda:street('night',truck_on=True),'street_morning':lambda:street('morning'),
  'street_dinner':lambda:street('dusk',tables=True),
  'tree':lambda:treehouse('sunset'),'tree_plain':lambda:treehouse('night',plain=True),
  'bunk':bunk,'kitchen':lambda:kitchen('tree'),'k1952':lambda:kitchen('1952'),'home':lambda:kitchen('home'),'door':doorframe,'bath':bathroom,'castle':castle,'top':treetop,'hall':hall,
@@ -331,7 +331,7 @@ SETS={
 }
 # cam: set:name -> loc,target,fov(horizontal deg)
 STC={'wide':((-.6,-9,2.1),(.4,14,2.2),52),'light':((1.2,7.2,1.5),(3.2,15,4.0),46),'side':((-3.0,3.0,1.5),(7,9.5,1.7),50),'left':((3.0,2.0,1.5),(-7,9.5,1.7),50),'lamp':((3.1,12.2,4.7),(3.45,15,5.0),44)}
-CAMS={'street':STC,'street_night':{k:STC[k] for k in('wide','light','side','left','lamp')},'street_morning':{k:STC[k] for k in('wide','side')},
+CAMS={'street':STC,'street_ok':{k:STC[k] for k in('wide','light','lamp')},'street_night':{k:STC[k] for k in('wide','light','side','left','lamp')},'street_morning':{k:STC[k] for k in('wide','side')},
  'street_truck':{'truck':((2.9,5.4,1.55),(-2.4,9.3,1.6),48),'far':STC['wide']},
  'street_dinner':{'wide':((-.0,-3.4,2.7),(0,12,1.5),56),'side':((-3.3,2.2,1.6),(1.2,7.5,1.35),54)},
  'tree':{'wide':((0,-15.5,2.6),(0,6,7.0),62),'base':((.4,-4.2,1.5),(.0,6,2.0),58),'sign':((-.9,-.9,1.55),(-.85,2.2,1.7),62)},

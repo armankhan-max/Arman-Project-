@@ -1,6 +1,7 @@
 import sys,os,time,subprocess,numpy as np,cv2
 sys.path.insert(0,os.path.dirname(os.path.abspath(__file__)))
-import film,build; cv2.setNumThreads(1)
+import film; film.IMG='img'
+import build; cv2.setNumThreads(1)
 from film import *
 import shots3
 SH=shots3.SHOTS; TT,T,END=build.shot_times(SH)

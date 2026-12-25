@@ -6,7 +6,7 @@ from rig import *
 cv2.setNumThreads(1)
 S='./work/'
 W,H,FPS=1920,1080,24
-TINT={'street':'#fff0e2','street_truck':'#fff0e2','street_night':'#d0cdf2','street_morning':None,'street_dinner':'#f3d9ea','tree':'#fff0e2','tree_plain':'#c3c6f2','bunk':'#ffeeda','kitchen':'#fff0de','k1952':'#fff0de','home':'#fff0de','door':'#fff0de','bath':'#fff0de','castle':'#fff0e2','top':'#ffeade','hall':'#ffecd6','porch':'#e8dcee','porch_dusk':'#f0d6ea','yard':'#fff0e2'}
+TINT={'street':'#fff0e2','street_ok':'#fff0e2','street_truck':'#fff0e2','street_night':'#d0cdf2','street_morning':None,'street_dinner':'#f3d9ea','tree':'#fff0e2','tree_plain':'#c3c6f2','bunk':'#ffeeda','kitchen':'#fff0de','k1952':'#fff0de','home':'#fff0de','door':'#fff0de','bath':'#fff0de','castle':'#fff0e2','top':'#ffeade','hall':'#ffecd6','porch':'#e8dcee','porch_dusk':'#f0d6ea','yard':'#fff0e2'}
 _bg={}
 IMG='img'
 def bg(n):
