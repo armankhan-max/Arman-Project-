@@ -1,275 +1,303 @@
-# WHAT IF YOU COULD GO BACK 5 MINUTES IN TIME?
-# id | speaker | emotion | line      (N = narrator)
+# ET SI TU POUVAIS REVENIR 5 MINUTES EN ARRIÈRE ?
+# id | personnage | émotion | texte      (N = narrateur)
 
-## 1 COLD OPEN - one single unbroken shot, New York
-a01|N|hook|What if you could go back five minutes in time?
-a02|MIA|playful|Come on, babe, we're late!
-a03|N|tense|You're looking at your phone. She's looking at you. Nobody is looking at the taxi.
-a04|YOU|shout|REWIND!
+## 1 L'ACCROCHE - la nuit, la pluie, New York
+a01|N|hook|Dans onze secondes, ta femme va traverser cette rue. Et tu es le seul homme sur Terre à savoir qu'elle ne devrait pas.
+a02|MIA|sad|Oui papa... Non papa. Non, je ne pleure pas, il pleut.
+a03|YOU|shout|Mia ! Non ! La voiture !
+a04|N|tense|Elle n'entend pas.
+a05|YOU|cry|Je te l'avais dit... Je te l'avais dit, de ne pas y aller.
+a06|N|dry|N'importe qui appellerait une ambulance. Toi, tu fais un calcul.
+a07|YOU|whisper|Soixante fois deux.
+a08|MIA|sad|Oui papa... Non papa. Non, je ne pleu...
+a09|YOU|cry|Je t'avais dit de ne pas y aller !
+a10|MIA|shock|Mais... tu ne m'as rien dit du tout !
+a11|YOU|nervous|Si ! Dans deux minutes.
+a12|N|happy|Voilà. Ça, c'est toi. Tu peux revenir cinq minutes en arrière. Et personne ne doit le savoir.
+a13|N|tense|Petit problème. En face, quelqu'un vient de te voir courir avant la voiture. Et il sourit.
+a14|N|hook|Et si tu pouvais revenir cinq minutes en arrière ? Pour comprendre, il va falloir reculer un peu plus que ça.
 
-## 2 THE FIRST SAVE
-b01|N|calm|Eight forty-two. Same corner. Same coffee. Same girlfriend, in one piece.
-b02|MIA|playful|Come on, babe, we're late!
-b03|YOU|panic|Wait! Your shoelace!
-b04|MIA|dry|I'm wearing boots.
-b05|N|tense|The taxi blows straight through the red light.
-b06|MIA|shock|Oh my God! Did you see that guy?!
-b07|YOU|dry|Twice.
+## 2 LA BROCANTE
+b01|N|calm|Hier. Une brocante, à Brooklyn. Mia négocie une lampe. La lampe est en train de gagner.
+b02|MIA|angry|Douze dollars ? Elle n'a même pas de prise !
+b03|N|dry|Alors toi, tu t'éloignes. Par courage.
+b04|YOU|curious|Elle marche, cette montre ?
+b05|OLD|warm|Pas vers l'avant.
+b06|N|calm|Deux dollars. Au dos, une phrase gravée. Compte en secondes. À voix basse. Tu te dis que c'est la marque.
+b07|OLD|worried|Un conseil, petit. N'en parle à personne. Pas même à elle.
+b08|YOU|dry|C'est une montre à deux dollars, monsieur.
+b09|OLD|sad|C'est ce que je disais aussi.
+b10|N|tense|Tu pars à dix-sept heures douze. À dix-sept heures quatorze, un homme en noir s'arrête devant la table.
+b11|VICTOR|cold|La montre. Où est la montre ?
+b12|OLD|sad|Vendue.
+b13|N|tense|Vingt ans qu'il la cherche. Et il la rate de deux minutes.
 
-## 3 LAST NIGHT
-c01|N|calm|Okay. To understand, we have to go back to last night. A yard sale, in Brooklyn.
-c02|N|dry|Mia is negotiating the price of a lamp. The lamp is winning.
-c02b|MIA|angry|Twelve dollars? It doesn't even have a plug!
-c02c|N|dry|So you wander over to the last table. The one nobody's looking at.
-c03|YOU|curious|Does this watch work?
-c04|OLD|warm|Not forwards.
-c05|N|calm|Two dollars. There's one word engraved on the back. Rewind. You figured that was the brand.
-c06|YOU|dry|It doesn't even tick.
-c07|OLD|warm|Give it time.
-c08|N|calm|That night, you and Mia watch a movie on the couch. You sneeze, and you miss the best line.
-c09|YOU|calm|Hang on. Can you rewind?
-c10|N|curious|The movie goes back five minutes. So does the popcorn. The bowl is full again.
-c11|YOU|curious|Did we get a refill?
-c12|MIA|dry|You've been eating like a horse. It's magic.
-c13|N|dry|She had no idea how right she was. And neither did you. Until the taxi.
+## 3 LE CANAPÉ
+c01|N|calm|Le soir, un film, sur le nouveau canapé. Et Mia fait les comptes.
+c02|MIA|playful|Soixante dollars par mois, pendant cinq mois. Ça fait combien ?
+c03|YOU|calm|Soixante fois cinq... euh...
+c04|N|curious|Et là, le film recule. Le pop-corn remonte dans le bol. Et ta femme te repose exactement la même question.
+c05|MIA|playful|Soixante dollars par mois, pendant cinq mois. Ça fait combien ?
+c06|YOU|shock|Trois cents ?
+c07|MIA|shock|Depuis quand tu sais compter, toi ?
+c08|N|dry|Au lycée, tu avais quatre sur vingt en maths. De tous les humains de la planète, la montre a choisi le moins qualifié.
 
-## 4 THE RULES
-d01|N|curious|So this morning, on the way to work, you run a few tests.
-d02|YOU|happy|Rewind!
-d03|N|happy|Five minutes back. Mia tells you the exact same story about her sister's wedding. So you finish the sentence for her.
-d04|MIA|playful|And the best man fell...
-d05|YOU|happy|Into the cake!
-d06|MIA|joy|How did you know that?!
-d07|N|warm|She thinks it's adorable. The first time.
-d08|N|dry|Then a pigeon steals your bagel.
-d09|YOU|shout|Hey! Rewind, ten seconds!
-d10|N|happy|Ten seconds. The pigeon flies in backwards, and very politely hands you your breakfast.
-d11|YOU|happy|Rewind, ten years!
-d12|N|dry|The watch buzzes. Five minutes. That's the maximum. Your haircut from college is staying exactly where it is.
-d13|N|tense|And there's a catch. Go back five minutes, and the watch needs five minutes to recharge. Go back ten seconds, it needs ten seconds. Red, you wait. Green, you're good.
-d14|N|tense|Remember that. It's going to matter.
+## 4 LES RÈGLES
+d01|N|happy|Le lendemain matin, tu testes. En marchant. Discrètement.
+d02|YOU|whisper|Soixante fois trois.
+d03|N|curious|Trois minutes, pile. La montre ne comprend que les secondes, et elle veut un calcul. Le résultat tout seul, ça ne marche pas. Elle a dû être prof.
+d04|N|dry|Ton corps, lui, n'aime pas trop. Tes yeux s'allument. Tes poils se dressent. C'est comme éternuer. Mais à l'envers.
+d05|MIA|curious|Ça va ? Tu fais une drôle de tête.
+d06|YOU|nervous|Allergie. Au... au matin.
+d07|N|dry|Et puis un pigeon te vole ton bagel.
+d08|YOU|angry|Hé ! Mon bagel !
+d08b|YOU|whisper|Cinq plus cinq.
+d09|N|happy|Dix secondes. Le pigeon revient en marche arrière, et te rend ton bagel. Très poliment.
+d10|N|tense|Deux règles. Un. Jamais plus de cinq minutes. Deux. Elle se recharge. Deux minutes de retour, deux minutes d'attente. Rouge, tu attends. Vert, tu peux y aller.
+d11|MIA|curious|Dis... tu me caches quelque chose ?
+d12|N|sad|Tu pourrais le lui dire. Là, maintenant. Tu ouvres la bouche.
+d13|YOU|nervous|Moi ? Non. Rien.
+d14|N|dry|Premier mensonge. Huit heures cinquante et une. Note l'heure, il y en aura d'autres.
+d15|MIA|nervous|Moi non plus. Rien du tout.
+d16|N|curious|Ça, tu aurais dû l'entendre.
 
-## 5 THE SUBWAY
-s01|N|calm|On the subway, you take the last seat. A gentleman takes the last seat. You rewind, and you take the last seat.
-s02|DOGMAN|angry|Unbelievable.
-s02b|N|dry|You learn that he gets off at Canal Street, that he hates Mondays, and that he bites. The man, not the dog.
-s03|N|curious|His dog is wearing tiny shoes. Four of them. With laces.
-s04|MIA|joy|Oh my God. Babe. Babe! Look at his little...
-s05|N|dry|But you've already seen the shoes. Twice. You're busy trying to beat your record on a phone game.
-s06|YOU|calm|Yeah. Cute.
-s07|N|sad|Mia stops pointing.
-s08|N|dry|You don't notice. You just got the high score.
+## 5 LE MÉTRO
+s01|N|calm|Dans le métro, il reste une place. Un monsieur la prend. Petit calcul. Il reste une place.
+s02|DOGMAN|angry|Mais c'est incroyable, ça !
+s03|N|curious|Son chien porte des chaussures. Quatre. Minuscules. Avec des lacets.
+s04|MIA|love|Regarde... Regarde comme elles sont petites.
+s05|N|dry|Elle a les larmes aux yeux. Pour des chaussures de teckel. Toi, tu bats ton record sur ton téléphone.
+s06|YOU|calm|Ouais. Mignon.
+s07|N|sad|Elle attend encore un peu. Et puis elle range sa phrase.
+s08|N|tense|Au bout du wagon, un homme en noir lit son journal. Depuis quatre stations, il n'a pas tourné la page.
 
-## 6 THE OFFICE
-e01|N|calm|You reach the office at six minutes past nine. Your boss, Mister Grimes, is standing right in front of the elevator.
-e02|BOSS|angry|You're late.
-e03|YOU|panic|Rewind!
-e04|N|calm|One minute past nine.
-e05|BOSS|angry|You're late.
-e06|N|dry|Okay. It was worth a shot.
-e07|N|happy|Linda, from accounting, walks by with a hand on her belly. You feel like being nice.
-e08|YOU|happy|Linda! Congratulations! When's the baby due?
-e09|LINDA|dry|I had a burrito.
-e10|N|dry|The watch is red. You just used it. You have four minutes and ten seconds left with Linda.
-e11|YOU|nervous|So. What kind of burrito?
-e12|N|calm|In the meeting, you plug in your laptop. And on the big screen, in front of everybody, your last message to Mia.
-e13|BOSS|angry|My boss looks like a boiled potato, in a tie.
-e14|N|dry|Everybody looks at the screen. Then, very slowly, everybody looks at the tie.
-e15|KEVIN|nervous|I mean, it's a nice tie, sir.
-e16|YOU|panic|Rewind!
-e17|N|happy|This time, you open the right file. And it's going beautifully.
-e18|BOSS|curious|And what were our sales in March?
-e19|N|dry|You have absolutely no idea.
-e20|KEVIN|happy|Four point two million, sir!
-e21|YOU|whisper|Rewind, ten seconds.
-e22|BOSS|curious|And what were our sales in March?
-e23|YOU|confident|Four point two million, sir.
-e24|N|dry|Kevin had his hand up. Kevin puts his hand down.
-e25|BOSS|happy|Impressive! I'm promoting you!
-e26|N|happy|Everybody claps. You're already picturing your name on a door.
-e27|BOSS|happy|You start tonight! And you'll be here every single weekend until Christmas!
-e28|YOU|panic|Rewind, twenty seconds!
-e29|BOSS|happy|Impressive! I'm promoting...
-e30|YOU|shout|Kevin! It was Kevin!
-e31|N|dry|Kevin is crying with joy. Poor Kevin.
+## 6 LE BUREAU
+e01|N|calm|Au bureau, ton patron, monsieur Grimes, t'attend devant l'ascenseur.
+e02|BOSS|angry|Vous êtes en retard.
+e03|YOU|whisper|Soixante fois cinq.
+e04|BOSS|angry|Vous êtes en retard.
+e05|N|dry|Six minutes de retard. Ça valait le coup d'essayer.
+e06|N|happy|Linda, de la compta, passe avec une main sur le ventre. Et toi, tu veux être gentil.
+e07|YOU|joy|Linda ! Félicitations ! C'est pour quand ?
+e08|LINDA|dry|C'est un burrito.
+e09|N|dry|La montre est rouge. Il te reste quatre minutes et dix secondes à passer avec Linda.
+e10|YOU|nervous|Et... il est à quoi ?
+e11|N|calm|En réunion, tu branches ton ordinateur. Et sur l'écran géant, ton dernier message à Mia.
+e12|BOSS|angry|Mon patron ressemble à une patate bouillie. Avec une cravate.
+e13|N|dry|Tout le monde regarde l'écran. Puis, très lentement, tout le monde regarde la cravate.
+e14|KEVIN|nervous|Elle est très bien, cette cravate, monsieur.
+e15|YOU|whisper|Soixante fois un.
+e16|BOSS|curious|Bien. Nos ventes du mois de mars ?
+e17|N|dry|Tu n'en as aucune idée.
+e18|KEVIN|happy|Quatre virgule deux millions, monsieur !
+e19|YOU|whisper|Cinq plus cinq.
+e20|BOSS|curious|Nos ventes du mois de mars ?
+e21|YOU|confident|Quatre virgule deux millions, monsieur.
+e22|N|dry|Kevin avait la main levée. Kevin baisse la main.
+e23|BOSS|joy|Brillant ! Vous êtes promu !
+e24|KEVIN|angry|Cinq plus cinq... Pourquoi il a dit cinq plus cinq ?
+e25|N|tense|Kevin a de très bonnes oreilles. Et maintenant, Kevin a un carnet.
 
-## 7 GETTING GREEDY
-f01|N|happy|At lunch, you get greedy. Half court. You have never made this shot in your life.
-f02|N|dry|You miss. Rewind. You miss. Rewind. You hit the pigeon. Honestly, you think about leaving that one.
-f03|N|happy|Nineteen tries. Everybody else only saw one.
-f04|PLAYER|shock|Yo! Bro! Do that again!
-f05|YOU|dry|Can't. I have a meeting.
-f06|N|calm|On the corner, a guy is hiding a ball under three cups.
-f07|HUSTLER|sly|Two hundred bucks, my friend. Which cup?
-f08|N|dry|Left? Wrong. Rewind. Middle? Wrong. Rewind. Right? Also wrong.
-f09|YOU|confident|None of them. It's up your sleeve.
-f10|HUSTLER|nervous|Would you look at the time.
-m01|N|calm|In the park, a chess master takes on anybody, for ten dollars. He beats you in four moves.
-m02|N|dry|Rewind. He beats you in five. Rewind. He beats you in nine. By the thirtieth try, you're not playing chess anymore. You're just putting the pieces where he taught you to.
-m03|MASTER|shock|Checkmate?! Who trained you?!
-m04|YOU|dry|You did.
-m05|N|happy|He gives you the ten dollars. He gives you the chessboard. He says he's going to try gardening.
-f11|N|happy|And then you have the idea. The idea everybody watching this video had about four minutes ago.
-f12|YOU|happy|The lottery!
-f13|N|tense|You run. Eleven blocks. The winning numbers are right there, in the window. You read them. You memorize them. You look at the time of the draw.
-f14|N|dry|Noon. It's six minutes past noon.
-f15|N|dry|Six. Minutes.
-f16|N|dry|You stand in front of that window for quite a while.
-f17|OLD|warm|Lottery, huh? Everybody tries the lottery.
-f18|N|curious|It's the old man from the yard sale. Same cardigan. He's eating a hot dog.
-f19|OLD|curious|How many times, today?
-f20|YOU|nervous|How many what?
-f21|OLD|warm|Kid.
-f22|YOU|nervous|Forty-one.
-f23|OLD|warm|Mm. The first day is always the best one.
-f24|YOU|curious|If this thing is so great, why did you sell it for two dollars?
-f25|OLD|sad|I would have paid you to take it.
-f26|N|tense|You turn around to look at the watch. When you look up, there's only the hot dog.
-## 7B THE PHONE CALL
-p01|N|calm|At three o'clock, your phone rings. It's Mia. She never calls at three.
-p02|MIA|joy|Okay, are you sitting down? The gallery called! They want my paintings! In the window!
-p03|N|dry|A garbage truck goes by. You only catch half of it. So you rewind, twenty seconds, to hear it properly.
-p04|MIA|joy|Okay, are you sitting down? The gallery...
-p05|YOU|happy|Called! They want your paintings! In the window! Babe, congratulations!
-p06|N|calm|Nothing. Just the sound of the street, on her side.
-p07|MIA|sad|Oh. Did they call you too?
-p08|YOU|nervous|No. No, I just, I had a feeling.
-p09|MIA|sad|Okay. Well. That was my news.
-p10|N|sad|She had practiced that sentence all the way down the stairs. She got to say six words of it.
-p11|N|calm|The watch turns green. Twenty seconds. That's all it would take to give it back to her.
-p12|N|dry|But you're already late for something else. And honestly, you're pretty proud of how fast you said congratulations.
+## 7 GOURMAND
+f01|N|happy|À midi, tu deviens gourmand. Panier, du milieu du terrain.
+f02|N|dry|Raté. On recule. Raté. On recule. Tu touches le pigeon. Celui-là, tu hésites à le garder.
+f03|N|happy|Dix-neuf essais. Les autres n'en ont vu qu'un.
+f04|PLAYER|shock|Frère ! Refais-le !
+f05|YOU|dry|Je ne peux pas. J'ai réunion.
+f06|N|calm|Au coin de la rue, Rico cache une bille sous trois gobelets. En quinze ans, personne n'a jamais battu Rico.
+f07|RICO|sly|Deux cents dollars, mon ami. Quel gobelet ?
+f08|N|dry|À gauche ? Non. On recule. Au milieu ? Non. On recule. À droite ? Non plus.
+f09|YOU|confident|Aucun. Elle est dans ta manche.
+f10|RICO|shock|Qui t'a parlé ? Qui t'a parlé ?!
+f11|N|tense|Rico non plus n'oubliera pas ton visage.
+m01|N|calm|Au parc, un maître d'échecs défie tout le monde pour dix dollars. Il te bat en quatre coups.
+m02|N|dry|On recule. Il te bat en cinq. On recule. En neuf. Au trentième essai, tu poses juste les pièces là où il t'a appris à les poser.
+m03|MASTER|shock|Échec et mat ?! Mais qui t'a appris à jouer ?
+m04|YOU|dry|Vous.
+m05|N|happy|Il te donne les dix dollars. Il te donne l'échiquier. Il va essayer le jardinage.
+f12|N|happy|Et là, tu as l'idée. Celle que tout le monde hurle devant cette vidéo depuis cinq minutes.
+f13|YOU|joy|Le loto !
+f14|N|tense|Tu cours. Onze rues. Les numéros gagnants sont là, dans la vitrine. Tu les apprends par cœur. L'heure du tirage ?
+f15|N|dry|Midi. Il est midi six.
+f16|N|dry|Six. Minutes.
+f17|OLD|warm|Ah, le loto. Tout le monde essaie le loto.
+f18|N|curious|Le vieux de la brocante. Même gilet. Il mange un hot-dog.
+f19|OLD|curious|Combien de fois, aujourd'hui ?
+f20|YOU|nervous|Combien de quoi ?
+f21|OLD|warm|Petit.
+f22|YOU|nervous|Quarante et une.
+f23|OLD|worried|Et elle ? Tu lui as dit ?
+f24|YOU|nervous|Non. Vous m'aviez dit de...
+f25|OLD|worried|Bien. Parce qu'il y a quelqu'un derrière toi, depuis ce matin. Surtout, ne te retourne pas.
+f26|N|dry|Tu te retournes.
+f27|N|tense|Personne. Juste une voiture rouge, très mal garée. Et devant toi, il ne reste plus que le hot-dog.
 
-## 8 THE FATHER
-k01|N|calm|You don't think about it for long, because today is the big day. There's a ring in your pocket. And before you ask Mia, you want to ask her father.
-k02|N|dry|Frank. Thirty years in the police. He has never once said your name correctly.
-k03|FRANK|angry|What do you want, Kyle?
-k04|N|dry|Your name is not Kyle.
-k05|YOU|nervous|Sir, I would like to marry your daughter.
-k06|FRANK|angry|No.
-k07|N|dry|Rewind. You tell him you love fishing.
-k08|FRANK|angry|My brother drowned fishing.
-k09|YOU|panic|Rewind! Rewind!
-k10|N|happy|You bring him a beer. He quit. You bring him flowers. He's allergic. On the sixth try, you just stand there and say nothing. And after four minutes, he starts talking about his pigeon.
-k11|FRANK|warm|He's the smartest bird in New York. This morning, he came home with a whole bagel.
-k11b|N|dry|You know that bagel.
-k12|N|curious|Rewind.
-k13|FRANK|angry|What do you want, Kyle?
-k14|YOU|confident|I was just wondering how Gerald's doing.
-k15|N|warm|Frank's chin starts to tremble.
-k16|FRANK|cry|Nobody ever asks about Gerald.
-k17|N|happy|Two minutes later, you have his blessing, a hug, and a feather in your mouth.
-k18|FRANK|warm|One piece of advice, son. She can always tell when somebody's only pretending to listen.
-k19|YOU|calm|Hm? Yeah. Totally.
-k20|N|dry|You were checking if the watch was green.
-k21|N|calm|By five o'clock, you haven't failed at one single thing all day. You can't actually remember which version of the day you kept. But you feel ready.
+## 8 L'APPEL
+p01|N|calm|Quinze heures. Mia t'appelle. Elle n'appelle jamais à quinze heures.
+p02|MIA|joy|Tu es assis ? Bon ! La galerie a appelé ! Ils prennent mes tableaux ! Et... il y a autre chose.
+p03|N|dry|Un camion-poubelle passe. Tu n'entends que la moitié. Alors tu recules. Pour mieux écouter.
+p04|MIA|joy|Tu es assis ? Bon ! La galerie...
+p05|YOU|joy|A appelé ! Ils prennent tes tableaux ! Je suis tellement fier de toi !
+p06|N|calm|Silence. Juste le bruit de la rue, de son côté.
+p07|MIA|sad|Ah. Ils t'ont appelé aussi ?
+p08|YOU|nervous|Non ! Non, non. Un pressentiment.
+p09|MIA|sad|D'accord. Bon. Le reste... je te le dirai ce soir.
+p10|N|sad|Elle avait répété cette phrase toute la matinée. Elle en a dit six mots.
+p11|N|calm|Vingt secondes. C'est tout ce que ça te coûterait, de lui rendre son moment.
+p12|N|dry|Mais bon. Tu es en retard. Et tu trouves que tu as très bien réagi.
 
-## 9 THE QUESTION
-g01|N|warm|Eight p.m. Candles. A ring, hidden inside a chocolate cake. What could possibly go wrong?
-g02|N|dry|The waiter serves it to table six.
-g03|HAROLD|pain|Ow! My tooth!
-g04|WIFE|joy|Oh my God! Harold! Yes! Yes!
-g05|N|dry|Harold came here tonight to break up with her.
-g06|YOU|panic|Rewind!
-g07|N|calm|Second try. No cake. One knee. Perfect speech.
-g08|YOU|love|Mia. Will you marry me?
-g09|N|tense|She looks at the ring. She looks at you.
-g10|MIA|sad|No.
-g11|N|dry|You probably said it wrong.
-g12|YOU|whisper|Rewind, one minute.
-g13|N|dry|You try it with a violin. No. You try it in French. Non.
-g14|N|dry|You try it with a full mariachi band. Still no. But she tips them.
-g15|N|dry|You ask the waiter for advice. He tells you to be yourself. You rewind, and you ask a different waiter.
-g16|N|calm|Eleven tries. Eleven nos. So the twelfth time, you finally ask a different question.
-g17|YOU|sad|Why?
-g18|MIA|sad|Because you weren't here today. You finish my sentences. You laugh before I get to the joke. I had one piece of news, one, and you told it to me. It's like you've already lived every minute with me, and I'm just the rerun.
-g19|YOU|panic|Rewind!
-g20|N|tense|Five minutes back. And now, you know exactly what she needs to hear.
-g21|YOU|love|I haven't been present today. I want to really listen to you. You're not a rerun, Mia.
-g22|N|tense|She stops moving.
-g23|MIA|sad|That's funny. That's exactly the word I had in my head.
-g24|N|sad|It's the perfect answer. And she can hear that it's the perfect answer.
-g25|MIA|sad|See? You're doing it again.
+## 9 LES JALOUX
+q01|N|tense|Pendant ce temps, sur un banc, trois inconnus parlent de toi.
+q02|KEVIN|angry|Il marmonne des chiffres ! Et juste après, il a toutes les réponses ! Trois ans que je veux cette promotion !
+q03|RICO|angry|Il savait, pour la manche. Personne ne sait, pour la manche ! Même ma mère ne sait pas, pour la manche !
+q04|KEVIN|angry|Il triche. Je ne sais pas comment, mais il triche.
+q05|VICTOR|cold|Il ne triche pas. Il recommence.
+q05b|KEVIN|curious|Et... vous êtes qui, vous ?
+q06|N|dry|Lui, c'est Victor. Victor ne cligne pas beaucoup des yeux.
+q07|VICTOR|cold|La montre qu'il porte est à moi. Aidez-moi à la reprendre, et chacun aura ses cinq minutes.
 
-## 10 THIRTY-ONE SECONDS
-h01|N|sad|She takes her coat, and she walks out, into the rain.
-h02|N|tense|Through the window, you watch her step off the curb. And then, you hear a horn. You know that horn.
-h03|YOU|shout|Mia!
-h04|YOU|shout|Rewind! Rewind!
-h05|N|tense|The watch is red. Thirty-one seconds left.
-h06|N|sad|Thirty-one seconds is nothing. It's an elevator ride. It's half a song you don't even like.
-h07|N|sad|You hold her hand, and you count every single one.
-h08|YOU|cry|Rewind.
+## 10 LE BEAU-PÈRE
+k01|N|calm|Avant le dîner, tu passes voir le père de Mia. Frank. Trente ans de police. Il n'a jamais réussi à retenir ton prénom.
+k02|FRANK|angry|Qu'est-ce que tu veux, Bernard ?
+k03|N|dry|Tu ne t'appelles pas Bernard.
+k04|YOU|nervous|Je crois que quelqu'un me suit, monsieur.
+k05|FRANK|dry|Normal. Tu as une tête de coupable.
+k06|N|dry|Tu recules. Tu essaies de parler de pêche.
+k07|FRANK|sad|Mon frère s'est noyé à la pêche.
+k08|YOU|whisper|Trente plus trente. Trente plus trente !
+k09|N|happy|Une bière ? Il a arrêté. Des fleurs ? Allergique. Au sixième essai, tu ne dis rien. Et c'est lui qui parle. De son pigeon.
+k10|FRANK|love|Gérald. L'oiseau le plus intelligent de New York. Ce matin, il m'a rapporté un bagel entier.
+k11|N|dry|Tu connais ce bagel.
+k12|FRANK|cry|Personne ne me demande jamais des nouvelles de Gérald.
+k13|N|happy|Il te serre dans ses bras. Tu as une plume dans la bouche.
+k14|FRANK|warm|Un conseil, Bernard. Ma fille voit toujours quand quelqu'un fait semblant d'écouter. Alors ce soir, écoute.
+k15|YOU|calm|Hm ? Oui. Oui oui.
+k16|N|dry|Tu regardais si la montre était verte.
 
-## 11 THE TAXI
-i01|N|calm|The table. The candle. Mia.
-i02|MIA|worried|Hey. Are you crying?
-i03|YOU|cry|Stay. Just stay inside. Tell me about your day.
-i04|MIA|warm|My day? Okay. There was this dog, on the subway. He had these tiny little shoes.
-i05|N|sad|She does the walk. With her fingers, on the tablecloth. One of the shoes kept coming off, and the man kept stopping the whole train to tie it. You were sitting right next to her. You had missed all of it.
-i06|N|warm|You laugh. For the first time today, you laugh after the joke.
-i07|N|tense|The minute goes by. Then the horn goes by.
-i08|N|happy|You did it. You saved her.
-i09|N|tense|And the taxi comes through the front window.
-i10|N|tense|It was never coming for Mia. That taxi has no brakes.
-i11|N|sad|And you knew. This morning, you watched it run a red light. Twice. And you never said a word to anyone.
-i12|YOU|determined|Rewind.
-i13|N|tense|Five minutes. You don't have to save one person anymore. You have to find one taxi. In New York.
-i14|N|tense|First loop, you call the taxi company.
-i15|HOLD|happy|Your call is important to us. You are number forty-six in line.
-i16|N|tense|Second loop, you run outside and you stop the first taxi you see.
-i17|LADY|angry|Excuse me! Get out of my cab!
-i18|N|tense|Third loop, wrong taxi. Fourth loop, wrong taxi, same lady.
-i19|LADY|angry|Do I know you?!
-i19b|N|dry|Seventh loop, you find the right street, and you run straight into a hot dog cart. Eighth loop, you jump over the hot dog cart. There was a second hot dog cart.
-i20|N|tense|Fifth loop, you get the number on the roof. Four, seven, two. Ninth loop, you know where he starts. Mulberry Street, parked, engine running. He pulls out in exactly two minutes.
-i21|N|calm|And every time, you come back to that table. The candle. Mia. And every time, she asks you the same thing.
-i22|MIA|worried|Hey. Are you crying?
-i23|N|tense|Tenth loop. You leave your coat. You leave the ring. You run like you have never run in your life.
-i24|YOU|shout|Stop! Stop! Your brakes are gone!
-i25|SAL|angry|Says who?
-i26|YOU|shout|Just press the pedal!
-i27|N|calm|He presses it. It goes straight to the floor.
-i28|N|sad|There's a photo taped to his dashboard. Two little girls, with no front teeth.
-i29|SAL|sad|I was gonna fix it Friday.
-i30|N|curious|Then the back door opens, and the passenger gets out.
-i31|OLD|warm|Huh. One day.
-i32|YOU|shock|What?
-i33|OLD|warm|That's how long it took you to use it for somebody else. It took me thirty years.
-i34|YOU|curious|What did you use it for?
-i35|OLD|sad|One dinner. I kept fixing it. A better joke. A better tie. I fixed it so many times, I never found out how it ended.
-i36|N|sad|He buttons his cardigan. He looks at the restaurant, at the end of the street.
-i37|OLD|warm|Go on. You've still got yours.
+## 11 LA POURSUITE
+r01|N|tense|Dix-huit heures. La voiture rouge est encore là. Sauf que cette fois, trois hommes en descendent.
+r02|RICO|angry|Hé ! Monsieur la manche !
+r03|N|tense|Tu cours. À gauche, une impasse. On recule. À droite, un chariot à hot-dogs. On recule. Tu sautes le chariot. Il y avait un deuxième chariot.
+r04|N|dry|On recule. Tu sautes dans un taxi. Occupé.
+r05|LADY|angry|Sortez de mon taxi !
+r06|N|dry|On recule. Un autre taxi. Même dame.
+r07|LADY|angry|On se connaît ?!
+r08|N|happy|Au septième essai, tu disparais. Proprement. Comme un espion. Avec de la moutarde sur l'épaule.
+r09|RICO|shock|Il a disparu ! Comment il a disparu ?!
+r09b|KEVIN|panic|Il était là ! Et là ! Et après... plus là !
+r10|VICTOR|cold|On n'attrape pas un homme qui sait déjà par où vous arrivez. Mais cette montre a une faiblesse. Après chaque retour, elle dort.
+r11|VICTOR|cold|Alors on va lui faire très peur. À lui, ou à quelqu'un qu'il aime. Il recule. La montre s'endort. Et on la cueille.
+r12|VICTOR|cold|Il me faut un chauffeur.
+r13|KEVIN|happy|Moi ! J'ai le permis !
+r13b|VICTOR|cold|Depuis combien de temps ?
+r14|N|dry|Depuis mardi.
 
-## 12 ONE SECOND, TWO SECONDS
-j01|N|tense|You run back. Mia is outside. Coat on. Stepping off the curb. You stop breathing.
-j02|N|calm|Nothing. Just the rain.
-j03|MIA|angry|You left me in the middle of dinner!
-j04|N|calm|On your wrist, the watch turns green. You could do this again. With dry hair. With a better speech.
-j05|N|warm|You take it off.
-j06|YOU|nervous|I have no idea what you're about to say. And I'm terrified.
-j07|MIA|warm|Good.
-j08|YOU|love|Marry me?
-j09|N|warm|One second. Two seconds. You let them pass.
-j10|MIA|joy|Yes.
-j11|N|happy|So you tell her everything. The taxi. The potato. The eleven nos.
-j12|MIA|shock|Eleven?! Wait. So I just hold it, and I say, rewind, two minutes?
-j13|YOU|panic|No, no, no! Don't...
-j14|YOU|love|Marry me?
-j15|N|curious|She doesn't answer. She's smiling. Why is she smiling?
-j16|MIA|playful|On one knee, this time.
-j17|N|dry|Oh no. She remembers.
-j18|MIA|playful|And in a minute, you're going to bring up a potato. Skip the potato.
+## 12 LE DÎNER
+g01|N|warm|Vingt heures. Cinq ans de mariage. Une bague cachée dans un gâteau au chocolat. Une vraie. Il y a cinq ans, elle était en plastique.
+g02|N|dry|Le serveur apporte le gâteau à la table six.
+g03|HAROLD|pain|Aïe ! Ma dent !
+g04|WIFE|joy|Oh mon Dieu, Harold ! Oui ! Mille fois oui !
+g04b|HAROLD|shock|Quoi ? Non ! Enfin... oui ?
+g05|N|dry|Harold était venu ce soir pour la quitter.
+g06|YOU|whisper|Soixante fois trois.
+g07|N|happy|Deuxième version, tu renverses le vin. Troisième, ta blague tombe à plat. À la onzième, tout est parfait. Le vin. La blague. La lumière.
+g08|N|sad|Et Mia ne mange plus.
+g09|MIA|sad|Je devais te dire quelque chose d'important, ce soir.
+g10|YOU|calm|Je t'écoute.
+g11|N|dry|Tu regardes la montre.
+g12|MIA|sad|Tu n'étais pas là, aujourd'hui. Tu finis mes phrases. Tu ris avant la fin de la blague. J'avais une nouvelle, une seule, et c'est toi qui me l'as annoncée.
+g12b|MIA|sad|On dirait que tu as déjà vécu chaque minute avec moi. Et que moi, je suis la rediffusion.
+g13|YOU|whisper|Soixante fois cinq.
+g14|N|tense|Cinq minutes plus tôt. Et cette fois, tu sais exactement ce qu'elle a besoin d'entendre.
+g15|YOU|love|Je n'ai pas été là, aujourd'hui. Mais je t'écoute. Tu n'es pas une rediffusion, Mia.
+g16|N|tense|Elle s'arrête de bouger.
+g17|MIA|sad|C'est drôle. C'est exactement le mot que j'avais en tête.
+g18|N|sad|La réponse est parfaite. Et elle entend qu'elle est parfaite.
+g19|MIA|cry|Tu vois ? Tu recommences.
+g20|N|sad|Elle pose une petite boîte blanche sur la table. Elle prend son manteau. Et elle sort, sous la pluie.
+g21|N|calm|Dans la boîte, il y a une paire de chaussures. Six centimètres. Avec des lacets.
+g22|N|warm|Et ce n'est pas pour un teckel.
 
-## 13 NOT FORWARDS
-l01|N|calm|The next Saturday. A yard sale, in Brooklyn. This time, it's yours.
-l02|N|happy|There's a lamp nobody wants. There's one tiny shoe. And there's a watch.
-l02b|MIA|playful|Twelve dollars for the lamp.
-l02c|N|dry|The lamp is still winning.
-l03|BOSS|curious|Hm. Does this thing work?
-l04|N|dry|You know that voice. You know that tie.
-l05|YOU|dry|Not forwards.
-l06|N|calm|Mister Grimes puts two dollars on the table. He puts the watch on. He turns it over, and he squints.
-l07|BOSS|curious|There's a word on the back. Re...
-l08|MIA|panic|Mister Grimes, wait!
-l09|BOSS|curious|Rewind?
-l10|N|hook|What if you could go back five minutes in time?
+## 13 SOIXANTE FOIS DEUX
+h01|N|tense|Elle est déjà au bord du trottoir. Au téléphone, avec son père.
+h02|MIA|sad|Non papa. Non, je ne pleure pas, il pleut.
+h03|N|tense|Et la voiture rouge, très mal garée, démarre.
+h04|N|tense|La suite, tu la connais. Tu cries. Tu tombes. Tu calcules. Et tu la rattrapes.
+h05|YOU|cry|Je t'avais dit de ne pas y aller !
+h06|N|warm|Tu l'as sauvée. Tu les as sauvés tous les deux.
+h07|N|tense|Sauf que deux minutes de retour, c'est deux minutes d'attente. La montre est rouge. Et en face, quelqu'un applaudit.
+h08|VICTOR|cold|Soixante fois deux. Joli réflexe. Et maintenant, elle dort.
+h09|KEVIN|panic|Monsieur Victor ! J'ai freiné ! J'ai freiné, et ça n'a pas freiné !
+h10|N|dry|Le plan, c'était de te faire peur. Personne n'avait vérifié les freins.
+h11|VICTOR|cold|La montre.
+h12|YOU|determined|Mia. Reste derrière moi.
+h13|MIA|shock|Mais qu'est-ce qui se passe ? C'est qui, ces gens ?
+h14|N|tense|Cent vingt secondes. C'est long, cent vingt secondes, quand on n'a jamais frappé personne de sa vie.
+
+## 14 LA BAGARRE
+i01|N|happy|Alors tu les passes à courir autour d'un chariot à hot-dogs.
+i02|N|tense|Vert.
+i03|N|dry|Rico attaque à droite. Tu prends le poing en pleine figure.
+i04|YOU|whisper|Cinq plus cinq.
+i05|N|happy|Rico attaque à droite. Tu te baisses. Il attaque à gauche. Ah. Ça, tu ne savais pas.
+i06|YOU|whisper|Cinq plus cinq.
+i07|N|happy|Droite. Gauche. Coup de pied. Au neuvième essai, tu connais la chorégraphie par cœur. Lui, il la découvre.
+i08|RICO|shock|Mais comment il fait ?!
+i09|N|dry|Kevin arrive avec son carnet. Kevin repart sans son carnet.
+i09b|KEVIN|panic|Mon carnet ! Il y avait toute ma vie, là-dedans !
+i10|N|tense|Mais Victor, lui, ne frappe pas. Il écoute. Il compte dans sa tête. Et juste après ton calcul, il t'attrape le poignet.
+i11|VICTOR|cold|Dix secondes d'attente. Je connais cette montre mieux que toi.
+i12|N|tense|Et il te la prend.
+
+## 15 VICTOR
+v01|VICTOR|whisper|Soixante fois soixante. Fois vingt-quatre. Fois trois cent soixante-cinq. Fois trente.
+v02|N|tense|Trente ans. La montre vibre. Trois cents secondes, c'est le maximum.
+v03|VICTOR|desperate|Non... Non, encore ! Encore !
+v04|N|sad|Il ne veut pas gagner au loto. Il ne veut pas être riche.
+v05|OLD|sad|Victor.
+v06|N|curious|Le vieux de la brocante. Même gilet.
+v07|VICTOR|cry|Papa.
+v08|N|dry|Oh.
+v09|VICTOR|cry|Tu as recommencé toutes tes réunions. Tous tes dîners. Pendant trente ans. Et le jour de mes huit ans, tu n'as pas eu cinq minutes.
+v10|OLD|cry|Je sais. Je les ai cherchées partout, là-dedans. Elles n'y sont pas.
+v11|OLD|warm|C'est pour ça que je l'ai vendue. Je ne peux pas te rendre ces cinq minutes, mon fils. Mais j'en ai devant moi.
+
+## 16 UN SEUL ESSAI
+w01|N|warm|Ce serait une très belle fin.
+w02|KEVIN|panic|Le frein à main ! J'ai oublié le frein à main !
+w03|N|tense|La voiture rouge descend la rue. Sans bruit. Sans personne au volant. Et au milieu de la rue, Mia ramasse une toute petite chaussure.
+w04|N|tense|La montre est par terre, à trois mètres. Mia est à dix mètres. De l'autre côté.
+w05|N|calm|Tu ne calcules pas.
+w06|YOU|shout|Mia !
+w07|N|warm|Un seul essai.
+w08|N|dry|La voiture s'arrête dans le chariot à hot-dogs. En roulant sur la montre.
+w09|MIA|shock|Tu as couru... Comment tu savais ?
+w10|YOU|cry|Je ne savais pas.
+w11|N|warm|C'est la première chose vraie que tu lui dis depuis hier.
+j01|YOU|nervous|Mia, il faut que je te dise. Avec la montre, je pouvais revenir en arrière. J'ai recommencé toute la journée. J'ai recommencé ce dîner onze fois.
+j02|MIA|warm|Je sais.
+j03|YOU|shock|Tu sais ?!
+j04|MIA|playful|Mon amour, tu récites la table de soixante en dormant.
+j05|N|dry|Le secret le mieux gardé de New York.
+j06|MIA|warm|Moi aussi, j'avais quelque chose à te dire. Mais tu as ouvert la boîte.
+j07|YOU|love|Dis-le quand même. Je n'ai rien entendu.
+j08|N|calm|Une seconde. Deux secondes. Tu les laisses passer.
+j09|MIA|joy|Tu vas être papa.
+j10|N|warm|Et pour une fois, tu ne finis pas sa phrase.
+j11|FRANK|angry|Qui a touché à ma fille ?!
+j12|N|dry|Frank arrive. En pyjama. Avec Gérald. Et onze minutes de retard.
+j13|FRANK|cry|Gérald... on va être grands-pères.
+
+## 17 SEULEMENT VERS L'AVANT
+l01|N|calm|Deux ans plus tard. Une brocante, à Brooklyn. Cette fois, c'est la tienne.
+l02|N|happy|Kevin a eu sa promotion. Rico vend des hot-dogs. Et Victor dîne avec son père, tous les dimanches. C'est souvent raté. Ils n'en recommencent aucun.
+l03|N|warm|Et ta fille vient de dire son premier mot. Ce n'était pas papa. Ce n'était pas maman.
+l04|BABY|happy|Soixante !
+l05|N|dry|Vous avez décidé de ne pas en parler.
+l06|BOSS|curious|Et cette montre, elle marche ?
+l07|YOU|warm|Seulement vers l'avant.
+l08|N|calm|Monsieur Grimes sort son porte-monnaie.
+l09|BOSS|calm|Alors, j'ai des pièces de cinq... Cinq... plus cinq...
+l10|YOU|panic|Monsieur Grimes ! Non !
+l11|BOSS|curious|Et cette montre, elle marche ?
+l12|N|hook|Et si tu pouvais revenir cinq minutes en arrière ?

@@ -1,9 +1,10 @@
 """preview: python prev.py out.png cols w  anchor|time ..."""
-import sys,time
+import sys,time,os
 from engine import *
 import show
 import shots1
-try:import shots2
+try:
+    if not os.environ.get('P1'):import shots2
 except ImportError as x:print(x)
 def T(s):
     try:return float(s)

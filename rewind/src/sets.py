@@ -112,7 +112,7 @@ def trash(g,x,y):
 def nyc(night=False):
     g=Geo('nyc_n' if night else 'nyc');common(g,night);r=random.Random(5)
     S=lambda n,t,b,fg,**k:sign(g,n,t,b,fg,emis=1.5 if night else 0,**k)
-    S('s1','JOE\'S COFFEE','7a2f2a','ffe9c2');S('s2','PIZZA  99¢','c93a34','fff4d6');S('s3','BOOKS & MORE','1f5240','f3dfa8');S('s4','DELI  24 HRS','f4b52c','2b2030');S('s5','FLOWERS','e88a9a','ffffff');S('s6','CHEZ LUNA','26213d','ffcf7a',f='PermanentMarker-Regular')
+    S('s1','CAFÉ JOE','7a2f2a','ffe9c2');S('s2','PIZZA  99¢','c93a34','fff4d6');S('s3','LIVRES & CO.','1f5240','f3dfa8');S('s4','ÉPICERIE 24H','f4b52c','2b2030');S('s5','FLEURS','e88a9a','ffffff');S('s6','CHEZ LUNA','26213d','ffcf7a',f='PermanentMarker-Regular')
     S('s7','RECORDS','2f62c4','fff');S('s8','HARDWARE','ea7a2c','2b2030')
     # ground: road along y, crosswalk y -2..1.2, cross street y 9..19
     for a,b,k in ((-30,-8,.7),(-8,6,1.6),(6,24,1),(24,95,.45)):
@@ -154,13 +154,13 @@ def nyc(night=False):
     g.box(-4,y+3,46,4,y+11,54,'plaster','yxX');g.cyl(0,y+7,54,64,1.2,'steel',.05,n=8)
     def bb(name,w,h,fn):g.mat(name,tex=tex(g.name+'_'+name,w,h,fn),emis=1.7 if night else .5)
     def ad1(c,w,h):
-        c.clear(C('ef3f5b'));O(c,w*.78,h*.5,h*.62,'ffc93c');text(c,'FIZZ',w*.33,h*.55,h*.42,'ffffff');text(c,'cola, but louder',w*.33,h*.8,h*.14,'ffe9a8','Kalam-Bold')
+        c.clear(C('ef3f5b'));O(c,w*.78,h*.5,h*.62,'ffc93c');text(c,'FIZZ',w*.33,h*.55,h*.42,'ffffff');text(c,'du cola, en plus fort',w*.33,h*.8,h*.14,'ffe9a8','Kalam-Bold')
         R(c,w*.71,h*.16,w*.13,h*.72,'d62246',22);R(c,w*.71,h*.4,w*.13,h*.16,'ffffff');text(c,'FIZZ',w*.775,h*.52,h*.11,'d62246')
     def ad2(c,w,h):
         c.clear(C('152a5e'))
         for i in range(60):O(c,(i*97)%w,(i*61)%h,2+i%3,'88ffffff')
-        text(c,'CATS',w/2,h*.45,h*.36,'ffd23f','Anton-Regular');text(c,'IN SPACE 4',w/2,h*.75,h*.25,'ff6fae','Anton-Regular')
-    def ad3(c,w,h):c.clear(C('12b5a6'));text(c,'SLEEP',w/2,h*.48,h*.36,'ffffff');text(c,'when? later.',w/2,h*.78,h*.18,'0b3f45','Kalam-Bold')
+        text(c,'CHATS',w/2,h*.45,h*.36,'ffd23f','Anton-Regular');text(c,'DANS L\'ESPACE 4',w/2,h*.75,h*.25,'ff6fae','Anton-Regular')
+    def ad3(c,w,h):c.clear(C('12b5a6'));text(c,'DORMIR',w/2,h*.48,h*.36,'ffffff');text(c,'quand ? plus tard.',w/2,h*.78,h*.18,'0b3f45','Kalam-Bold')
     bb('ad1',1024,448,ad1);bb('ad2',1024,512,ad2);bb('ad3',640,640,ad3)
     def board(x0,x1,yy,z0,z1,m):
         g.box(x0-.25,yy,z0-.25,x1+.25,yy+.5,z1+.25,'black','yxXzZ');g.quad([(x0,yy-.03,z0),(x1,yy-.03,z0),(x1,yy-.03,z1),(x0,yy-.03,z1)],m,[(0,0),(1,0),(1,1),(0,1)])
@@ -194,7 +194,7 @@ def nyc(night=False):
 def brook(night=False):
     """row of brownstones facing -y; stoop + yard sale. night version = the taxi stand on Mulberry"""
     g=Geo('brook_n' if night else 'brook');common(g,night);r=random.Random(8)
-    sign(g,'sale','YARD SALE','fff3d2','c93a34',f='PermanentMarker-Regular',border='c93a34',h=360);sign(g,'mul','MULBERRY ST','1f6a45','ffffff',h=200)
+    sign(g,'sale','VIDE-GRENIER','fff3d2','c93a34',f='PermanentMarker-Regular',border='c93a34',h=360);sign(g,'mul','MULBERRY ST','1f6a45','ffffff',h=200)
     g.quad([(-30,-14,0),(30,-14,0),(30,-1,0),(-30,-1,0)],'asphalt',k=1.2);g.box(-30,-1,0,30,5,.15,'pave','yZ',k=1.3);g.box(-30,-1,.15,30,-.8,.165,'concrete','Z');g.box(-30,-14.2,0,30,-14,.15,'concrete','Y',k=.4);g.quad([(-30,-20,.15),(30,-20,.15),(30,-14,.15),(-30,-14,.15)],'pave',k=.5)
     for x in np.arange(-28,28,3.4):g.quad([(x,-7.5,.012),(x+1.8,-7.5,.012),(x+1.8,-7.35,.012),(x,-7.35,.012)],'lineY')
     walls=['brick3','plasterP','brick1','plaster','brick3','brickY','plasterB'];x=-29
@@ -333,7 +333,7 @@ def court():
 def rest():
     """restaurant interior. front window on the left wall (x=-6) toward the street; camera from -y"""
     g=Geo('rest');common(g);r=random.Random(9);g.mat('tiles',tex=TX+'tiles.jpg',scale=2.2,tint=(1.3,.95,.75));g.mat('wallR',tex=TX+'plaster.jpg',scale=4,tint=(.95,.36,.33));g.mat('ceil',col='4a2a33');g.mat('flame',col='ffd27a',emis=14);g.mat('shade',col='ffb14e',emis=3.2)
-    sign(g,'menu','LE CHEF\'S SPECIAL','20352f','f3e6c8',f='CaveatBrush-Regular',w=512,h=512)
+    sign(g,'menu','LE PLAT DU CHEF','20352f','f3e6c8',f='CaveatBrush-Regular',w=512,h=512)
     g.quad([(-6,-5,0),(7,-5,0),(7,7,0),(-6,7,0)],'tiles',k=1.3);g.quad([(-6,7,3.6),(7,7,3.6),(7,-5,3.6),(-6,-5,3.6)],'ceil',k=.6)
     g.quad([(-6,7,0),(7,7,0),(7,7,3.6),(-6,7,3.6)],'wallR');g.box(-6,6.92,0,7,7,1.15,'wood2','yZ',k=1);g.box(-6,6.88,1.15,7,7,1.23,'gold','yzZ')
     for x in np.arange(-5.6,7,1.3):g.box(x,6.89,.15,x+1.0,6.92,1.0,'dbrown','yxXzZ',k=.8)
@@ -389,7 +389,7 @@ def subway():
     for x in(-2.35,2.35):g.tube((x,1.25,0),(x,1.25,2.7),.025,'steel')
     for x in(-4.6,4.6):g.tube((x,-.6,0),(x,-.6,2.7),.03,'steel')
     g.tube((-X,.9,2.05),(X,.9,2.05),.022,'steel')
-    ads=[('CAN\'T SLEEP?','SAME.','ffcf3a','26345f'),('LAWYERS!','we also yell','c93a34','ffffff'),('PIZZA RAT','now hiring','1f8a88','fff1c4'),('LEARN FRENCH','non.','6b4a94','ffffff'),('TEETH','keep them','e88a9a','2a2438')]
+    ads=[('INSOMNIE ?','PAREIL.','ffcf3a','26345f'),('AVOCATS !','on crie aussi','c93a34','ffffff'),('PIZZA RAT','recrute','1f8a88','fff1c4'),('APPRENEZ LE FRANÇAIS','non.','6b4a94','ffffff'),('DENTS','gardez-les','e88a9a','2a2438')]
     for i,(a,b,c1,c2) in enumerate(ads):
         def d(c,w,h,a=a,b=b,c1=c1,c2=c2):c.clear(C(c1));text(c,a,w/2,h*.52,h*.42,c2,maxw=w*.9);text(c,b,w/2,h*.85,h*.24,c2,'Kalam-Bold')
         g.mat('ad%d'%i,tex=tex('sub_ad%d'%i,512,160,d),emis=.35);x=-5.1+i*2.05;g.quad([(x,1.88,2.13),(x+1.8,1.88,2.13),(x+1.8,1.8,2.6),(x,1.8,2.6)],'ad%d'%i,[(0,0),(1,0),(1,1),(0,1)])

@@ -181,7 +181,7 @@ class Engine:
                 continue
             s.va_o(a['wx']+.02,a['wy'],fz+.02,.42,.26,0,.55)
             if sp['shk']>0 and not a['st'].get('sit'):
-                cc=s.ss.getCanvas();cc.clear(0);st=dict(a['st'],x=160,y=312,s=1.36);rig.draw(cc,a['who'],st);t=s.at.get('sh') or c.texture((320,320),4);s.at['sh']=t;t.repeat_x=t.repeat_y=False;t.write(s.sb.tobytes());t.use(0)
+                cc=s.ss.getCanvas();cc.clear(0);st=dict(a['st'],x=160,y=312,s=1.36,flat=1);rig.draw(cc,a['who'],st);t=s.at.get('sh') or c.texture((320,320),4);s.at['sh']=t;t.repeat_x=t.repeat_y=False;t.write(s.sb.tobytes());t.use(0)
                 sx,sy=sp['sh'];H=2.35;p=s.pr['s'];p['VP'].write(np.asarray(s.VP,'f4').T.tobytes());p['o'].value=(a['wx']-1.18,a['wy']-.03,fz+.022);p['ax'].value=(2.36,0,0);p['ay'].value=(sx*H*.62,sy*H*.62,0);p['k'].value=sp['shk'];s.va['s'].render(mg.TRIANGLE_STRIP)
         s.fh.depth_mask=True;c.disable(mg.BLEND);c.disable(mg.DEPTH_TEST);c.disable_direct(0x3000)
         # blur chain
@@ -192,7 +192,7 @@ class Engine:
         for kk,v in dict(T=0,B=1,G=2,D=3,focus=fo,dof=dof*.85,nearz=NEAR,farz=FAR,sat=sp['sat'],con=sp['con'],gr=sp['gr'],px=(1/VW,1/VH),bl=.5 if night else .3,rect=(0,0,1,1)).items():p[kk].value=v
         s.va['t'].render(mg.TRIANGLE_STRIP);c.enable(mg.BLEND);c.blend_func=mg.ONE,mg.ONE_MINUS_SRC_ALPHA
         for z,ty,a,x,y,k in lay:
-            if ty=='A':H=k*250;box=[x-H*.75,y-H*1.02,x+H*.75,y+H*.12]
+            if ty=='A':H=k*262;box=[x-H*.75,y-H*1.02,x+H*.75,y+H*.12]
             else:q=a.get('r',(60,80,60,20));box=[x-q[0]*k,y-q[1]*k,x+q[2]*k,y+q[3]*k]
             def fn(cv,a=a,ty=ty,x=x,y=y,k=k):
                 if ty=='A':
@@ -223,5 +223,5 @@ class Engine:
             if len(s.at)>60:[s.at.pop(k).release() for k in [k for k in s.at if type(k)==tuple and type(k[0])==int][:20]]
             t=s.c.texture((w,h),4);t.repeat_x=t.repeat_y=False;s.at[(w,h)]=t
         t.write(np.ascontiguousarray(sub).tobytes());(dst or s.fl).use();t.use(0);s.dep.use(1);p=s.pr['a'];sc=1.4
-        for k,v in dict(T=0,D=1,z=float(z),nearz=NEAR,farz=FAR,sh=.75 if sh==1 else 0,rimk=float(rimk*.55) if sh else 0.,tint=tuple(a*b for a,b in zip(sp['tint'],tint or (1,1,1))),rim=sp['rim'],rect=(x0/VW,1-y1/VH,w/VW,h/VH),tp=(1/w,1/h),rd=sp['rd']).items():p[k].value=v
+        for k,v in dict(T=0,D=1,z=float(z),nearz=NEAR,farz=FAR,sh=.75 if sh==1 else 0,rimk=float(rimk*.40) if sh else 0.,tint=tuple(a*b for a,b in zip(sp['tint'],tint or (1,1,1))),rim=sp['rim'],rect=(x0/VW,1-y1/VH,w/VW,h/VH),tp=(1/w,1/h),rd=sp['rd']).items():p[k].value=v
         s.va['a'].render(mg.TRIANGLE_STRIP)
