@@ -181,7 +181,7 @@ def nyc(night=False):
     # newspaper boxes / hot dog cart / bench
     for i,c in enumerate(('red','blue','yellow')):g.cbox(-10.7,-7.2+i*.6,.45,.5,.5,.75,c);g.cbox(-10.7,-7.2+i*.6,.15,.12,.12,.3,'black',faces='xXyY');g.quad([(-10.44,-7.4+i*.6,.85),(-10.44,-7.0+i*.6,.85),(-10.44,-7.0+i*.6,1.12),(-10.44,-7.4+i*.6,1.12)],'glass')
     g.push(9.6,2.2,.15);g.box(-1,-.5,.35,1,.5,1.05,'steel','yYxXzZ');g.box(-1.02,-.53,.7,1.02,-.5,.95,'red','y');g.cyl(-.7,-.52,.0,.02,.01,'black',n=3)
-    for q in (-.7,.7):g.push(q,-.45,.28,0,1,pi/2);g.cyl(0,0,-.05,.05,.28,'black',n=12);g.pop()
+    for q in (-.7,.7):g.push(q,-.53,.28,0,1,pi/2);g.cyl(0,0,-.05,.05,.28,'black',n=12);g.pop()
     g.cyl(0,0,1.05,2.35,.03,'steel',n=6)
     for i in range(10):
         a,b=2*pi*i/10,2*pi*(i+1)/10;g.quad([(1.35*cos(a),1.35*sin(a),2.15),(1.35*cos(b),1.35*sin(b),2.15),(0,0,2.7),(0,0,2.7)],'yellow' if i%2 else 'red');g.quad([(1.33*cos(b),1.33*sin(b),2.14),(1.33*cos(a),1.33*sin(a),2.14),(0,0,2.66),(0,0,2.66)],'yellow' if i%2 else 'red')

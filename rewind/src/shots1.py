@@ -174,9 +174,9 @@ SB=lambda **k:[a('you',k.get('yx',-.28),1.42,mood=k.get('y','dry'),pose=k.get('y
 CROWD=[a('x5',-1.4,1.42,sit=1,mood='dry',pose='phone',props={'F':'phoneb'}),a('x6',1.95,1.42,sit=1,d=-1,mood='closed',pose='table')]
 MS_=a('mia',.62,1.42,sit=1,d=-1,mood='happy',pose='table')
 S('s01+-.5','subway',K(.4,1.2,3.9,1.5,0,38,1.15),A=[a('you',0,1.0,mv=[(0.,-3.6,.7),(1.5,-.25,1.0)],mood='happy',keys=[(1.6,dict(mood='smug'))]),a('dogman',2.6,.9,d=-1,mv=[(.4,4.6,.7),(2.2,.6,1.0)],mood='focus')]+CROWD,spr=[sp(dogs(1,4,-1),3,.75,0,mv=[(.4,5.2,.6,0),(2.2,1.2,.75,0)])],**TUN)
-S('s01@.38','subway',K(.1,1.2,2.9,1.3,0,36,1.15),A=[a('dogman',-.28,1.42,sit=1,mood='smug',pose='cross'),a('you',-1.1,.8,mood='wow',pose='shrug',T=.7)]+CROWD[1:],spr=[sp(dogs(0),.5,1.0,0)],**TUN)
+S('s01@.38','subway',K(.1,1.2,3.6,1.5,0,38,1.22),A=[a('dogman',-.28,1.42,sit=1,mood='smug',pose='cross'),a('you',-1.1,.8,mood='wow',pose='shrug',T=.7)]+CROWD[1:],spr=[sp(dogs(0),.5,1.0,0)],**TUN)
 S('s01@.62','subway',None,rew=('s01','s01@.45'),A=[],lab='-0:10')
-S('s01@.76','subway',K(.1,1.2,2.9,1.3,0,36,1.15),A=SB(y='smug',yp='cross')+[a('dogman',1.0,.7,d=-1,mood='angry',pose='hips')]+CROWD[:1],spr=[sp(dogs(0,4,-1),1.8,.5,0)],**TUN)
+S('s01@.76','subway',K(.1,1.2,3.6,1.5,0,38,1.22),A=SB(y='smug',yp='cross')+[a('dogman',1.0,.7,d=-1,mood='angry',pose='hips')]+CROWD[:1],spr=[sp(dogs(0,4,-1),1.8,.5,0)],**TUN)
 S('s02+-.08','subway',CU(1.0,.7,dist=2.0,dx=-.1),A=[a('dogman',1.0,.7,d=-1,mood='angry',pose='idle')]+SB(y='closed'),**TUN)
 S('s02b+-.05','subway',K(.4,1.1,3.2,1.4,4,36,1.2),A=SB(y='dry',yk=[('s02b@.7',dict(mood='scared',pose='headgrab'))])+[a('dogman',.75,.75,d=-1,mood='angry',pose='talk2',keys=[('s02b@.72',dict(mood='pain',lean=22))]),MS_],spr=[sp(dogs(0,4,-1),1.75,.45,0)],**TUN)
 S('s03+-.05','subway',K(1.35,.6,1.9,.55,0,36,.34),K(1.35,.6,1.5,.42,8,36,.24),A=[a('dogman',2.3,1.42,sit=1,d=-1,mood='happy')],spr=[sp(dogs(0,4,-1,1.7),1.3,.55,0)],focus=1.6,**TUN)
@@ -217,7 +217,7 @@ def scr(kind):
     return (f,(1120,404*1),1.0)
 def mee(ys='happy',**k):
     A=[a('you',-1.75,7.7,mood=ys,pose=k.get('yp','idle'),T=.5,keys=k.get('yk',()),sweat=k.get('sw'),props=k.get('ypr',{})),a('boss',2.75,3.35,d=-1,sit=1,mood=k.get('b','dry'),pose=k.get('bp','table'),T=.7,keys=k.get('bk',())),a('kevin',-2.75,4.6,sit=1,mood=k.get('kv','happy'),pose=k.get('kp','table'),T=.7,keys=k.get('kk',()),props={}),a('x6',2.75,4.65,d=-1,sit=1,mood=k.get('x','normal'),pose='table',T=.8,keys=k.get('xk',())),a('x2',-2.75,5.9,sit=1,mood=k.get('x','normal'),pose='table',T=.8,keys=k.get('xk',())),a('linda',2.75,5.9,d=-1,sit=1,mood=k.get('ln','dry'),pose='table',T=.8,keys=k.get('xk',()))];return A
-D=lambda k:dict(dyn={'screen':scr(k)},hand=.01)
+D=lambda k:dict(dyn={'screen':scr(k)},hand=.01,**({'dof':.12} if k=='msg' else {}))
 S('e12+-.4','office',K(0,5,8.4,2.3,-5,38,1.4),K(0,6,6.6,1.9,0,38,1.5),A=mee('happy',yp='offer'),spr=[sp(laptop,-1.6,6.35,.8)],**D('chart'))
 S('e12@.55','office',K(0,8,5.2,1.7,0,38,1.9),A=mee('happy',yk=[('e12@.85',dict(mood='wow',pose='headgrab'))]),**D('msg'))
 S('e13+-.05','office',K(2.6,3.35,1.9,1.25,-8,36,1.15),A=mee('scared',b='angry'),push=.1,**D('msg'))

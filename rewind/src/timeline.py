@@ -32,7 +32,7 @@ def main():
             h=48000//FPS;v=np.array([np.sqrt(np.mean(a[z*h:(z+1)*h]**2)) for z in range(len(a)//h+1)]);v=np.nan_to_num(v);v=np.clip(v/(np.percentile(v,92)+1e-6),0,1)**.8;v[v<.13]=0;E[l['id']]=v
         else:
             miss.append(l['id']);d=.35+len(l['text'].split())/2.75;v=np.abs(np.sin(np.arange(int(d*FPS)+1)*.9))*.7;E[l['id']]=v
-        t+=PRE.get(l['id'],0);T[l['id']]=[round(t,3),round(t+d,3)];g=GAP.get(l['id'],.26)
+        t+=PRE.get(l['id'],0);T[l['id']]=[round(t,3),round(t+d,3)];g=GAP.get(l['id'],.29)*1.1
         if i+1<len(L) and L[i+1]['sec']!=l['sec']:g=max(g,1.0)
         t+=d+g
     json.dump(dict(lines=T,total=t,missing=miss),open(W+'/build/timeline.json','w'));np.savez(W+'/build/env.npz',**E);print('total %.1f s = %d:%02d, missing voices: %d'%(t,t//60,t%60,len(miss)))

@@ -16,8 +16,8 @@ vec3 env(vec3 d,float lod){return textureLod(EV,vec2(atan(d.x,d.y)/6.2831853+.5+
 float lum(vec3 c){return dot(c,vec3(.3,.6,.1));}
 void main(){if(skyk>0.){vec3 d=normalize(w-eye);o=vec4(env(d,0.)*skyk,1);return;}
  vec4 tx=texture(A,u);if(alpha>.5&&tx.a<.45)discard;vec3 a=pow(tx.rgb,vec3(2.2))*pow(col,vec3(2.2));vec3 li=texture(L,l).rgb;float rl=0.;
- if(det>.5){vec3 q=abs(normalize(N));vec2 g=q.z>.6?lp.xy:(q.x>q.y?lp.yz:lp.xz);float k=lum(texture(DT,g*.55).rgb)/.42,k2=lum(texture(DT,g*.13+.37).rgb)/.42;a*=clamp(.55+.45*mix(k,k2,.5),.4,1.35);}
- else if(emis<=0.&&alpha<.5&&gloss<.5){vec2 e=vec2(.0022,.0022);rl=lum(texture(A,u-e).rgb)-lum(texture(A,u+e).rgb);a*=clamp(1.+rl*1.6,.6,1.5);}
+ if(det>.5){vec3 q=abs(normalize(N));vec2 g=q.z>.6?lp.xy:(q.x>q.y?lp.yz:lp.xz);float k=lum(texture(DT,g*.55).rgb)/.42,k2=lum(texture(DT,g*.13+.37).rgb)/.42;a*=clamp(.8+.2*mix(k,k2,.6),.7,1.2);}
+ else if(emis<=0.&&alpha<.5&&gloss<.5){vec2 e=vec2(.0022,.0022);rl=lum(texture(A,u-e).rgb)-lum(texture(A,u+e).rgb);a*=clamp(1.+rl*.5,.8,1.2);}
 vec3 V=normalize(w-eye);vec3 n=normalize(N);if(dot(n,V)>0)n=-n;
  vec3 c;if(isCar>.5){li=li.rrr;float d=max(dot(n,-normalize(sun)),0);c=a*(li*amb+sunc*d*.72);}else c=a*(gloss>1.5?vec3(.30)/expo:li);
  if(alpha>.5)c*=1.25+.35*max(dot(V,normalize(sun)),0.);
@@ -41,6 +41,8 @@ vec3 aces(vec3 x){return clamp((x*(2.51*x+.03))/(x*(2.43*x+.59)+.14),0,1);}
 vec3 T1(vec2 q){return aces(texture(T,q).rgb*.8);}
 void main(){vec3 c=T1(s);vec3 a=T1(s+vec2(px.x,px.y)*.5),b=T1(s-vec2(px.x,px.y)*.5),e=T1(s+vec2(px.x,-px.y)*.5),f=T1(s-vec2(px.x,-px.y)*.5);vec3 lw=vec3(.3,.6,.1);float m0=min(min(dot(a,lw),dot(b,lw)),min(dot(e,lw),dot(f,lw))),m1=max(max(dot(a,lw),dot(b,lw)),max(dot(e,lw),dot(f,lw)));if(m1-m0>.06)c=(a+b+e+f+c)/5.;
  float z=lin(texture(D,s).r);float k=clamp((abs(z-focus)/max(focus,.5)-.10)*dof,0,1);c=mix(c,aces(texture(B,s).rgb*.8),k);
+ {vec2 e=px*1.35;float z0=1./z,e1=1./lin(texture(D,s+vec2(e.x,0)).r)+1./lin(texture(D,s-vec2(e.x,0)).r)-2.*z0,e2=1./lin(texture(D,s+vec2(0,e.y)).r)+1./lin(texture(D,s-vec2(0,e.y)).r)-2.*z0;
+ float ed=smoothstep(.012,.05,max(abs(e1),abs(e2))*z)*(1.-k*.85)*smoothstep(70.,18.,z);c*=mix(vec3(1),vec3(.20,.13,.17),ed*.8);}
  vec3 g=texture(G,s).rgb;c+=g*bl;c=pow(c,vec3(1/2.2));float y=dot(c,lw);c=mix(vec3(y),c,sat);c=(c-.5)*con+.5;c*=gr;o=vec4(clamp(c,0,1),1);}'''
 AC='''#version 330
 in vec2 s;uniform sampler2D T;uniform sampler2D D;uniform float z,nearz,farz,sh,rimk;uniform vec3 tint,rim;uniform vec4 rect;uniform vec2 tp,rd;out vec4 o;
@@ -65,11 +67,11 @@ def persp(fov,n,f):
     t=1/tan(radians(fov)/2);a=VW/VH;return np.array([[t/a,0,0,0],[0,t,0,0],[0,0,-(f+n)/(f-n),-2*f*n/(f-n)],[0,0,-1,0]])
 NEAR,FAR=.12,160
 SETP={ # exposure, fog colour, fog density, grade, actor tint, rim colour, rim dir, sun dir, sun col, ambient, sat, contrast, shadow (dx,dy,len)
-'nyc':dict(env='wide_street_01',envk=.75,sky='kloofendal_48d_partly_cloudy_puresky',skyk=.95,skyr=.30,expo=1.0,fogc=(.62,.74,.9),fog=.004,gr=(1.03,1.0,.97),tint=(1,.985,.965),rim=(.35,.26,.12),rd=(-1,-1),sun=(.62,.55,-.95),sunc=(1.7,1.45,1.1),amb=(.62,.72,.95),sat=1.04,con=1.10,sh=(.62,.55),shk=.5),
-'nyc_n':dict(env='cobblestone_street_night',envk=.22,sky='shanghai_bund',skyk=.045,skyr=0,expo=1.55,fogc=(.045,.06,.14),fog=.008,gr=(1.0,1.0,1.06),tint=(.91,.87,.96),rim=(.42,.26,.16),rd=(-1,-.5),sun=(.3,.5,-1),sunc=(.12,.14,.25),amb=(.26,.28,.46),sat=1.05,con=1.1,sh=(.2,.3),shk=.35),
-'brook':dict(env='konigsallee',envk=.8,sky='kloofendal_48d_partly_cloudy_puresky',skyk=.95,skyr=.1,expo=1.0,fogc=(.85,.62,.5),fog=.003,gr=(1.05,.99,.94),tint=(1.0,.94,.87),rim=(.5,.3,.1),rd=(1,-1),sun=(-.75,.75,-.62),sunc=(1.9,1.2,.65),amb=(.6,.6,.85),sat=1.04,con=1.09,sh=(-.9,.75),shk=.5),
-'office':dict(env='lythwood_room',envk=.6,expo=1.75,fogc=(1,1,1),fog=0,gr=(1.02,1.0,.98),tint=(.985,.965,.945),rim=(.25,.2,.12),rd=(-1,-.4),sun=(.9,.25,-.55),sunc=(.4,.35,.3),amb=(.7,.7,.7),sat=1.03,con=1.08,sh=(.5,.3),shk=.3),
-'rest':dict(env='warm_restaurant_night',envk=.25,expo=2.55,fogc=(.2,.1,.08),fog=0,gr=(1.05,.98,.93),tint=(.98,.86,.80),rim=(.5,.27,.08),rd=(0,-1),sun=(.2,.3,-1),sunc=(.7,.5,.3),amb=(.5,.36,.3),sat=1.0,con=1.08,sh=(.1,.4),shk=.35)}
+'nyc':dict(env='wide_street_01',envk=.75,sky='kloofendal_48d_partly_cloudy_puresky',skyk=.95,skyr=.30,expo=1.0,fogc=(.62,.74,.9),fog=.004,gr=(1.03,1.0,.97),tint=(1,.985,.965),rim=(.35,.26,.12),rd=(-1,-1),sun=(.62,.55,-.95),sunc=(1.7,1.45,1.1),amb=(.62,.72,.95),sat=1.24,con=1.06,sh=(.62,.55),shk=.5),
+'nyc_n':dict(env='cobblestone_street_night',envk=.22,sky='shanghai_bund',skyk=.13,skyr=0,expo=1.75,fogc=(.045,.06,.14),fog=.008,gr=(1.0,1.0,1.06),tint=(.91,.87,.96),rim=(.42,.26,.16),rd=(-1,-.5),sun=(.3,.5,-1),sunc=(.12,.14,.25),amb=(.26,.28,.46),sat=1.22,con=1.06,sh=(.2,.3),shk=.35),
+'brook':dict(env='konigsallee',envk=.8,sky='kloofendal_48d_partly_cloudy_puresky',skyk=.95,skyr=.1,expo=1.0,fogc=(.85,.62,.5),fog=.003,gr=(1.05,.99,.94),tint=(1.0,.94,.87),rim=(.5,.3,.1),rd=(1,-1),sun=(-.75,.75,-.62),sunc=(1.9,1.2,.65),amb=(.6,.6,.85),sat=1.22,con=1.05,sh=(-.9,.75),shk=.5),
+'office':dict(env='lythwood_room',envk=.6,expo=1.75,fogc=(1,1,1),fog=0,gr=(1.02,1.0,.98),tint=(.985,.965,.945),rim=(.25,.2,.12),rd=(-1,-.4),sun=(.9,.25,-.55),sunc=(.4,.35,.3),amb=(.7,.7,.7),sat=1.08,con=1.05,sh=(.5,.3),shk=.3),
+'rest':dict(env='warm_restaurant_night',envk=.25,expo=2.55,fogc=(.2,.1,.08),fog=0,gr=(1.05,.98,.93),tint=(.98,.86,.80),rim=(.5,.27,.08),rd=(0,-1),sun=(.2,.3,-1),sunc=(.7,.5,.3),amb=(.5,.36,.3),sat=1.04,con=1.05,sh=(.1,.4),shk=.35)}
 SETP['brook_n']=dict(SETP['nyc_n']);SETP['lobby']=dict(SETP['office']);SETP['court']=dict(SETP['nyc'],sh=(.55,.8));SETP['roof']=dict(SETP['nyc'],sh=(.5,.6));SETP['subway']=dict(SETP['office'],tint=(.95,.96,.98),gr=(.98,1.0,1.03));SETP['apt']=dict(SETP['rest'],tint=(.97,.9,.86),expo=1.3)
 def smooth(lm):
     import cv2;x=np.ascontiguousarray(np.log(np.maximum(np.nan_to_num(lm.astype('f4')),0)+.02));x=cv2.merge([cv2.medianBlur(np.ascontiguousarray(x[...,i]),5) for i in range(3)]);x=cv2.bilateralFilter(x,9,.5,3);return (np.exp(x)-.02).clip(0).astype('f2')
@@ -78,7 +80,7 @@ class Engine:
         c=s.c=mg.create_context(standalone=True,backend='egl',require=330);s.pr={k:c.program(vertex_shader=v,fragment_shader=f) for k,v,f in(('m',VS,FS),('z',VS,ZF),('b',QV,BL),('t',QV,TM),('a',QV,AC),('x',QV,FX),('s',SHV,SHF),('o',SHV,BLF))}
         q=c.buffer(np.array([0,0,1,0,0,1,1,1],'f4').tobytes());s.va={k:c.vertex_array(s.pr[k],[(q,'2f','p')]) for k in 'btaxso'}
         T=lambda w,h,t='f2',n=4:c.texture((w,h),n,dtype=t)
-        s.hdr=T(VW,VH);s.dep=c.depth_texture((VW,VH));s.dep.compare_func='';s.fh=c.framebuffer([s.hdr],s.dep)
+        s.hdr=T(VW,VH);s.dep=c.depth_texture((VW,VH));s.dep.compare_func='';s.dep.repeat_x=s.dep.repeat_y=False;s.fh=c.framebuffer([s.hdr],s.dep)
         s.h=[T(VW//2,VH//2) for _ in range(2)];s.fhf=[c.framebuffer([x]) for x in s.h];s.q=[T(VW//4,VH//4) for _ in range(2)];s.fq=[c.framebuffer([x]) for x in s.q]
         s.rf=T(VW//2,VH//2);s.frf=c.framebuffer([s.rf],c.depth_renderbuffer((VW//2,VH//2)))
         s.ldr=T(VW,VH,'f1');s.fl=c.framebuffer([s.ldr]);s.out=T(VW,VH,'f1',3);s.fo=c.framebuffer([s.out]);s.white=c.texture((1,1),3,b'\xff'*3);s.sets={};s.al={}
@@ -90,7 +92,7 @@ class Engine:
         return s.al[p]
     def env(s,n):
         k='env:'+n
-        if k not in s.al:x=np.load(f'{W}/env/{n}.npy')[::-1];t=s.c.texture((x.shape[1],x.shape[0]),3,np.ascontiguousarray(x).tobytes(),dtype='f2',alignment=1);t.build_mipmaps();t.filter=(mg.LINEAR_MIPMAP_LINEAR,mg.LINEAR);t.repeat_y=False;s.al[k]=t
+        if k not in s.al:x=np.load(f'{W}/env/{n}_p.npy')[::-1];t=s.c.texture((x.shape[1],x.shape[0]),3,np.ascontiguousarray(x).tobytes(),dtype='f2',alignment=1);t.build_mipmaps();t.filter=(mg.LINEAR_MIPMAP_LINEAR,mg.LINEAR);t.repeat_y=False;s.al[k]=t
         return s.al[k]
     def skydome(s,VP,sp,flip):
         if 'sky' not in sp:return
@@ -187,7 +189,7 @@ class Engine:
         s.blur(s.h[1],s.fhf[0],s.h[0],(k*1.7/VW,0));s.blur(s.h[0],s.fhf[1],s.h[1],(0,k*1.7/VH));s.blur(s.h[1],s.fq[0],s.q[0],(6./VW,0),.95 if not night else .8);s.blur(s.q[0],s.fq[1],s.q[1],(0,6./VH));s.blur(s.q[1],s.fq[0],s.q[0],(14./VW,0));s.blur(s.q[0],s.fq[1],s.q[1],(0,14./VH))
         p=s.pr['t'];s.fl.use();s.hdr.use(0);s.h[1].use(1);s.q[1].use(2);s.dep.use(3)
         fo=fr.get('focus') or (min([q[0] for q in lay if q[1]=='A'],default=6))
-        for kk,v in dict(T=0,B=1,G=2,D=3,focus=fo,dof=dof*1.1,nearz=NEAR,farz=FAR,sat=sp['sat'],con=sp['con'],gr=sp['gr'],px=(1/VW,1/VH),bl=.5 if night else .3,rect=(0,0,1,1)).items():p[kk].value=v
+        for kk,v in dict(T=0,B=1,G=2,D=3,focus=fo,dof=dof*.85,nearz=NEAR,farz=FAR,sat=sp['sat'],con=sp['con'],gr=sp['gr'],px=(1/VW,1/VH),bl=.5 if night else .3,rect=(0,0,1,1)).items():p[kk].value=v
         s.va['t'].render(mg.TRIANGLE_STRIP);c.enable(mg.BLEND);c.blend_func=mg.ONE,mg.ONE_MINUS_SRC_ALPHA
         for z,ty,a,x,y,k in lay:
             if ty=='A':H=k*250;box=[x-H*.75,y-H*1.02,x+H*.75,y+H*.12]
@@ -200,7 +202,7 @@ class Engine:
                 else:cv.save();cv.translate(x,y);cv.scale(k,k);a['fn'](cv,s.time);cv.restore()
             s.layer(fn,box,z-((.6 if a['st'].get('sit') else .35) if ty=='A' else .12) if not a.get('ontop') else 0,sp,1 if ty=='A' else .3,a.get('blur',0),a.get('tint'))
         if fr.get('over2d'):s.layer(lambda cv:fr['over2d'](cv,s.time),[0,0,VW,VH],0,dict(sp,tint=(1,1,1)),0,0,None,0)
-        c.disable(mg.BLEND);p=s.pr['x'];s.fo.use();s.ldr.use(0);fx=dict(rew=0,vig=.42,fade=0,flash=0,grain=.008,flc=(1,1,1));fx.update(fr.get('fx',{}))
+        c.disable(mg.BLEND);p=s.pr['x'];s.fo.use();s.ldr.use(0);fx=dict(rew=0,vig=.42,fade=0,flash=0,grain=0.,flc=(1,1,1));fx.update(fr.get('fx',{}))
         for kk,v in dict(T=0,t=s.time%50,rect=(0,0,1,1),**fx).items():p[kk].value=v
         s.va['x'].render(mg.TRIANGLE_STRIP)
         if fr.get('post2d'):c.enable(mg.BLEND);s.layer(lambda cv:fr['post2d'](cv,s.time),[0,0,VW,VH],0,dict(sp,tint=(1,1,1)),0,0,None,0,s.fo);c.disable(mg.BLEND)

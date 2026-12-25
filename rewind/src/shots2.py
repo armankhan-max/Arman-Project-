@@ -115,7 +115,7 @@ def street(car_t=None,mia=None,only=None,light=None):
         p=sk.Paint(Color=C('60b8d0ff'),StrokeWidth=1.3,AntiAlias=True);r=random.Random(4)
         for i in range(90):x=r.random()*w;y=(r.random()*h+t*r.uniform(500,800))%h;c.drawLine(x,y,x-3,y+20,p)
         c.drawRect(sk.Rect.MakeWH(w,h),sk.Paint(Color=C('300c1230')))
-    return dict(dyn={'street':(f,(1280,384),1.15)})
+    return dict(dyn={'street':(lambda c,w,h,t:(c.scale(2,2),f(c,1280,384,t)),(2560,768),1.15)})
 RS=street()
 DN=lambda **k:[a(k.get('yw','you_n'),-1.0,1.65,sit=1,mood=k.get('y','happy'),pose=k.get('yp','table'),T=.8,keys=k.get('yk',()),tears=k.get('tr'),props=k.get('p',{})),a('mia_n',1.0,1.65,d=-1,sit=1,mood=k.get('m','happy'),pose=k.get('mp','table'),T=.8,keys=k.get('mk',()))]
 KN=lambda **k:[a('you_n',-.62,1.25,mood=k.get('y','love'),pose='kneel',T=.8,props={'F':'ring'},keys=k.get('yk',())),a('mia_n',1.0,1.65,d=-1,sit=1,mood=k.get('m','wow'),pose=k.get('mp','heart'),T=.8,keys=k.get('mk',()))]
@@ -264,8 +264,8 @@ SEL=lambda **k:[a('you',-.35,3.5,.15,mood=k.get('y','happy'),pose=k.get('yp','id
 TB=[sp(pr('lamp',1.6),-.95,2.8,1.2,r=(30,50,30,30)),sp(lambda c,t:(c.scale(2,2),Pen(c).fill(path([(-6,-7),(2,-7),(8,-3),(8,1),(-6,1)],sm=.5),'e0343f',1),c.drawLine(-5,0,7,0,P_('ffffff',1.5)),Pen(c).line([(0,-6),(4,-4)],'ffffff',1)),.6,2.55,.98,r=(20,20,20,10)),sp(pr('watch',1.5),.95,2.5,1.03,r=(20,20,20,20),show=(0.,'l05$'))]
 BO=lambda **k:a('boss',1.75,2.1,.15,d=-1,mood=k.get('b','normal'),pose=k.get('bp','idle'),T=.6,keys=k.get('bk',()),props=k.get('p',{}),mv=k.get('mv'))
 S('l01+-.6','brook',K(.2,3,11,2.8,6,38,2.2),K(.2,3,5.0,1.7,0,38,1.35),A=SEL(mp='wave',m='joy')+[a('x1',4.5,1.6,.15,mv=[(0.,4,1.4),(7.,9,1.2)])],spr=TB,fx=dict(fade=lambda t,u:1-cl(t/.6)))
-S('l02+-.05','brook',K(-.4,2.7,2.3,1.5,0,38,1.12,0,0),K(.7,2.6,1.5,1.35,0,38,1.05,0,0),A=SEL(),spr=TB,focus=2.);S('l02b+-.1','brook',CU(.58,3.5,z=.15,dist=2.2),A=SEL(mp='talk2',m='smug')+[a('x4',2.4,2.2,.15,d=-1,mood='dry',pose='cross',T=.2)],spr=TB)
-S('l02c+-.05','brook',K(-.9,2.8,1.5,1.4,0,38,1.35),A=SEL(),spr=TB,push=.15,focus=1.5)
+S('l02+-.05','brook',K(-.3,2.7,2.9,1.65,0,38,1.36,0,0),K(.45,2.6,2.3,1.6,0,38,1.36,0,0),A=SEL(),spr=TB,focus=2.);S('l02b+-.1','brook',CU(.58,3.5,z=.15,dist=2.2),A=SEL(mp='talk2',m='smug')+[a('x4',2.4,2.2,.15,d=-1,mood='dry',pose='cross',T=.2)],spr=TB)
+S('l02c+-.05','brook',K(-.8,2.8,1.9,1.55,0,38,1.45),A=SEL(),spr=TB,push=.15,focus=1.5)
 S('l03+-.15','brook',K(1.0,2.6,3.0,1.5,4,36,1.35,0,.15),A=SEL(y='wow',m='wow')+[BO(bp='offer',p={'F':'watch'})],spr=TB[:2]);S('l04+-.05','brook',CU(.12,3.5,z=.15,dist=2.4),A=SEL(y='wow',m='wow',yk=[('l04@.6',dict(mood='dry'))],mk=[('l04@.6',dict(mood='dry'))]),spr=TB[:2],push=.12)
 S('l05+-.12','brook',CU(-.35,3.5,z=.15,dist=1.8),A=SEL(y='smug'),spr=TB[:2],push=.12);S('l06+-.05','brook',K(.7,2.8,3.4,1.5,0,38,1.3,0,.15),A=SEL(y='smug',m='smug')+[BO(bp='offer',p={'F':'money'},bk=[('l06@.45',dict(pose='watch',props={}))])],spr=TB[:2])
 S('l07+-.1','brook',CU(1.75,2.1,z=.15,dist=2.0),A=[BO(bp='watch',b='focus')],push=.1);S('l08+-.15','brook',CU(.12,3.5,z=.15,dist=2.3),A=SEL(y='scared',yp='stop',m='scared',mp='stop'),spr=TB[:2],shake=[(0.,.03)])

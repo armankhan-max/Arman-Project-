@@ -70,11 +70,11 @@ class Geo:
     def spot(s,p,d,e,color=(1,.9,.7),ang=60):s.lights.append(dict(t='SPOT',p=list(p),d=list(d),e=e,c=list(color),a=ang))
     # --- pack + export
     def export(s):
-        import colorsys                                # real-world palette: tame toy-like paint colours
+        import colorsys                                # real-world palette: slightly calmer paint colours
         for n,m in s.mats.items():
             if m['emis']>1 or n in('line','lineY','bulb','flame','shade','panel'):continue
-            if not m['tex']:h,l,q=colorsys.rgb_to_hls(*m['col']);m['col']=list(colorsys.hls_to_rgb(h,l*.92,q*.66))
-            elif '/gen/' not in m['tex']:t=np.array(m['tint']);g=t.mean();m['tint']=list(g+(t-g)*.5)
+            if not m['tex']:h,l,q=colorsys.rgb_to_hls(*m['col']);m['col']=list(colorsys.hls_to_rgb(h,l*.97,q*.9))
+            elif '/gen/' not in m['tex']:t=np.array(m['tint']);g=t.mean();m['tint']=list(g+(t-g)*.85)
         P=np.array(s.P);w=np.maximum(np.linalg.norm(P[:,1]-P[:,0],axis=1),np.linalg.norm(P[:,2]-P[:,3],axis=1));h=np.maximum(np.linalg.norm(P[:,3]-P[:,0],axis=1),np.linalg.norm(P[:,2]-P[:,1],axis=1))
         K=np.array(s.K);R=s.res;lo,hi=1,400
         def pack(D):

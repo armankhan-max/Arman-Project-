@@ -47,7 +47,9 @@ Tr=[('Investigations','b01','b04$',-16,0),('Sneaky_Snitch','b06','b07$+1.2',-15,
 ('Wallpaper','j10$+.1','j13$',-16,40),('Sneaky_Snitch','j15','j18$+.9',-16,0),('Carefree','l01+-.4','l06$',-17,0),('Hidden_Agenda','l07','l09$',-15,0)]
 if '--nomusic' not in sys.argv:[cue(*q) for q in Tr]
 # ---- SFX
-def fx(fn,t,g=1.,pan=0):add(X,fn,T(t) if isinstance(t,str) else t,g,pan)
+LOG=[]
+def fx(fn,t,g=1.,pan=0):
+    LOG.append((round(float(np.sqrt((np.asarray(fn)**2).mean())*g),3),round(float(np.abs(fn).max()*g),2),t));add(X,fn,T(t) if isinstance(t,str) else t,g,pan)
 def car_pass(d=2.4,f0=95,f1=66,g=.5):
     t=A.tt(d);u=t/d;f=np.where(u<.5,f0,f1)*1.;f=np.interp(u,[0,.45,.55,1],[f0,f0,f1,f1]);ph=2*np.pi*np.cumsum(f)/A.SR;e=np.exp(-((u-.5)/.17)**2);x=(np.sign(np.sin(ph))*.25+np.sin(ph*.5)*.4+np.sin(ph*2)*.2);x=A.lp(x,900)+A.bp(A.noise(d),400,3500)*.7;return x*e*g
 def horn(d=1.1,g=.3,k=1.):
@@ -123,6 +125,7 @@ for i,s in enumerate(SH):
 e=np.abs(V).max(1);h=480;e=e[:len(e)//h*h].reshape(-1,h).max(1);g=np.ones(len(e));y=0
 for i,v in enumerate(e):y=max(v,y*.965);g[i]=1/(1+min(1.,y*6)*1.15)
 g=np.convolve(np.pad(g,(6,6),'edge'),np.ones(13)/13,'valid');g=np.interp(np.arange(N),np.arange(len(g))*h,g).astype('f4')[:,None]
-mix=V*1.0+M*g*1.25+X*(.55+.45*g)*.62+AM*(.6+.4*g)
+if '--log' in sys.argv:LOG.sort(key=lambda q:-q[0]);print(LOG[:45]);np.save(W+'/build/stem_x.npy',X[::8].mean(1));np.save(W+'/build/stem_v.npy',V[::8].mean(1))
+mix=V*1.0+M*g*1.8+X*(.25+.75*g**1.5)*.62+AM*(.6+.4*g)
 sf.write(W+'/build/mix_raw.wav',mix/max(1,np.abs(mix).max()/.98),SR);r=lambda x:20*np.log10(np.sqrt((x**2).mean())+1e-9);print('rms V M X A',*[round(float(r(q)),1) for q in(V,M*g,X,AM)],'peak',np.abs(mix).max())
-subprocess.run(['ffmpeg','-v','error','-y','-i',W+'/build/mix_raw.wav','-af','acompressor=threshold=-20dB:ratio=2.2:attack=8:release=160:makeup=2,loudnorm=I=-14:TP=-1.5:LRA=9,alimiter=limit=.84','-ar','48000',W+'/build/mix.wav'],check=True)
+subprocess.run(['ffmpeg','-v','error','-y','-i',W+'/build/mix_raw.wav','-af','acompressor=threshold=-20dB:ratio=2.2:attack=8:release=160:makeup=2,loudnorm=I=-14:TP=-1.5:LRA=9,alimiter=limit=.84:level=false','-ar','48000',W+'/build/mix.wav'],check=True)
