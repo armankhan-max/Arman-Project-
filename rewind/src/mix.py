@@ -159,8 +159,8 @@ for i,s in enumerate(SH):
 e=np.abs(V).max(1);h=480;e=e[:len(e)//h*h].reshape(-1,h).max(1);g=np.ones(len(e));y=0
 for i,v in enumerate(e):y=max(v,y*.965);g[i]=1/(1+min(1.,y*6)*1.15)
 g=np.convolve(np.pad(g,(6,6),'edge'),np.ones(13)/13,'valid');g=np.interp(np.arange(N),np.arange(len(g))*h,g).astype('f4')[:,None]
-mix=V*1.12+M*g*1.75+X*(.35+.65*g)*1.0+AM*(.6+.4*g)*1.5
-print('steps',nst,'cues',len(E),'| rms V M X A',*[round(float(20*np.log10(np.sqrt((q**2).mean())+1e-9)),1) for q in(V,M*g*1.75,X,AM*1.5)],'peak',round(float(np.abs(mix).max()),2))
-if '--stems' in sys.argv:[sf.write(f'{W}/build/stem_{n}.wav',q[::3].mean(1),SR//3) for n,q in(('v',V),('m',M*g*1.75),('x',X),('a',AM*1.5))]
+mix=V*1.12+M*g*1.95+X*(.18+.82*g**1.3)+AM*(.55+.45*g)*.95
+print('steps',nst,'cues',len(E),'| rms V M X A',*[round(float(20*np.log10(np.sqrt((q**2).mean())+1e-9)),1) for q in(V,M*g*1.95,X,AM*.95)],'peak',round(float(np.abs(mix).max()),2))
+if '--stems' in sys.argv:[sf.write(f'{W}/build/stem_{n}.wav',q[::3].mean(1),SR//3) for n,q in(('v',V),('m',M*g*1.95),('x',X),('a',AM*.95))]
 mix=np.tanh(mix*.95);sf.write(W+'/build/mix_raw.wav',mix*.95,SR)
 subprocess.run(['ffmpeg','-v','error','-y','-i',W+'/build/mix_raw.wav','-af','acompressor=threshold=-20dB:ratio=2.0:attack=8:release=160:makeup=2,loudnorm=I=-14:TP=-2:LRA=9,alimiter=limit=.75:level=false','-ar','48000',W+'/build/mix.wav'],check=True)
