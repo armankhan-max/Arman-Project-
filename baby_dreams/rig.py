@@ -116,7 +116,7 @@ CAST = {
  'KID': dict(kind='kid', top='#EE3524', style='bomber', leg='#1F5A60', shoe='#F5B82E', hair=None, cuff='#FFF3D6', stripe='#FFF3D6'),
  'DAD': dict(kind='adult', top='#4F8A5B', style='shirt', leg='#3B4468', shoe='#6A4630', hair='#5A3220', hs='short', stub=1),
  'MOM': dict(kind='adult', top='#E08A4A', style='cardigan', leg='#46558C', shoe='#A8443F', hair='#A3341C', hs='bob', fem=1),
- 'GRANDPA': dict(kind='adult', top='#A8743E', style='jacket', leg='#5A5148', shoe='#4A3326', hair='#D9D6E2', hs='bald', stache='#EDEAF2', glasses=1, bandage=1),
+ 'GRANDPA': dict(kind='adult', top='#A8743E', style='jacket', leg='#5A5148', shoe='#4A3326', hair='#C6C1D4', hs='bald', stache='#EDEAF2', glasses=1, bandage=1),
  'DUCKMAN': dict(kind='adult', top='#E8B62E', style='shirt', leg='#5B6BA6', shoe='#C9483E', hair='#2A1B3D', hs='curly', stub=0),
  'BAKER': dict(kind='adult', top='#F3EDE4', style='apron', leg='#55617F', shoe='#3A2E44', hair='#F6F2EE', hs='chef', stache='#3A2024', big=1.22),
  'TIRED': dict(kind='adult', top='#8D7BB8', style='cardigan', leg='#3E4468', shoe='#4D3B66', hair='#4A2A1C', hs='bun', fem=1, tired=1),
@@ -249,7 +249,11 @@ def head(cv, c, R, yaw, mood, look, talk, t, seed, blink=True, wet=False):
     # hair cap
     if hair:
         full = base if hs not in ('bob', 'curly') else union([base, bobp if hs == 'bob' else union(ps)]); cv.save(); cv.clipPath(full, skia.ClipOp.kIntersect, True); d = math.sin(clamp(yaw, -1.5, 1.5)) * R
-        if behind and hs == 'bald': cap = skia.Path().addRect(skia.Rect.MakeLTRB(-R * 1.1, -R * .02, R * 1.1, R * .5))
+        if behind and hs == 'bald':
+            cap = skia.Path(); cap.moveTo(-R * 1.3, -R * .34)
+            for q in range(7): x_ = -R * 1.05 + q * R * .3; cap.quadTo(x_ + R * .1, -R * (.42 - .11 * min(q, 6 - q)) - R * .1, x_ + R * .3, -R * (.30 - .11 * min(q + 1, 5 - q if q < 5 else 0)))
+            cap.lineTo(R * 1.3, R * 1.3); cap.lineTo(-R * 1.3, R * 1.3); cap.close()
+        elif behind and hs == 'short': cap = smooth([(-R * 1.3, -R * 1.3), (R * 1.3, -R * 1.3), (R * 1.3, R * .2), (R * .84, R * .52), (R * .4, R * .74), (0, R * .8), (-R * .4, R * .74), (-R * .84, R * .52), (-R * 1.3, R * .2)])
         elif behind: cap = skia.Path().addRect(skia.Rect.MakeLTRB(-R, -R * 1.2, R, R * (.3 if hs in ('short', 'cap', 'chef', 'bald') else 1.1)))
         elif hs == 'bob':
             cap = skia.Path(); cap.moveTo(-R * .86, R * .6); cap.quadTo(-R * .98 + d * .2, R * .2, -R * .84 + d * .2, -R * .1); cap.quadTo(-R * .5 + d * .4, -R * .40, R * .16 + d * .3, -R * .70); cap.quadTo(R * .72 + d * .25, -R * .5, R * .9 + d * .15, -R * .08); cap.quadTo(R * .99 + d * .1, R * .2, R * .86, R * .6); cap.lineTo(R * .8, R * .8); cap.lineTo(R * 1.4, R * .9); cap.lineTo(R * 1.4, -R * 1.4); cap.lineTo(-R * 1.4, -R * 1.4); cap.lineTo(-R * 1.4, R * .9); cap.lineTo(-R * .8, R * .8); cap.close()
@@ -260,6 +264,7 @@ def head(cv, c, R, yaw, mood, look, talk, t, seed, blink=True, wet=False):
         else:
             cap = skia.Path(); cap.moveTo(-R * 1.1, -R * .12); cap.quadTo(-R * .78 + d * .3, -R * .62, d * .35, -R * .6); cap.quadTo(R * .78 + d * .3, -R * .6, R * 1.1, -R * .14); cap.lineTo(R * 1.6, -R * .1); cap.lineTo(R * 1.6, -R * 1.6); cap.lineTo(-R * 1.6, -R * 1.6); cap.lineTo(-R * 1.6, -R * .1); cap.close()
         cv.drawPath(cap, P(INK, 7)); shape(cv, cap, hair, 0, depth=12)
+        if behind and hs == 'bald': [cv.drawLine(k * R * .2, R * (.22 - .05 * abs(k)), k * R * .17, R * (.62 - .05 * abs(k)), P(INK, 2.2, .3)) for k in range(-4, 5)]
         rnd = random.Random(7)
         for i in range(9):
             a = -2.7 + i * .27; x0 = math.cos(a) * R * .95; y0 = math.sin(a) * R * .95
