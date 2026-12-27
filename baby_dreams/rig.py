@@ -24,11 +24,12 @@ clamp = lambda v, a=0., b=1.: max(a, min(b, v))
 lerp = lambda a, b, u: a + (b - a) * u
 def ease(u): u = clamp(u); return u * u * (3 - 2 * u)
 def back(u): u = clamp(u); c = 1.9; return 1 + (c + 1) * (u - 1) ** 3 + c * (u - 1) ** 2
+def area(p):
+    v = [p.getPoint(i) for i in range(p.countPoints())]; return sum(a.fX * b.fY - b.fX * a.fY for a, b in zip(v, v[1:] + v[:1]))
 def union(paths):
-    o = paths[0]
-    for q in paths[1:]:
-        r = skia.Op(o, q, skia.PathOp.kUnion_PathOp)
-        if r is not None: o = r
+    """same-direction nonzero stack: overlaps never cancel and there is no boolean solver to fail"""
+    o = skia.Path(); o.setFillType(skia.PathFillType.kWinding)
+    for q in paths: (o.addPath if area(q) >= 0 else o.reverseAddPath)(q)
     return o
 def poly(pts, close=True):
     p = skia.Path(); p.moveTo(*pts[0])
@@ -52,6 +53,8 @@ def limb(pts, ws):
         ps.append(poly([(a[0] + nx * wa, a[1] + ny * wa), (b[0] + nx * wb, b[1] + ny * wb), (b[0] - nx * wb, b[1] - ny * wb), (a[0] - nx * wa, a[1] - ny * wa)]))
     ps += [skia.Path().addCircle(q[0], q[1], w) for q, w in zip(pts, ws)]
     return union(ps)
+def ring(x, y, an, hw, hh):
+    p = skia.Path(); p.addRRect(skia.RRect.MakeRectXY(skia.Rect.MakeLTRB(-hw, -hh, hw, hh), hw * .7, hw * .7)); m = skia.Matrix(); m.setRotate(math.degrees(an)); m.postTranslate(x, y); p.transform(m); return p
 def shape(cv, path, col, lw=4.6, light=(-1, -1), sh=.76, depth=9, hi=True, ink=INK, blue=1.12):
     """Cel shaded fill plus dark contour."""
     col = hexc(col); b = path.getBounds()
@@ -135,8 +138,8 @@ CAST = {
  'B4': dict(kind='baby', top='#4FB3D9', hair='#2A1B3D', hs='curly', pat='dot'),
 }
 DIM = {
- 'kid': dict(R=62, sh=71, hip=37, tor=94, leg=82, ua=50, fa=46, aw=16, lw=17, hs=.98),
- 'adult': dict(R=62, sh=98, hip=44, tor=132, leg=132, ua=68, fa=62, aw=19, lw=20, hs=1.12),
+ 'kid': dict(R=62, sh=71, hip=37, tor=94, leg=96, ua=53, fa=50, aw=14.5, lw=16.5, hs=.93),
+ 'adult': dict(R=62, sh=98, hip=44, tor=132, leg=132, ua=72, fa=72, aw=17, lw=19, hs=1.12),
  'baby': dict(R=56, sh=40, hip=30, tor=56, leg=34, ua=25, fa=23, aw=11.5, lw=13.5, hs=.68),
 }
 # ---------------------------------------------------------------- face
@@ -370,13 +373,12 @@ def torso(cv, c, D, sh, hip, tor, dy, yaw, behind, t, top_y, w=1):
     for sd in (-1, 1):
         q = skia.Path(); q.moveTo(sd * sh * .86, y1 + 5 - lift * .8); q.quadTo(sd * sh * .5, y1 + 2 - lift * .4, d * .5 + sd * 9, y0 + 25); cv.drawPath(q, P(INK, 3, .5));
         q = skia.Path(); q.moveTo(sd * sh * .84, y1 + 9 - lift * .8); q.quadTo(sd * sh * .5, y1 + 7 - lift * .4, d * .5 + sd * 11, y0 + 29); cv.drawPath(q, P(0xFFFFFFFF, 2.4, .2))
-        cv.drawLine(sd * sh * .76, y0 + tor * .4, sd * sh * .6, y0 + tor * .47, f); cv.drawLine(sd * waist * .98, y0 + tor * .72, sd * waist * .72, y0 + tor * .77, P(INK, 2.4, .4))
+        [cv.drawPath(smooth([(sd * sh * (.80 - r * .05), y0 + tor * (.40 + r * .1)), (sd * sh * (.66 - r * .04), y0 + tor * (.44 + r * .1)), (sd * sh * (.5 - r * .03), y0 + tor * (.43 + r * .1))], False), P(INK, 2.6, .42)) for r in range(2)]; cv.drawLine(sd * waist * .98, y0 + tor * .72, sd * waist * .72, y0 + tor * .77, P(INK, 2.4, .4))
     if behind:
+        for i in range(5): cv.drawArc(skia.Rect.MakeLTRB(-6, y0 + 30 + i * 17, 6, y0 + 41 + i * 17), 20, 140, False, P(INK, 2.6, .5))   # spine
         for sd in (-1, 1):   # shoulder blades
-            q = skia.Path(); q.moveTo(sd * sh * .24, y0 + tor * .2); q.quadTo(sd * sh * .36, y0 + tor * .42, sd * sh * .62, y0 + tor * .4); cv.drawPath(q, P(INK, 2.6, .4))
+            q = skia.Path(); q.moveTo(sd * sh * .24, y0 + tor * .2); q.quadTo(sd * sh * .36, y0 + tor * .42, sd * sh * .62, y0 + tor * .4); cv.drawPath(q, P(INK, 3, .6))
     elif st == 'hoodie':
-        for sd in (-1, 1):
-            x = d * .7 + sd * 12; yy = y0 + tor * .5 + 3 * math.sin(t * 3 + sd); cv.drawLine(d * .5 + sd * 9, y0 + 14, x, yy, P(INK, 7)); cv.drawLine(d * .5 + sd * 9, y0 + 14, x, yy, P(c['cord'], 3.8)); cv.drawLine(x, yy - 4, x, yy + 5, P(0xFFFFFFFF, 4.4))
         k = smooth([(d - hip * .72, -6), (d - hip * .62, -tor * .3), (d - hip * .36, -tor * .38), (d + hip * .36, -tor * .38), (d + hip * .62, -tor * .3), (d + hip * .72, -6)], False); cv.drawPath(k, P(INK, 3.2, .8))
         cv.drawRect(skia.Rect.MakeLTRB(-sh, -7, sh, 4), P(mul(col, .72))); cv.drawLine(-sh, -8, sh, -8, P(INK, 2.6, .7))
     elif st in ('cardigan', 'jacket'):
@@ -393,14 +395,31 @@ def torso(cv, c, D, sh, hip, tor, dy, yaw, behind, t, top_y, w=1):
         a = smooth([(d - 32, y0 + 34), (d + 32, y0 + 34), (d + 48, y0 + tor * .6), (d + 50, 8), (d - 50, 8), (d - 48, y0 + tor * .6)]); shape(cv, a, '#D9634F', 3.2, depth=8)
         for sd in (-1, 1): cv.drawLine(d + sd * 28, y0 + 36, sd * 18, y0 - 6, P('#D9634F', 7))
     cv.restore()
-    if c.get('style') == 'hoodie' and not behind:   # hood roll + bare collar bones in the neck opening
-        neck = smooth([(-27 + d * .5, y0 - 6), (0 + d * .5, y0 + 17), (27 + d * .5, y0 - 6), (d * .5, y0 - 16)]); shape(cv, neck, IVORY, 3.4, depth=3)
-        cv.save(); cv.clipPath(neck, skia.ClipOp.kIntersect, True)
-        for sd in (-1, 1): cv.drawLine(d * .5 + sd * 20, y0 - 2, d * .5 + sd * 4, y0 + 8, P(INK, 2.2, .6))
-        cv.restore()
-        for sd in (-1, 1): shape(cv, smooth([(sd * 24 + d * .5, y0 - 14), (sd * 38 + d * .4, y0 + 2), (sd * 20 + d * .5, y0 + 23), (d * .5 + sd * 2, y0 + 25), (sd * 15 + d * .5, y0 + 11)]), mul(col, 1.08), 3.6, depth=4)
-    elif not behind:
-        for sd in (-1, 1): shape(cv, poly([(sd * 13 + d * .4, y0 - 9), (sd * 27 + d * .4, y0 + 1), (sd * 15 + d * .5, y0 + 18), (d * .5 + sd * 2, y0 + 9)]), mul(col, 1.1) if st != 'apron' else '#FFFFFF', 3, depth=3)
+    if not behind: chest(cv, c, sh, y0, slope, lift, d, col, st)
+def clavicle(cv, x0, y0, x1, y1, sd):
+    """one collar bone: S-shaped tapered bone, soft hollow above it, cast shadow under it"""
+    L = x1 - x0; up = lambda u: -math.sin(u * 2 * math.pi) * 2.6; n = 12; top, bot = [], []
+    for i in range(n + 1):
+        u = i / n; w = lerp(5.4, 3.4, u) - 1.4 * math.sin(math.pi * u) + (1.2 if i == 0 else 0); x = x0 + L * u; y = lerp(y0, y1, u) + up(u); top.append((x, y - w)); bot.append((x, y + w))
+    body = smooth(top + bot[::-1])
+    cv.drawPath(smooth([(x, y + 5) for x, y in top[2:]] + [(x, y + 7) for x, y in bot[::-1]]), P('#B9ACDC', 0, .75))          # shadow under
+    cv.drawPath(smooth([(x, y - 1) for x, y in top[3:]] + [(x, y - 9 * math.sin(math.pi * (n - i) / n) - 1) for i, (x, y) in enumerate(top[3:][::-1])]), P('#C9BEE6', 0, .55))   # hollow above
+    cv.drawPath(body, P('#FFFDFA')); cv.drawPath(smooth(bot, False), P(INK, 3.1)); cv.drawPath(smooth(top[2:], False), P(INK, 2, .55))
+    cv.drawArc(skia.Rect.MakeLTRB(x0 - 6, y0 - 6.5, x0 + 6, y0 + 6.5), 90 if sd > 0 else -90, 180, False, P(INK, 2.8, .85))
+def chest(cv, c, sh, y0, slope, lift, d, col, st):
+    """boat neckline: bare neck, sternal notch, long collar bones running out to the shoulder points"""
+    k = d * .45; W2 = sh * .62; dp = 45
+    nk = smooth([(k - W2 * .55, y0 - 8), (k - W2, y0 + slope * .55 + 3 - lift * .4), (k - W2 * .62, y0 + dp * .72), (k, y0 + dp), (k + W2 * .62, y0 + dp * .72), (k + W2, y0 + slope * .55 + 3 - lift * .4), (k + W2 * .55, y0 - 8)])
+    cv.drawPath(nk, P(INK, 14)); cv.drawPath(nk, P(mul(col, 1.1) if st != 'apron' else '#FFFFFF', 7.4)); shape(cv, nk, IVORY, 1.6, depth=3, sh=.9)
+    cv.save(); cv.clipPath(nk, skia.ClipOp.kIntersect, True)
+    for sd in (-1, 1):
+        q = skia.Path(); q.moveTo(k + sd * 25, y0 - 6); q.quadTo(k + sd * 16, y0 + 12, k + sd * 6, y0 + 21); cv.drawPath(q, P(INK, 2.4, .5))   # neck tendon
+        clavicle(cv, k + sd * 9, y0 + 25, k + sd * W2 * 1.06, y0 + slope * .5 + 9 - lift * .5, sd)
+    cv.drawLine(k, y0 + 36, k, y0 + dp, P(INK, 2, .4))
+    cv.restore()
+    if st == 'hoodie':
+        for sd in (-1, 1):
+            x = d * .7 + sd * 17; yy = y0 + 84; cv.drawLine(k + sd * 17, y0 + dp - 3, x, yy, P(INK, 7)); cv.drawLine(k + sd * 17, y0 + dp - 3, x, yy, P(c['cord'], 3.8)); cv.drawLine(x, yy - 4, x, yy + 5, P(0xFFFFFFFF, 4.4))
 def figure(cv, who, t, pose='stand', mood='normal', yaw=.35, look=(0, 0), talk=None, seed=0, lt=0, dur=2, wet=False, over=None, hide_legs=False, hold=None, tiltadd=0, noshoe=None):
     """draws at origin (feet). facing: yaw>0 = right. `hold(cv, handR, handL, t)` draws a prop between far and near arm."""
     c = dict(CAST[who]); c.update(over or {}); D = DIM[c['kind']]; baby = c['kind'] == 'baby'; big = c.get('big', 1); behind = abs(yaw) > 1.3; seed = seed or sum(map(ord, who)) % 17
@@ -423,9 +442,10 @@ def figure(cv, who, t, pose='stand', mood='normal', yaw=.35, look=(0, 0), talk=N
             elif q['sit'] == 2: kn = (h[0] + 14 + sd * 5, -11); f = (h[0] - leg * .42 + sd * 5, -9)
             else:
                 tg = (rx * .4 + foot[0], foot[1] - 17); kn, f = ik(h, tg, leg * .475, leg * .475, -1)
-            shape(cv, limb([h, kn, f], [lw * 1.08, lw * .96, lw * .84]), c.get('leg', c['top']), depth=6)
+            if baby: shape(cv, limb([h, kn, f], [lw * 1.08, lw * .96, lw * .84]), c.get('leg', c['top']), depth=6)
+            else: cf = (lerp(kn[0], f[0], .3) - 2, lerp(kn[1], f[1], .3)); shape(cv, limb([h, (lerp(h[0], kn[0], .4), lerp(h[1], kn[1], .4)), kn, cf, f], [lw * 1.1, lw * 1.04, lw * .84, lw * .86, lw * .64]), c.get('leg', c['top']), depth=6)
             if not baby and q['sit'] != 2:   # knee cap and fold
-                cv.drawArc(skia.Rect.MakeLTRB(kn[0] - 7, kn[1] - 7, kn[0] + 8, kn[1] + 8), -50, 110, False, P(INK, 2.2, .4))
+                cv.drawArc(skia.Rect.MakeLTRB(kn[0] - 7, kn[1] - 11, kn[0] + 11, kn[1] + 9), 10, 160, False, P(INK, 2.6, .65)); cv.drawLine(kn[0] + 3, kn[1] + 16, lerp(kn[0], f[0], .75) + 3, lerp(kn[1], f[1], .75), P(INK, 2, .3))
             cv.save(); cv.translate(f[0], f[1] + (8 if q['sit'] == 0 else 0))
             if q['sit'] == 2: cv.rotate(80)
             elif q['sit'] == 1 and not baby: cv.rotate(-50)
@@ -451,12 +471,20 @@ def figure(cv, who, t, pose='stand', mood='normal', yaw=.35, look=(0, 0), talk=N
         short = c.get('short')
         if short: shape(cv, limb([a, el, w], [aw * .8, aw * .72, aw * .6]), IVORY, depth=4); shape(cv, limb([a, (lerp(a[0], el[0], .75), lerp(a[1], el[1], .75))], [aw * 1.14, aw * 1.1]), sleeve, depth=5)
         else:
-            shape(cv, limb([a, el, w], [aw * 1.16, aw * .98, aw * .86]), sleeve, depth=6)
-            cr = math.atan2(el[1] - a[1], el[0] - a[0])   # elbow bone folds
-            for z in (-3, 4): cv.drawLine(el[0] + z * math.cos(cr) - 7 * math.sin(cr) * .5, el[1] + z * math.sin(cr) + 7 * math.cos(cr) * .5, el[0] + z * math.cos(cr) + 6 * math.sin(cr), el[1] + z * math.sin(cr) - 6 * math.cos(cr), P(INK, 2.2, .5))
-            if not baby:   # deltoid seam: ball joint reads as a joint
-                cv.drawArc(skia.Rect.MakeLTRB(a[0] - aw * 1.02, a[1] - aw * 1.02, a[0] + aw * 1.02, a[1] + aw * 1.02), math.degrees(cr) - 55, 110, False, P(INK, 2.2, .35))
-            cu = limb([(w[0] - 6 * math.cos(an), w[1] - 6 * math.sin(an)), w], [aw * .96, aw * .92]); shape(cv, cu, mul(sleeve, .84), 3.6, depth=3)
+            if baby: shape(cv, limb([a, el, w], [aw * 1.1, aw * .94, aw * .8]), sleeve, depth=6)
+            else:
+                ca, sa = math.cos(an), math.sin(an); cr = math.atan2(el[1] - a[1], el[0] - a[0]); bx, by = math.cos(cr) - ca, math.sin(cr) - sa; bl = math.hypot(bx, by); fold = clamp(bl / .9); bx, by = (bx / bl, by / bl) if bl > .05 else (0, 0); long_ = c.get('style') == 'jacket'
+                mid = (lerp(a[0], el[0], .45), lerp(a[1], el[1], .45)); f1 = (lerp(el[0], w[0], .34), lerp(el[1], w[1], .34)); tip = (el[0] + bx * aw * .34, el[1] + by * aw * .34)
+                if not long_:   # forearm: muscle belly, then thin wrist with the ulna head
+                    un = (-sa * sd, ca * sd); wb = (w[0] - 3 * ca + un[0] * aw * .30, w[1] - 3 * sa + un[1] * aw * .30)
+                    shape(cv, union([limb([el, f1, w], [aw * .66, aw * .72, aw * .47]), skia.Path().addCircle(wb[0], wb[1], aw * .30)]), IVORY, depth=4)
+                    cv.drawLine(f1[0] + un[0] * aw * .2, f1[1] + un[1] * aw * .2, w[0] - 9 * ca + un[0] * aw * .16, w[1] - 9 * sa + un[1] * aw * .16, P(INK, 2.2, .42)); cv.drawArc(skia.Rect.MakeLTRB(wb[0] - aw * .22, wb[1] - aw * .22, wb[0] + aw * .22, wb[1] + aw * .22), math.degrees(an) + 120, 170, False, P(INK, 2.2, .7))
+                shape(cv, union([limb([a, mid, el] + ([w] if long_ else []), [aw * 1.12, aw * .9, aw * .8] + ([aw * .7] if long_ else [])), limb([el, tip], [aw * .6, aw * .5])] + ([] if long_ else [limb([el, f1], [aw * .8, aw * .8])])), sleeve, depth=6)
+                if not long_: cu = ring(f1[0] + 1 * ca, f1[1] + 1 * sa, an, aw * .42, aw * .92); shape(cv, cu, mul(sleeve, .86), 3.6, depth=3)
+                else: cu = ring(w[0] - 3 * ca, w[1] - 3 * sa, an, aw * .42, aw * .82); shape(cv, cu, mul(sleeve, .84), 3.6, depth=3)
+                if fold > .2: cv.drawArc(skia.Rect.MakeLTRB(tip[0] - bx * 3 - aw * .4, tip[1] - by * 3 - aw * .4, tip[0] - bx * 3 + aw * .4, tip[1] - by * 3 + aw * .4), math.degrees(math.atan2(-by, -bx)) - 70, 140, False, P(INK, 2.4, .6 * fold))   # elbow bone
+                # shoulder point (acromion) and deltoid seam
+                cv.drawArc(skia.Rect.MakeLTRB(a[0] - aw * .98, a[1] - aw * .98, a[0] + aw * .98, a[1] + aw * .98), math.degrees(cr) - 60, 120, False, P(INK, 2.6, .5)); cv.drawArc(skia.Rect.MakeLTRB(a[0] - aw * .5, a[1] - aw * .86, a[0] + aw * .5, a[1] + aw * .1), 200, 140, False, P(0xFFFFFFFF, 2.8, .4))
         fl = 1 if (sd > 0) != (abs(an) > 1.75) else -1
         if hn in ('point', 'thumb') : fl = 1 if abs(an) < 1.6 else -1
         hand(cv, hx, hy, an, hn, D['hs'] * (1.12 if big > 1 else 1), fl, t=t + sd, baby=baby)
@@ -482,7 +510,7 @@ def figure(cv, who, t, pose='stand', mood='normal', yaw=.35, look=(0, 0), talk=N
         cv.restore()
         if not c.get('nobib') and who == 'MILO': pass
     else: torso(cv, c, D, sh, hip, tor, lift, yaw if not behind else 3, behind, t, 0)
-    hy = -tor - R * (.80 if not baby else .74)
+    hy = -tor - R * (.92 if not baby else .76)
     cv.save(); cv.translate(math.sin(min(y, 1.5)) * 5, hy + R * .8); cv.rotate(q['tilt'] + tiltadd); cv.translate(0, -R * .8)
     hc = c if not behind else c; head(cv, hc, R, y if not behind else 3, mood, (look[0] * fx, look[1]), talk, t, seed, wet=wet); cv.restore()
     if hold and front:
