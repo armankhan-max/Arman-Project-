@@ -38,8 +38,10 @@ def seg(n):
 if __name__ == '__main__':
     P = plan(); os.makedirs(f'{W_}/seg', exist_ok=True); lens = [(s1 - s0) / FPS for _, _, s0, s1, _, _ in P]; print('shots', len(P), 'avg', sum(lens) / len(lens), 'max', max(lens), 'frames', NF, P[-1][3])
     if '--plan' in sys.argv: sys.exit()
-    size = 12; J = [(n, P[k:k + size]) for n, k in enumerate(range(0, len(P), size))]
-    if '--only' in sys.argv: w = set(map(int, sys.argv[-1].split(','))); J2 = [j for j in J if any(p[0] in w for p in j[1])]
+    BD = f'{W_}/bounds.json'   # fixed segment borders in frames, so one fixed shot never forces a full render
+    if not os.path.exists(BD): json.dump([P[k][2] for k in range(0, len(P), 12)], open(BD, 'w'))
+    bd = json.load(open(BD)) + [NF]; J = [(n, [p for p in P if a <= p[2] < z]) for n, (a, z) in enumerate(zip(bd, bd[1:]))]
+    if '--only' in sys.argv: w = set(map(int, sys.argv[sys.argv.index('--only') + 1].split(','))); J2 = [j for j in J if any(p[0] in w for p in j[1])]
     else: J2 = J
     JOBS = dict(J); J2 = [j[0] for j in J2]
     with mp.get_context('fork').Pool(int(os.environ.get('PROCS', 4)), maxtasksperchild=6) as pool: pool.map(seg, J2, chunksize=1)

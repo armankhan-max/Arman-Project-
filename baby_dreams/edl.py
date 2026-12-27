@@ -13,7 +13,7 @@ def CR(u=0., d=3.6, who='MILO', pose='bsit', mood='normal', yaw=.25, **k): retur
 def SP(name, x=.5, y=.5, px=1., **k): return Pr(name, xy=(x, y), px=px, **k)
 S = Shot
 # ------------------------------------------------------------------ DUCK
-L(S('park_wide', [K(None, 'sit', 'dry', .4, -.12, 6.4), ST(.42, 7.5, mood='dry')], push=.14, flash=1))
+L(S('park_wide', [X('OTIS', 'ecu', 'bsit', 'sleep', .1)], push=.10), S('dream_wide', [Pr('duck', (-.1, .1), 13, (.6, 2.2), s_=1.0), Pr('flight', .35, 9, (1.2, 2.4), s_=.5, kid=0, omood='laugh', opose='bwave')], push=.14, dream=True), S('park_wide', [X('OTIS', 'ecu', 'bsit', 'wow', -.1, look=(0, 0))], push=.2, flash=1))
 L(S('park_side', [K(None, 'sitknees', 'dry', .4, -.1, 6), ST((1.3, .45), 5.5, mood='normal', roll=-6)], push=.05), S('park_wide', [SP('stroller', (.95, .52), 1.12, 2.5, who='OTIS', pose='bsit', mood='dry', yaw=-.4, roll=-5)], push=.02), S('park_wide', [X('OTIS', 'ecu', 'bsit', 'dry', -.05)], push=.12))
 L(S('park_wide', [X('OTIS', 'cu', 'bpoint', 'shout', .2)], push=.12, shake=6, fx='zoomlines'))
 L(S('park_low', [SP('sandwich', .5, .42, 4, fall=lin(0, 1.5))], push=.05))

@@ -82,7 +82,7 @@ def sandwich(cv, t, fall=0., **k):
 def cup(cv, t, spill=0., col='#FFE066', **k):
     if spill: shape(cv, smooth([(-12, -62), (-50 * spill, -110 * spill - 40), (10, -90 - 50 * spill), (60 * spill, -120 * spill), (20, -64)]), col, 4)
     shape(cv, poly([(-24, -64), (24, -64), (18, 0), (-18, 0)]), '#BFEFFF', 5); cv.drawPath(poly([(-20, -46), (20, -46), (16, -4), (-16, -4)]), P(col)); line(cv, [(4, -50), (16, -98)], '#E8453C', 5)
-def shoe(cv, t, **k): sho = smooth([(-14, -8), (3, -13), (17, -4), (31, 1), (33, 9), (10, 10), (-14, 10)]); cv.save(); cv.scale(3, 3); shape(cv, sho, '#2E63D9', 2, depth=3); cv.drawLine(-13, 8, 31, 8, P(0xFFFFFFFF, 4)); cv.drawLine(5, -8, 12, -2, P(0xFFFFFFFF, 2.2)); cv.drawLine(11, -6, 18, 0, P(0xFFFFFFFF, 2.2)); cv.restore()
+def shoe(cv, t, **k): sho = smooth([(-14, -8), (3, -13), (17, -4), (31, 1), (33, 9), (10, 10), (-14, 10)]); cv.save(); cv.scale(3, 3); shape(cv, sho, '#F5B82E', 2, depth=3); cv.drawLine(-13, 8, 31, 8, P(0xFFFFFFFF, 4)); cv.drawLine(5, -8, 12, -2, P(0xFFFFFFFF, 2.2)); cv.drawLine(11, -6, 18, 0, P(0xFFFFFFFF, 2.2)); cv.restore()
 def frisbee(cv, t, **k): cv.save(); cv.rotate(-12 + 5 * S(t * 30)); shape(cv, ov(0, 0, 62, 15), '#FF5A8A', 5, depth=5); cv.drawPath(ov(0, -4, 36, 6), P(0x66FFFFFF)); cv.restore()
 def realduck(cv, t, flap=1, **k):
     shape(cv, smooth([(-70, 0), (-40, -30), (20, -28), (60, -6), (30, 22), (-30, 22)]), '#A9825A'); w = S(t * 16) * 46 * flap; shape(cv, smooth([(-30, -10), (-10, -40 - w), (30, -30 - w), (26, -4)]), '#7E5B3C', 4)

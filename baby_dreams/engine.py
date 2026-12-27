@@ -6,8 +6,8 @@ from rig import *; import rig, props
 W, H, FPS = 1920, 1080, 25; UNIT = .0045
 PL = os.environ.get('PLATES', '/tmp/claude-0/s/479561631047/scratchpad/work/pl')
 # ambience: multiply rgb for figures, shadow strength/skew, contour stays readable
-AMB = dict(park=((1, 1, 1), .34, -.9), street=((1, 1, 1), .34, .8), garden=((1, 1, 1), .34, .8), sky=((1, 1, 1), 0, 0), storm=((.70, .75, .97), .3, .4), kitchen=((1, .95, .88), .3, -.3), kitchenN=((.72, .74, .96), .32, -.4),
-           pool=((.97, 1, 1), .0, 0), hall=((.80, .77, .95), .34, .3), parents=((.82, .77, .95), .34, .3), roomN=((.77, .79, .98), .34, -.4), roomD=((1, .97, .92), .3, -.4), shed=((.95, .78, .68), .4, -.5), dream=((1, .95, .86), .3, .9), none=((1, 1, 1), 0, 0))
+AMB = dict(park=((1, 1, 1), .34, -.9), street=((1, 1, 1), .34, .8), garden=((1, 1, 1), .34, .8), sky=((1, 1, 1), 0, 0), storm=((.80, .84, .99), .3, .4), kitchen=((1, .95, .88), .3, -.3), kitchenN=((.82, .84, .98), .32, -.4),
+           pool=((.97, 1, 1), .0, 0), hall=((.93, .92, .99), .34, .3), parents=((.93, .92, .99), .34, .3), roomN=((.90, .91, .99), .34, -.4), roomD=((1, .97, .92), .3, -.4), shed=((1, .955, .915), .4, -.5), dream=((1, .95, .86), .3, .9), none=((1, 1, 1), 0, 0))
 GRASSY = {'park', 'street', 'garden', 'storm', 'dream'}
 _pc = {}
 def read_exr(f):

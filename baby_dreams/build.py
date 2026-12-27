@@ -114,25 +114,60 @@ def section(b, t0, t1, mood):
 def score(b, st, total):
     P_ = [(0, 'cute'), (12, 'chase'), (36, 'mystery'), (39, 'chase'), (50, 'cute'), (54, 'mystery'), (57, 'cute'), (77, 'mystery'), (96, 'cute'), (125, 'piano'), (140, 'mystery'), (144, 'sneaky'), (165, 'mystery'), (179, 'cute'), (182, 'mystery'), (193, 'sad'), (203, 'storm'), (238, 'warm'), (243, 'piano'), (276, 'piano'), (280, 'warm'), (282, 'cute'), (288, 'mystery'), (290, 'uplift'), (297, 'dream'), (305, 'cute'), (315, 'warm'), (319, 'uplift')]
     for (i, m), nx in zip(P_, P_[1:] + [(None, None)]): section(b, 0 if i == 0 else st(i) - .05, st(nx[0]) - .02 if nx[0] is not None else total, m)
+SND = os.path.join(os.path.dirname(os.path.abspath(__file__)), 'sounds'); SX = json.load(open(f'{SND}/index.json')); T_ = {}
+def rec(n, a=0, z=None, hi=None, lo=60, fi=.004, fo=.06, pitch=1.):
+    """a real recorded sound (CC0), stereo, scaled so that its loudest 100 ms has level 1"""
+    c, s0, L = SX[n]
+    if c not in T_: T_[c] = np.frombuffer(subprocess.run(['ffmpeg', '-v', 'error', '-i', f'{SND}/{c}.ogg', '-ac', '2', '-ar', str(SR), '-f', 'f32le', '-'], capture_output=True, check=True).stdout, 'float32').reshape(-1, 2)
+    x = T_[c][s0:s0 + L][int(a * SR):None if z is None else int(z * SR)].astype('float64')
+    if pitch != 1: q = np.arange(int(len(x) / pitch)) * pitch; x = np.stack([np.interp(q, np.arange(len(x)), x[:, k]) for k in (0, 1)], 1)
+    x = ss.sosfilt(ss.butter(2, lo, 'hp', fs=SR, output='sos'), x, axis=0)
+    if hi: x = ss.sosfilt(ss.butter(2, hi, 'lp', fs=SR, output='sos'), x, axis=0)
+    A, B = max(1, int(fi * SR)), max(1, min(int(fo * SR), len(x) // 2)); x[:A] *= np.linspace(0, 1, A)[:, None]; x[-B:] *= np.linspace(1, 0, B)[:, None]
+    m = (x ** 2).mean(1); w = min(SR // 10, len(m)); return x / (np.sqrt(np.convolve(m, np.ones(w) / w, 'valid').max()) + 1e-9)
+VO = .125
 def effects(b, st, TL, N):
-    def env(y, a, r): n = len(y); return y * np.minimum(1, np.arange(n) / (a * SR + 1)) * np.exp(-np.arange(n) / (r * SR))
-    def whoosh(d=.45, f=900): n = int(d * SR); y = R.standard_normal(n); w = np.sin(np.linspace(0, np.pi, n)) ** 2; return (ss.sosfilt(ss.butter(1, [f * .5, f * 3], 'bp', fs=SR, output='sos'), y) * w * .8).astype('float32')
-    boom = lambda d=.5: env(kick_long(d), .002, d * .4) + .4 * env(noise(d, 100, 1800), .002, d * .2)
-    def kick_long(d): t = np.arange(int(d * SR)) / SR; return np.sin(2 * np.pi * (42 * t + 6 * (1 - np.exp(-t * 20)))).astype('float32')
-    def crash(d=.8): return env(noise(d, 1500, 9000), .001, .16) + sum(env(np.sin(2 * np.pi * f * np.arange(int(d * SR)) / SR), .001, .09) * .2 for f in (2300, 3170, 4120))
-    def pop(): t = np.arange(int(.09 * SR)) / SR; return (np.sin(2 * np.pi * (500 * t + 2600 * t * t)) * np.exp(-t * 40)).astype('float32')
-    def thunder(d=3.2): y = noise(d, 35, 420); return env(y, .02, 1.) * 2.2 + env(noise(d, 300, 3000), .001, .07) * .8
-    def splat(): return env(noise(.25, 200, 2600), .002, .05)
-    e = lambda i: TL[i]['t'] + TL[i]['d']
-    for i, y, g, o in ((3, splat(), .5, .9), (12, env(noise(.16, 700, 7000), .001, .03), 1.1, .0), (13, whoosh(.9, 500), .5, .2), (16, crash(.6), .22, .9), (20, whoosh(), .4, .3), (24, whoosh(.35, 1700), .55, .9), (28, whoosh(.7, 420), .6, .9), (31, pop(), .4, .4), (31, whoosh(.8, 700), .4, 1.9), (45, whoosh(.9, 700), .5, .3), (47, whoosh(.9, 600), .45, .2), (49, boom(.5), .6, 1.), (49, boom(.6), .6, 2.4), (67, pop(), .3, .5), (85, crash(1.), .55, .9), (122, whoosh(.5, 900), .3, 0), (148, env(np.sin(2 * np.pi * (1500 * np.arange(int(.35 * SR)) / SR + 25 * np.sin(np.arange(int(.35 * SR)) / SR * 40))).astype('float32'), .05, .2), .12, .0), (192, boom(.5), .5, -.05), (218, crash(.9), .5, .9), (220, boom(.7), .8, TL[220]['end'] / 2 - TL[220]['t'] / 2 - .06), (220, crash(.7), .45, TL[220]['end'] / 2 - TL[220]['t'] / 2 - .04), (228, whoosh(.8, 500), .5, .2), (234, whoosh(.7, 700), .5, .1), (235, boom(.35), .5, .1), (291, whoosh(.6, 700), .35, 0), (293, whoosh(1.2, 500), .4, .2)): put(b, st(i) + o, y, g)
-    # the leaking duck
-    t0 = st(43); d = e(44) - st(44) + 2.6; y = noise(d, 2500, 9500) * (1 + .5 * np.sin(np.arange(int(d * SR)) / SR * 90)); put(b, st(43) + TL[43]['d'] * .0 + 0 if 0 else st(44), env(y, .02, 1.6), .42)
-    for i in (134, 135): put(b, st(i), sum(env(np.sin(2 * np.pi * f * np.arange(int(.8 * SR)) / SR), .01, .5) for f in (440, 480)).astype('float32'), .06)
-    # storm bed
-    a, z = st(203), st(276); n = int((z - a) * SR); rain = ss.sosfilt(ss.butter(1, [500, 7500], 'bp', fs=SR, output='sos'), R.standard_normal((n, 2)), axis=0) * .034; lv = np.ones(n); k = int((st(241) - a) * SR); lv[k:] = .30; k0 = int((st(205) - a) * SR); k1 = int((st(212) - a) * SR); lv[k0:k1] = .4; lv = ss.sosfiltfilt(ss.butter(1, 2, 'lp', fs=SR, output='sos'), lv); f = int(1.2 * SR); lv[:f] *= np.linspace(0, 1, f); lv[-f:] *= np.linspace(1, 0, f); i0 = int(a * SR); b[i0:i0 + n] += (rain * lv[:, None])[:len(b) - i0]
-    for i, o in ((203, .3), (204, .9), (210, .15), (218, 0), (229, 2.5), (233, .1), (251, .2)): put(b, st(i) + o, thunder(), .42 if i < 240 else .16)
-    # birds on the green lawn
-    for a, z in ((0, 12), (282, 297), (316, 319)):
-        t = st(a); r = random.Random(a)
-        while t < st(z): f = r.uniform(2600, 4200); q = np.arange(int(.11 * SR)) / SR; [put(b, t + j * .13, (np.sin(2 * np.pi * (f * q + 2600 * q * q * r.choice([-1, 1]))) * np.sin(np.pi * q / .11)).astype('float32'), .028, r.uniform(-.7, .7)) for j in range(r.randint(2, 4))]; t += r.uniform(.9, 2.6)
+    def add(t, x, g, pan=0):
+        i = int(t * SR); x = x[-i:] if i < 0 else x; i = max(0, i); n = min(len(x), N - i)
+        if n > 0: b[i:i + n] += (x[:n] * VO * 10 ** (g / 20) * [1 - max(0, pan) * .5, 1 + min(0, pan) * .5]).astype('float32')
+    def bed(t0, t1, n, g, fi=.5, fo=.5, env=None, hi=None, lo=90):
+        x = rec(n, hi=hi, lo=lo, fi=.001, fo=.001); x /= np.sqrt((x ** 2).mean()) + 1e-9; X = int(.7 * SR); L = int((t1 - t0) * SR); y = np.zeros((L + 2 * len(x), 2)); r = np.sqrt(np.linspace(0, 1, X))[:, None]; z = x.copy(); z[:X] *= r; z[-X:] *= r[::-1]; p = -X
+        while p < L:
+            q = z[max(0, -p):]; k = max(0, p); y[k:k + len(q)] += q; p += len(z) - X
+        y = y[:L]; A, B = min(L // 2, int(fi * SR)), min(L // 2, int(fo * SR)); y[:A] *= np.linspace(0, 1, A)[:, None]; y[-B:] *= np.linspace(1, 0, B)[:, None]
+        if env: y *= (10 ** (np.interp(t0 + np.arange(L) / SR, *zip(*env)) / 20))[:, None]
+        i = int(t0 * SR); k = min(L, N - i); b[i:i + k] += (y[:k] * VO * 10 ** (g / 20)).astype('float32')
+    en = lambda i: TL[i]['t'] + TL[i]['d']; STEP = [('footsteps_1', .4, .62), ('footsteps_1', 1.38, 1.62), ('footsteps_1', 2.83, 3.05), ('footsteps_1', 3.68, 3.95)]
+    def H(i, o, n, g, pan=0, **k): add((en(i) + o[0]) if isinstance(o, tuple) else st(i) + o, rec(n, **k), g, pan)   # o: seconds from the start of the line, (seconds,) from its end
+    def run(t0, t1, dt=.23, g=-17, hi=2600):
+        t = t0; j = 0
+        while t < t1: n, a, z = STEP[j % 4]; add(t, rec(n, a, z, hi=hi, pitch=1 + .05 * ((j * 7) % 3 - 1)), g - j % 2, .2 * (-1) ** j); t += dt; j += 1
+    # places: one soft bed each
+    bed(0, st(37), 'chirping_birds_2', -31); bed(st(41), st(48), 'wind_2', -27); bed(st(52), st(67), 'chirping_birds_1', -33); bed(st(110), st(140), 'chirping_birds_3', -34)
+    bed(st(97), st(104) + 1.6, 'pouring_water_2', -34, hi=2500); bed(st(144), st(170), 'crickets_2', -37); bed(st(165), st(166), 'clock_tick_1', -26); bed(st(181), st(185), 'chirping_birds_1', -33, fo=.05); bed(st(198), st(203), 'crickets_1', -37)
+    bed(st(203), st(276), 'rain_4', -22, 1.2, 2.5, [(st(203), 0), (st(205) - .2, 0), (st(205) + .3, -9), (st(212) - .1, -9), (st(212) + .3, 1), (st(221) - .1, 1), (st(221) + .4, -8), (st(224), -8), (st(224) + .4, 1), (st(238), 0), (st(241), -11), (st(276), -15)])
+    bed(st(217), st(221), 'wind_3', -21); bed(st(224), st(238), 'wind_3', -22); bed(st(282), st(293), 'chirping_birds_2', -29); bed(st(291), st(304), 'wind_2', -30); bed(st(305), TL[-1]['end'], 'chirping_birds_1', -33, fo=1.4)
+    # the duck
+    H(3, .7, 'props-splash', -13, hi=3500); H(8, .3, 'swish-soft', -20); H(11, .8, 'foley-fabric-slide', -20); H(12, 0, 'click-snap-firm', -3); H(12, .02, 'swish-hard', -9); H(13, .2, 'transform-inflate', -11); H(14, .3, 'whoosh-slow-medium', -15)
+    H(16, .75, 'glass_breaking_3', -11, .3); run(st(18), en(18)); run(st(19), en(19) - .3, .26, -19); H(19, (-.8,), 'foley-plastic-touch', -11); H(19, (-.5,), 'impact-medium-soft', -11); H(20, .5, 'swish-medium', -15); H(20, 1.8, 'swish-medium', -15); H(20, (-.25,), 'impact-heavy-soft', -7); H(20, (-.2,), 'props-splash', -12, hi=3000); H(21, (-.6,), 'foley-fabric-slide', -17)
+    H(24, .9, 'whoosh-fast-hard', -9, .6); H(28, .4, 'impact-medium-firm', -11); H(28, 1.3, 'engine_8', -17, z=1.6, fi=.2, fo=.5); H(28, 1.7, 'whoosh-medium-hard', -9); H(31, .2, 'move-spring', -13); H(31, 1.2, 'move-spring', -13, pitch=1.15); H(31, (-.35,), 'whoosh-slow-soft', -12); H(32, .5, 'foley-plastic-slide', -17); H(32, (-.5,), 'foley-fabric-touch', -10)
+    H(35, 1.7, 'impact-light-soft', -16); H(35, 2.4, 'faller-2s-soft', -21); H(43, (-.5,), 'pop-medium-bubble', -10); H(44, 0, 'whoosh-slow-hard', -13); H(45, .3, 'whoosh-slow-hard', -9); H(45, .3, 'engine_9', -21); H(47, .4, 'whoosh-slow-hard', -12, -.5); H(47, 1.6, 'whoosh-slow-hard', -13, .5); H(48, .9, 'transform-deflate', -11); H(48, (-.7,), 'faller-1s-strong', -11)
+    H(49, .9, 'move-bounce', -9); H(49, 1.9, 'impact-deep-soft', -8); H(49, (-.45,), 'impact-deep-hard', -3); H(49, (-.3,), 'transform-deflate', -12); H(51, .5, 'pop-small-out', -10); H(53, 1.2, 'move-bounce', -20, pitch=1.6)
+    # Milo, the shed, the pool
+    H(67, .7, 'foley-glass-touch', -9, pitch=1.4); H(67, 1., 'foley-glass-touch', -14, pitch=1.7); H(76, .9, 'pop-small-bubble', -12); H(81, .4, 'foley-glass-touch', -16, pitch=1.2); H(85, (-.9,), 'glass_breaking_3', -3); H(88, 1.3, 'writing-pencil-draw', -21); H(89, .4, 'writing-wipe', -14); run(en(89) - 1.4, en(89), .4, -20, 1800); run(st(90) + .5, en(90), .42, -23, 1800); H(92, .8, 'foley-wood-touch', -12); H(93, .6, 'door_wood_creaks_5', -19)
+    H(97, .1, 'props-splash', -13); H(101, (-1.2,), 'clapping_5', -19, z=1.8); H(104, (-.9,), 'props-splash', -9); H(108, .7, 'foley-paper-slide', -14); H(110, .6, 'props-doorbell', -19); H(111, .7, 'impact-light-firm', -12); H(121, (-1.1,), 'swish-soft', -13); H(121, (-.5,), 'whoosh-medium-soft', -13); H(122, .2, 'celebration-applause-small', -17); H(123, 0, 'props-shop-bell', -20); H(124, 0, 'props-shop-bell', -20); H(125, 0, 'props-shop-bell', -22)
+    H(134, (-.7,), 'phone-keypad', -21); H(135, .1, 'phone-ring-classic', -17, z=1.5, hi=3400); H(136, 0, 'click-tap-firm', -15)
+    # the investigation
+    H(148, 0, 'door_wood_creaks_5', -7, pitch=1.5); H(151, .1, 'appear-dissolve', -22); H(157, .1, 'appear-dissolve', -22); H(160, .2, 'sea_waves_2', -24, z=4.8, fi=.4, fo=.8); H(162, .1, 'appear-dissolve', -22); H(166, .1, 'appear-materialise', -21)
+    H(180, .8, 'mechanical-lock-light', -13); H(180, 2., 'mechanical-lock-light', -13); H(180, (-.6,), 'mechanical-lock-heavy', -13); H(193, .1, 'impact-medium-soft', -13)
+    # the storm
+    for i, o, n, g in ((203, .2, 'cinematic-thunder-big', -7), (204, .8, 'cinematic-thunder-massive', -5), (210, .05, 'cinematic-thunder-big', -7), (217, .1, 'thunderstorm_4', -14), (229, 2.2, 'cinematic-thunder-big', -8), (233, .1, 'thunderstorm_7', -15), (251, .2, 'thunderstorm_7', -25)): H(i, o, n, g, fo=.8, lo=40)
+    H(204, (-.5,), 'foley-fabric-slide', -17); H(206, .4, 'foley-fabric-slide', -18); H(209, .2, 'foley-fabric-slide', -16); H(209, 1.7, 'door_wood_creaks_5', -15); H(210, (-.7,), 'foley-plastic-slide', -14); H(210, (-.2,), 'foley-plastic-slide', -17, pitch=1.1); run(st(212) + .1, en(212), .22, -14); run(st(213), st(213) + .5, .24, -17)
+    H(217, .4, 'mechanical-ratchet-heavy', -8); H(217, 1.2, 'mechanical-ratchet-heavy', -8, pitch=.9); H(218, (-1.1,), 'glass_breaking_1', -30); H(218, (-1.1,), 'impact-deep-firm', -4); H(218, (-1.,), 'door_wood_creaks_1', -6, z=1.3, pitch=1.3); run(st(219), en(219) - .4, .2, -13)
+    m = TL[220]['end'] / 2 - TL[220]['t'] / 2; H(220, m - .05, 'impact-deep-hard', 2, lo=40); H(220, m - .04, 'click-snap-firm', 0, pitch=.6); H(220, m, 'boom-hit-soft', -5); H(221, 0, 'door_wood_creaks_5', -11, pitch=.85); H(224, .3, 'wind_4', -13, z=2.5, fi=.2, fo=.7); H(225, .3, 'foley-paper-slide', -9, pitch=.7); H(225, 1.3, 'swish-soft', -11); H(228, .4, 'whoosh-slow-hard', -5); H(229, .3, 'foley-wood-slide', -9)
+    run(st(230), en(230), .21, -13); H(230, .75, 'impact-heavy-soft', -7); H(230, .78, 'props-splash', -12, hi=3000); H(234, .1, 'whoosh-slow-medium', -8); H(235, .1, 'foley-fabric-touch', -5); H(235, .9, 'foley-paper-slide', -13, pitch=.8); H(236, .2, 'foley-wood-slide', -11, pitch=.7); H(236, 1., 'foley-wood-slide', -11, pitch=.65); H(237, .0, 'props-drip', -16)
+    # the family
+    H(241, .8, 'foley-fabric-slide', -19); H(269, 0, 'door_wood_creaks_5', -9); H(280, .7, 'impact-heavy-soft', -15); H(280, 1.6, 'foley-fabric-touch', -16); H(281, (-.7,), 'foley-fabric-slide', -17); H(282, .1, 'rooster_1', -30, hi=3500); run(st(283) + .2, en(283), .42, -22); H(284, .7, 'props-tape', -12); H(284, 1.9, 'props-tape', -14, pitch=1.2); H(289, .4, 'mechanical-ratchet-light', -16)
+    H(298, .2, 'shimmer-long-soft', -17); H(303, (-.4,), 'shimmer-medium-soft', -18)
+    run(st(291), st(291) + 1., .22, -14); run(st(292), en(292), .21, -15); H(292, (-.9,), 'whoosh-slow-medium', -9); H(293, .1, 'foley-paper-slide', -9, pitch=.7); H(293, .4, 'whoosh-slow-soft', -10); H(293, 1.3, 'whoosh-slow-soft', -12); H(319, .1, 'swish-soft', -16)
 if __name__ == '__main__': main()
