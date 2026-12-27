@@ -1,7 +1,7 @@
 ## duck
 N|What if babies told you their dreams?
 N|You're sitting on the grass, at the summer fair, when a stroller rolls past, and the baby inside stares straight at you.
-OTIS!|You! You were in my dream!
+OTIS!|Hey, you! You were in my dream!
 N|Your sandwich slides out of the bread.
 N|You look left. You look right. Nobody else heard a thing.
 KID|Did that baby just talk to me?
@@ -14,7 +14,7 @@ N|You look at the rope. You follow it across the grass. It's wrapped around his 
 N|Snap!
 N|The knot lets go, and the duck goes up.
 N|And the stroller goes with it.
-OTIS!|See? I told you!
+OTIS!|See? See? I told you so!
 N|His dad drops two lemonades and screams.
 DUCKMAN!|My baby! Somebody stop that duck!
 N|You're already running.
@@ -24,11 +24,11 @@ N|Now you've got cream up to your knees, and the stroller is leaving the ground.
 KID!|Otis! What do I do in your dream?
 OTIS!|Left! Go left!
 N|You go left. A frisbee whistles past your ear.
-OTIS!|Now, duck!
+OTIS!|Okay, now you have to duck!
 KID!|I can see the duck!
-OTIS!|No! Duck!
+OTIS!|No, no, no! I mean, get down and duck!
 N|You drop flat on the grass. A hot dog cart flies right over your head.
-OTIS!|Now jump!
+OTIS!|Okay, now jump! Jump, jump!
 N|There's a trampoline. There are six kids on it. There's room for one more.
 N|You bounce once. You bounce twice. And you fly.
 N|Your fingers touch the wheel. They slip. And you catch the rope with one hand.

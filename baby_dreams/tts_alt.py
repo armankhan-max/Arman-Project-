@@ -33,5 +33,5 @@ def main():
             torch.manual_seed(seed*1000+l['i']); t0=time.time()
             w=m.generate(t,exaggeration=ex,cfg_weight=.35 if md!='~' else .45,temperature=.75)[0].numpy()
             sf.write(f"alt/{l['i']:03d}_{seed}.wav",w,m.sr); print(l['i'],l['who'],round(len(w)/m.sr,2),round(time.time()-t0),flush=True)
-    P=[ctx.Process(target=work) for _ in range(3)]; [p.start() for p in P]; [p.join() for p in P]
+    P=[ctx.Process(target=work) for _ in range(int(os.environ.get('NP',3)))]; [p.start() for p in P]; [p.join() for p in P]
 with torch.inference_mode(): main()
