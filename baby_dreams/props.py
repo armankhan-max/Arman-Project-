@@ -299,6 +299,11 @@ def heldbaby(mood='happy', pose='bsit', yaw=-.3, who='MILO', s=.62, x=16, y=-6):
 def held(name, s=1., dx=0, dy=0, rot=0, **kw):
     def f(cv, S_, q, t): x, y = S_[1][0] + q['R'][0] + dx, S_[1][1] + q['R'][1] + dy; cv.save(); cv.translate(x, y); cv.rotate(rot); cv.scale(s, s); REG[name](cv, t, **kw); cv.restore()
     return f
+def pullrope(dx=300, dy=-60, back=60, w=5):
+    """the string runs through both fists: a short loose end behind, a tight line to (dx, dy) in front"""
+    def f(cv, S_, q, t):
+        a, b = [(S_[k][0] + q[n][0], S_[k][1] + q[n][1]) for k, n in ((-1, 'L'), (1, 'R'))]; a, b = (a, b) if a[0] < b[0] else (b, a); j = 5 * S(t * 31); rope(cv, t, b[0], b[1], b[0] + dx, b[1] + dy + j, 0, w, wob=4); rope(cv, t, a[0], a[1], b[0], b[1], 0, w); rope(cv, t, a[0], a[1], a[0] - back * .5, a[1] + back, 18, w, wob=6)
+    return f
 REG = {k: v for k, v in globals().items() if callable(v) and getattr(v, '__module__', '') == __name__}
 if __name__ == '__main__':
     import sys

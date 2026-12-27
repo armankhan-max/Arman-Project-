@@ -6,7 +6,7 @@ from rig import *; import rig, props
 W, H, FPS = 1920, 1080, 25; UNIT = .0045
 PL = os.environ.get('PLATES', '/tmp/claude-0/s/479561631047/scratchpad/work/pl')
 # ambience: multiply rgb for figures, shadow strength/skew, contour stays readable
-AMB = dict(park=((1, 1, 1), .34, -.9), street=((1, 1, 1), .34, .8), garden=((1, 1, 1), .34, .8), sky=((1, 1, 1), 0, 0), storm=((.80, .84, .99), .3, .4), kitchen=((1, .95, .88), .3, -.3), kitchenN=((.82, .84, .98), .32, -.4),
+AMB = dict(park=((1, 1, 1), .34, -.9), street=((1, 1, 1), .34, .8), garden=((1, 1, 1), .34, .8), sky=((1, 1, 1), 0, 0), storm=((.90, .925, 1.0), .3, .4), kitchen=((1, .95, .88), .3, -.3), kitchenN=((.82, .84, .98), .32, -.4),
            pool=((.97, 1, 1), .0, 0), hall=((.93, .92, .99), .34, .3), parents=((.93, .92, .99), .34, .3), roomN=((.90, .91, .99), .34, -.4), roomD=((1, .97, .92), .3, -.4), shed=((1, .955, .915), .4, -.5), dream=((1, .95, .86), .3, .9), none=((1, 1, 1), 0, 0))
 GRASSY = {'park', 'street', 'garden', 'storm', 'dream'}
 _pc = {}
@@ -70,8 +70,8 @@ def render(sh, lt, dur, talk=None, t0=0., cv=None):
     fr = [it for it in sh.items if not it.prop and it.size]
     if fr: d0 = 2.6
     zz = min(z, 3)
-    zd = math.sqrt(max(zz, .05)); low = sh.view.endswith(('_low', '_up')); kl, kh = (.45, 1.) if low else (.15, 1.6); dl = 0. if low else min(d0, 4.) * (1 - 1 / zd) * .6   # mostly lens zoom, a little dolly; ground-level views never dolly (grass would smear)
-    if low: zd = zz
+    zd = math.sqrt(max(zz, .05)); low = sh.view.endswith(('_low', '_up')); kl, kh = (.45, 1.) if low else (.15, 1.6); dq = 0. if low or sh.view.endswith(('_shed', '_house')) else clamp((1 - 1 / zd) * .6, -.03, .03); dl = min(d0, 4.) * dq   # mostly lens zoom, a little dolly; ground-level views never dolly (grass would smear)
+    zd = zz * (1 - dq)
     def S_of(D): return zd * D / max(D - min(dl, D * .3), .1)
     if real:
         im, dep, cam = plate(sh.view); bl = sh.blur if sh.blur is not None else (5 if fr and isinstance(fr[0].size, str) and fr[0].size in ('cu', 'ecu') else 2.4 if fr else 0)

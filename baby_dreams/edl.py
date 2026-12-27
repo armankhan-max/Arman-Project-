@@ -1,5 +1,5 @@
 """One entry per script line: the list of shots that play under it."""
-from engine import *; from props import heldbaby, held
+from engine import *; from props import heldbaby, held, pullrope
 E = []
 def L(*sh): E.append(list(sh))
 def K(size=None, pose='stand', mood='normal', yaw=.35, u=0., d=6., **k): return A('KID', u, d, pose, mood, yaw, size, **k)
@@ -256,9 +256,9 @@ L(S('storm_river', [KP('cu', 'sprint', 'shout', -.4)], fx=RL, shake=9))
 L(S('storm_river', [Pr('drag', (.2, -.05), 5.5, .1, flip=-1)], fx=R_, shake=9))
 L(S('storm_river', [M('ecu', 'bwave', 'shout', .1)], fx=RL, push=.15, shake=9))
 L(S('storm_up', [KP('ms', 'dive', 'shout', .3, (.5, -.1), hy=(1., .5), rot=-50)], fx=RL + ['zoomlines'], push=.04, shake=6))
-L(S('storm_low', [SP('rope', .5, .5, 3.4, x0=-330, y0=60, x1=330, y1=-90, w=6, wob=5), KP('mcu', 'pull', 'determined', .4, -.35, hy=.38)], fx=R_, shake=14, flash=1), S('storm_low', [KP('ecu', 'pull', 'shout', .2)], fx=R_, push=.1, shake=12), S('storm_low', [KP('ms', 'pull', 'determined', .4)], fx=R_, push=.05, shake=9))
-L(S('storm_river', [KP(None, 'pull', 'determined', -.4, (.5, .1), 4.5), Pr('drag', (.1, -.3), 5.5, .1, flip=-1)], fx=R_, shake=12), S('storm_low', [SP('mudlines', .3, .9, 1.7, g=lin(.1, 1)), KP('ms', 'pull', 'shout', .4, .35, hy=.42)], fx=R_, shake=10))
-L(S('storm_river', [M(None, 'bsit', 'wow', -.3, -.22, 6.6), KP(None, 'pull', 'scared', -.4, .1, 5.6)], fx=R_, push=.12), S('storm_river', [M('cu', 'bsit', 'wow', -.2)], fx=R_, push=.08))
+L(S('storm_low', [KP('mcu', 'pull', 'determined', .4, -.35, hy=.38, hold=pullrope(700, -190))], fx=R_, shake=14, flash=1), S('storm_low', [KP('ecu', 'pull', 'shout', .2)], fx=R_, push=.1, shake=12), S('storm_low', [KP('ms', 'pull', 'determined', .4, hold=pullrope(700, -220))], fx=R_, push=.05, shake=9))
+L(S('storm_river', [KP(None, 'pull', 'determined', -.4, (.5, .1), 4.5, hold=pullrope(175, 120)), Pr('drag', (.1, -.3), 5.5, .1, flip=-1)], fx=R_, shake=12), S('storm_low', [SP('mudlines', .3, .9, 1.7, g=lin(.1, 1)), KP('ms', 'pull', 'shout', .4, .35, hy=.42, hold=pullrope(700, -200))], fx=R_, shake=10))
+L(S('storm_river', [M(None, 'bsit', 'wow', -.3, -.22, 6.6), KP(None, 'pull', 'scared', -.4, .1, 5.6, hold=pullrope(130, 147))], fx=R_, push=.12), S('storm_river', [M('cu', 'bsit', 'wow', -.2)], fx=R_, push=.08))
 HB = lambda m='laugh', p='bsit', y=-.3: heldbaby(m, p, y, s=.58, x=12, y=16)
 L(S('storm_river', [KP('mcu', 'cradle', 'tears', .2, hold=HB('wow'))], fx=R_, push=.07), S('storm_river', [KP('cu', 'cradle', 'tears', .1, hy=.36, hold=HB('laugh', 'bwave'))], fx=R_, push=.06), S('storm_river', [M('cu', 'bwave', 'laugh', .1)], fx=R_, push=.05))
 L(S('storm_river', [KP('cu', 'cradle', 'tears', .2, hold=HB('happy'))], fx=R_, push=.08))
@@ -286,7 +286,7 @@ L(S('shed_wide', [KP('ecu', 'slump', 'tears', 0)], fx=D_, push=.1))
 L(S('shed_wide', [M('cu', 'bsit', 'tender', .2)], fx=D_, push=.04), S('shed_wall', [SP('photo', .5, .5, 3.8, n=3)], fx=D_, push=.06), S('shed_wall', [SP('photo', .5, .5, 3.8, n=2)], fx=D_, push=.06))
 L(S('shed_wide', [KP('mcu', 'kneel', 'tears', .5, -.3, hy=.42), M('mcu', 'bsit', 'tender', -.4, .35, hy=.62)], fx=D_, push=.12))
 L(S('shed_wide', [KP('mcu', 'sob', 'tears', .1)], fx=D_, push=.1), S('shed_wall', [SP('photo', .5, .8, 6, n=0)], fx=D_, push=-.15))
-L(S('roomD_wide', [X('GRANDPA', None, 'holdup', 'happy', -.4, .42, 4.2, hold=held('kite', .5, 20, -50)), K(None, 'sitknees', 'dry', -.4, -.3, 3.6)], push=.06, dream=True))
+L(S('roomD_wide', [X('GRANDPA', None, 'holdup', 'happy', -.4, .42, 4.2, hold=held('kite', .5, 20, -50)), K(None, 'sitknees', 'dry', .5, -.16, 5.2)], push=.06, dream=True))
 L(S('roomD_bed', [K('mcu', 'hold', 'dry', .2, 0, look=(0, 1), hold=held('phone', .5, -30, -10, ring=0, face=False))], push=.06, dream=True), S('roomD_wide', [X('GRANDPA', 'ms', 'hold', 'sad', -.3, .3)], push=.06, dream=True))
 L(S('roomD_bed', [K('cu', 'hold', 'dry', 3)], push=.03, dream=True), S('roomD_wide', [X('GRANDPA', None, 'walk', 'sad', 3, .42, (3.4, 4.6), alpha=(1, .2))], push=-.08, dream=True))
 L(S('shed_wide', [KP('ecu', 'slump', 'tears', 0)], fx=D_, push=.1, shake=3))
