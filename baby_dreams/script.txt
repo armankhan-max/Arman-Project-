@@ -51,14 +51,14 @@ N|Then the air runs out. And everything drops.
 N|You land on the bouncy castle, the stroller lands on you, and the duck lands on everybody.
 N|Silence.
 N|One tiny hand pokes out from under all that yellow.
-OTIS!|Again!
+OTIS!|Do it again! Again!
 N|His dad runs over, and hugs him so hard that he squeaks.
 DUCKMAN~|Every night this week, I had the same nightmare. The knot slips, and the duck takes my son.
 N|You freeze.
 N|Because that's exactly what Otis dreamed.
 KID|Otis. That wasn't your dream. That was your dad's.
 OTIS|Obviously. I sleep right next to him. It gets on me.
-N|You lean in closer.
+N|So you lean in a little closer.
 KID|And in the dream, I really catch you?
 N|Otis looks at his feet.
 OTIS~|No. In the dream, you miss. I just thought you ran better the other way.
@@ -171,7 +171,7 @@ N|You sit down in the dark hallway, with your chin on your knees.
 KID|It has to be somebody. Who's left?
 N|Milo doesn't say anything. He just looks at you.
 KID|What? Me? It can't be me. I don't dream.
-MILO|Never?
+MILO|Never? Never, ever?
 KID|Never. I close my eyes, it's black, and it's morning.
 MILO~|Since when?
 N|You open your mouth. And you close it again.
@@ -195,7 +195,7 @@ KID~|Who told you that?
 MILO|He did. And he laughs like this. Heh, heh, heh. And he smells like peppermint, and sawdust.
 KID|Stop it.
 MILO|And he's got a bandage on his thumb.
-KID!|I said stop it!
+KID!|I said, stop it right now!
 N|You're on your feet now, and you don't even know when you stood up.
 KID!|There's no old man! There's no kite! It's just a stupid dream! Leave me alone!
 N|It came out so loud that the whole street went quiet.
@@ -212,10 +212,10 @@ N|At three in the morning, thunder shakes the windows, and you sit up in bed.
 N|Something's wrong. It's too quiet.
 N|You look at the crib. The blanket's there. The bunny's there.
 N|Milo isn't.
-KID!|Milo?
+KID!|Milo? Milo, where are you?
 N|Under the bed? A sock. In the closet? A coat.
 N|Then lightning hits, and you see it. On the kitchen floor. The cat flap is still swinging.
-KID!|Milo!
+KID!|Milo! Milo, come back!
 N|You run out into the rain, in your pajamas, with no shoes.
 N|In the mud, there are tiny marks. Two hands. Two knees. Two hands. Two knees.
 N|They cross the whole lawn. And they stop at the shed.
@@ -224,7 +224,7 @@ MILO!|I found it! I found him!
 N|You grab the padlock. You pull. It won't move.
 N|The wind takes the roof, and rips off half of it.
 N|So you run at that door with your shoulder, and you scream.
-N|Crack!
+N|And then, crack!
 N|Inside, it smells like peppermint. And sawdust.
 N|And in the middle of it all, Milo is sitting on the floor, holding a red kite, twice as big as he is.
 MILO|You see? It's real.
@@ -319,7 +319,7 @@ MILO|See who? I didn't dream about anything.
 MILO~|It was yours. You kept it.
 N|He puts his thumb back in his mouth. Then he takes it out again.
 MILO|Although, there's one thing I don't understand.
-KID|What?
+KID|Wait, what?
 MILO|Why is Dad dreaming that the horse wants a rematch?
 N|You thought babies were telling you their dreams.
 N|But all this time, they were only giving yours back.

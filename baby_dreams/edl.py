@@ -354,3 +354,4 @@ for _l in E:
     for _s in _l:
         for _i in _s.items:
             if getattr(_i, 'pose', None) == 'phone' and not _i.k.get('hold'): _i.k['hold'] = held('phone', .5, 0, -8, rot=-8, ring=0, face=False)
+E[220].insert(0, S('storm_shed', [], push=.35, shake=6, fx='rain'))
