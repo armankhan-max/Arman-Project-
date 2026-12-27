@@ -70,14 +70,15 @@ def render(sh, lt, dur, talk=None, t0=0., cv=None):
     fr = [it for it in sh.items if not it.prop and it.size]
     if fr: d0 = 2.6
     zz = min(z, 3)
-    zd = math.sqrt(max(zz, .05)); low = sh.view.endswith(('_low', '_up')); kl, kh = (.45, 1.) if low else (.15, 1.6); dq = 0. if low or sh.view.endswith(('_shed', '_house')) else clamp((1 - 1 / zd) * .6, -.03, .03); dl = min(d0, 4.) * dq   # mostly lens zoom, a little dolly; ground-level views never dolly (grass would smear)
+    zd = math.sqrt(max(zz, .05)); low = sh.view.endswith(('_low', '_up')); rigid = low or sh.view.endswith(('_shed', '_house')); track = not isinstance(sh.pan[0], tuple) and abs(sh.pan[0]) > 150; kl, kh = (0., 0.) if track else (1., 1.) if rigid else (.15, 1.6); dq = 0. if low or sh.view.endswith(('_shed', '_house')) else clamp((1 - 1 / zd) * .6, -.03, .03); dl = min(d0, 4.) * dq   # mostly lens zoom, a little dolly; ground-level views never dolly (grass would smear)
     zd = zz * (1 - dq)
     def S_of(D): return zd * D / max(D - min(dl, D * .3), .1)
     if real:
         im, dep, cam = plate(sh.view); bl = sh.blur if sh.blur is not None else (5 if fr and isinstance(fr[0].size, str) and fr[0].size in ('cu', 'ecu') else 2.4 if fr else 0)
         s_ = (zd * dep / np.maximum(dep - np.minimum(dl, dep * .3), .1)).astype('float32')
-        k = np.clip(d0 / dep, kl, kh); yy, xx = np.mgrid[0:270, 0:480].astype('float32'); xx = xx * 4 + 1.5; yy = yy * 4 + 1.5
-        base = 1.05; mx = (fx + (xx - fx - px * k) / (s_ * base)).astype('float32'); my = (fy + (yy - fy - py * k) / (s_ * base)).astype('float32')
+        k = .62 if track else np.clip(d0 / dep, kl, kh);   # tracking shot: the runner stays in frame and the whole place slides past
+        yy, xx = np.mgrid[0:270, 0:480].astype('float32'); xx = xx * 4 + 1.5; yy = yy * 4 + 1.5
+        base = 1.12 if track else 1.05; mx = (fx + (xx - fx - px * k) / (s_ * base)).astype('float32'); my = (fy + (yy - fy - py * k) / (s_ * base)).astype('float32')
         if lt < .001 or not hasattr(sh, '_bl') : sh._bl = cv2.GaussianBlur(im, (0, 0), bl) if bl else im
         bg = cv2.remap(sh._bl, cv2.resize(mx, (W, H)), cv2.resize(my, (W, H)), cv2.INTER_LINEAR, borderMode=cv2.BORDER_REFLECT)
         if sh.bright != 1: bg = np.clip(bg.astype('float32') * [sh.bright] * 1, 0, 255).astype('uint8'); bg[..., 3] = 255

@@ -257,9 +257,14 @@ def lounger(cv, t, **k):
     shape(cv, limb([(-190, -140), (-90, -46), (190, -40)], [19, 19, 19]), '#FFFFFF', 6)
 def ladderless(cv, t, **k): pass
 def splash(cv, t, g=0., **k):
-    for i in range(14): a = -math.pi * (i + .5) / 14; d = 60 + g * 280 * (.7 + .3 * S(i * 3)); x, y = d * C(a), d * S(a) * 1.1 + g * g * 260; r = 20 * (1 - g) + 4; shape(cv, ov(x, y, r, r * 1.2), '#BFEFFF', 4, depth=4)
+    """a thrown sheet of water: drops leave at different speeds and thin out"""
+    for i in range(14):
+        a = -math.pi * (i + .5 + .3 * S(i * 5)) / 14; v = .45 + .75 * abs(S(i * 3.7 + 1)); d = 20 + (.18 + g) * 300 * v; x, y = d * C(a), d * S(a) * 1.25 + g * g * 420; r = (8 + 15 * abs(S(i * 2.3))) * (1.05 - .75 * g)
+        cv.save(); cv.translate(x, y); cv.rotate(math.degrees(a) + 90); shape(cv, smooth([(0, -r * 1.7), (r * .8, r * .1), (0, r), (-r * .8, r * .1)]), '#BFEFFF', 4, depth=3); cv.restore()
 def drops(cv, t, g=0., col='#FFE066', n=12, **k):
-    for i in range(n): a = -math.pi * (i + .5) / n; d = 30 + g * 260 * (.6 + .4 * abs(S(i * 7))); shape(cv, ov(d * C(a), d * S(a) + g * g * 360, 13, 16), col, 4, depth=4)
+    for i in range(n):
+        a = -math.pi * (i + .5 + .35 * S(i * 5)) / n; v = .4 + .8 * abs(S(i * 7 + 1)); d = 14 + (.15 + g) * 300 * v; r = 6 + 10 * abs(S(i * 2.9))
+        cv.save(); cv.translate(d * C(a), d * S(a) * 1.15 + g * g * 420); cv.rotate(i * 47 + g * 220); shape(cv, ov(0, 0, r, r * 1.35), col, 4, depth=3); cv.restore()
 def castlefloor(cv, t, **k):
     b = 10 * S(t * 7); shape(cv, smooth([(-900, 200), (-900, -30), (-600, -60 + b), (-300, -36), (0, -62 - b), (300, -36), (600, -60 + b), (900, -30), (900, 200)]), '#FF5A6E', 9, depth=20)
     for x in range(-750, 900, 300): cv.drawLine(x, -20, x + 10, 200, P(INK, 5, .4))
