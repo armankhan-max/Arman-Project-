@@ -283,26 +283,33 @@ def head(cv, c, R, yaw, mood, look, talk, t, seed, blink=True, wet=False):
         for a, L in ((-.35, 20), (0, 27), (.38, 18)):
             p = skia.Path(); x0 = d + a * 22; y0 = -R * .95; p.moveTo(x0 - 5, y0 + 3); p.quadTo(x0 + a * 18 - 3, y0 - L * .6, x0 + a * 34 + sw + d * .2, y0 - L); p.quadTo(x0 + a * 18 + 5, y0 - L * .4, x0 + 5, y0 + 3); p.close(); cv.drawPath(p, P(INK, 5)); cv.drawPath(p, P(c['tuft']))
 # ---------------------------------------------------------------- poses: joints in body units, origin at feet midpoint, y up is negative
+GEST = [(.50, .10, 'open'), (.78, -.12, 'open'), (.36, .34, 'flat'), (.62, -.42, 'open'), (.24, .12, 'relax'), (.86, .22, 'open'), (.44, -.20, 'point'), (.58, .30, 'open')]
+def gest(T, seed, per=.62, lo=0):
+    """beat gestures: the hand snaps to a new place on a beat, overshoots, settles and keeps a little life"""
+    n = math.floor(T / per); f = T / per - n; r = lambda i: GEST[int(abs(math.sin(i * 12.9898 + seed * 4.1) * 43758.5)) % len(GEST)]
+    a, b = r(n - 1), r(n)
+    if a == b: b = GEST[(GEST.index(b) + 3) % len(GEST)] if (n % 2) else b
+    u = back(clamp(f / .42)); x, y = lerp(a[0], b[0], u), lerp(a[1], b[1], u) - .10 * math.sin(math.pi * clamp(f / .42)); return x + .02 * math.sin(T * 7), y + lo + .025 * math.sin(T * 5.3), b[2] if f > .16 else a[2]
 def pose_at(name, t, D, seed=0):
     """returns dict(root(x,y), lean, tilt, yawadd, L,R hand targets rel. to own shoulder, hl,hr hand pose, fl,fr feet, sq squash)"""
     A = D['ua'] + D['fa']; Lg = D['leg']; s = math.sin; c = math.cos; T = t + seed * .37; br = s(T * 2.1)
     q = dict(root=(0, 0), lean=0, tilt=1.2 * s(T * 1.1), L=(-.16 * A, .93 * A), R=(.16 * A, .93 * A), hl='relax', hr='relax', fl=(-D['hip'] * .8, 0), fr=(D['hip'] * .8, 0), br=br, shr=0, sit=0)
     def st(**k): q.update(k)
-    if name == 'talk': st(R=((.42 + .1 * s(T * 4.2)) * A, (.28 + .13 * s(T * 5.1)) * A), hr='open', L=(-.2 * A, .88 * A), tilt=3 * s(T * 2.6))
-    elif name == 'talk2': st(R=((.42 + .08 * s(T * 4.2)) * A, (.22 + .12 * s(T * 5.1)) * A), L=((-.42 + .08 * s(T * 3.9 + 1)) * A, (.26 + .12 * s(T * 4.7 + 2)) * A), hr='open', hl='open', tilt=3 * s(T * 2.6), shr=6)
-    elif name == 'point': st(R=((.93 + .02 * s(T * 9)) * A, (-.12) * A), hr='point', lean=4, shr=4)
-    elif name == 'pointup': st(R=(.35 * A, (-.75 + .03 * s(T * 6)) * A), hr='point', shr=10)
+    if name == 'talk': g = gest(T, seed); st(R=(g[0] * A, g[1] * A), hr=g[2], L=((-.22 + .05 * s(T * 2.1)) * A, (.84 + .03 * s(T * 2.9)) * A), tilt=4 * s(T * 2.6), lean=1.6 * s(T * 1.9), shr=3 - g[1] * 8)
+    elif name == 'talk2': g = gest(T, seed); h_ = gest(T + .16, seed + 5); st(R=(g[0] * A, g[1] * A), L=(-h_[0] * A, h_[1] * A), hr=g[2], hl=h_[2] if h_[2] != 'point' else 'open', tilt=4 * s(T * 2.6), lean=1.8 * s(T * 1.9), shr=6)
+    elif name == 'point': st(R=((.88 + .08 * abs(s(T * 5.5))) * A, (-.12 + .04 * s(T * 5.5)) * A), hr='point', lean=4, shr=4)
+    elif name == 'pointup': st(R=((.35 + .05 * s(T * 6.5)) * A, (-.72 + .09 * abs(s(T * 5))) * A), tilt=3 * s(T * 2.6), hr='point', shr=10)
     elif name == 'pointdown': st(R=(.6 * A, .62 * A), hr='point', lean=5, tilt=7)
     elif name == 'think': st(R=(-.12 * A, -.02 * A), hr='relax', L=(.55 * A, .52 * A), hl='relax', tilt=6)
     elif name == 'cross': st(R=(-.62 * A, .5 * A), L=(.62 * A, .42 * A), hr='relax', hl='relax')
-    elif name == 'hips': st(R=(.12 * A, .62 * A), L=(-.12 * A, .62 * A), hr='fist', hl='fist')
+    elif name == 'hips': st(tilt=3 * s(T * 2.2), lean=1.4 * s(T * 1.7), R=(.12 * A, .62 * A), L=(-.12 * A, .62 * A), hr='fist', hl='fist')
     elif name == 'panic': st(R=((.5 + .1 * s(T * 21)) * A, (-.62 + .1 * c(T * 17)) * A), L=((-.5 + .1 * s(T * 19)) * A, (-.62 + .1 * c(T * 23)) * A), hr='open', hl='open', shr=12, lean=1.5 * s(T * 15))
     elif name == 'cheer': st(R=((.36 + .05 * s(T * 9)) * A, -.86 * A), L=((-.36 + .05 * s(T * 9 + 1)) * A, -.86 * A), hr='open', hl='open', shr=13, root=(0, -abs(s(T * 7)) * 16))
     elif name == 'holdhead': st(R=(-.1 * A, -.42 * A), L=(.1 * A, -.42 * A), hr='open', hl='open', shr=11, lean=1.2 * s(T * 13))
     elif name == 'mouthcover': st(R=(-.44 * A, -.12 * A), L=(.44 * A, -.1 * A), hr='flat', hl='flat', shr=9)
     elif name == 'reach': st(R=((.96 + .02 * s(T * 12)) * A, -.2 * A), L=(-.45 * A, .5 * A), hr='open', hl='open', lean=14, shr=7)
     elif name == 'reachup': st(R=(.2 * A, -.97 * A), L=(-.3 * A, .5 * A), hr='open', shr=16, lean=3)
-    elif name == 'hold': st(R=(.05 * A, .42 * A), L=(-.05 * A, .42 * A), hr='grip', hl='grip')
+    elif name == 'hold': st(tilt=2.5 * s(T * 2), R=(.05 * A, .42 * A), L=(-.05 * A, .42 * A), hr='grip', hl='grip')
     elif name == 'holdR': st(R=(.42 * A, .2 * A), hr='grip')
     elif name == 'holdup': st(R=(.5 * A, -.52 * A), hr='grip', shr=8)
     elif name == 'cradle': st(R=(-.42 * A, .74 * A), L=(.42 * A, .8 * A), hr='flat', hl='flat', tilt=9, lean=1.2 * s(T * 1.7))
@@ -310,7 +317,7 @@ def pose_at(name, t, D, seed=0):
     elif name == 'push': st(R=(.78 * A, .28 * A), L=(.95 * A, .3 * A), hr='grip', hl='grip', lean=9)
     elif name == 'slump': st(L=(-.02 * A, .97 * A), R=(.02 * A, .97 * A), tilt=13, lean=5, shr=-7)
     elif name == 'sob': st(R=(-.4 * A, -.16 * A), L=(.4 * A, .5 * A), hr='relax', tilt=11 + 2 * s(T * 13), lean=5 + 1.2 * s(T * 13), shr=5)
-    elif name == 'thumb': st(R=(.52 * A, .06 * A), hr='thumb')
+    elif name == 'thumb': st(R=((.52 + .05 * s(T * 6)) * A, (.04 + .06 * s(T * 6)) * A), hr='thumb')
     elif name in ('walk', 'run', 'sprint'):
         f = {'walk': 6.2, 'run': 12.5, 'sprint': 15.5}[name]; w = T * f; am = {'walk': .3, 'run': .62, 'sprint': .78}[name] * Lg; up = {'walk': .13, 'run': .42, 'sprint': .55}[name] * Lg
         st(fl=(am * s(w), -max(0, c(w)) * up), fr=(am * s(w + math.pi), -max(0, c(w + math.pi)) * up), root=(0, -abs(s(w)) * (5 if name == 'walk' else 13)), lean=3 if name == 'walk' else 13)
@@ -328,18 +335,18 @@ def pose_at(name, t, D, seed=0):
     elif name == 'sit': st(root=(0, Lg * .84), sit=1, R=(.3 * A, .72 * A), L=(-.12 * A, .78 * A))
     elif name == 'sitknees': st(root=(0, Lg * .84), sit=3, R=(.44 * A, .5 * A), L=(.36 * A, .56 * A), hr='relax', hl='relax', lean=5, tilt=6)
     elif name == 'sitpoint': st(root=(0, Lg * .84), sit=1, R=(.92 * A, .02 * A), hr='point', shr=4)
-    elif name == 'sittalk': st(root=(0, Lg * .84), sit=1, R=((.44 + .07 * s(T * 4.2)) * A, (.28 + .12 * s(T * 5.1)) * A), hr='open', L=(-.12 * A, .78 * A), tilt=3 * s(T * 2.4))
+    elif name == 'sittalk': st(root=(0, Lg * .84), sit=1, R=(gest(T, seed)[0] * A, gest(T, seed)[1] * A), hr=gest(T, seed)[2], L=(-.12 * A, .78 * A), tilt=4 * s(T * 2.4))
     elif name == 'pull': st(R=(.62 * A, .22 * A), L=(.7 * A, .32 * A), hr='grip', hl='grip', lean=-15 + 2 * s(T * 16), fl=(-.05 * Lg, 0), fr=(.55 * Lg, 0))
     elif name == 'string': st(R=(.55 * A, (-.1 + .05 * s(T * 3)) * A), L=(.38 * A, (.16 + .05 * s(T * 3 + 1)) * A), hr='grip', hl='grip', lean=-6, tilt=-9, fl=(-.34 * Lg, 0), fr=(.34 * Lg, 0))
     elif name == 'ballet': st(R=(-.3 * A, -.86 * A), L=(.3 * A, -.86 * A), hr='relax', hl='relax', fl=(-.1 * Lg, 0), fr=(.14 * Lg, -.48 * Lg), shr=14, root=(0, -12))
-    elif name == 'shrug': st(R=(.6 * A, .22 * A), L=(-.6 * A, .22 * A), hr='open', hl='open', shr=13, tilt=8)
+    elif name == 'shrug': k_ = .07 * abs(s(T * 4.4)); st(R=(.6 * A, (.24 - k_) * A), L=(-.6 * A, (.24 - k_) * A), hr='open', hl='open', shr=11 + 50 * k_, tilt=8 + 3 * s(T * 2.2))
     elif name == 'hushed': st(R=(-.2 * A, -.12 * A), hr='point', tilt=5, lean=3)
     elif name == 'wave': st(R=((.52 + .14 * s(T * 9)) * A, -.6 * A), hr='open', shr=8)
     elif name == 'swim': st(R=((.5 + .3 * s(T * 6)) * A, (-.1 + .3 * c(T * 6)) * A), L=((-.5 + .3 * s(T * 6 + 3)) * A, (-.1 + .3 * c(T * 6 + 3)) * A), hr='flat', hl='flat', lean=8)
     # babies
     elif name == 'bsit': st(root=(0, Lg * .7), sit=1, R=(.4 * A, .5 * A), L=(-.4 * A, .5 * A), hr='relax', hl='relax', tilt=3 * s(T * 1.7))
     elif name == 'bwave': st(root=(0, Lg * .7), sit=1, R=((.7 + .1 * s(T * 13)) * A, (-.62 + .1 * c(T * 11)) * A), L=((-.7 + .1 * s(T * 12)) * A, (-.55 + .1 * c(T * 14)) * A), hr='open', hl='open', tilt=4 * s(T * 6))
-    elif name == 'btalk': st(root=(0, Lg * .7), sit=1, R=((.72 + .1 * s(T * 4.6)) * A, (.05 + .2 * s(T * 5.4)) * A), L=(-.45 * A, .5 * A), hr='open', tilt=5 * s(T * 2.7))
+    elif name == 'btalk': st(root=(0, Lg * .7), sit=1, R=((gest(T, seed)[0] * .6 + .42) * A, (gest(T, seed)[1] + .02) * A), L=(-(gest(T + .2, seed + 3)[0] * .5 + .3) * A, (gest(T + .2, seed + 3)[1] * .7 + .3) * A), hr=gest(T, seed)[2], hl='open', tilt=6 * s(T * 2.7), lean=2.5 * s(T * 2.2))
     elif name == 'bpoint': st(root=(0, Lg * .7), sit=1, R=(.98 * A, -.12 * A), L=(-.4 * A, .5 * A), hr='point', tilt=4 * s(T * 3))
     elif name == 'bhold': st(root=(0, Lg * .7), sit=1, R=(.02 * A, .42 * A), L=(-.02 * A, .42 * A), hr='grip', hl='grip')
     return q
@@ -352,6 +359,13 @@ def blend(a, b, u):
         else: o[k] = y if u > .5 else x
     return o
 def resolve(spec, t, D, seed, lt, dur):
+    q = _resolve(spec, t, D, seed, lt, dur)
+    if lt < .36 and not q['sit'] == 2:
+        A = D['ua'] + D['fa']; k = 1 - back(clamp((lt + .06) / .36))
+        for h, sd in (('R', 1), ('L', -1)): x, y = q[h]; q[h] = (lerp(x, sd * .3 * A, k * .55), lerp(y, .6 * A, k * .55))
+        q['lean'] += 5 * k; q['shr'] -= 7 * k; q['tilt'] -= 6 * k
+    return q
+def _resolve(spec, t, D, seed, lt, dur):
     """'a>b@0.4' = go from a to b at 40% of the shot, with overshoot."""
     if '>' not in spec: return pose_at(spec, t, D, seed)
     a, b = spec.split('>'); at = .35
@@ -425,7 +439,7 @@ def figure(cv, who, t, pose='stand', mood='normal', yaw=.35, look=(0, 0), talk=N
     c = dict(CAST[who]); c.update(over or {}); D = DIM[c['kind']]; baby = c['kind'] == 'baby'; big = c.get('big', 1); behind = abs(yaw) > 1.3; seed = seed or sum(map(ord, who)) % 17
     fx = 1 if yaw >= 0 else -1; q = resolve(pose, t, D, seed, lt, dur); ql = resolve(pose, t - .055, D, seed, lt - .055, dur)
     q['L'], q['R'] = ql['L'], ql['R']   # hands trail the body
-    qt = resolve(pose, t - .09, D, seed, lt - .09, dur); q['tilt'] = qt['tilt']
+    qt = resolve(pose, t - .09, D, seed, lt - .09, dur); q['tilt'] = qt['tilt'] + (talk or 0) * 3.4 * math.sin(t * 8.5 + seed); q['lean'] += (talk or 0) * 1.5 * math.sin(t * 5 + seed)
     pop = 1 + .045 * math.exp(-lt * 9) * math.cos(lt * 24) if lt < .6 else 1
     cv.save(); cv.scale(fx * (2 - pop), pop); y = abs(yaw)
     R, sh, hip, tor, leg = D['R'], D['sh'] * (1.06 if big > 1 else 1), D['hip'], D['tor'], D['leg']
