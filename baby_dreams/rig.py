@@ -145,9 +145,9 @@ DIM = {
 # ---------------------------------------------------------------- face
 MOODS = {  # brow angle, brow height, eye open, eye scale, mouth
  'normal': (.02, 0, .82, 1, 'flat'), 'dry': (.0, 3, .48, 1, 'smirk'), 'happy': (-.1, -5, .95, 1.05, 'smile'), 'laugh': (-.16, -8, 0, 1, 'grin'),
- 'wow': (-.12, -13, 1.12, 1.18, 'o'), 'scared': (-.42, -9, 1.15, 1.12, 'wobble'), 'sad': (-.42, -2, .72, 1.02, 'frown'), 'cry': (-.46, -3, .0, 1, 'wail'),
+ 'wow': (-.12, -13, 1.12, 1.18, 'o'), 'scared': (-.42, -9, 1.15, 1.12, 'wobble'), 'sad': (-.42, -2, .78, 1.02, 'frown'), 'cry': (-.46, -3, .0, 1, 'wail'),
  'angry': (.42, 7, .72, 1, 'frown'), 'shout': (.36, 3, 1, 1.05, 'yell'), 'closed': (0, 0, 0, 1, 'flat'), 'sleep': (-.1, -2, 0, 1, 'smile'), 'think': (.2, -4, .7, 1, 'side'),
- 'tender': (-.24, -4, .8, 1.06, 'smile'), 'panic': (-.36, -13, 1.2, 1.12, 'yell'), 'tears': (-.44, -4, .85, 1.08, 'frown'), 'determined': (.3, 5, .8, 1, 'flat'),
+ 'tender': (-.24, -4, .8, 1.06, 'smile'), 'panic': (-.36, -13, 1.2, 1.12, 'yell'), 'tears': (-.44, -4, .86, 1.08, 'frown'), 'determined': (.3, 5, .8, 1, 'flat'),
 }
 def mouth(cv, kind, open_, k=1.):
     """drawn around origin; open_ 0..1 is speech aperture (or None when not talking)"""
@@ -217,11 +217,11 @@ def head(cv, c, R, yaw, mood, look, talk, t, seed, blink=True, wet=False):
                 gx, gy = look[0] * 4, look[1] * 4
                 o = skia.Rect.MakeLTRB(x - w + gx, ey - h + gy, x + w + gx, ey + h + gy); cv.save()
                 if op < .95:
-                    top = ey - h + gy + 2 * h * (1 - op); cv.clipRect(skia.Rect.MakeLTRB(x - 30, top, x + 30, ey + 40), skia.ClipOp.kIntersect, True)
+                    top = ey - h + gy + 2 * h * (1 - op); sl = clamp(-bo * 12.5, -5.5, 5.5) * sd; lx = x + gx * .4; tl = lambda q: top + sl * (q - lx) / (w * 1.15); cv.clipPath(poly([(x - 30, tl(x - 30)), (x + 30, tl(x + 30)), (x + 30, ey + 44), (x - 30, ey + 44)]), skia.ClipOp.kIntersect, True)
                 cv.drawOval(o, P(INK)); g = skia.GradientShader.MakeLinear([(0, o.top()), (0, o.bottom())], [0x00000000, 0x997A4BE0]); cv.drawOval(o.makeInset(1.5, 1.5), skia.Paint(AntiAlias=True, Shader=g))
                 cv.drawOval(skia.Rect.MakeXYWH(x + gx - w * .62, ey + gy - h * .62, w * .78, h * .6), P(0xFFFFFFFF)); cv.drawCircle(x + gx + w * .4, ey + gy + h * .42, w * .2, P(0xFFFFFFFF))
                 cv.restore()
-                if op < .95: cv.drawLine(x + gx * .4 - w * 1.15, top, x + gx * .4 + w * 1.15, top, P(INK, 4.2))
+                if op < .95: cv.drawLine(lx - w * 1.15, top - sl, lx + w * 1.15, top + sl, P(INK, 4.2))
                 if c.get('fem'): cv.drawLine(x + sd * w * .8, ey - h * .5 + 2 * h * (1 - min(op, 1)) * .7, x + sd * w * 1.75, ey - h * .85 + 2 * h * (1 - min(op, 1)) * .7, P(INK, 3.2))
             if c.get('tired') or mood == 'tired':
                 p = skia.Path(); p.moveTo(x - w, ey + h + 3); p.quadTo(x, ey + h + 9, x + w, ey + h + 3); cv.drawPath(p, P(0xFF9A7BC0, 3))
