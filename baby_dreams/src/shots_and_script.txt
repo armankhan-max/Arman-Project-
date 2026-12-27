@@ -1,0 +1,454 @@
+[001] | Close-up of a tiny newborn baby boy with a blue knitted hat asleep in a red stroller outside a small town bakery, smiling in his sleep, soft morning light
+N: What if babies told you their dreams?
+[002] b | the boy in the green hoodie walks past a cozy bakery window full of breads, no signboard, eating a strawberry ice cream cone, a red stroller parked by the door, sunny street
+N: You're walking past the bakery.
+> | close-up from above of a tiny newborn with a blue knitted hat sleeping peacefully in a red stroller, eyes closed, stone steps
+N: A baby is asleep outside the door. And then, you hear a voice.
+[003] | Extreme close-up of the sleeping baby with the blue knitted hat, eyes shut, mouth slightly open, sweat on his forehead
+K1~: Mmm. Forty breads. Forty little breads. They're getting very, very hot.
+[004] b | the boy in the green hoodie stands frozen on a sunny small town street, eyes wide in shock, holding an empty cone, a strawberry ice cream scoop splatting on the pavement at his feet
+N: Your ice cream drops. His lips didn't move. His eyes are still closed.
+[005] b | outside a small bakery, seen from behind, the boy looks at the closed wooden front door, thin black smoke creeping out from the gap under the door at the floor, sunny street
+B~: Hot? What do you mean, hot?
+> b | extreme close-up of the boy's face on a sunny street, one hand cupped behind his ear, listening, sweating, eyes sliding to the side
+K1~: Mommy forgot them. The bread is turning black.
+> | thick black smoke pouring out from under a closed wooden door in a bakery full of bread shelves, orange fire glow through the gap, dramatic
+N: Then you see it. Smoke. Under the door.
+[006] bk | outside on the street, the boy bangs with both fists on a big bakery shop window, screaming with his mouth wide open, knuckles visible, behind the glass the round baker woman chats happily with an old lady customer
+B!: Fire! Your oven! There's a fire in your oven!
+> k | seen from the street through a bakery window, the single round baker woman smiles and waves happily behind her counter of breads, funny
+N: The baker laughs. She waves at you. She thinks you're saying hi.
+[007] b | the boy smashes through a wooden bakery door shoulder first, flying in the air, splinters and flour exploding everywhere, small brass bell flying, warm bakery full of breads inside
+N: So you hit the door with your shoulder.
+[008] b | the boy dives over a bakery counter in mid air, arms forward, baguettes, croissants and cream cakes flying all around him, a cream cake splatting on his head, shelves full of breads behind
+N: You jump the counter. You slide through the cream cakes. One of them lands on your head.
+[009] b | bakery kitchen, a big oven with huge orange flames bursting out, the boy shields his face with his forearm, orange light, dramatic
+N: And behind the last door, the flames are already touching the ceiling.
+[010] b | the boy with eyes squeezed shut holds a red fire extinguisher, its black hose blasting a huge jet of white foam at a burning oven with orange flames, bakery kitchen
+N: You grab the extinguisher. You have never used one. You close your eyes. And you squeeze!
+[011] bk | the bakery kitchen after a foam explosion, everything buried in thick white foam, the boy in his green hoodie with a tall pile of foam on his head next to the round baker woman with foam on her face, both frozen in shock staring at the viewer, funny
+N: Silence.
+> | Extreme close-up, inside a bakery kitchen completely filled with thick white foam up to the ceiling, only two big round blinking cartoon eyes peek out of the wall of white foam, funny
+N: Everything is white. The oven. The ceiling. The baker.
+[012] k | close-up of the round baker woman covered in white foam, hand on her mouth, tears in her eyes, trembling
+W_: Forty breads. I forgot forty breads. How did you know?
+[013] b | the boy covered in foam points awkwardly outside at the sleeping baby in the red stroller, embarrassed smile
+B: Your baby told me.
+> | the baby with the blue knitted hat snores peacefully in the red stroller, a snore bubble at his nose, sunny
+N: She looks at her baby. He is snoring.
+[013a] | close-up of the sleeping baby with the blue knitted hat smacking his lips happily, a tiny snore bubble
+K1~: Mmm. Toast.
+[014] b | the boy walks home on a sunny street with a cream cake on his head, confused, a red stroller passes by with a sleeping baby
+N: You walk home with cake in your hair and one question in your head. Was that real?
+[014a] b | the boy stands on tiptoe looking into the stroller of a sleeping toddler girl with a pink bow, holding his breath, street, curious
+N: So you test it. You follow the very next stroller you see. You hold your breath. You listen.
+K2~: Mommy forgot the bath water.
+[014b] | a front door bursts open and a wave of soapy bath water with rubber ducks floods down the stairs of a house, a screaming mother, funny
+N: Three seconds later, a bathtub comes down the stairs.
+W!: Oh no! No, no, no!
+N: Okay. It's real.
+[015] m | cozy living room, the baby girl in the yellow onesie naps on a round rug hugging a grey elephant plush, afternoon light, the front door opening behind
+N: At home, your little sister Mia is taking her nap. She is eight months old. One curl. Two teeth. And zero patience.
+[016] bm | the boy kneels and leans very close with his ear next to the sleeping baby girl in the yellow onesie
+N: You lean in. Closer. Closer.
+> m | extreme close-up of the sleeping baby girl's lips whispering, soft light
+M~: Behind the washing machine.
+[017] b | the boy crawls behind a white washing machine in a laundry room, only his legs and blue sneakers sticking out, dust flying
+N: What's behind the washing machine?
+[018] b | close-up of the boy holding up a small shiny gold ring with a sparkle between his thumb and finger, knuckles visible, dust in his hair, amazed eyes
+N: You find eleven socks. One very old sandwich. And your mother's wedding ring.
+[019] bo | the mother with the auburn bun screams with joy and hugs the ring, crying happily, the boy watches amazed, kitchen
+P!: My ring! I lost it two years ago!
+[020] bm | the boy turns around slowly, scared face, and the baby girl in the yellow onesie is awake, sitting up on the rug, staring straight at him with a very serious face
+N: You turn around. Mia is awake. And she is staring at you.
+[021] m | close-up of the baby girl in the yellow onesie with one raised eyebrow, serious, talking, adult attitude
+M: You heard that, didn't you?
+[022] b | the boy falls backwards onto his bottom on the rug screaming, legs in the air, elephant plush flying
+N: You fall over the elephant.
+B!: You can talk?!
+[023] bm | the baby girl in the yellow onesie sits like a wise teacher on a big cushion, one finger raised, the boy sits cross-legged before her like a student
+M: I've been talking for eight months. You were busy.
+> m | the baby girl in the yellow onesie with crossed arms, bossy face, on a big cushion
+M: Now sit. There is one rule.
+[024] | dreamy magical illustration, a tired father rocks a baby at night, small glowing golden sparks fall from his head down into the baby's head
+M: When grown-ups rock us, the things they've forgotten fall out of their heads. Right into ours.
+[025] m | the baby girl in the yellow onesie looks at the viewer, a glowing golden dream bubble above her head with a key, a ring and a teddy bear floating in it
+M: So we don't dream about the future. We dream about everything you forgot.
+[026] b | close-up of the boy's face, mouth open, golden light reflecting in his huge eyes
+N: Every key. Every birthday. Every secret. It's all in there. Inside the babies.
+[026a] bm | the boy points at himself worried, the baby girl in the yellow onesie looks at him with a sly half smile
+B: Wait. So you know everything I forgot too?
+M: Your homework is under the turtle. It's been there since October.
+[026b] b | the boy holds up a wet crumpled notebook eaten by a small green turtle in a glass tank, disgusted face, funny
+N: You check. She's right. The turtle has eaten most of it.
+[027] bm | the boy whispers to the baby girl in the yellow onesie, she looks away suddenly sad, hugging her grey elephant plush
+B: So what do you dream about?
+> m | the baby girl in the yellow onesie looks down, sad, her smile fading, soft shadow on her face
+N: And Mia, stops smiling.
+[028] m | close-up of the baby girl in the yellow onesie sitting on a plain beige carpet, eyes wet and worried, hugging the grey elephant plush tightly
+M_: Always the same thing. And it's not even mine.
+> b | the boy leans forward intensely, very curious, whispering
+B: Then whose is it?
+[029] m | the baby girl in the yellow onesie asleep instantly face down on the rug, bottom in the air, snoring, funny
+N: She falls asleep. Right there. In the middle of the most important sentence of your life.
+[030] b | wide shot, bright green lawn in a sunny park with a giant old tree, a long line of parents with strollers, the boy sits at a small wooden table in front of them
+N: By Saturday, the whole town knows. The line of strollers goes all the way across the big green lawn.
+[031] | a desperate exhausted man in a wrinkled blue suit, messy hair, dark circles under both eyes, shouting, holds a sleeping baby toward the viewer
+X!: My car keys! Three weeks! I've been walking for three weeks!
+[032] b | the boy listens with his ear to a sleeping baby, one finger raised, concentrated, green lawn
+K2~: He put them in the fridge. Inside the lasagna.
+[033] | a lasagna in a glass dish cut open with a set of shiny car keys inside, melted cheese, a man in a suit cries with joy above it
+N: They were in the lasagna.
+[034] | an old woman with purple curly hair holds a baby boy in a dinosaur costume, asking anxiously, green lawn
+W: And my glasses? I've looked everywhere!
+[035] | an old woman with purple curly hair and three pairs of eyeglasses stacked on top of her hair, squinting, confused, she holds in her arms a human baby boy wearing a green dinosaur hooded costume who points up at her head
+K2: They're on her head. All three of them.
+[036] | a tall skinny man sweating nervously next to his angry wife who holds a chubby baby, green lawn, comedic
+N: Next. A man who swears he has forgotten nothing.
+[037] b | the boy with his hand over his mouth in shock, a chubby sleeping baby in front of him smiling mischievously
+K1~: Today is their wedding anniversary.
+[038] | the tall skinny man sprints away across the green lawn in panic leaving a dust cloud, his wife arms crossed, furious
+N: You have never seen a man run that fast.
+[038a] b | a strict woman teacher with a tight grey bun and glasses holds a sleeping baby in front of the boy at the wooden table on the green lawn, both frozen in embarrassment
+N: Next one. Your heart stops. It's your math teacher.
+K2~: She lost all the math tests. They're in the trash. She did it on purpose.
+[038b] b | extreme close-up split view of the boy and the strict woman teacher with a tight grey bun staring at each other with narrowed eyes, western duel mood
+N: You look at her. She looks at you.
+W~: We never speak of this.
+B~: Speak of what?
+[038c] | a big police officer cries like a child holding a sleeping baby in a tiny police hat, green lawn, comedic
+N: Then a policeman. He's been looking for his own police car since Tuesday.
+[038d] | a police car completely covered in snow-white bird droppings and leaves parked on top of a playground slide, absurd funny
+K1~: He parked it at the playground. He wanted to try the slide.
+[038e] b | montage feeling, the boy at the wooden table surrounded by dozens of happy parents holding up found objects, keys, umbrellas, a bicycle, a guitar, confetti, green lawn
+N: A guitar. A bicycle. A whole uncle. In one afternoon, you find everything this town has ever lost.
+[039] | a tired young father with messy blond hair and dark circles sits alone on a bench at the green lawn, a crying baby girl in a white dress in his arms, soft light
+N: Then comes a father who doesn't ask for anything. His baby has been crying for a month.
+[040] b | the boy leans in gently with his ear to the baby girl in a white dress, his face turning sad, tender mood
+K1_: He used to sing. When mommy was here. He forgot he could sing.
+[041] b | the boy whispers to a tall tired adult man with messy blond hair, light stubble and a grey shirt who sits on a park bench holding a baby girl in a white dress, the man's eyes filled with tears
+N: You tell him. Very quietly. He looks at the grass for a long time.
+[042] | the tired young father with messy blond hair sings softly with tears running down his cheeks, holding the baby girl in a white dress close, golden light, very emotional
+N_: And then he sings. It's shaky. It's completely out of tune. And his baby stops crying for the first time in a month.
+[043] b | close-up of the boy wiping his eyes with his green sleeve, moved, sunset light on the green lawn
+N: You are not crying. You have grass in your eyes.
+[044] b | the boy packs up his little table on the empty green lawn at sunset, one last lone stroller in the distance, long shadows, slightly eerie
+N: That should have been the end of the day. But there's one stroller left. And this is where it gets strange.
+[045] b | the boy bends over a grey stroller with a tiny newborn wrapped in a white blanket, eerie violet evening light
+K2~: A green lawn. A very big tree. And a man, all alone.
+[046] | dream vision with soft misty edges, a vast glowing green lawn, one giant old tree, a lonely old man seen from behind standing perfectly still far away under the tree, arms hanging down, wearing a grey flat cap and a long brown cardigan
+K2~: He's waiting. I can't see his face. He's late.
+> b | close-up of the boy frightened, violet evening light on his face, leaning in
+B~: Late for what?
+[047] | Extreme close-up of the round face of a tiny newborn baby lying in a grey stroller, white blanket up to the chin, suddenly staring with huge wide open dark eyes, violet evening light, creepy
+K2: He forgot.
+[048] b | the boy steps back scared on the lawn at dusk, looking around, the giant old tree looming behind him
+N: Weird. But okay. Babies are weird.
+[049] | a morning bus stop on a leafy residential street with houses and hedges, a baby girl with red pigtails asleep on her mother's shoulder, mumbling
+N: Except the next morning, at the bus stop, another baby is asleep.
+K1~: A green lawn. A very big tree. A man in a grey cap. He's late.
+[050] b | inside a supermarket, the boy hides behind a pile of oranges and stares at a sleeping baby sitting in a shopping cart, shocked
+N: At the supermarket.
+> | a sleeping baby in a shopping cart between vegetables, whispering, eerie light
+K2~: Grey cap. Big tree. He's late.
+[051] b | inside a town library, the boy with wide open shocked eyes stands among bookshelves surrounded by four sleeping babies in strollers, dream bubbles above each baby showing the same green tree
+N: At the library. At the dentist. Everywhere.
+[052] b | the boy in his bedroom pins childish drawings of a green tree and a man in a grey cap all over the wall, connected with red string, detective style, night lamp, no letters
+N: Twenty-six babies. Twenty-six different families. One single dream.
+[053] b | close-up of the boy's face lit from below by a desk lamp, nervous, sweat drop
+N: So who is the man in the grey cap? And how can a whole town forget the same person?
+[054] b | the boy with a detective magnifying glass, one giant eye, crouching behind a bush on a street, funny
+N: You start looking. Suspect number one: the mailman.
+[055] | an adult mailman with a big nose, a blue uniform, a grey cap and a brown shoulder bag runs away screaming toward the viewer on a sunny street, white envelopes flying, a small dog barking behind him, comedy
+N: Grey cap. Always late. He runs when you follow him.
+> b | the boy looks at the viewer through a magnifying glass with a giant distorted eye, street behind, funny
+N: But everybody runs when you follow them with a magnifying glass.
+[056] | school corridor, a grumpy adult janitor in blue overalls with a mop, a fluffy grey cat with ears and tail lies sleeping on top of his bald head like a hat, funny
+N: Suspect number two: the school janitor. Wrong. That's not a cap. That's his cat.
+[056a] b | an old man in a grey cap on a bench seen from behind at the park, the boy approaches slowly with an outstretched hand, suspense, misty
+N: Suspect number three. A park bench. A man from behind. A grey cap. You walk up slowly. Very slowly. You touch his shoulder.
+[056b] b | a grey flock of pigeons explodes into the air from a coat hanging on a park bench, the boy screams and covers his head, feathers everywhere
+B!: Aaah!
+N: Pigeons. It was eleven pigeons and a coat.
+[056c] m | the baby girl in the yellow onesie sits in the red stroller eating a biscuit, watching with total contempt, green lawn
+M: And you're the smart one in the family.
+[056d] bm | the boy crouches in front of the red stroller and glares at the baby girl in the yellow onesie, suspicious, green lawn
+B: You know who he is, don't you?
+N: Mia stuffs the whole biscuit in her mouth. So she can't answer.
+[057] b | the boy lies on the green lawn on his back, exhausted, arms spread, drawings scattered around him, cloudy sky
+N: Three days. Nothing. And the dream starts to change.
+[058] | dream vision, the green lawn turning dark, giant yellow metal teeth rising behind the giant old tree, red sky, terrifying
+K1!: The yellow teeth! The yellow teeth are coming! They're going to eat the tree!
+[059] | night, a row of dark town houses, windows lighting up one after another, crying babies silhouettes at the windows
+N: That night, at exactly three o'clock, every baby in town wakes up screaming.
+[060] bm | dark blue bedroom at night, the baby girl in the yellow onesie stands in her wooden crib gripping the bars and screaming with tears, the boy in the green hoodie jumps out of bed
+N: Even Mia.
+> b | the boy grips the wooden crib bars and shouts, terrified, close-up, blue night light
+B!: Mia! What are the yellow teeth? Who is that man? Tell me!
+[061] m | close-up at night of the baby girl in the yellow onesie behind the crib bars, tears on her cheeks, moonlight
+M_: If I tell you, you're going to be sad.
+[062] b | the boy kneels at the crib at night, hands gripping the wooden bars, knuckles visible, pleading face, moonlight
+B_: Mia. Please.
+[063] m | the baby girl in the yellow onesie points a tiny finger at the bedroom wall in the moonlight, serious
+N: She doesn't say a word. She just lifts her tiny finger. And she points at the wall.
+[064] b | the boy slowly looks at an empty blue bedroom wall at night, long shadows, suspense
+N: Your bedroom wall. There's nothing there. No picture. No window. Nothing.
+[065] b | the boy presses his ear against the bedroom wall, eyes wide, moonlight, suspense
+N: You put your ear against it. And on the other side, somebody is humming.
+[066] b | dark hallway of a house at night, the boy walks barefoot toward a door with warm light under it, seen from behind, long shadow
+N: You step into the hallway. Your heart is beating in your ears. There is one door you never open anymore.
+[067] | extreme close-up of a child's trembling hand in a green sleeve on an old brass door handle of a wooden door, inside a dark house hallway at night, a line of warm light from the gap, only the hand and the door are visible
+N: You turn the handle.
+[068] | a small warm lamp-lit bedroom, an old armchair facing the window seen from behind, on the back of the chair hangs a grey flat cap, night outside
+N: And there, hanging on the back of a chair, is a grey cap.
+[069] g | the grandfather with white moustache sits in an old armchair by the window at night, looking outside with dreamy sad eyes, moonlight, lonely
+N_: It's Grandpa.
+[070] bg | the boy stands in the doorway, shocked and ashamed, hand on his chest, the grandfather in the armchair small in the background by the window
+N_: The man every baby in town was dreaming about was sleeping on the other side of your wall.
+[071] bg | warm golden flashback, the grandfather with grey flat cap gives the boy a paper captain hat and salutes, both laughing on a bright green lawn
+N: Grandpa used to call you Captain. He'd salute every single morning.
+G: You're late, Captain!
+[072] bg | flashback turning grey, breakfast table, the grandfather looks at the boy with an empty confused look, the boy's paper captain hat in his hands, sad
+N_: Then one morning, he looked at you, and he asked you what your name was.
+[073] b | the boy walks past the closed door in the hallway, looking at the floor, guilty, cold blue light
+N_: It hurt. So you stopped knocking. One day. Then a week. Then a whole year.
+[074] b | close-up portrait of the boy standing still, a tear on his cheek, lips trembling, looking down, dark room, warm side light
+N_: He forgot your name. But you, you forgot him on purpose.
+[075] bg | an old grandfather with a white beard sits in a red armchair, the small boy with a smooth beardless face kneels in front of him and holds his big bony wrinkled hand, warm lamp
+B_: Grandpa? It's me. What did you forget? Where are you supposed to be?
+[076] g | close-up of the grandfather with white moustache, looking through the viewer, eyes lost, trembling lips, window moonlight
+G_: I'm late. She's waiting. I'm late.
+> b | close-up of the boy with wet eyes looking up, hopeful, warm lamp light
+B: Who? Who's waiting?
+[077] g | close-up of the grandfather's eyes slowly going empty, turning his face to the window, reflection of the moon
+N_: But his eyes have already gone back to the window.
+[078] bo | morning kitchen, the mother with the auburn bun in a teal sweater holds a coffee cup, sad and surprised, the boy asks her a question intensely
+N: In the morning, you ask your mother everything.
+> b | close-up of the boy at the kitchen table, tired, serious, morning light
+B: Mom, what did Grandpa do before?
+[079] g | old warm sepia hospital nursery at night, the grandfather younger with dark grey moustache in a white nurse uniform and grey flat cap rocks a newborn, rows of baby cribs around him
+P_: He was the night nurse at the hospital. For forty years. Every baby in this town, he was the first one to rock them.
+[079a] b | dusty attic, the boy opens an old wooden trunk filled with big square colourful photographs of babies, light ray through a small window, dust particles
+N: In the attic, there's a trunk. And in the trunk, there are photographs. Hundreds of them.
+[079b] | close-up of an old photograph with a white border lying on a wooden floor, in the photograph a nurse with a dark grey moustache and grey flat cap smiles holding a newborn baby, a few more photographs around
+N: It's always the same picture. Grandpa, and a newborn. Grandpa, and a newborn.
+[079c] b | close-up of the boy's hands with visible knuckles holding several old photographs of babies, his astonished face behind them, attic light
+N: And on the back of each one, a name. The baker. The mailman. Your teacher. Your own mother.
+N_: He rocked them all. And not one of them remembers.
+[080] | warm sepia hospital nursery, golden glowing sparks fall from the head of an old nurse with grey flat cap into a newborn in his arms, magical
+N: Every baby. In this town. And you remember Mia's rule.
+[081] bm | the boy spins toward the baby girl in the yellow onesie in her high chair, a spoon and a bowl of orange carrot puree, a little orange puree on her cheek, excited eureka face, kitchen
+N: What they forget falls into the babies. He even rocked Mia. He put his last memory in all of them, just before he lost it.
+[082] m | the baby girl in the yellow onesie in her high chair slowly claps her hands together, bored unimpressed half closed eyes, a bowl of orange carrot puree on the tray, funny
+M: Finally. I was starting to think you got the slow brain.
+[083] bd | the father with glasses and orange checked shirt reads a big newspaper at breakfast, on the back page a picture of a giant yellow excavator, the boy stares at it in horror, no letters
+D: Oh, look at that. They're finally building that new parking lot. On the big green lawn.
+[084] | extreme close-up of a giant yellow excavator bucket with huge sharp metal teeth filling the whole picture, seen from below against a dusty orange sky, dramatic zoom
+N: And on the picture, there is a machine. With yellow teeth.
+[085] b | the boy jumps up from the breakfast table knocking his chair and milk over, shouting, milk splash in the air
+B!: When?! Dad, when?!
+> d | the father with glasses lowers his newspaper, confused, milk dripping from his beard
+D: Tomorrow. At sunrise.
+[085a] b | the boy runs into a big elegant mayor's office with wooden panels, out of breath, a fat mayor with a red sash behind a huge desk eating a donut
+N: You run straight to the mayor.
+B!: You can't destroy the lawn!
+[085b] | close-up of the fat mayor with a red sash and thin moustache behind his desk inside an elegant office with wooden panels and bookshelves, bored, eating a donut
+X: The lawn? There's nothing on that lawn, my boy. It's just grass. Has anything important ever happened there?
+[085c] b | the boy alone in front of the giant desk, small, desperate, everyone in the office shrugging, cold light
+N: He asks his secretary. She shrugs. He asks the guard. He shrugs.
+N_: Nobody remembers. And what nobody remembers, nobody protects.
+[086] b | dark empty old-fashioned bedroom at night, an empty armchair, window wide open with the curtain blowing in the wind, the boy in the green hoodie stands in the doorway terrified
+N: That night, you go to Grandpa's room. The chair is empty. The cap is gone.
+[087] | open front door of a house at night, heavy rain and lightning outside, wet slipper prints on the floor leading out
+N: And the front door is wide open.
+[088] bod | night, the mother with auburn bun in a teal sweater and the father with glasses in panic with phones and flashlights in the rain in front of the house, shouting
+P!: Dad! Dad! Where are you?
+> g | the grandfather with grey flat cap walks alone in slippers in heavy rain on a very dark street at midnight, black sky, one street lamp, seen from behind, lonely
+N: It's pouring. He's in his slippers. And he doesn't even know his own name.
+[089] bm | the boy with a determined face bends over the red stroller at night at the front door, the baby girl in the yellow raincoat sits in the stroller, looks at him and talks with one finger raised, rain
+M: Take me with you. You're going to need ears.
+[090] bm | the boy runs with the red stroller down a dark rainy street at night, puddles splashing, street lamps, lightning, dramatic
+N: You run. The street splits in three. Left? Right? Straight ahead?
+> b | close-up of the boy screaming in the rain at night, tears and rain on his face, lightning
+B!: Grandpa!
+[091] b | the boy stands alone at a dark rainy crossroads at night, drenched, turning around desperately, seen from high above
+N: Nothing. Just the rain.
+[092] m | the baby girl in the yellow raincoat in the red stroller at night takes a giant breath, cheeks puffed, red face
+M: Cover your ears.
+[093] m | the baby girl in the yellow raincoat screams upward with enormous power, sound waves pushing the raindrops away, night street, epic
+M!: Babies! Wake up! Where is the man in the grey cap?!
+[094] | night, one window on the third floor of a dark building lights up, a tiny baby in pyjamas presses his face against the glass
+N: One second. Two seconds. Then on the third floor, a light turns on.
+> | close-up of a tiny baby in pyjamas at a window at night, shouting and pointing left with a tiny finger
+K1!: He passed under my window! He turned left!
+[095] bm | the boy sprints with the red stroller tilted on two wheels around a corner in the rain at night, water spray, speed
+N: You go left. On two wheels.
+[095a] b | night, a road going down under a bridge is completely flooded with dark water, the boy stands on the wet road in the foreground seen from behind holding the handle of a red stroller, heavy rain
+N: Then the road goes under the bridge. And the bridge is full of water.
+B!: No! No, no, no!
+[095b] m | the baby girl in the yellow raincoat sits proudly in the red stroller which floats on dark river water at night, she points forward with her arm like a captain, big splashes, bridge behind, funny and epic
+M!: What are you waiting for? Push! I float!
+N: She floats. You swim. She gives the orders.
+[095c] bm | the boy crawls out of the water exhausted, a small fish in his hood, the baby girl in the yellow raincoat perfectly dry in the red stroller, night rain
+N: You come out on the other side with a fish in your hood. She is perfectly dry.
+[096] | night street, many windows light up one after another, babies in every window pointing the same direction, rain, magical warm light
+K2!: By the fountain!
+> | a baby with a mohawk standing on a windowsill in his crib pointing and shouting, night, warm light
+K1!: Past the bakery!
+K2!: He lost a slipper!
+> bm | the boy runs along a dark street at night pushing the red stroller in front of him with both hands, the baby girl in yellow sits in it, all the house windows glow warm yellow
+N: Window after window, the whole street lights up.
+[097] | two confused sleepy adult parents, a tall bearded father and a mother with messy long hair, both in pyjamas, the father holds a screaming baby who points out of the window, night bedroom, funny
+N: Behind them, forty parents have no idea what's going on.
+[098] b | close-up, the boy holds up one single wet brown leather house slipper shoe with both hands, dripping water, rainy street at night, visible knuckles
+N: In a puddle, you find his slipper. It's still warm.
+[099] bm | the boy pushing the red stroller with the baby girl in yellow stops at the edge of the big green lawn at dawn, pale pink sunrise, the giant old tree in the distance, seen from behind
+N: And then the street ends. The rain stops. And in front of you is the big green lawn.
+[100] g | the grandfather with grey flat cap and wet brown cardigan stands alone under the giant old tree at dawn, one bare foot, seen from behind, exactly like a dream, mist
+N_: One big tree. One man in a grey cap. All alone. Exactly like in the dream.
+[101] | a colossal yellow excavator with huge metal teeth roars over a hill onto the green lawn at sunrise, headlights blazing, black smoke, terrifying low angle
+N: Then the ground starts to shake.
+> | a crying baby in pyjamas in his mother's arms points in terror at the horizon at sunrise
+K1!: The yellow teeth!
+[102] g | the giant yellow excavator bucket with metal teeth rises high above the grandfather who does not notice, dramatic low angle, sunrise
+N: The driver is looking at the tree. He doesn't see the man underneath it.
+[103] b | the boy throws himself over a metal fence onto the green lawn, hoodie flying, shouting, action shot
+B!: Stop! Stop!
+> r | the enormous bearded construction worker in the excavator cab sings loudly with headphones on, eyes closed, sunrise
+N: The engine is too loud.
+[103a] r | inside the excavator cab, close-up of the enormous bearded construction worker with big headphones over his yellow hard hat, eyes closed, singing, one huge hand on a lever, sunrise
+N: And the driver is wearing headphones.
+[104] bm | the boy sprints across the wet green lawn pushing the red stroller with the baby girl in the yellow raincoat, terrified, giant excavator in background
+N: You run. You've never run like this. The teeth go up. And they start to come down.
+[105] bg | the boy stands between the giant excavator teeth and the grandfather, arms spread wide, shoulders wide, screaming with all his strength, sunrise light behind
+B!: Stop! That's my grandpa!
+[106] b | a giant yellow excavator bucket with big grey metal teeth hangs in the air right above the head of the small boy, almost touching his hair, the boy stands below with eyes squeezed shut and fists clenched
+N: The teeth stop. One inch above your hair.
+[107] r | the enormous bearded construction worker with yellow hard hat leans out of the excavator cab screaming furiously, red face, big fist with knuckles
+R!: Are you out of your mind?! Get off my site! I have a parking lot to build!
+[108] b | the boy looks up at the huge excavator, small but brave, fists clenched, knuckles visible, sunrise
+B!: You can't dig here! This place is important!
+> r | the enormous bearded construction worker with yellow hard hat shouts, pointing a big finger down, from below, sunrise
+R!: Important for who?!
+[109] b | the boy opens his mouth but says nothing, lost look, wind blowing on the green lawn
+N: You open your mouth. And you don't know. You still don't know.
+[110] | inside the excavator cab, a tiny baby with a miniature yellow hard hat asleep in a baby seat beside the levers, cute and funny
+N: And then you hear a tiny voice. In the cab. In a baby seat. With a tiny yellow helmet.
+[111] | close-up of the tiny baby with a miniature yellow hard hat sleeping with a sweet smile, warm sunrise light
+K1~: Daddy dances. In the kitchen. When nobody's looking. He dances with the mop.
+[112] b | the boy with a little sly smile looks up at the driver, hands on hips, sunrise on the green lawn
+B: Sir? Do you dance with your mop?
+[113] r | the enormous bearded construction worker with yellow hard hat frozen, face completely red with embarrassment, eyes huge, funny
+N: The driver turns red. Then purple.
+> r | extreme close-up of the enormous bearded construction worker whispering behind his big hand, sweating, funny
+R~: Who told you that?
+[114] | golden flashback on a bright green lawn, a big father with a black beard dances with a little boy standing on his shoes under the giant old tree, happy, warm
+K1_: His daddy taught him. Right here. Under the tree. He was five. He forgot.
+[115] r | close-up of the enormous bearded construction worker with short black hair and no hat on his head, he holds his yellow hard hat against his chest with both big hands, a tear in his beard, soft sad face
+N_: You repeat it, word for word. And the giant takes off his helmet.
+> r | the enormous bearded construction worker with short black hair and nothing on his head looks up at the giant tree, crying softly, his yellow hard hat hangs in his hand, golden light
+R_: Under this tree. My dad. Oh, how could I forget that?
+[116] r | a huge hand with thick knuckles turns off the key of an excavator, close-up inside the cab
+N: He turns the key. And for the first time this morning, there is silence.
+[117] bg | the boy walks slowly to the grandfather under the giant old tree and holds out the lost slipper, soft sunrise light, tender
+B_: Grandpa. I'm here.
+> g | close-up of the grandfather with grey flat cap, lost trembling look, wet moustache, sunrise light
+G_: I'm late. I don't remember why. I just know I'm late.
+[118] bm | the boy kneels next to the red stroller on the lawn, talking urgently with the baby girl in the yellow raincoat, sunrise
+B: Mia, what's missing? What's the rest of the dream?
+> m | close-up of the baby girl in the yellow raincoat, serious, one finger raised, sunrise
+M: Seven steps from the tree. Then something blue.
+[119] b | the boy walks in different directions around the giant old tree counting on his fingers, confused, footprints everywhere on the green lawn, view from above
+N: Seven steps. But in which direction? You try left. You try right. Nothing. Just grass.
+[120] m | the baby girl in the yellow raincoat rolls her eyes, hand on her forehead, exasperated, funny, in the red stroller
+M: Not walking steps, genius. What was he humming behind the wall?
+[121] b | close-up of the boy, sudden realization, sunrise light sparkling in his eyes, mouth opening
+N: The humming. The song behind the wall. It wasn't a song. It was a waltz.
+[122] bg | the boy hums with his eyes closed holding the grandfather's hand under the giant tree, small golden music notes floating, magical light
+N: So you hum it. Badly. One, two, three. One, two, three.
+[123] g | close-up of the grandfather's feet on the wet green grass, one brown slipper and one bare foot, starting a waltz step, golden light
+N: And Grandpa's foot moves.
+[124] | wide shot at sunrise, dozens of parents in pyjamas arrive on the green lawn with strollers and babies, babies humming, golden notes in the air
+N: Behind you, a baby starts to hum. Then another one. Then all of them. It's the song he rocked them with.
+[125] g | the grandfather with white moustache waltzes alone under the giant tree, eyes closed, arms holding an invisible partner, golden glowing light, magical and moving
+N_: His head has forgotten everything. But his feet, his feet remember.
+[126] g | two people waltz together hand in hand: on the left the old grandfather with white beard, grey flat cap and brown cardigan, on the right a transparent glowing golden ghost of an elegant young woman with long hair in a long blue dress, magical golden light, very emotional
+N_: Four. Five. Six.
+[127] g | close-up of the grandfather's brown slipper stamping on the green grass, small dust ring and a hollow glow under it
+N: Seven.
+> bg | the boy and the grandfather look down at the ground in astonishment, golden light
+N: And under his slipper, the ground sounds hollow.
+[128] br | the boy and the enormous bearded construction worker dig together in the green lawn with bare hands, dirt flying, knuckles visible, excited
+N: You dig. The driver digs. With his hands.
+[129] b | close-up of the boy's dirty hands with visible knuckles lifting a small old blue metal box out of the earth, golden light
+N: And there it is. Something blue.
+[130] | the open blue metal box with a tiny ballerina music box, a dried flower and a folded cream letter inside, soft glowing light
+N: Inside, there's a music box. A dried flower. And a letter.
+[131] bg | the boy sits against the giant old tree next to the grandfather, holding an old cream letter, everyone standing silently behind them, sunrise
+N_: Grandpa can't read anymore. So you read it for him. It's from Grandma.
+[132] | warm portrait of a kind old grandmother with silver hair in a bun and a blue dress writing a letter at a small table by a window, golden light
+L: My darling Henry. If someone is reading you this, then you've forgotten. It's all right. I knew you would.
+[133] | golden flashback, a young man with a dark moustache and grey flat cap waltzes with a young woman in a blue dress on the bright green lawn under the giant tree, summer
+L: Every year, on the last day of spring, we danced here. You were always late. And I always waited.
+[134] | the old grandmother with silver hair in a blue dress buries a small blue box under the giant tree, alone, soft evening light, gentle smile
+L: This year, I can't come, my love. So here is what I want you to do.
+[135] bg | close-up of the old cream letter in the boy's trembling hands, a tear falling on the paper, no readable letters
+N_: Your voice is shaking. You have to stop. Then you read the last line.
+[136] | the old grandmother with silver hair smiling straight at the viewer with tears in her eyes, golden light, blue dress, loving
+L: Don't dance alone. Dance with whoever came to find you.
+[137] bg | wide silent shot, the boy and the grandfather face each other under the giant old tree in golden sunrise, everyone small in the background
+N_: Nobody moves. Nobody breathes.
+[138] g | the grandfather with white moustache slowly stretches out his big bony wrinkled hand toward the viewer, trembling, visible knuckles, tears in his eyes
+N_: Grandpa looks at the letter. He looks at the tree. And then, he looks at you. Really looks at you.
+[139] g | close-up of the grandfather with a big loving joyful smile, bright alive eyes, happy tears on his cheeks, golden sunrise light, very emotional
+G_: You're late, Captain.
+[140] bg | the boy throws himself into the grandfather's arms crying, grandfather hugging him tightly with big hands, golden sunrise, very emotional close shot
+B_: Grandpa!
+> bg | close-up of the boy's face crying and smiling on the grandfather's shoulder, big wrinkled hand on his hair
+N_: A whole year. And you'd been waiting for just that one word.
+[141] bg | the boy stands on the grandfather's slippers and they waltz together on the bright green lawn, laughing with tears, golden light, wide shot
+N: And you dance. You step on his foot. He laughs. You step on it again.
+[142] od | the mother with auburn bun in a teal sweater cries in the arms of the father with glasses in orange checked shirt at the edge of the lawn, moved, sunrise
+P_: He laughed. Did you hear that? He laughed.
+[143] r | the enormous bearded construction worker with yellow hard hat waltzes gently on the green lawn holding his tiny baby with a miniature yellow hard hat, crying happily
+N: The driver dances too. With his baby. And without his mop.
+[144] | a crowd of parents in pyjamas look at the grandfather with sudden recognition, hands on their mouths, one by one, green lawn, emotional
+N: And in the crowd, someone whispers.
+> k | the round baker woman in a pink dressing gown with tears in her eyes, hand on her mouth, sunrise lawn
+W_: Wait. I know him. He rocked my son. He rocked me.
+[145] g | the whole town in pyjamas forms a big circle around the grandfather on the bright green lawn, clapping, babies raised in arms, sunshine, joyful
+N: The whole town had forgotten him. All of them. Except the babies.
+[146] r | the enormous bearded construction worker drives the yellow excavator away from the green lawn, waving, children cheering, blue sky
+N: Nobody ever built that parking lot.
+[146a] | the round baker woman, the mailman, the strict teacher and the police officer line up with flowers in front of a small house door, shy, sunny morning
+N: The next morning, there's a line in front of your house. The baker. The mailman. Your teacher. Everybody he ever rocked.
+[146b] g | the grandfather in his armchair surrounded by many smiling townspeople and babies and flowers, a baby on his lap, he hums, warm sunlight
+N_: They don't ask him to remember. They just come to say thank you.
+[147] b | a bright sunny day, the big green lawn with a wooden dance floor under the giant tree, garlands of lights, couples and children dancing, joyful
+N: And now, on the last day of spring, the whole town comes to dance there. Everybody's late. It's tradition.
+[148] bg | the boy brings a breakfast tray into the grandfather's sunny bedroom, saluting with a paper captain hat, grandfather in armchair smiling
+N: Some mornings, Grandpa remembers your name. Some mornings, he doesn't.
+[149] bg | close-up of the boy smiling warmly, sitting next to the grandfather by the sunny window, holding his hand, gentle
+N_: But it doesn't hurt like before. Because now, you knock on his door every day. And you remember for two.
+[150] bm | peaceful night bedroom, the boy leans his arms on the wooden crib and looks at the baby girl in the yellow onesie lying down with her grey elephant plush, moonlight
+N: That night, Mia yawns in her crib.
+> b | close-up of the boy whispering with a gentle smile, chin on the wooden crib, moonlight
+B~: So? Same dream tonight?
+[151] m | the baby girl in the yellow onesie lies in her crib smiling with sleepy eyes, hugging her grey elephant plush, warm night light
+M~: No. That one's finished. Tonight, I get my own.
+[152] bm | the boy smiles curiously at the crib, chin on his hands, moonlight
+B~: What is it?
+[153] m | dream vision, the baby girl in the yellow onesie rides a giant giraffe wearing sunglasses through pink candy clouds, epic and funny
+M: I'm riding a giraffe. Very fast. Don't interrupt.
+[154] b | the boy laughs softly in his bed at night, then looks at the bedroom wall beside him, warm feeling
+N: You laugh. You turn off the light. And you knock twice on the wall.
+[155] g | the grandfather with white moustache lying in bed in the moonlight smiling, his bony knuckles knocking gently on the wall
+N_: And from the other side, somebody knocks back.
+[156] b | view from outside at night, two glowing windows side by side in a small house, the boy in one and an old man silhouette in the other, starry sky, peaceful
+N_: You thought the babies were telling you their dreams. But all this time, they were keeping his safe.
+[157] bgm | the boy, the grandfather and the baby girl in the yellow onesie sit together on the bright green lawn under the giant tree looking at the viewer, warm smile, golden light
+N: And you? Is there someone on the other side of your wall?
+> b | the boy looks straight at the viewer, gentle serious smile, golden light on the green lawn
+N_: Someone you stopped knocking for?
+[158] bm | the boy and the baby girl in the yellow onesie in the red stroller both give a big thumbs up to the viewer, bright green lawn, blue sky, big smiles
+N: If you just thought of somebody, give them a thumbs up. And then, go knock.
