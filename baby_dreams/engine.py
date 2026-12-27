@@ -23,6 +23,7 @@ def plate(name):
         z = np.clip(cv2.resize(z.astype('float32'), (480, 270), interpolation=cv2.INTER_AREA), .2, 300); z = cv2.erode(z, np.ones((5, 5), np.uint8)); z = cv2.GaussianBlur(z, (0, 0), 2.6)
         g = dict(storm=.70, kitchenN=.82, shed=.86).get(name.split('_')[0], .74 if name == 'garden_house' else 1)
         if g != 1: im = np.round(255 * (np.arange(256) / 255.) ** g).astype('uint8')[im]; im[..., 3] = 255
+        if name == 'garden_house': f = im[..., :3].astype('float32'); m = f.mean(2, keepdims=True); f = (m + (f - m) * 1.45 - 118) * 1.22 + 128; f *= np.array([1.05, 1., .93], 'float32'); im[..., :3] = np.clip(f, 0, 255).astype('uint8')
         if im.shape[1] != W: im = cv2.resize(im, (W, H), interpolation=cv2.INTER_CUBIC)
         _pc[name] = (im, z, json.load(open(f'{PL}/{name}.json')))
     return _pc[name]
