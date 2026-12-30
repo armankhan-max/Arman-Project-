@@ -1,0 +1,50 @@
+a01 | NARR | On the cover of your biology binder, there's a dusty footprint from Chloe's heel.
+a02 | NARR | You slip into the girls' restroom at the end of the hall,
+a03 | NARR | lock yourself in a stall just to breathe for five seconds,
+a04 | NARR | and then step up to the mirror.
+a05 | NARR | You splash freezing water over your face.
+a06 | NARR | Your cheekbone stings,
+a07 | NARR | and when you lift the hem of your massive gray cardigan to check your ribs...
+a08 | NARR | there isn't even a mark.
+a09 | NARR | Just solid, carved muscle along your core and shoulders
+a10 | NARR | that looks like it belongs on an Olympic weightlifter,
+a11 | NARR | hidden under baggy sleeves and fake round glasses.
+b01 | NARR | CRASH! The restroom door swings open.
+b02 | NARR | Chloe, Sienna, and Bree walk in laughing.
+b03 | BREE | Aww, look at her, she's actually crying,
+b04 | NARR | Bree coos, even though your eyes are bone dry.
+b05 | NARR | Chloe steps right up beside you,
+b06 | NARR | grabs a fistful of your cardigan collar,
+b07 | NARR | and shoves your face down toward the running faucet.
+b08 | CHLOE | Come on, Glass Girl. Let's wash off the embarrassment.
+c01 | NARR | She pushes.
+c02 | NARR | Nothing happens.
+c03 | NARR | Sienna laughs and slams both hands onto your shoulders,
+c04 | NARR | leaning her whole body weight down on your neck.
+c05 | NARR | Two varsity athletes pushing with everything they've got...
+c06 | NARR | and your spine doesn't bend a single millimeter.
+c07 | NARR | You feel like a marble statue.
+c08 | CHLOE | PUSH, SIENNA!
+c09 | NARR | Chloe hisses through clenched teeth, her face turning neon pink with effort.
+c10 | CHLOE | WHY ISN'T SHE MOVING?!
+d01 | NARR | And then... you catch the tiny red recording dot blinking on Bree's phone in the mirror.
+d02 | NARR | Suddenly, you aren't sixteen anymore.
+d03 | NARR | You're eight years old in your old town's gymnasium.
+d04 | NARR | Kids are screaming.
+d05 | NARR | A heavy steel locker door is lying ripped clean off its hinges at your feet.
+d06 | NARR | Your best friend is backing away from you in tears, terrified...
+d07 | NARR | and your own mother is pulling you out the side exit while everyone stares at you like you're a monster.
+e01 | NARR | Your chest tightens.
+e02 | NARR | The fight drains right out of you.
+e03 | NARR | You let your neck go completely slack.
+e04 | NARR | Water shoots straight up your nose.
+e05 | NARR | Your hair, your glasses, your entire gray cardigan get soaked from chin to waist
+e06 | NARR | while they cackle, snap one last photo,
+e07 | NARR | and shove you backward against the stall door before walking out.
+f01 | NARR | For a full minute, you just stand there dripping, staring at the floor,
+f02 | NARR | hating how small you have to make yourself just to belong.
+f03 | NARR | You reach up to shut off the tap...
+f04 | NARR | and accidentally twist the entire brass faucet handle clean off in your palm.
+f05 | TUM | Great.
+f06 | NARR | You press it back onto the stem, seal the threads with two fingers, and walk out.
+f07 | VOICE | Hey— catch!
