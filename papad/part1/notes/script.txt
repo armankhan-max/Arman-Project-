@@ -1,0 +1,43 @@
+## A
+a01 | NARR | quick | Aaj subah se ye chautha darwaza hai, jo tumhare haath mein aa gaya.
+a02 | KAKA | dry | Beti, ye maine abhi lagaya tha.
+a03 | TUM | quick | Sorry kaka. School purana hai na.
+a04 | KAKA | quick | School pichhle mahine bana hai.
+a05 | RHEA | mocking | Oye Papad! Tujhse ek darwaza nahi sambhalta?
+a06 | NARR | quick | Poora school tumhe papad bulata hai. Haath lagao, aur toot jaaye.
+a07 | RHEA | quick | Hat saamne se!
+a08 | TUM | quick | Sorry. Main beech mein aa gayi.
+a09 | NARR | quick | Asal mein, is poore school ki sabse taakatvar ladki tum ho. Bas, ye baat tumhe kisi ne bataayi nahi.
+## B
+b01 | NARR | quick | Aur ismein saari galti mummy ki hai.
+b02 | NARR | quick | Har mahine, achaar ka naya dibba aata hai. Aur har mahine, dhakkan thoda aur tight.
+b03 | MAA | quick | Beta, khol de. Mera haath dukh raha hai.
+b04 | NARR | quick | Mummy ke haath mein itna bada paana kyun hai, ye tumne kabhi poochha nahi.
+b05 | TUM | quick | Mummy, mera bag itna bhaari kyun hai?
+b06 | MAA | quick | Science ki kitaab hai, beta.
+b07 | NARR | quick | Shaam ko, tum padosi ki bhains ghumaati ho. Bhains ko ghoomna pasand nahi hai. Tumne notice hi nahi kiya.
+b08 | NARR | quick | Aur bus mein, tumne aaj tak kuch pakda nahi.
+b09 | TUM | quick | Aap log, neeche kyun baithe ho?
+b10 | NARR | quick | Par har Sunday, mummy tumse panja ladaati hain. Aur har Sunday, tum haar jaati ho.
+b11 | MAA | quick | Koi baat nahi beta. Agli baar.
+b12 | NARR | quick | To tumhe yakeen hai, ki tum kamzor ho.
+## C
+c01 | COACH | yell | Kabaddi! Paanch paanch ki team banao!
+c02 | NARR | quick | Rhea sabko chun leti hai. Aakhir mein bachti ho tum, aur ek jhaadu.
+c03 | COACH | quick | Papad, ya jhaadu?
+c04 | RHEA | quick | Jhaadu.
+c05 | NARR | quick | To ab tumhari team mein, koi nahi hai. Ek minute. Jo bhi abhi subscribe karega, wo tumhari team mein aa jaayega.
+c06 | NARR | quick | Lo, ek aa gaya. Do. Teen. Dus. Pandrah. Arre, poore sau!
+c07 | COACH | yell | Maine paanch bola tha! Paanch!
+c08 | TUM | quick | Sir, ye waapas nahi jaa rahe.
+c09 | NARR | quick | Aur jhaadu ne bhi, team badal li.
+## D
+d01 | RHEA | quick | Chal Papad, pakad ke dikha.
+d02 | NARR | quick | Tum Rhea ka haath pakad leti ho. Bas, do ungliyon se.
+d03 | RHEA | quick | Chhod! Chhod na! Iske pair mein gond laga hai kya?
+d04 | NARR | quick | Rhea ki poori team, use kheenchti hai. Aur tumhe, chheenk aa jaati hai.
+d05 | TUM | quick | Sorry! Dhool thi.
+d06 | NARR | quick | Pehli baar, poore ground mein, koi nahi hansta.
+d07 | NARR | quick | Aur tabhi, deewar ke peeche, tumhe koi dikhta hai. Haath mein achaar ka dibba liye.
+d08 | MAA | hushed | He bhagwan. Itni jaldi?
+d09 | NARR | quick | Ruko. Mummy ko, sab pata tha?

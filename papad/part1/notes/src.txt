@@ -1,0 +1,43 @@
+## A
+a01|NARR|आज सुबह से ये चौथा दरवाज़ा है, जो तुम्हारे हाथ में आ गया।|Aaj subah se ye chautha darwaza hai, jo tumhare haath mein aa gaya.
+a02|KAKA|बेटी, ये मैंने अभी लगाया था।|Beti, ye maine abhi lagaya tha.
+a03|TUM|सॉरी काका। स्कूल पुराना है ना।|Sorry kaka. School purana hai na.
+a04|KAKA|स्कूल पिछले महीने बना है।|School pichhle mahine bana hai.
+a05|RHEA|ओए पापड़! तुझसे एक दरवाज़ा नहीं संभलता?|Oye Papad! Tujhse ek darwaza nahi sambhalta?
+a06|NARR|पूरा स्कूल तुम्हें पापड़ बुलाता है। हाथ लगाओ, और टूट जाए।|Poora school tumhe papad bulata hai. Haath lagao, aur toot jaaye.
+a07|RHEA|हट सामने से!|Hat saamne se!
+a08|TUM|सॉरी। मैं बीच में आ गई।|Sorry. Main beech mein aa gayi.
+a09|NARR|असल में, इस पूरे स्कूल की सबसे ताक़तवर लड़की तुम हो। बस, ये बात तुम्हें किसी ने बताई नहीं।|Asal mein, is poore school ki sabse taakatvar ladki tum ho. Bas, ye baat tumhe kisi ne bataayi nahi.
+## B
+b01|NARR|और इसमें सारी ग़लती मम्मी की है।|Aur ismein saari galti mummy ki hai.
+b02|NARR|हर महीने, अचार का नया डिब्बा आता है। और हर महीने, ढक्कन थोड़ा और टाइट।|Har mahine, achaar ka naya dibba aata hai. Aur har mahine, dhakkan thoda aur tight.
+b03|MAA|बेटा, खोल दे। मेरा हाथ दुख रहा है।|Beta, khol de. Mera haath dukh raha hai.
+b04|NARR|मम्मी के हाथ में इतना बड़ा पाना क्यों है, ये तुमने कभी पूछा नहीं।|Mummy ke haath mein itna bada paana kyun hai, ye tumne kabhi poochha nahi.
+b05|TUM|मम्मी, मेरा बैग इतना भारी क्यों है?|Mummy, mera bag itna bhaari kyun hai?
+b06|MAA|साइंस की किताब है, बेटा।|Science ki kitaab hai, beta.
+b07|NARR|शाम को, तुम पड़ोसी की भैंस घुमाती हो। भैंस को घूमना पसंद नहीं है। तुमने नोटिस ही नहीं किया।|Shaam ko, tum padosi ki bhains ghumaati ho. Bhains ko ghoomna pasand nahi hai. Tumne notice hi nahi kiya.
+b08|NARR|और बस में, तुमने आज तक कुछ पकड़ा नहीं।|Aur bus mein, tumne aaj tak kuch pakda nahi.
+b09|TUM|आप लोग, नीचे क्यों बैठे हो?|Aap log, neeche kyun baithe ho?
+b10|NARR|पर हर संडे, मम्मी तुमसे पंजा लड़ाती हैं। और हर संडे, तुम हार जाती हो।|Par har Sunday, mummy tumse panja ladaati hain. Aur har Sunday, tum haar jaati ho.
+b11|MAA|कोई बात नहीं बेटा। अगली बार।|Koi baat nahi beta. Agli baar.
+b12|NARR|तो तुम्हें यक़ीन है, कि तुम कमज़ोर हो।|To tumhe yakeen hai, ki tum kamzor ho.
+## C
+c01|COACH|कबड्डी! पाँच पाँच की टीम बनाओ!|Kabaddi! Paanch paanch ki team banao!
+c02|NARR|रिया सबको चुन लेती है। आख़िर में बचती हो तुम, और एक झाड़ू।|Rhea sabko chun leti hai. Aakhir mein bachti ho tum, aur ek jhaadu.
+c03|COACH|पापड़, या झाड़ू?|Papad, ya jhaadu?
+c04|RHEA|झाड़ू।|Jhaadu.
+c05|NARR|तो अब तुम्हारी टीम में, कोई नहीं है। एक मिनट। जो भी अभी सब्सक्राइब करेगा, वो तुम्हारी टीम में आ जाएगा।|To ab tumhari team mein, koi nahi hai. Ek minute. Jo bhi abhi subscribe karega, wo tumhari team mein aa jaayega.
+c06|NARR|लो, एक आ गया। दो। तीन। दस। पंद्रह। अरे, पूरे सौ!|Lo, ek aa gaya. Do. Teen. Dus. Pandrah. Arre, poore sau!
+c07|COACH|मैंने पाँच बोला था! पाँच!|Maine paanch bola tha! Paanch!
+c08|TUM|सर, ये वापस नहीं जा रहे।|Sir, ye waapas nahi jaa rahe.
+c09|NARR|और झाड़ू ने भी, टीम बदल ली।|Aur jhaadu ne bhi, team badal li.
+## D
+d01|RHEA|चल पापड़, पकड़ के दिखा।|Chal Papad, pakad ke dikha.
+d02|NARR|तुम रिया का हाथ पकड़ लेती हो। बस, दो उंगलियों से।|Tum Rhea ka haath pakad leti ho. Bas, do ungliyon se.
+d03|RHEA|छोड़! छोड़ ना! इसके पैर में गोंद लगा है क्या?|Chhod! Chhod na! Iske pair mein gond laga hai kya?
+d04|NARR|रिया की पूरी टीम, उसे खींचती है। और तुम्हें, छींक आ जाती है।|Rhea ki poori team, use kheenchti hai. Aur tumhe, chheenk aa jaati hai.
+d05|TUM|सॉरी! धूल थी।|Sorry! Dhool thi.
+d06|NARR|पहली बार, पूरे ग्राउंड में, कोई नहीं हँसता।|Pehli baar, poore ground mein, koi nahi hansta.
+d07|NARR|और तभी, दीवार के पीछे, तुम्हें कोई दिखता है। हाथ में अचार का डिब्बा लिए।|Aur tabhi, deewar ke peeche, tumhe koi dikhta hai. Haath mein achaar ka dibba liye.
+d08|MAA|हे भगवान। इतनी जल्दी?|He bhagwan. Itni jaldi?
+d09|NARR|रुको। मम्मी को, सब पता था?|Ruko. Mummy ko, sab pata tha?
