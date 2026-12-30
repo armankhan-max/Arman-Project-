@@ -1,0 +1,69 @@
+a01 | NARR | Outside the corner convenience store stands a crew of five girls
+a02 | NARR | in matching black-and-gold varsity jackets from St. Jude's Prep—
+a03 | NARR | Oakridge's nastiest rival.
+a04 | NARR | Standing dead center is Kira:
+a05 | NARR | five-foot-ten, regional junior kickboxing champion,
+a06 | NARR | taped knuckles, and a brand-new white satin jacket...
+a07 | NARR | that now has a massive pink smear of strawberry-kiwi smoothie across the chest
+a08 | NARR | because your elbow bumped her cup.
+b01 | TUM | Oh no— I am SO sorry!
+b02 | NARR | you blurt out, patting at it with a crumpled receipt.
+b03 | NARR | Worst idea ever.
+b04 | NARR | You just rub the syrup deeper into the fabric.
+b05 | NARR | Kira's eyes go cold.
+b06 | NARR | She grabs your backpack strap with one hand
+b07 | NARR | and yanks you clean off your sneakers until your toes dangle three inches above the concrete.
+b08 | KIRA | Do you have any idea how long I waited for this jacket, little girl?!
+c01 | NARR | Before you can answer, her friend shoves your shoulder hard— CRACK!
+c02 | NARR | the back of your head hits the brick wall.
+c03 | NARR | Another girl slaps your notebook out of your hands.
+c04 | NARR | Kira drops a heavy forearm against your collarbone, pinning you high against the bricks
+c05 | NARR | while one of them shoves a Snapchat camera six inches from your nose.
+d01 | NARR | Your left hand is resting right on Kira's wrist.
+d02 | NARR | One gentle squeeze...
+d03 | NARR | and her grip would pop open like a plastic clothespin.
+d04 | NARR | You could drop all five of them before your backpack even hits the ground.
+d05 | NARR | Instead, you look at that camera lens...
+d06 | NARR | and feel that same eight-year-old knot in your stomach.
+e01 | TUM | Please...
+e02 | NARR | you whisper, forcing your voice to shake.
+e03 | TUM | I'm really sorry, I didn't see you... please let me go!
+e04 | NARR | They howl with laughter.
+e05 | J4 | Forget it, Kira, she's gonna cry,
+e06 | NARR | one of them sneers.
+e07 | NARR | Kira drops you onto the concrete,
+e08 | NARR | kicks your backpack straight into a muddy gutter,
+e09 | NARR | and walks off tossing back,
+e10 | KIRA | Watch where you walk next time, Tripwire!
+f01 | NARR | You wait until they turn the corner.
+f02 | NARR | Your hands aren't shaking from fear—
+f03 | NARR | they're shaking from how hard you had to hold back.
+f04 | NARR | You wipe the mud off your bag and text Maya:
+f05 | NARR | Sorry, running five minutes late. Extra pearls on me.
+g01 | NARR | Keeping your cover gets exhausting.
+g02 | NARR | On Tuesday in the art wing, a fifty-kilo steel supply cabinet tilts straight toward Maya on her stool—
+g03 | NARR | you catch the entire cabinet by its top lip with TWO fingers without looking up,
+g04 | NARR | push it upright so smoothly not a single paint jar rattles,
+g05 | NARR | and then fake stubbing your toe so she doesn't notice.
+h01 | NARR | On Thursday, Chloe snaps a hardened steel U-lock through your bike spokes
+h02 | NARR | while Sienna and Bree hide behind the oak tree waiting for you to walk home in the rain.
+h03 | NARR | You glance around, hook one thumb inside the steel shackle,
+h04 | NARR | pull— SNICK—
+h05 | NARR | slip the broken lock into your bag,
+h06 | NARR | and wave cheerfully toward the tree as you ride off.
+i01 | NARR | Until Saturday.
+i02 | NARR | Maya opens your shed door looking for wood glue...
+i03 | NARR | and catches you in a tank top,
+i04 | NARR | casually holding up the rear bumper of your mom's delivery van with one shoulder while changing a flat tire.
+i05 | NARR | Dead silence.
+i06 | MAYA | Uh... why are you holding a van?
+j01 | NARR | Five minutes later she's timing your sprint— under two seconds—
+j02 | NARR | making you crush an unopened walnut with your elbow,
+j03 | NARR | and swearing she'll never breathe a word...
+j04 | NARR | on one condition: next time her mom moves apartments, you're carrying the sofa.
+j05 | NARR | For the first time, you're not alone with the secret.
+k01 | NARR | Until Chloe notices the cracks.
+k02 | NARR | Wednesday morning, no cameras around, Chloe, Sienna, and Bree corner you by the lockers.
+k03 | CHLOE | Listen, Tripwire, I don't know how you're dodging my pranks, but wipe that look off your face.
+k04 | NARR | Chloe plants both palms against your collarbone
+k05 | NARR | and shoves with everything she has.
