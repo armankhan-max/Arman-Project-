@@ -1,0 +1,42 @@
+## A
+a01 | NARR | | Everyone at Oakridge High genuinely thinks a stiff autumn breeze could snap your wrists in half.
+a02 | NARR | | WAIT... look at that tiny crack spreading across the floor tile right under your sneaker!
+a03 | NARR | | Yeah. Because in reality, you are the strongest girl in the entire school
+a04 | NARR | | maybe even the strongest person in the whole city.
+a05 | NARR | | And you were doing a pretty good job hiding it... until Chloe hooked her designer boot behind your ankle right beside the hallway vending machines.
+## B
+b01 | NARR | | You hit the linoleum hard.
+b02 | NARR | | Your yogurt cup explodes across the floor.
+b03 | NARR | | Your ribs slam against the metal corner of the machine,
+b04 | NARR | | and for a second the breath knocks straight out of your lungs.
+b05 | CHLOE | | Oops, sorry, Glass Girl... didn't see you down there!
+## C
+c01 | NARR | | That's Chloe. Varsity volleyball captain.
+c02 | NARR | | Two-time regional track medalist.
+c03 | NARR | | Self-appointed queen of the second floor.
+c04 | NARR | | She laughs, kicks your spilled yogurt under the radiator, and
+c05 | NARR | | grinds her heel right across the front page of your biology binder.
+c06 | NARR | | Then she grabs the back of your oversized gray cardigan,
+c07 | NARR | | yanks you halfway up, and
+c08 | NARR | | shoves your forehead straight into the cold steel side of the vending machine.
+c09 | NARR | | DONG. The whole machine rattles.
+## D
+d01 | NARR | | Hold on. You're probably yelling at your screen right now...
+d02 | VIEWER | | WHY ARE YOU JUST TAKING THAT?! HIT HER BACK!
+d03 | NARR | | Believe me... your right hand wants to.
+d04 | NARR | | Your fingers curl tight against the floor,
+d05 | NARR | | your knuckles turn white, and the linoleum beneath your palm literally starts to splinter.
+d06 | NARR | | One push... just ONE percent of your real strength, and Chloe would be flying down the hallway.
+## E
+e01 | NARR | | STOP! Look past Chloe's shoulder.
+e02 | NARR | | Sienna already has her phone aimed straight at your face.
+e03 | NARR | | Two other girls by the water fountain are recording too.
+e04 | NARR | | Waiting for you to snap.
+e05 | NARR | | Waiting for the monster to come out.
+## F
+f01 | NARR | | So you swallow the lump in your throat.
+f02 | NARR | | You force your shaking hand to open flat.
+f03 | NARR | | You whisper,
+f04 | TUM | | I'm sorry... I didn't see you,
+f05 | NARR | | gather your bruised apples and dented water bottle, and
+f06 | NARR | | wait on the floor until the bell rings and the hallway finally empties.
