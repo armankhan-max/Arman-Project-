@@ -1,0 +1,51 @@
+## A
+a01 | NARR | | Just outside the stairwell,
+a02 | NARR | | a girl with short dark hair and bright yellow paint smudged across her cheek
+a03 | NARR | | tosses you a folded gym towel.
+a04 | NARR | | That's Maya.
+a05 | NARR | | She doesn't ask why you're drenched.
+a06 | NARR | | She doesn't pull out a phone.
+## B
+b01 | NARR | | When Bree sticks her leg out to trip you in the cafeteria five minutes later,
+b02 | NARR | | you pretend to stumble—
+b03 | NARR | | and without anyone noticing, your left hand catches Maya's elbow mid-fall
+b04 | NARR | | like a stone pillar
+b05 | NARR | | so she doesn't get covered in scalding tomato soup.
+## C
+c01 | NARR | | Maya looks at the stain on your sleeve, sighs,
+c02 | NARR | | and slides half of her own grilled cheese onto your tray.
+c03 | MAYA | | Honestly, that sweater was begging to be retired anyway.
+c04 | MAYA | | Sit down.
+c05 | NARR | | It's the first time in months your chest doesn't feel heavy.
+## D
+d01 | NARR | | Then comes P.E.
+d02 | NARR | | Dodgeball.
+d03 | NARR | | By the end of the draft, only two people are left standing against the bleachers:
+d04 | NARR | | you,
+d05 | NARR | | and Noah in a giant plastic walking boot from a skateboarding crash.
+d06 | NARR | | The team captain looks at you...
+d07 | NARR | | looks at Noah's boot...
+d08 | CAPTAIN | | I'll take Noah. At least he won't trip over his own feet.
+## E
+e01 | NARR | | BRO! Nobody wants you?!
+e02 | NARR | | Fine...
+e03 | NARR | | screw their team, we're making our own!
+e04 | NARR | | Every single person who hits LIKE and SUBSCRIBES right now is officially on your squad!
+e05 | NARR | | Look— there's ONE teammate stepping onto the court!
+e06 | NARR | | TWO! TEN! A HUNDRED of you crowding the gym floor shoulder to shoulder
+e07 | NARR | | until the coach drops his clipboard screaming...
+e08 | COACH | | HEY! WHAT IS THIS?! I SAID SIX PER TEAM!
+## F
+f01 | NARR | | Still, in real life, you keep pretending.
+f02 | NARR | | At night in your backyard shed,
+f03 | NARR | | you lift a three-hundred-pound steel cellar hatch like cardboard,
+f04 | NARR | | knock out fifty one-arm pushups balanced on two fingers,
+f05 | NARR | | and haul a four-hundred-pound log across the gravel
+f06 | NARR | | without disturbing a single stone.
+f07 | NARR | | Your mom raised you on one unbreakable rule:
+f08 | NARR | | strength only protects you if nobody knows you have it.
+## G
+g01 | NARR | | Next afternoon, Maya texts you to grab bubble tea after school.
+g02 | NARR | | You're grinning so hard at your phone
+g03 | NARR | | that you walk half a block past the crosswalk without looking up...
+g04 | NARR | | huge mistake.
