@@ -1,0 +1,915 @@
+from stage import *
+def R(c,x,y,w,h,r,col,o=1.4): PR.rr(c,x,y,w,h,r,col,o)
+def dust(c,x,y,t,r=40,n=9,col='ffffff',seed=1):
+    if t<0 or t>.9: return
+    rr=random.Random(seed); u=t/.9
+    for i in range(n): a=rr.uniform(-.2,3.35); d=r*(1-(1-u)**2)*rr.uniform(.5,1.2); c.drawCircle(x+math.cos(a)*d*1.5,y-abs(math.sin(a))*d*.5,r*.26*(1-u)*rr.uniform(.6,1.2)+1,fill(col,.75*(1-u)))
+def chips(c,x,y,t,s=1.,n=14,cols=('fff3df','3f8f7d','d8b070'),seed=2):
+    if t<0 or t>1.3: return
+    rr=random.Random(seed)
+    for i in range(n): vx=rr.uniform(-260,260)*s; vy=rr.uniform(-420,-60)*s; w=rr.uniform(4,12)*s; c.save(); c.translate(x+vx*t,y+vy*t+520*s*t*t); c.rotate(rr.uniform(-500,500)*t); c.drawRect(sk.Rect.MakeXYWH(-w/2,-w/4,w,w/2),stroke(INK,2)); c.drawRect(sk.Rect.MakeXYWH(-w/2,-w/4,w,w/2),fill(cols[i%len(cols)])); c.restore()
+def pk(s,X,Y,Z=0): x,y=s.project(X,Y,Z); return x,y,s.ppm(X,Y,Z)
+def ap(s,t,X,Y,Z,z,dur=0,ease='smooth',dx=0,dy=0): x,y=s.project(X,Y,Z); return s.cam(t,x+dx,y+dy,z,dur=dur,ease=ease)
+def cu(s,plate,name,x=1150,y=1600,ppm=880,blur=3,z0=1.2,z1=1.3,cy=.43,**k):
+    s.plate(plate,blur=blur,fg=False); a=s.actor(name,px=(x,y),ppm=ppm,**k); s.cam(0,x/PW,cy,z0); s.cam(0,x/PW,cy,z1,dur=s.dur,ease='lin'); return a
+@functools.lru_cache(400)
+def sprite(seed,pose,emo,yaw,h=300):
+    """one still crowd member, drawn once (used for the hundred)"""
+    a=Actor(f'z{seed}',crowd_look(seed)); from sheet import defq
+    W_=int(h*1.5); sf=sk.Surface(W_,int(h*1.45)); c=sf.getCanvas(); c.clear(sk.ColorTRANSPARENT); c.translate(W_/2,h*1.32); k=h/150*a.look.h; c.scale(k,k)
+    q=defq(yaw=yaw,pose=pose,emo=emo); L=Light((-.5,-.82),shade=(.86,.84,.97))
+    for _ in range(3): a.draw(sk.Surface(8,8).getCanvas(),defq(yaw=yaw,pose=pose,emo=emo),L)
+    a.draw(c,q,L); return sf.makeImageSnapshot()
+def person(c,x,y,ppm,seed,pose='cheer',emo='happy',yaw=0,hop=0.,rot=0,sh=1):
+    im=sprite(seed,pose,emo,yaw); k=ppm*1.5/300.; w,h=im.width()*k,im.height()*k
+    if sh: c.drawOval(sk.Rect.MakeLTRB(x-ppm*.3,y-ppm*.05,x+ppm*.3,y+ppm*.07),fill('2a1440',.3,blur=ppm*.02))
+    c.save(); c.translate(x,y-hop*ppm); c.rotate(rot); c.drawImageRect(im,sk.Rect.MakeXYWH(-w/2,-300*1.32*k,w,h),sk.SamplingOptions(sk.FilterMode.kLinear,sk.MipmapMode.kLinear)); c.restore()
+
+# ================================================================ floor decals (true perspective, units = cm, u right, v toward the camera)
+def floorM(s,X,Y,rot=0.,unit=.01):
+    P=s.P; r=math.radians(rot); cu,su=math.cos(r),math.sin(r)
+    A=np.array([[unit*cu,-unit*su,X],[-unit*su,-unit*cu,Y],[0,0,0],[0,0,1.]]); M=P@A; M=M/M[2,2]; m=sk.Matrix(); m.setAll(*[float(v) for v in M.flatten()]); return m
+def decal(s,X,Y,fn,rot=0.,layer='back',t0=None,t1=None):
+    def f(c,t): c.save(); c.concat(floorM(s,X(t) if callable(X) else X,Y(t) if callable(Y) else Y,rot(t) if callable(rot) else rot)); fn(c,t); c.restore()
+    s.prop(f,layer,t0,t1)
+@functools.lru_cache(64)
+def cracknet(seed,n=7,L=40.):
+    r=random.Random(seed); out=[]
+    for b in range(n):
+        a=b*2*math.pi/n+r.uniform(-.35,.35); P_=[(0.,0.)]; d=0
+        while d<L*r.uniform(.6,1.1): l=r.uniform(4,9); a+=r.uniform(-.55,.55); P_.append((P_[-1][0]+math.cos(a)*l,P_[-1][1]+math.sin(a)*l)); d+=l
+        out.append((0.,P_))
+        for i in range(1,len(P_)-1):
+            if r.random()<.55:
+                a2=a+r.choice((-1,1))*r.uniform(.6,1.3); Q=[P_[i]]
+                for _ in range(r.randint(1,3)): l=r.uniform(3,7); a2+=r.uniform(-.4,.4); Q.append((Q[-1][0]+math.cos(a2)*l,Q[-1][1]+math.sin(a2)*l))
+                out.append((i/len(P_),Q))
+    return out
+def crackd(c,k,seed=3,L=40.,n=7,w=1.):
+    """k 0..1 growth. dark gap + light lip"""
+    if k<=0: return
+    M=c.getTotalMatrix(); mp=lambda q:(lambda v:(v.x(),v.y()))(M.mapXY(*q)); c.save(); c.resetMatrix(); S_=[]
+    for t0,P_ in cracknet(seed,n,L):
+        u=clamp((k-t0)/(1-t0+1e-6))
+        if u<=0: continue
+        m=u*(len(P_)-1); i=int(m); Q=list(P_[:i+1])
+        if i<len(P_)-1 and m-i>.02: f=m-i; Q.append((lerp(P_[i][0],P_[i+1][0],f),lerp(P_[i][1],P_[i+1][1],f)))
+        if len(Q)<2: continue
+        lf,rt=[],[]
+        for j,q in enumerate(Q):
+            a_=Q[max(0,j-1)]; b_=Q[min(len(Q)-1,j+1)]; dx,dy=b_[0]-a_[0],b_[1]-a_[1]; l=math.hypot(dx,dy)+1e-6; h=.80*w*(1-j/(len(Q)-.6))*(1.15 if t0==0 else .7)+.10*w; lf.append(mp((q[0]-dy/l*h,q[1]+dx/l*h))); rt.append(mp((q[0]+dy/l*h,q[1]-dx/l*h)))
+        S_.append(poly(lf+rt[::-1]))
+    o=mp((0,0)); e=mp((0,1.)); un=max(1.2,min(5.,math.hypot(e[0]-o[0],e[1]-o[1])*.45*w))
+    for p in S_: q=sk.Path(p); q.offset(un*.5,un*.9); c.drawPath(q,fill('ffffff',.75)); c.drawPath(q,stroke('ffffff',1.2,.75))
+    for p in S_: c.drawPath(p,fill(INK)); c.drawPath(p,stroke(INK,1.1))
+    c.restore()
+def blobpath(seed,r,n=16,j=.35,sy=1.):
+    q=random.Random(seed); return spline([(math.cos(i*2*math.pi/n)*r*(1+(q.uniform(-j,j) if i%2 else j*.6)),math.sin(i*2*math.pi/n)*r*sy*(1+(q.uniform(-j,j) if i%2 else j*.6))) for i in range(n)])
+def splatd(c,k,r=26,seed=5,col='ffe3ee'):
+    if k<=0: return
+    q=random.Random(seed); e=1-(1-clamp(k))**3
+    for i in range(9): a=q.uniform(0,6.3); d=r*q.uniform(1.25,2.0)*e; R_=q.uniform(1.4,4.2)*e; c.drawCircle(math.cos(a)*d,math.sin(a)*d,R_+.8,fill(INK)); c.drawCircle(math.cos(a)*d,math.sin(a)*d,R_,fill(col))
+    p=blobpath(seed,r*e); c.drawPath(p,stroke(INK,2.0)); c.drawPath(p,fill(col)); c.save(); c.clipPath(p,sk.ClipOp.kIntersect,True); p2=blobpath(seed,r*e*.93); p2.offset(-1.5,-2.); c.drawPath(p2,fill('fff6fa'))
+    for i in range(6): a=q.uniform(0,6.3); d=r*q.uniform(.1,.7)*e; c.drawCircle(math.cos(a)*d,math.sin(a)*d,2.4,fill('b8327a')); c.drawCircle(math.cos(a)*d-.6,math.sin(a)*d-.7,.7,fill('ffffff',.8))
+    c.restore()
+def yogurt(s=1.,tilt=0,open_=1):
+    """cup, origin = middle of the bottom, 9 cm high"""
+    def f(c,a=None,h=None,ang=0):
+        c.scale(s,s); c.rotate(tilt); p=poly([(-4.6,-10),(4.6,-10),(3.5,0),(-3.5,0)]); c.drawPath(p,stroke(INK,2.6)); c.drawPath(p,fill('ffffff')); c.save(); c.clipPath(p); c.drawRect(sk.Rect.MakeXYWH(-6,-7,12,4.4),fill('ee6fa2')); c.drawCircle(0,-4.8,1.7,fill('b8327a')); c.drawCircle(1.4,-5.6,1.1,fill('7fb04a')); c.drawRect(sk.Rect.MakeXYWH(2,-10,4,10),fill(INK,.12)); c.restore()
+        c.drawOval(sk.Rect.MakeXYWH(-5,-11.4,10,2.8),stroke(INK,2.0)); c.drawOval(sk.Rect.MakeXYWH(-5,-11.4,10,2.8),fill('ffe3ee' if open_ else 'c9d2e4'))
+        if open_: c.drawPath(poly([(1,-10.5),(4.6,-17)],False),stroke(INK,2.4)); c.drawPath(poly([(1,-10.5),(4.6,-17)],False),stroke('dfe6f5',1.2))
+    return f
+def apple(c,a=None,h=None,ang=0,s=1.,bruise=0,rot=0):
+    c.save(); c.scale(s,s); c.rotate(rot); p=spline([(0,-6.4),(3.6,-7.6),(6.6,-4.6),(6,.6),(3,4.4),(0,3.8),(-3,4.4),(-6,.6),(-6.6,-4.6),(-3.6,-7.6)]); c.drawPath(p,stroke(INK,2.6)); c.drawPath(p,fill('e6354a')); c.save(); c.clipPath(p,sk.ClipOp.kIntersect,True); c.drawCircle(5,3,6,fill(INK,.16)); c.drawOval(sk.Rect.MakeXYWH(-4.6,-5.6,2.4,4),fill('ffffff',.75))
+    if bruise: c.drawOval(sk.Rect.MakeXYWH(.4,-3.6,5,4.4),fill('8a3a2c',.9)); c.drawOval(sk.Rect.MakeXYWH(1.4,-2.8,2.8,2.4),fill('6a2a2c',.9))
+    c.restore(); c.drawPath(spline([(0,-6),(.4,-8.6),(1.6,-10)],False),stroke(INK,1.7)); lf=spline([(1,-8.4),(4.4,-11),(6.4,-9.4),(3.6,-7.8)]); c.drawPath(lf,stroke(INK,1.6)); c.drawPath(lf,fill('7fc04a')); c.restore()
+def bottle(dent=1.,s=1.,rot=0):
+    """steel water bottle, origin = middle of the bottom, 22 cm"""
+    def f(c,a=None,h=None,ang=0):
+        c.save(); c.scale(s,s); c.rotate(rot); d=3.0*dent; p=spline([(-3.9,0),(-4.1,-6),(-4.1+d*.9,-9),(-4.1+d*.7,-11.5),(-4.1,-14),(-3.4,-17),(-2.2,-18.4),(2.2,-18.4),(3.4,-17),(4.1,-14),(4.1,-6),(3.9,0)],True,.12); c.drawPath(p,stroke(INK,2.6)); c.drawPath(p,fill('5fc6e8')); c.save(); c.clipPath(p,sk.ClipOp.kIntersect,True); c.drawRect(sk.Rect.MakeXYWH(1.6,-20,4,22),fill(INK,.15)); c.drawRect(sk.Rect.MakeXYWH(-2.6,-16.5,1.2,13),fill('ffffff',.7)); c.drawRect(sk.Rect.MakeXYWH(-5,-4,10,1.4),fill('ffffff',.8)); c.restore()
+        if dent>.2: c.drawPath(spline([(-3.4+d*.6,-7),(-1.6+d*.5,-10),(-3.2+d*.6,-13)],False),stroke(INK,1.1,.7))
+        R(c,-2.6,-22,5.2,3.8,1.2,'3a3f78',1.4); c.restore()
+    return f
+def binderd(c,crush=0.,mark=0.,open_=1,t=0):
+    """biology binder lying open on the floor, seen from above (cm)"""
+    R(c,-27,-17,54,35,2,'2f9e6e',1.6); R(c,-1.6,-17,3.2,35,.6,'24785a',1.0)
+    for y in(-9,0,9): c.drawCircle(0,y,2.2,stroke('c9d2e4',1.4))
+    R(c,-25,-15.4,22.6,31.6,.8,'ffffff',1.2); w=1-.16*crush
+    c.save(); c.translate(14,0); c.rotate(-9*crush); c.scale(w,1-.08*crush); n=random.Random(4); P_=[(-11,-15.6),(0,-15.6+3*crush),(11.4,-15.6),(11.4-3*crush,-5),(11.4,6),(11.4-2*crush,16),(3,16-2.6*crush),(-11,16)]; pg=poly(P_); c.drawPath(pg,stroke(INK,2.4)); c.drawPath(pg,fill('fffdf6'))
+    # leaf drawing + ruled lines, no words
+    lf=spline([(0,-12),(5.4,-7),(4.4,-1),(0,3),(-4.4,-1),(-5.4,-7)]); c.drawPath(lf,stroke(INK,1.2)); c.drawPath(lf,fill('9ed36a')); c.drawPath(poly([(0,-11),(0,5)],False),stroke(INK,.8)); [c.drawPath(poly([(0,y),(sg*3.4,y-2.4)],False),stroke(INK,.6)) for y in(-7,-4,-1) for sg in(-1,1)]
+    for i in range(4): c.drawPath(poly([(-8,7.2+i*2.2),(8-(i==3)*6,7.2+i*2.2)],False),stroke('9aa6cc',.8))
+    if crush>0:
+        for i in range(8): a=n.uniform(0,6.3); r0=n.uniform(1,3); r1=n.uniform(6,13)*crush; c.drawPath(poly([(math.cos(a)*r0,math.sin(a)*r0),(math.cos(a+.2)*r1*.6,math.sin(a+.2)*r1*.6),(math.cos(a)*r1,math.sin(a)*r1)],False),stroke(INK,.8,.55*crush))
+    if mark>0: # heel print
+        c.save(); c.rotate(12); R(c,-4,-9,8,11,3.4,mix('fffdf6','8a6a4a',.55*mark),0); [c.drawPath(poly([(-3.4,-7.6+i*2.4),(3.4,-6.4+i*2.4)],False),stroke('6a4a34',1.0,.8*mark)) for i in range(4)]; R(c,-3.2,4.4,6.4,5.4,1.6,mix('fffdf6','6a4a34',.7*mark),0); c.restore()
+    c.restore()
+    for i in range(6): c.drawPath(poly([(-22,-11+i*3.2),(-6-(i%3)*3,-11+i*3.2)],False),stroke('b9c3e0',.8))
+    c.drawCircle(-14,11,3.4,stroke('ee6fa2',1.2)); c.drawCircle(-14,11,1.2,fill('ee6fa2'))
+def binderp(s=1.):
+    def f(c,a=None,h=None,ang=0): c.scale(s,s); c.translate(-4,-8); c.rotate(-6); R(c,-11,-15,22,29,1.6,'2f9e6e',1.7); R(c,-11,-15,4,29,1,'24785a',1.0); R(c,-3.6,-9,11,9,1,'fffdf6',1.0); lf=spline([(2,-8),(5,-5),(2,-1.6),(-1,-5)]); c.drawPath(lf,fill('7fc04a'))
+    return f
+PHM=[None,None]
+def phonep(s=1.,back_=True,rec=None):
+    def f(c,a=None,h=None,ang=0):
+        c.scale(s,s); R(c,-5,-15,10,19,2,'2b2440' if back_ else '3a3f78',1.6); c.drawCircle(-2.4,-12.2,1.5,fill('8fd0ff')); c.drawCircle(-2.4,-8.8,1.3,fill('5f6fd0')); c.drawCircle(1.4,-12.4,.9,fill('fff3c8')); c.drawCircle(1.6,-9.2,.8,fill('ff4a5a' if rec is None else '5a3a5a'))
+        PHM[0]=c.getTotalMatrix().mapXY(1.6,-9.2)
+        if rec is not None and rec(): c.drawCircle(1.6,-9.2,5.5,fill('ff3048',.5,blur=2.6)); c.drawCircle(1.6,-9.2,1.5,fill('ff3048'))
+    return f
+def leafp(c,s=1.,col='f0952c',half=0):
+    c.scale(s,s); 
+    if half: c.clipRect(sk.Rect.MakeXYWH(-14 if half<0 else 0,-14,14,28))
+    p=spline([(0,-9),(2.4,-4),(7.4,-5),(4.6,-.6),(7,3.6),(2,3.2),(0,7),(-2,3.2),(-7,3.6),(-4.6,-.6),(-7.4,-5),(-2.4,-4)],True,.08); c.drawPath(p,stroke(INK,2.2)); c.drawPath(p,fill(col)); c.drawPath(poly([(0,-7),(0,11)],False),stroke(INK,1.1)); c.drawPath(poly([(-4.6,-2.4),(0,1.6),(4.6,-2.4)],False),stroke(INK,.8,.7))
+def paper(c,t,ph,s=1.):
+    w=math.cos(t*7+ph); c.scale(s*(.25+.75*abs(w)),s); c.rotate(20*math.sin(t*5+ph)); R(c,-9,-12,18,24,1,'ffffff' if w>0 else 'e6e4f6',1.4); [c.drawPath(poly([(-6,-7+i*4),(6,-7+i*4)],False),stroke('b9c3e0',1)) for i in range(4)]
+def snack(c,col='f2b33d',s=1.): c.scale(s,s); p=poly([(-5,-7.4),(5,-7.4),(4.4,0),(5,7.4),(-5,7.4),(-4.4,0)]); c.drawPath(p,stroke(INK,2.4)); c.drawPath(p,fill(col)); c.drawCircle(0,0,2.8,fill('fff8ea')); c.drawRect(sk.Rect.MakeXYWH(-5,-7.4,10,1.6),fill('ffffff',.5))
+def ball(c,r=11,rot=0):
+    c.rotate(rot); c.drawCircle(0,0,r,stroke(INK,3)); c.drawCircle(0,0,r,fill('ffffff')); p=sk.Path(); p.addCircle(0,0,r); c.save(); c.clipPath(p,sk.ClipOp.kIntersect,True)
+    for i in range(3): c.save(); c.rotate(i*120); q=spline([(0,0),(r*.5,-r*.6),(r*1.2,-r*.7),(r*1.2,r*.1),(r*.5,r*.05)],True,.12); c.drawPath(q,fill(['ffd23f','4f86d8','ffd23f'][i])); c.drawPath(q,stroke(INK,1.3)); c.restore()
+    c.restore()
+def layer(s,suf,xf=None,where='back',t0=None,t1=None):
+    """separate rendered layer of the plate; xf(t) → (dx,dy,rot,pivot X,Y,Z)"""
+    p=next((f'{d}/{s.pname}_{suf}.png' for d in(f'{W}/plates',f'{W}/build/b') if os.path.exists(f'{d}/{s.pname}_{suf}.png')))
+    def f(c,t):
+        dx,dy,r,*pv=xf(t) if xf else (0,0,0,0,0,0); bx,by=s.project(*pv); c.translate(bx+dx,by+dy); c.rotate(r); c.translate(-bx,-by); c.drawImageRect(load(p),sk.Rect.MakeWH(PW,PH),sk.SamplingOptions(sk.FilterMode.kLinear,sk.MipmapMode.kLinear),sk.Paint())
+    s.prop(f,where,t0,t1)
+def rattle(s,t0,amp=9,dur=1.2,tilt=1.6):
+    t0=s.T(t0); old=getattr(s,'vmfn',None)
+    def f(t):
+        o=old(t) if old else (0,0,0); u=t-t0
+        if u<0 or u>dur: return o
+        k=(1-u/dur)**1.6; return (o[0]+amp*k*math.sin(u*62),o[1]-abs(amp*.8*k*math.sin(u*31)),o[2]+tilt*k*math.sin(u*27))
+    s.vmfn=f
+def vmshadow(s): 
+    if s.vm is None: return
+    decal(s,1.42,1.5,lambda c,t:c.drawRect(sk.Rect.MakeXYWH(-52,-44,104,90),fill(INK,.30,blur=5)),layer='back')
+def fallpts(x0,y0,vx,vy,g=980.): return lambda t:(x0+vx*t,y0+vy*t+.5*g*t*t)
+def floorpose(a,t,mode,dur=.01,ease='smooth'):
+    """prone: propped on her hands, legs behind · kneel · sit: against something · all: side view, facing yaw"""
+    P_=dict(prone=dict(seat=.15,fwd=-46,lean=58,flift=1,fpit=-50,fside=9),flat=dict(seat=.10,fwd=-50,lean=82,flift=0,fpit=-60,fside=9),kneel=dict(seat=.36,fwd=-27,lean=14,flift=0,fpit=-50,fside=9),sit=dict(seat=.12,fwd=36,lean=-8,flift=0,fpit=35,fside=10))[mode]
+    a.do(t,dur=dur,ease=ease,sitting=1,hyaw=dict(prone=-34,flat=-34,kneel=-30,sit=-26)[mode]*(1 if a.tr['yaw'].v0>=0 else -1),**P_); return a
+def bighand(c,L,x,y,sc,ang,shape,side='R',sleeve='a9b0c4',wrist=0.,prop=None,ol=1.25,who='tum',cuff=None):
+    """close-up of a hand with cuff and sleeve; ang = direction of the fingers (deg, 0 right, 90 down)"""
+    shape=HAND[shape] if isinstance(shape,str) else shape; a=Actor(who); a.B=dict(cy=0.,hy=0.); a.I=Ink(c,L,ol); a.c=c; a.L=L; a.q={}; r=math.radians(ang); u=np.array([math.cos(r),math.sin(r)]); c.save(); c.translate(x,y); c.scale(sc,sc)
+    A=-u*70; B_=-u*5; sl=limb([A,lerp(A,B_,.5),B_],[9.5,8.0,7.0]); a.I.body(sl,sleeve,4); n=np.array([-u[1],u[0]])
+    for k in(-4,-1.4,1.4,4): c.drawPath(poly([A+n*k*1.2,B_-u*3+n*k],False),stroke(mix(sleeve,INK,.25),.6,.6))
+    cf=limb([-u*6.4,-u*2.2],[7.4,7.1]); a.I.body(cf,cuff or mix(sleeve,'ffffff',.14),3); [c.drawPath(poly([-u*7+n*k,-u*1.4+n*k],False),stroke(mix(sleeve,INK,.25),.6,.7)) for k in(-4.4,-2.2,0,2.2,4.4)]
+    a.hand(np.array([0.,0.]),r+math.radians(wrist),shape,side,prop); c.restore(); return a
+def shapemix(a,b,k): return tuple(lerp(x,y,k) for x,y in zip(HAND[a],HAND[b]))
+def stars(c,x,y,t,r=40):
+    for i in range(4): a=t*5+i*1.57; PR.sparkle(c,x+math.cos(a)*r,y+math.sin(a)*r*.32,9,1,'ffe27a')
+def tint(s,col,a): s.prop(lambda c,t:c.drawRect(sk.Rect.MakeWH(1920,1080),fill(col,a(t) if callable(a) else a)),'screen')
+def skc(col,a=1.): return fill(col,a).getColor()
+def fallen(s,emo='hurt',x=.02,y=.55,yaw=66,**k):
+    a=s.actor('tum',(x,y,0),yaw=yaw,sit=.15,sitting=1,emo=emo,**k); floorpose(a,-9,'prone'); a.touch(-5,'R',(x+.50,y-.18,.04),.01,'flat'); a.touch(-5,'L',(x+.56,y+.18,.04),.01,'flat'); return a
+def mess(s,yog=True,bind=True,app=True,bot=True,kick=None):
+    if yog: decal(s,-.30,.05,lambda c,t:splatd(c,1,17))
+    if bind: decal(s,-1.05,-.05,lambda c,t:binderd(c),rot=-14)
+    def f(c,t):
+        for X,Y,r in(((.62,-.35,20),(.95,.1,-40)) if app else ()): x,yy,p=pk(s,X,Y,.045); c.save(); c.translate(x,yy); apple(c,s=p/100*1.25,bruise=1,rot=r); c.restore()
+        if bot: x,yy,p=pk(s,1.3,-.25,.04); c.save(); c.translate(x,yy); c.rotate(84); bottle(1,p/100*1.1)(c); c.restore()
+    s.prop(f,'back')
+def dream(s,a=1.):
+    q=random.Random(4); B=[(q.uniform(0,6.283),q.uniform(150,260),q.uniform(0,6)) for _ in range(44)]
+    def f(c,t):
+        P_=[(960+math.cos(i*6.283/40)*(1090+18*math.sin(t*1.6+i)),540+math.sin(i*6.283/40)*(660+14*math.sin(t*1.9+i*1.7)),150+26*math.sin(i*2.3+t*1.2)) for i in range(40)]
+        for x,y,r in P_: c.drawCircle(x,y,r+9,fill('c9b8ff',a))
+        for x,y,r in P_: c.drawCircle(x,y,r,fill('ffffff',a))
+    s.prop(f,'screen')
+def fly(s,ch,k,X1=14.6):
+    ch.do(k,dur=1.10,ease='lin',at=(X1,.0,0)); ch.do(k,dur=.3,ease='out',lift=.40); ch.do(k+.3,dur=.8,lift=.8); ch.do(k,dur=.35,ease='out',rot=34); ch.do(k+.35,dur=.75,rot=-20); ch.wob(k+.1,k+1.1,'rot',12,2.6); ch.wob(k,k+1.1,'fLf',16,4); ch.wob(k,k+1.1,'fRf',16,4,3.1); ch.wob(k,k+1.1,'fLu',9,4,1); ch.do(k+1.04,dur=.10,alpha=0)
+def pushscene(s,k):
+    """shared by the flight and its rewind"""
+    y=s.actor('tum',(-.50,.50,0),yaw=108,emo='dry',look=(.4,.1),order=5); ch=s.actor('chloe',(.30,-.18,0),yaw=-60,emo='smug',pose='hips',look='tum',order=1); y.touch(k-2.3,'R',lambda t:ch.bone('chest',min(t,k),(-20+3*math.sin(t*3),7,24)),.6,'point'); y.touch(k-.22,'R',lambda t:ch.bone('chest',min(t,k),(-3,4,9)),.18,'point'); y.do(k-.02,dur=.06,lean=4); y.do(k+.7,dur=.4,lean=0); y.touch(k+.9,'R',None,.4); y.do(k+.9,dur=.35,emo='grin',yaw=60,look='cam',pose='hips')
+    ch.do(k-.12,emo='curious',look='down',dur=.12); ch.do(k,emo='shock',pose='wide',dur=.1); fly(s,ch,k)
+    q=random.Random(3); PA=[(q.uniform(1.5,13),q.uniform(-1.7,1.4),q.uniform(.3,2.6),q.uniform(0,6),q.uniform(2,6)) for _ in range(26)]
+    def pap(c,t):
+        for X,Y,Z,ph,v in sorted(PA,key=lambda g:-g[0]):
+            u=t-k-.03*X
+            if u>0: x,yy,p=pk(s,X+v*(1-math.exp(-u)),Y+.3*math.sin(u*3+ph),max(.05,Z*min(1,u*3)+.5*u-.35*u*u)); c.save(); c.translate(x,yy); paper(c,t,ph,p/100*1.1); c.restore()
+    s.prop(pap,'mid')
+    def boom(c,t):
+        x,yy,p=pk(s,-.0,.05,1.15); PR.burst(c,x,yy,t-k,r=360,n=16,col='ffffff'); PR.burst(c,x,yy,t-k-.03,r=250,n=12,col='ffd95a')
+        for i in range(3):
+            u=(t-k-i*.1)/.6
+            if 0<u<1: X=.6+7*u; x,yy,p=pk(s,X,0,1.1); c.drawOval(sk.Rect.MakeXYWH(x-p*.9,yy-p*.9,p*1.8,p*1.8),stroke('ffffff',10*(1-u)+2,.7*(1-u)))
+        E=k+1.05; x,yy,p=pk(s,15.2,0,1.3); PR.burst(c,x,yy,t-E,r=190,n=14,col='ffffff')
+        if t>E: a=clamp((t-E)*5)*clamp(1.2-(t-E)*.4); c.drawCircle(x,yy,260,sk.Paint(BlendMode=sk.BlendMode.kPlus,Shader=sk.GradientShader.MakeRadial((x,yy),260,[sk.Color(255,250,225,int(235*a)),sk.Color(255,250,225,0)],[0,1])))
+    s.prop(boom,'mid'); return y,ch
+def kneel(s,x,y_,yaw=66,emo='hurt'):
+    y=s.actor('tum',(x,y_,0),yaw=yaw,sit=.36,sitting=1,emo=emo,order=2); floorpose(y,-9,'kneel'); return y
+
+# ================================================================ Part 2: water, swinging doors, mirror, props
+DYE='bfe9ff'; WB='7cc4ee'
+SP=(0.,1.672,1.065)
+def cup_(c,x0,y0,x1,y1): pass
+def stream(s,on=lambda t:1.,hit=None,z1=.745,layer='mid',X=0.,w=.0125,seed=3):
+    """faucet jet + splash. hit(t) → (screen x,y of the surface it lands on) or None = basin"""
+    q=random.Random(seed); DR=[(q.uniform(-1,1),q.uniform(.5,1.25),q.uniform(.30,.52),q.uniform(0,1),q.uniform(.004,.0105)) for _ in range(22)]
+    def f(c,t):
+        o=on(t)
+        if o<=.01: return
+        x0,y0,p=pk(s,X,SP[1],SP[2]); h=hit(t) if hit else None; x1,y1=(h if h else pk(s,X,SP[1],z1)[:2]); L=max(6,y1-y0); W_=w*p*(.55+.45*o); n=9; l,r=[],[]
+        for i in range(n+1):
+            k=i/n; yy=y0+L*k; ww=W_*(1-.28*k+.10*math.sin(k*9-t*26)); cx=x0+(x1-x0)*k**2+W_*.12*math.sin(k*7-t*19); tg=np.array([2*k*(x1-x0),L]); tg=tg/np.linalg.norm(tg); l.append((cx-ww*tg[1],yy+ww*tg[0])); r.append((cx+ww*tg[1],yy-ww*tg[0]))
+        P_=spline(l+r[::-1],True,.12); c.drawPath(P_,stroke(INK,max(2.2,p*.0052))); c.drawPath(P_,fill('a9defa')); c.save(); c.clipPath(P_,sk.ClipOp.kIntersect,True); c.drawPath(poly([(a[0]+W_*.45,a[1]) for a in l]+[(a[0]+W_*1.05,a[1]) for a in l[::-1]]),fill('ffffff',.9))
+        for i in range(5): yy=y0+L*((t*3.1+i*.2)%1); c.drawPath(poly([(x0+W_*.45,yy),(x0+W_*.45,yy+L*.10)],False),stroke(WB,W_*.28,.9))
+        c.restore()
+        for i in range(6): a=(t*2.2+i/6)%1; c.drawOval(sk.Rect.MakeXYWH(x1-p*.075*a,y1-p*.018*a,p*.15*a,p*.036*a),stroke('ffffff',p*.004,(1-a)*.8*o)) if not h else None
+        for vx,vy,T,ph,r_ in DR:
+            u=((t+ph*T)/T)%1*T; xx=x1+vx*(.75 if h else .42)*p*u; yy=y1-vy*(1.35 if h else 1.)*p*u+4.9*p*u*u; rr=r_*p*(1-.5*u/T)*(.6+.4*o); c.drawCircle(xx,yy,rr+max(1.2,p*.0022),fill(INK,.85)); c.drawCircle(xx,yy,rr,fill(DYE)); c.drawCircle(xx-rr*.3,yy-rr*.3,rr*.35,fill('ffffff'))
+    s.prop(f,layer); return f
+def splashes(s,evs,layer='mid',col=None,big=1.):
+    """evs: (time, fn(t)→(x,y,ppm), strength, number, direction deg, spread deg)"""
+    E=[]
+    for j,(tt,fn,v,n,d,sp) in enumerate(evs):
+        q=random.Random(j*7+1); E.append((tt,fn,[(math.radians(d+q.uniform(-sp,sp)),v*q.uniform(.35,1.15),big*q.uniform(.006,.022),q.uniform(0,.10)) for _ in range(n)]))
+    def f(c,t):
+        for tt,fn,D in E:
+            if not tt<t<tt+1.5: continue
+            x,y,p=fn(tt)
+            for a,v,r_,dl in D:
+                u=t-tt-dl
+                if u<=0: continue
+                xx=x+math.cos(a)*v*p*u*(1-.18*u); yy=y+math.sin(a)*v*p*u+4.9*p*u*u; rr=r_*p*clamp(1.25-u*.8); vy=math.sin(a)*v+9.8*u; vx=math.cos(a)*v
+                if rr<.6: continue
+                c.save(); c.translate(xx,yy); c.rotate(math.degrees(math.atan2(vy,vx))); e=1+min(.9,.12*math.hypot(vx,vy)); c.scale(e,1/e**.5); c.drawCircle(0,0,rr+max(1.4,p*.0026),fill(INK,.9)); c.drawCircle(0,0,rr,fill(col or DYE)); (c.drawCircle(-rr*.2,-rr*.3,rr*.4,fill('ffffff')) if col not in('7a5240',) else c.drawCircle(-rr*.2,-rr*.3,rr*.45,fill('a07858'))); c.restore()
+    s.prop(f,layer)
+def drips(s,src,t0,t1,period=.42,floor=None,layer='mid',r=.0085,seed=1,col=None):
+    """src: fns t→(x,y,ppm) (cached at the moment the drop lets go); floor: fn(x)→screen y of the floor"""
+    q=random.Random(seed); E=[]
+    for j,fn in enumerate(src):
+        t=t0+q.uniform(0,period)
+        while t<t1: E.append((t,fn,q.uniform(.7,1.25),[None])); t+=period*q.uniform(.6,1.6)
+    def f(c,t):
+        for tt,fn,k,m in E:
+            u=t-tt+.18
+            if u<0 or u>1.25: continue
+            if m[0] is None: m[0]=fn(max(.02,tt))
+            x,y,p=m[0]; rr=r*p*k; gy=floor(x,p) if floor else 1e9
+            if u<.18: g=u/.18; x,y,p=fn(max(.02,t)); drop_(c,x,y+rr*.8*g,rr*g,col); continue
+            v=u-.18; yy=y+4.9*p*v*v; T=math.sqrt(max(0.,(gy-y)/(4.9*p))) if floor else 9
+            if v<T: drop_(c,x,yy,rr,col)
+            elif v<T+.35: a=(v-T)/.35; c.drawOval(sk.Rect.MakeXYWH(x-p*.06*a,gy-p*.016*a,p*.12*a,p*.032*a),stroke(WB,p*.005*(1-a)+1,1-a)); [c.drawCircle(x+sg*p*.05*a,gy-p*.07*4*a*(1-a),rr*.4*(1-a)+.5,fill(DYE)) for sg in(-1,1)]
+    s.prop(f,layer)
+def drop_(c,x,y,r,col=None):
+    if r<.5: return
+    p=sk.Path(); p.moveTo(x,y-r*1.9); p.cubicTo(x+r*.4,y-r*.8,x+r,y-r*.3,x+r,y+r*.2); p.arcTo(sk.Rect.MakeLTRB(x-r,y-r*.8,x+r,y+r*1.2),0,180,False); p.cubicTo(x-r,y-r*.3,x-r*.4,y-r*.8,x,y-r*1.9); p.close(); c.drawPath(p,stroke(INK,max(1.6,r*.36))); c.drawPath(p,fill(col or DYE)); c.drawCircle(x-r*.3,y,r*.3,fill('ffffff'))
+def bpx(a,what,off=(0,0,0)):
+    """bone → (x,y,ppm) in plate pixels"""
+    def f(t): b=a.bone(what,t,off); return b[1],b[2],a.root(t)[2]
+    return f
+def headwater(s,a,on,layer='mid',col='a9defa'):
+    """rivulets running over the head and off its edge, plus a small crown where the jet lands"""
+    def f(c,t):
+        o=on(t)
+        if o<=.02: return
+        x,y,p=bpx(a,'head')(t); R=a.look.head*a.look.h*a.scale*p/100
+        for i,j in enumerate((-.98,-.62,-.18,.30,.70,1.0)):
+            P_=[]
+            for m in range(9): k=m/8; P_.append((x+R*j*math.sin(min(1,k*1.25)*math.pi/2)+R*.03*math.sin(k*11-t*21+i*2),y-R*1.0+R*1.75*o*(k**1.15)*(.80+.2*math.cos(j*1.4))))
+            n=len(P_); w=[R*(.075-.004*m+.014*math.sin(m*1.7-t*24+i)) for m in range(n)]; pa=limb(P_,w); c.drawPath(pa,stroke(INK,p*.0075)); c.drawPath(pa,fill(col,.96)); h=((t*2.3+i*.31)%1)*(n-3); m=int(h); c.drawPath(spline(P_[m:m+3],False),stroke('ffffff',R*.032,.95)); drop_(c,P_[-1][0],P_[-1][1]+R*.9*(((t*2.1+i*.37)%1)**2),R*.055)
+        for i in range(9): an=-math.pi*(.08+.84*i/8); r_=R*(.16+.12*math.sin(t*31+i*2.1)); c.drawPath(poly([(x+math.cos(an)*R*.16,y-R*1.0+math.sin(an)*R*.05),(x+math.cos(an)*(R*.16+r_),y-R*1.0+math.sin(an)*(R*.05+r_))],False),stroke(INK,p*.022)); c.drawPath(poly([(x+math.cos(an)*R*.16,y-R*1.0+math.sin(an)*R*.05),(x+math.cos(an)*(R*.16+r_),y-R*1.0+math.sin(an)*(R*.05+r_))],False),stroke('d8f3ff',p*.012))
+    s.prop(f,layer)
+def puddle(c,k,seed=4,r=40,col='a9d4f2'):
+    if k<=.01: return
+    p=blobpath(seed,r*k**.5,18,.22); c.drawPath(p,fill(col,.72)); c.drawPath(p,stroke('5f86c8',.9,.8)); q=sk.Path(p); c.save(); c.clipPath(p,sk.ClipOp.kIntersect,True); q.offset(1.6,2.0); c.drawPath(q,stroke('ffffff',1.6,.85)); c.restore()
+def swing(s,closed,hinge,free,z1,ang,layer='back',edge='2f7f7c',z0=.01,t0=None,t1=None):
+    """a door leaf cut out of the closed plate, rotated about its hinge. ang(t) degrees (+ = counter-clockwise from above)"""
+    pth=next(f'{d}/{closed}.png' for d in(f'{W}/plates',f'{W}/build/b') if os.path.exists(f'{d}/{closed}.png')); h=np.array(hinge,float); f=np.array(free,float)
+    def g(c,t):
+        im=load(pth); k=PW/im.width(); a=math.radians(ang(t)); d=f-h; d2=np.array([d[0]*math.cos(a)-d[1]*math.sin(a),d[0]*math.sin(a)+d[1]*math.cos(a)]); f2=h+d2
+        src=[tuple(v/k for v in s.project(*q_,z)) for q_,z in((h,z0),(h,z1),(f,z1),(f,z0))]; dst=[s.project(*q_,z) for q_,z in((h,z0),(h,z1),(f2,z1),(f2,z0))]
+        m=sk.Matrix(); ok=m.setPolyToPoly([sk.Point(*q_) for q_ in src],[sk.Point(*q_) for q_ in dst])
+        if abs(dst[2][0]-dst[0][0])<3: return
+        n=np.array([-d2[1],d2[0]])/np.linalg.norm(d2)*.045; e=[s.project(*(f2+w),z) for w,z in((0*n,z0),(0*n,z1),(-n,z1),(-n,z0))]; c.drawPath(poly(e),fill(edge)); c.drawPath(poly(dst),fill(edge))
+        c.save(); c.clipPath(poly(dst),sk.ClipOp.kIntersect,True); c.concat(m); c.drawImage(im,0,0,sk.SamplingOptions(sk.FilterMode.kLinear,sk.MipmapMode.kLinear)); c.restore(); c.drawPath(poly(dst),fill(INK,.20*abs(math.sin(a)))); 
+        if abs(ang(t))>3: c.drawPath(poly(dst),stroke(INK,2.5,.55))
+    s.prop(g,layer,t0,t1)
+def bounce(t,k,A,d=.16,back=9,hz=2.2,dec=4.):
+    """slams from 0 to A, then rebounds"""
+    if t<k: return 0.
+    if t<k+d: return A*((t-k)/d)**1.6
+    u=t-k-d; return A-math.copysign(abs(back*math.sin(u*hz*math.pi))*math.exp(-dec*u),A)
+def heelprint(c,a=1.,smear=0.):
+    """dusty boot print (cm), heel at the bottom, no words"""
+    c.save(); c.rotate(14); col=mix('e9dcc0','2f9e6e',.05); up=spline([(-3.4,-10),(0,-12.4),(3.6,-10),(4.2,-5),(3.2,1.2),(-2.6,1.4),(-4.0,-4.6)],True,.17); he=spline([(-2.9,4.6),(3.0,4.6),(3.2,8.6),(0,10.6),(-3.1,8.6)],True,.15)
+    for p in(up,he): c.drawPath(p,fill(col,.92*a)); c.save(); c.clipPath(p,sk.ClipOp.kIntersect,True); [c.drawPath(poly([(-6,y),(0,y-1.6),(6,y)],False),stroke('24785a',.75,.8*a)) for y in np.arange(-11,12,1.9)]; c.restore(); c.drawPath(p,stroke('cdb98e',.5,a))
+    q=random.Random(5)
+    for i in range(46): x,y=q.gauss(0,4.6),q.uniform(-14,13); c.drawCircle(x,y,q.uniform(.12,.42),fill(col,.75*a))
+    if smear>0: c.drawPath(spline([(-7,-3),(-1,-5),(8,-3.4)],False),stroke(col,4.6,.40*smear))
+    c.restore()
+def binderc(c,pr=1.,smear=0.,o=.62):
+    """biology binder, closed, cover up (cm)"""
+    R(c,-12.6,-15.6,26.4,32.4,1.8,'1f6a4e',o); R(c,-13,-16,26,32,1.8,'2f9e6e',o); c.drawRect(sk.Rect.MakeXYWH(-13,-16,4.2,32),fill('24785a')); c.drawPath(poly([(-8.8,-16),(-8.8,16)],False),stroke(INK,.9)); [c.drawCircle(-11,y,.7,fill('c9d2e4')) for y in(-10,0,10)]
+    c.drawPath(poly([(-6,-15),(12,-15)],False),stroke('ffffff',1.0,.35)); R(c,-4.6,-13,14,10,1.,'fffdf6',o*.7); lf=spline([(2.4,-12),(6.4,-9.2),(5.6,-5.4),(2.4,-3.8),(-.8,-5.4),(-1.6,-9.2)]); c.drawPath(lf,stroke(INK,1.1)); c.drawPath(lf,fill('9ed36a')); c.drawPath(poly([(2.4,-11.4),(2.4,-3)],False),stroke(INK,.7)); [c.drawPath(poly([(2.4,y),(2.4+g*2.6,y-1.8)],False),stroke(INK,.55)) for y in(-8.6,-6.2) for g in(-1,1)]
+    c.save(); c.translate(3.4,3.4); heelprint(c,pr,smear); c.restore()
+def binderd2(s=1.):
+    """the same binder held in a hand"""
+    def f(c,a=None,h=None,ang=0): c.scale(s*.72,s*.72); c.translate(-5,-10); c.rotate(-6); binderc(c,o=1.7)
+    return f
+def glassesp(s=1.):
+    def f(c,a=None,h=None,ang=0):
+        c.scale(s,s)
+        for g in(-1,1): c.drawCircle(g*9,0,7.2,fill('d9f1ff',.4)); c.drawCircle(g*9,0,7.2,stroke(INK,4.2)); c.drawCircle(g*9,0,7.2,stroke('e8a13a',2.0)); c.drawPath(poly([(g*9-3,-3),(g*9-.5,3)],False),stroke('ffffff',1.6,.8))
+        c.drawPath(spline([(-2,-1),(0,-2.4),(2,-1)],False),stroke(INK,2.2))
+    return f
+BR='e0a53a'
+def handle3(c,s,X,Y,Z,ang,sc=1.,glow=0.,tilt=0.,dent=0.):
+    """brass cross handle in space"""
+    x0,y0,p=pk(s,X,Y,Z); c.save(); c.translate(x0,y0); c.rotate(tilt); c.scale(sc,sc); c.translate(-x0,-y0); L=.074; ol=p*.0040; col=mix(BR,'ff6a2a',glow)
+    st_=[pk(s,X,Y,Z-.038)[:2],(x0,y0)]; b=limb(st_,[p*.019,p*.021]); c.drawPath(b,stroke(INK,2*ol)); c.drawPath(b,fill(mix(col,INK,.12)))
+    A=[]
+    for i in range(4): a=math.radians(ang+i*90); A.append((math.sin(a),pk(s,X+math.cos(a)*L,Y+math.sin(a)*L,Z)))
+    for d,(x,y,pp) in sorted(A,key=lambda g:-g[0]):
+        q_=limb([(x0,y0),(x,y)],[p*.0095,p*.0085]); c.drawPath(q_,stroke(INK,2*ol)); c.drawCircle(x,y,p*.0125+ol,fill(INK)); c.drawPath(q_,fill(col)); c.drawCircle(x,y,p*.0125,fill(col)); c.drawPath(poly([(lerp(x0,x,.15),lerp(y0,y,.15)-p*.005),(lerp(x0,x,.85),lerp(y0,y,.85)-p*.005)],False),stroke('fff0b8',p*.0045,.9)); c.drawCircle(x-p*.005,y-p*.006,p*.0045,fill('ffffff',.95))
+    c.drawCircle(x0,y0,p*.019+ol,fill(INK)); c.drawCircle(x0,y0,p*.019,fill(mix(col,'ffffff',.12))); c.drawCircle(x0,y0,p*.011,fill('5aa7e8')); c.drawCircle(x0-p*.006,y0-p*.007,p*.004,fill('ffffff'))
+    if glow>.02: c.drawCircle(x0,y0+p*.03,p*.09,sk.Paint(BlendMode=sk.BlendMode.kPlus,Shader=sk.GradientShader.MakeRadial((x0,y0+p*.03),p*.09,[sk.Color(255,140,40,int(200*glow)),sk.Color(255,120,30,0)],[0,1])))
+    c.restore()
+def football(c,r=11,rot=0):
+    c.save(); c.scale(r/11,r/11); c.rotate(rot); p=spline([(-17,0),(-9,-8.4),(0,-10.4),(9,-8.4),(17,0),(9,8.4),(0,10.4),(-9,8.4)],True,.17); c.drawPath(p,stroke(INK,3.2)); c.drawPath(p,fill('b4572c')); c.save(); c.clipPath(p,sk.ClipOp.kIntersect,True); q=sk.Path(p); q.offset(-2,-4); c.drawPath(q,fill('cf7038')); [c.drawRect(sk.Rect.MakeXYWH(x,-12,2.6,24),fill('ffffff')) for x in(-11.5,9)]; c.restore(); c.drawPath(poly([(-5,-3),(5,-3)],False),stroke('ffffff',1.5)); [c.drawPath(poly([(x,-5),(x,-1)],False),stroke('ffffff',1.3)) for x in(-4,-1.4,1.4,4)]; c.restore()
+def steam(s,src,t0,side,layer='mid',v=2.2,seed=1):
+    q=random.Random(seed); P_=[(i*.055,q.uniform(-.35,.35),q.uniform(.7,1.2),q.uniform(.5,1.1)) for i in range(60)]
+    def f(c,t):
+        A=[]
+        for d,a,vv,r_ in P_:
+            u=t-t0-d
+            if 0<u<.7: x,y,p=src(max(.02,t0+d)); e=1-math.exp(-3*u); A.append((x+side*v*vv*p*.30*e,y-p*.34*u*vv+a*p*.18*e,p*.075*r_*(.4+1.3*e)*(1-smooth((u-.35)/.35))))
+        for x,y,r_ in A: c.drawCircle(x,y,r_+3,fill('b9b2ee'))
+        for x,y,r_ in A: c.drawCircle(x,y,r_,fill('ffffff'))
+    s.prop(f,layer)
+def pigeon(c,t,s=1.,flap=0.,face=1):
+    c.save(); c.scale(s*face,s); hb=1.6*math.sin(t*9)*(1-flap)
+    tl=poly([(-10,-7),(-20,-5),(-19,-1),(-9,-3)]); c.drawPath(tl,stroke(INK,2.4)); c.drawPath(tl,fill('6f7ba8')); b=spline([(-11,-5),(-6,-12),(3,-12),(9,-7),(6,-1),(-4,0)],True,.17); c.drawPath(b,stroke(INK,2.8)); c.drawPath(b,fill('a4afd0'))
+    n=limb([(5,-8),(9+hb,-16)],[4.6,3.6]); c.drawPath(n,stroke(INK,2.6)); c.drawPath(n,fill('6fb89a')); c.drawCircle(9.6+hb,-18,4.4,stroke(INK,2.8)); c.drawCircle(9.6+hb,-18,4.4,fill('8b98c4')); bk=poly([(13.4+hb,-19),(18+hb,-17.2),(13.4+hb,-16)]); c.drawPath(bk,stroke(INK,1.8)); c.drawPath(bk,fill('f2b33d')); c.drawCircle(11+hb,-19,1.4,fill('ffffff')); c.drawCircle(11.3+hb,-19,.9,fill('ff5a3a'))
+    if flap>.05:
+        a=math.sin(t*34); [ (lambda w:(c.drawPath(w,stroke(INK,2.4)),c.drawPath(w,fill('c4cce4'))))(spline([(-4,-9),(-10+dx,-22*a-9),(2+dx,-26*a-9),(3,-9)],True,.15)) for dx in(0,)]
+    else: w=spline([(-8,-6),(-3,-10),(3,-8),(-1,-4)],True,.17); c.drawPath(w,fill('7f8bb6')); c.drawPath(w,stroke(INK,1.4))
+    [c.drawPath(poly([(x,0),(x,4)],False),stroke('ee7d52',1.8)) for x in(-2,2)]; c.restore()
+def lockerdoor(c):
+    """steel locker door lying on the floor, seen from above (cm): 44 × 188"""
+    R(c,-94,-22,188,44,1.6,'2f6f58',2.2); R(c,-93,-21.4,186,41,1.6,'56a884',1.4); R(c,-86,-16.5,172,31,1.2,'4f9a7c',.9)
+    for sx in(-1,1): [c.drawPath(poly([(sx*62+i*5*sx,-9),(sx*62+i*5*sx,9)],False),stroke(INK,1.8,.85)) for i in range(5)]
+    R(c,-6,10,14,3.6,1,'c9d2e4',1.3)
+    # five finger dents on the edge she held
+    for i in range(4): c.drawOval(sk.Rect.MakeXYWH(-20+i*6.4,-23,5.4,9),fill('235844')); c.drawOval(sk.Rect.MakeXYWH(-19+i*6.4,-20,3.6,5.4),fill('3a846a'))
+    for x in(-60,0,60): R(c,x-6,17.6,12,6,1,'c9d2e4',1.4); c.drawPath(poly([(x-4,24),(x-1,27),(x+2,23.4),(x+5,28)],False),stroke(INK,1.6))
+    c.drawPath(poly([(-84,-15),(80,-15)],False),stroke('ffffff',1.2,.45))
+def rays(s,x,y,t,col='fff3c0',a=.35,n=14,R_=2400):
+    def f(c,tt):
+        for i in range(n): an=i*2*math.pi/n+tt*.25; c.drawPath(poly([(x,y),(x+math.cos(an)*R_,y+math.sin(an)*R_),(x+math.cos(an+math.pi/n)*R_,y+math.sin(an+math.pi/n)*R_)]),fill(col,a))
+    return f
+def rcu(s,name,x=1150,y=1640,ppm=900,z0=1.12,z1=1.26,cy=.42,plate='rest_front',blur=9,**k): return cu(s,plate,name,x=x,y=y,ppm=ppm,blur=blur,z0=z0,z1=z1,cy=cy,**k)
+# ---------------------------------------------------------------- places in the restroom
+BAR='c9d2e4'
+def barbell(c,bend=0.,w=88):
+    """olympic bar, bends under its own plates"""
+    B_=[(x,-6*bend*(1-(x/w)**2)+7*bend*(x/w)**2) for x in np.linspace(-w,w,15)]; c.drawPath(spline(B_,False),stroke(INK,6.2)); c.drawPath(spline(B_,False),stroke(BAR,3.4))
+    for g in(-1,1):
+        for x,h,col in((62,25,'e8443a'),(69,25,'3f7fe0'),(76,19,'ffc23d'),(82,12,'3fa9a0')): y=-6*bend*(1-(x/w)**2)+7*bend*(x/w)**2; R(c,g*x-3.2,y-h,6.4,h*2,2.2,col,1.9); c.drawPath(poly([(g*x-1.2,y-h+3),(g*x-1.2,y+h-3)],False),stroke('ffffff',1.1,.5))
+        c.drawPath(poly([(g*86,0+7*bend*.95),(g*92,7*bend)],False),stroke(INK,6)); c.drawPath(poly([(g*86,7*bend*.95),(g*91,7*bend)],False),stroke(BAR,3.2))
+def medal(c,s=1.):
+    c.scale(s,s)
+    for g in(-1,1): p=poly([(g*8,-17),(g*4.6,-18),(-.8*g,-2),(g*1.8,0)]); c.drawPath(p,stroke(INK,1.6)); c.drawPath(p,fill('3f7fe0' if g<0 else 'e8443a'))
+    c.drawCircle(0,3,6.2,stroke(INK,2.2)); c.drawCircle(0,3,6.2,fill('ffc93f')); c.drawCircle(0,3,4.2,stroke('d9942a',1.1)); PR.sparkle(c,-.2,3,3.6,1,'fff6c8')
+def tapopen(s,t0,t1=None):
+    """quarter turn of the hot handle"""
+def girl(s,**k): d=dict(emo='dry'); d.update(k); return s.actor('tum',(0,1.12,0),**d)
+def bree(s,at=None,**k): a=s.actor('g1',at,speaker='BREE',**k); return a
+def speed(s,cx=.5,cy=.45,t0=0.,t1=1e9,col='ffffff',a=.5,r0=620,n=22):
+    def f(c,t):
+        if not t0<=t<=t1: return
+        for i in range(n): an=i*2*math.pi/n+.1*math.floor(t*12); r=r0+60*math.sin(i*3+math.floor(t*12)); c.drawPath(poly([(1920*cx+math.cos(an-.011)*1500,1080*cy+math.sin(an-.011)*1500),(1920*cx+math.cos(an)*r,1080*cy+math.sin(an)*r),(1920*cx+math.cos(an+.011)*1500,1080*cy+math.sin(an+.011)*1500)]),fill(col,a))
+    s.prop(f,'screen')
+def sweatp(s,a,t0,t1,seed=1,rate=.16,layer='mid'):
+    """drops of effort flying off a head"""
+    q=random.Random(seed); E=[]; t=t0
+    while t<t1: E.append((t,q.uniform(-1.2,1.2),q.uniform(.7,1.5),[None])); t+=rate*q.uniform(.6,1.5)
+    def f(c,t):
+        for tt,vx,vy,m in E:
+            u=t-tt
+            if not 0<u<.6: continue
+            if m[0] is None: m[0]=bpx(a,'head',(0,16,6))(max(.02,tt))
+            x,y,p=m[0]; drop_(c,x+vx*p*u+vx*p*.10,y-vy*p*u+3.6*p*u*u,p*.017*(1-.6*u))
+    s.prop(f,layer)
+DH,DF=(-3.065,-.85),(-3.065,.15)
+def entry(s,ang): swing(s,'rest_door',DH,DF,2.09,ang)
+def doorclip(s,a,X=-2.98): a.clipp=lambda t:poly([s.project(-3.05,-.84,0),s.project(-3.05,-.84,2.1),s.project(-3.05,.14,2.1),s.project(-3.05,.14,0)]) if a.pos.at(t)[0]<X else None
+def tumlean(s,yaw=68,at=(0,1.10,0),**k):
+    d=dict(emo='bored',gl=1,look=(.5,-.3),order=2); d.update(k); y=s.actor('tum',at,yaw=yaw,**d); y.do(-1,dur=.01,lean=22); y.touch(-1,'L',(.24,1.52,.90),.01,'flat'); y.touch(-1,'R',(-.24,1.52,.90),.01,'flat'); return y
+def pushon(a,y,hands,t=-1,d=.01):
+    for h,o in hands: a.touch(t,h,lambda tt,o=o:y.bone('neck',tt,o),d,'flat')
+def strain(a,t0,t1,amp=1.): a.wob(t0,t1,'lean',2.2*amp,2.6); a.wob(t0,t1,'sway',.7*amp,12); a.wob(t0,t1,'hroll',2.4*amp,3.1); return a
+def slip(s,a,t0,t1,hz=3.2,amp=15):
+    """feet that find no grip"""
+    a.wob(t0,t1,'fRf',amp,hz); a.wob(t0,t1,'fLf',amp,hz,3.14); a.wob(t0,t1,'fRu',4,hz,1.4); a.wob(t0,t1,'fLu',4,hz,4.5); a.do(t0,dur=.2,fRf=-12,fLf=-12,fRu=4,fLu=4,fRp=-18,fLp=-18)
+
+# ================================================================ Part 3
+TW='ffffff'
+def towelf(s=1.,rot=0):
+    """folded gym towel, centre origin"""
+    def f(c,a=None,h=None,ang=0):
+        c.save(); c.scale(s,s); c.rotate(rot)
+        for i,(y,w) in enumerate(((5,15),(0,14.4),(-5,13.8))): R(c,-w,y-3.2,2*w,6.4,3.0,'ffffff' if i%2==0 else 'f1f3ff',2.0)
+        for x in(-6.4,-3.4): c.drawRect(sk.Rect.MakeXYWH(x,-8,1.8,16),fill('ff9a3c' if x<-5 else '4f9fe0'))
+        c.restore()
+    return f
+def towelhead(s,a,on=lambda t:1.,rub=lambda t:0.):
+    """towel thrown over the head, two ends hanging"""
+    def f(c,t):
+        k=on(t)
+        if k<=.01: return
+        x,y,p=bpx(a,'head')(t); R_=a.look.head*a.look.h*a.scale*p/100; r=rub(t); dx=R_*.13*math.sin(t*26)*r; c.save(); c.translate(x+dx,y-R_*(1-k)*1.6); c.rotate(5*math.sin(t*26+.6)*r)
+        q=[(-1.10,.10),(-.98,-.62),(-.55,-1.08),(0,-1.20),(.55,-1.08),(.98,-.62),(1.10,.10),(1.22,.95),(1.10,1.55+.06*math.sin(t*3)),(.74,1.58),(.72,.95),(.80,.12),(.62,-.40),(.30,-.62),(0,-.68),(-.30,-.62),(-.62,-.40),(-.80,.12),(-.72,.95),(-.74,1.60),(-1.10,1.56+.06*math.sin(t*3+1)),(-1.22,.95)]
+        pth=spline([(u*R_,v*R_) for u,v in q],True,.15); w=p*.010; c.drawPath(pth,stroke(INK,w*2)); c.drawPath(pth,fill('ffffff')); c.save(); c.clipPath(pth,sk.ClipOp.kIntersect,True); q2=sk.Path(pth); q2.offset(-R_*.10,-R_*.10); c.drawPath(pth,fill('d9dcf6')); c.drawPath(q2,fill('ffffff'))
+        for g in(-1,1): c.drawRect(sk.Rect.MakeXYWH(-1.3*R_ if g<0 else .55*R_,1.18*R_,.75*R_,.09*R_),fill('ff9a3c')); c.drawRect(sk.Rect.MakeXYWH(-1.3*R_ if g<0 else .55*R_,1.32*R_,.75*R_,.07*R_),fill('4f9fe0'))
+        [c.drawPath(spline([(u*R_,-1.1*R_),(u*1.2*R_,-.85*R_),(u*1.25*R_,-.6*R_)],False),stroke('c3c7ee',w*.7)) for u in(-.4,0,.4)]; c.restore(); c.restore()
+    s.prop(f,'mid')
+def bowls(c,sl=0.,s=1.,t=0.,steam_=1,fill_=1.):
+    """soup bowl, side view, origin = bottom centre (cm). sl = slosh angle"""
+    c.save(); c.scale(s,s); p=spline([(-9,-7),(-7.6,-2.6),(-4,0),(4,0),(7.6,-2.6),(9,-7)],False); p.close(); c.drawPath(p,stroke(INK,2.4)); 
+    if fill_>0: c.save(); c.translate(0,-7); c.rotate(sl); c.drawOval(sk.Rect.MakeLTRB(-8.6,-2.4,8.6,2.2),stroke(INK,2)); c.drawOval(sk.Rect.MakeLTRB(-8.6,-2.4,8.6,2.2),fill('f0593a')); c.drawOval(sk.Rect.MakeLTRB(-5,-1.7,2,-.3),fill('ff9a78')); c.restore()
+    c.drawPath(p,fill('ffffff')); c.save(); c.clipPath(p,sk.ClipOp.kIntersect,True); c.drawRect(sk.Rect.MakeXYWH(-10,-5.4,20,1.7),fill('4f9fe0')); c.drawCircle(6,1,7,fill('c9cdf0',.7)); c.restore()
+    if steam_:
+        for i in range(3): u=(t*.7+i/3)%1; x=-4+i*4; c.drawPath(spline([(x+1.6*math.sin(t*3+i+j*.9),-10-j*3.2-u*5) for j in range(4)],False),stroke('ffffff',1.5,.85*math.sin(math.pi*u)))
+    c.restore()
+def trayside(c,items=(),s=1.,t=0.,w=20,col='ff8a4a'):
+    """cafeteria tray from the side, origin = middle of its underside; items: fns(c,t)"""
+    c.save(); c.scale(s,s)
+    for x,it in items: c.save(); c.translate(x,-3); it(c,t); c.restore()
+    p=poly([(-w-2,-4.4),(-w+.6,-.6),(w-.6,-.6),(w+2,-4.4),(w+.2,-4.4),(w-1.4,-2.6),(-w+1.4,-2.6),(-w-.2,-4.4)]); c.drawPath(p,stroke(INK,3)); c.drawPath(p,fill(col)); c.restore()
+def milk(c,t=0,s=1.): c.save(); c.scale(s,s); R(c,-3.6,-10,7.2,10,.8,'ffffff',1.6); p=poly([(-3.6,-10),(0,-14),(3.6,-10)]); c.drawPath(p,stroke(INK,2)); c.drawPath(p,fill('4f9fe0')); c.drawRect(sk.Rect.MakeXYWH(-3.6,-6.6,7.2,3),fill('4f9fe0')); c.restore()
+def applei(c,t=0,s=1.): c.save(); c.translate(0,-4.4*s); apple(c,s=s*.9); c.restore()
+def toastw(c,s=1.,bite=0,pull=0.):
+    """half a grilled cheese (triangle), centre origin"""
+    c.save(); c.scale(s,s); q=spline([(-9.4,6),(-8.6,7.4),(8.6,7.4),(9.4,6),(1.0,-7.6),(-1.0,-7.6)],True,.10); c.save(); c.translate(0,2.2); c.drawPath(q,stroke(INK,2.6)); c.drawPath(q,fill('c77a32')); c.restore()
+    ch=spline([(-9.8,6.2),(-7,9.6),(-4.6,7.2),(-1.6,10.6),(1,7.4),(4,9.4),(7,7.2),(9.8,6.2),(0,-6)],True,.12); c.drawPath(ch,stroke(INK,2.2)); c.drawPath(ch,fill('ffc42e')); c.drawPath(q,stroke(INK,2.6)); c.drawPath(q,fill('eeb060')); c.save(); c.clipPath(q,sk.ClipOp.kIntersect,True); q2=sk.Path(q); q2.transform(sk.Matrix.Scale(.80,.76)); q2.offset(0,1.0); c.drawPath(q2,fill('f8cb84'))
+    for i in range(4): c.drawPath(poly([(-9+i*5,9),(-3+i*5,-9)],False),stroke('b8682a',1.5,.75))
+    c.restore()
+    if bite: c.drawCircle(1,-8,4.6,fill('ffffff',0))
+    c.restore()
+def dball(c,r=11.,rot=0.,col='ff4a4a'):
+    c.save(); c.rotate(rot); c.drawCircle(0,0,r,stroke(INK,r*.26)); c.drawCircle(0,0,r,fill(col)); p=sk.Path(); p.addCircle(0,0,r); c.save(); c.clipPath(p,sk.ClipOp.kIntersect,True); c.drawCircle(r*.45,r*.45,r*1.05,fill(INK,.13)); c.drawPath(spline([(-r,-r*.2),(0,r*.25),(r,-r*.2)],False),stroke(mix(col,INK,.35),r*.09)); c.drawPath(spline([(-r*.3,-r),(-r*.05,0),(-r*.3,r)],False),stroke(mix(col,INK,.35),r*.09)); c.drawOval(sk.Rect.MakeXYWH(-r*.62,-r*.70,r*.5,r*.32),fill('ffffff',.8)); c.restore(); c.restore()
+def clipb(s=1.,rot=0):
+    def f(c,a=None,h=None,ang=0):
+        c.save(); c.scale(s,s); c.rotate(rot); R(c,-9,-13,18,25,1.4,'b9783f',1.9); R(c,-7.4,-10.6,14.8,21,.6,'ffffff',1.0); R(c,-4,-14.4,8,3.6,1.2,'c9d2e4',1.5)
+        for i in range(6): c.drawCircle(-5,-6.4+i*2.9,1.0,fill('ff5d5d' if i%2 else '4f9fe0')); c.drawPath(poly([(-2.6,-6.4+i*2.9),(5.4-(i*7%4),-6.4+i*2.9)],False),stroke('9aa6cc',1.0))
+        c.restore()
+    return f
+def thumbi(c,s=1.,col='ffffff',o=5.):
+    """thumbs up icon, ~100 px, centre origin"""
+    c.save(); c.scale(s,s); a=spline([(-14,-2),(2,-20),(6,-42),(16,-44),(22,-32),(17,-10),(40,-10),(46,-2),(43,8),(43,16),(38,24),(37,32),(28,38),(-2,38),(-14,33)],True,.12); b=sk.Path(); b.addRoundRect(sk.Rect.MakeXYWH(-42,-6,22,44),5,5)
+    for p in(a,b): c.drawPath(p,stroke(INK,o*2)) if o else None
+    for p in(a,b): c.drawPath(p,fill(col))
+    c.restore()
+def belli(c,s=1.,col='ffffff',o=5.,ring=0.):
+    c.save(); c.scale(s,s); c.rotate(ring); a=spline([(-34,24),(-27,12),(-26,-8),(-18,-28),(0,-36),(18,-28),(26,-8),(27,12),(34,24)],True,.13); c.drawCircle(0,-40,6,stroke(INK,o*2)); c.drawCircle(0,-40,6,fill(col)); c.drawCircle(ring*.3,32,9,stroke(INK,o*2)); c.drawCircle(ring*.3,32,9,fill(col)); c.drawPath(a,stroke(INK,o*2)); c.drawPath(a,fill(col)); c.restore()
+def bigbtn(c,x,y,w,h,col,press,icon):
+    """fat 3D push button on the screen; press 0..1"""
+    d=34*(1-press*.85); c.save(); c.translate(x,y); R(c,-w/2,-h/2+34-d*.0,w,h,h*.42,mix(col,INK,.38),9); R(c,-w/2,-h/2-d+34*.0+0,w,h,h*.42,col,9); r_=sk.Path(); r_.addRoundRect(sk.Rect.MakeXYWH(-w/2+20,-h/2-d+14,w-40,h*.30),h*.15,h*.15); c.drawPath(r_,fill('ffffff',.28)); c.translate(0,-d); icon(c); c.restore()
+def panel3(c,s,pts,col,o=None,hl=0):
+    q=[s.project(*p) for p in pts]; p=poly(q); c.drawPath(p,stroke(INK,o or 5)); c.drawPath(p,fill(col)); return q
+def hatch(s,ang,layer='mid',yh=1.70):
+    """steel cellar hatch 1.32 x 1.16 m, hinged at the back; ang(t) deg, 0 closed. returns fn(t)→front edge centre (world)"""
+    L_,W_=1.18,.68
+    def edge(t,k=1.,x=0.,o=0.): a=math.radians(ang(t)); return (x,yh-L_*k*math.cos(a)-o*math.sin(a),.03+L_*k*math.sin(a)+o*math.cos(a)*1.)
+    def f(c,t):
+        T_=.055; P4=[edge(t,0,-W_),edge(t,0,W_),edge(t,1,W_),edge(t,1,-W_)]; a=math.radians(ang(t)); U=[(x,y+T_*math.sin(a)*1.,z-T_*math.cos(a)) for x,y,z in P4]
+        up=ang(t)<52; top=P4 if up else U; bot=U if up else P4
+        panel3(c,s,bot,'5a6390'); panel3(c,s,[top[3],top[2],bot[2],bot[3]],'7a84b0'); 
+        for i,j in((0,3),(1,2)): panel3(c,s,[top[i],top[j],bot[j],bot[i]],'6a749f')
+        panel3(c,s,top,'aeb8d6' if up else '8f99c0'); g=lambda k,x:s.project(*[u+(v-u)*0 for u,v in zip(edge(t,k,x) if up else tuple(np.array(edge(t,k,x))+np.array([0,T_*math.sin(a),-T_*math.cos(a)])),(0,0,0))])
+        c.drawPath(poly([g(.10,-W_*.86),g(.10,W_*.86),g(.90,W_*.86),g(.90,-W_*.86)]),stroke('ffffff' if up else '5a6390',3,.7))
+        if up:
+            for i in range(5):
+                for j in range(4): u=g(.20+.15*i,-W_*.64+j*W_*.42); v=g(.20+.15*i+.05,-W_*.64+j*W_*.42+.09); c.drawPath(poly([u,v],False),stroke('7a84b0',5))
+        else: c.drawPath(poly([g(.12,-W_*.8),g(.88,W_*.8)],False),stroke('6a749f',12)); c.drawPath(poly([g(.12,W_*.8),g(.88,-W_*.8)],False),stroke('6a749f',12))
+        for x in(-W_*.92,W_*.92):
+            for k in(.05,.5,.95): q=g(k,x); c.drawCircle(q[0],q[1],5.5,fill(INK)); c.drawCircle(q[0]-1,q[1]-1,3.4,fill('e6ebfa'))
+        q0,q1=g(.90,-.16),g(.90,.16); c.drawPath(poly([q0,q1],False),stroke(INK,17)); c.drawPath(poly([q0,q1],False),stroke('ffc23d',9))
+    s.prop(f,layer); return edge
+def logp(c,L=130,r=17,s=1.):
+    """a four hundred pound log, centre origin (cm), seen from the side"""
+    c.save(); c.scale(s,s); p=limb([(-L,0),(L,0)],[r,r]); p=sk.Path(); p.addRoundRect(sk.Rect.MakeLTRB(-L,-r,L,r),8,8); c.drawPath(p,stroke(INK,4)); c.drawPath(p,fill('8a5a4a')); c.save(); c.clipPath(p,sk.ClipOp.kIntersect,True); c.drawRect(sk.Rect.MakeLTRB(-L,-r,L,-r*.35),fill('a8705a')); c.drawRect(sk.Rect.MakeLTRB(-L,r*.45,L,r),fill('5e3a44')); q=random.Random(3)
+    for i in range(26): x,y=q.uniform(-L,L),q.uniform(-r*.9,r*.9); w=q.uniform(8,30); c.drawPath(spline([(x,y),(x+w*.5,y+q.uniform(-2,2)),(x+w,y)],False),stroke('5a3440',1.7,.8))
+    for x in(-L*.45,L*.38): c.drawOval(sk.Rect.MakeXYWH(x-7,-6,14,11),stroke('5a3440',1.8)); c.drawOval(sk.Rect.MakeXYWH(x-3.4,-3,7,5),stroke('5a3440',1.4))
+    c.restore(); e=sk.Rect.MakeLTRB(L-r*.48,-r,L+r*.48,r); c.drawOval(e,stroke(INK,4)); c.drawOval(e,fill('f0cfa0')); [c.drawOval(sk.Rect.MakeLTRB(L-r*.48*k,-r*k,L+r*.48*k,r*k),stroke('c98f5a',1.5)) for k in(.75,.5,.25)]
+    b=limb([(-L*.2,-r),(-L*.2-9,-r-14)],[4.6,3.6]); c.drawPath(b,stroke(INK,3.4)); c.drawPath(b,fill('8a5a4a')); [ (c.drawPath(lf,stroke(INK,2)),c.drawPath(lf,fill('58a07c'))) for lf in(spline([(-L*.2-9,-r-14),(-L*.2-22,-r-22),(-L*.2-24,-r-12)],True,.17),spline([(-L*.2-9,-r-15),(-L*.2-4,-r-28),(-L*.2+3,-r-20)],True,.17))]; c.restore()
+def boba(c,t=0,s=1.,face=1):
+    """bubble tea, origin = bottom centre, 20 units"""
+    c.save(); c.scale(s,s); st_=limb([(1,-18),(4.6,-29)],[1.5,1.5]); c.drawPath(st_,stroke(INK,2.2)); c.drawPath(st_,fill('ff5d8f')); p=poly([(-7.4,-17),(7.4,-17),(5.6,0),(-5.6,0)]); c.drawPath(p,stroke(INK,2.6)); c.drawPath(p,fill('f6c79a')); c.save(); c.clipPath(p,sk.ClipOp.kIntersect,True); c.drawRect(sk.Rect.MakeXYWH(-8,-17,16,3.6),fill('fff0dc')); q=random.Random(2); [c.drawCircle(-4.6+(i%4)*3.1+q.uniform(-.4,.4),-1.7-(i//4)*2.7+.4*math.sin(t*3+i),1.35,fill('4a2a3e')) for i in range(10)]; c.drawRect(sk.Rect.MakeXYWH(3.6,-17,2,17),fill('ffffff',.35)); c.restore()
+    d=spline([(-8,-17),(-6.6,-20.6),(0,-22.4),(6.6,-20.6),(8,-17)],True,.12); c.drawPath(d,stroke(INK,2.4)); c.drawPath(d,fill('ffffff'))
+    if face: [c.drawCircle(x,-10.4,.95,fill(INK)) for x in(-2.6,2.6)]; c.drawPath(spline([(-1.3,-9),(0,-8),(1.3,-9)],False),stroke(INK,.9)); [c.drawCircle(x,-8.9,1.1,fill('ff7d9a',.7)) for x in(-4.2,4.2)]
+    c.restore()
+def scr3(s,x,y,t,k0,fn,r=1.):
+    """pop scale helper"""
+def pop(t,k,d=.28,o=2.0): return back(clamp((t-k)/d),o) if t>k else 0.
+def shine(c,x,y,r,a=1.,col=(255,240,190)): c.drawCircle(x,y,r,sk.Paint(BlendMode=sk.BlendMode.kPlus,Shader=sk.GradientShader.MakeRadial((x,y),r,[sk.Color(*col,int(255*a)),sk.Color(*col,0)],[0,1])))
+def sitb(s,name,at,yaw,h=.45,**k): a=s.actor(name,at,yaw=yaw,sit=h,sitting=1,**k); return a
+def tyl(s,at,**k): d=dict(emo='dry',gl=1); d.update(k); return s.actor('tum',at,**d)
+
+SOUP='f0593a'
+def decalz(s,X,Y,Z,fn,rot=0.,layer='mid',sc=1.):
+    """drawn flat on a horizontal surface at height Z (units cm)"""
+    def f(c,t):
+        x,y,z=[v(t) if callable(v) else v for v in(X,Y,Z)]; r=math.radians(rot(t) if callable(rot) else rot); cu_,su=math.cos(r)*.01*sc,math.sin(r)*.01*sc
+        A=np.array([[cu_,-su,x],[-su,-cu_,y],[0,0,z],[0,0,1.]]); M=s.P@A; M=M/M[2,2]; m=sk.Matrix(); m.setAll(*[float(v) for v in M.flatten()]); c.save(); c.concat(m); fn(c,t); c.restore()
+    s.prop(f,layer)
+def traytop(c,col='ff8a4a'): R(c,-21,-15,42,30,5,mix(col,INK,.10),2.2); R(c,-18.4,-12.4,36.8,24.8,4,col,.9); c.drawPath(spline([(-16,-10.6),(0,-11),(12,-10.6)],False),stroke('ffffff',1.6,.55))
+def bowltop(c,wob=0.,fill_=1.): c.drawCircle(0,0,8.6,stroke(INK,2.4)); c.drawCircle(0,0,8.6,fill('ffffff')); c.drawCircle(0,0,7.0,fill('c9cdf0')); c.drawCircle(wob,0,6.6*fill_,fill(SOUP)); c.drawCircle(wob-1.6,-1.8,2.6*fill_,fill('ff8a66')); [c.drawCircle(wob+dx,dy,.8,fill('7fb04a')) for dx,dy in((2,1.4),(-1.4,2.8),(1,-3.2))]
+def carry(s,a,items,off=(27,-13,6),hands='RL',tilt=lambda t:0.,col='ff8a4a',w=20,side=1,on=lambda t:True,layer='mid',sc=1.05):
+    """tray held in front of a character in side view (side=1 facing right)"""
+    of_=off if callable(off) else (lambda t:off)
+    pt=lambda t:(lambda o:bpx(a,'chest',(o[0]*side,o[1],o[2]))(t))(of_(t))
+    def f(c,t):
+        if not on(t): return
+        x,y,p=pt(t); c.save(); c.translate(x,y); c.rotate(tilt(t)); trayside(c,items,p/100*sc*a.look.h,t,w,col); c.restore()
+    s.prop(f,layer)
+    for h in hands: a.touch(-5,h,lambda t,h=h:(lambda o:a.bone('chest',t,((o[0]-(7 if h=='R' else 1))*side,o[1]-3,o[2]+(8 if h=='R' else -6))))(of_(t)),.01,'flat')
+    return pt
+def legout(a,t,k=1.,d=.3,foot='R'): a.do(t,dur=d,**{f'f{foot}f':46*k,f'f{foot}u':9*k,f'f{foot}p':30*k})
+
+TOAST=lambda c,t:(c.save(),c.translate(0,-5.2),toastw(c,.62),c.restore())
+def upto(t,k,a,b,d=.35): u=smooth((t-k)/d); return tuple(lerp(x,y,u) for x,y in zip(a,b))
+def kids(s,skip=(),y0=1.9):
+    for i,(x,y,yw,e) in enumerate(((-2.9,2.35,20,'happy'),(-2.05,2.4,-10,'laugh'),(2.25,2.4,10,'grin'),(3.0,2.35,-20,'happy'),(-3.4,1.2,60,'laugh'),(3.5,1.2,-60,'happy'))):
+        if i in skip: continue
+        a=s.actor(f'k{i}',(x,y,0),yaw=yw,emo=e,seed=40+i,cast=crowd_look(140+i)); a.wob(i*.21,s.dur+1,'hpitch',4,1.3+.2*i); a.wob(i*.3,s.dur+1,'sway',1.2,.9)
+SPOON=lambda c,t:bowls(c,2*math.sin(t*3),.92,t)
+
+# ================================================================ Part 4
+PINK='ff7fa6'
+def smoothie(s=1.,tilt=0,lid=1,fill_=1.):
+    """clear cup, origin = middle, 20 cm"""
+    def f(c,a=None,h=None,ang=0):
+        c.save(); c.scale(s,s); c.rotate(tilt); st_=limb([(1,-10),(4.4,-21)],[1.0,1.0]); c.drawPath(st_,stroke(INK,2)); c.drawPath(st_,fill('6fd08a')); p=poly([(-6.4,-10),(6.4,-10),(4.6,9),(-4.6,9)]); c.drawPath(p,stroke(INK,2.8)); c.drawPath(p,fill('f1f6ff')); c.save(); c.clipPath(p,sk.ClipOp.kIntersect,True); c.drawRect(sk.Rect.MakeXYWH(-8,9-17*fill_,16,20),fill(PINK)); [c.drawCircle(x,y,.8,fill('4a2030' if i%2 else '7fb04a')) for i,(x,y) in enumerate(((-3,0),(1,3),(3,-2),(-1,6),(2,6.6),(-3.6,4))) if y>9-17*fill_]; c.drawRect(sk.Rect.MakeXYWH(-5.6,-10,2,20),fill('ffffff',.45)); c.restore()
+        if lid: d=spline([(-6.8,-10),(-5,-13.4),(0,-14.6),(5,-13.4),(6.8,-10)],True,.12); c.drawPath(d,stroke(INK,2.4)); c.drawPath(d,fill('ffffff',.95))
+        c.restore()
+    return f
+def receipt(c,s=1.,crush=1.,pink=0.,seed=3):
+    """a crumpled receipt, no words"""
+    c.save(); c.scale(s,s); q=random.Random(seed); P_=[(-7,-9),(-2,-10.4),(6,-8.4),(8,-3),(6.4,3),(8,8.4),(2,10),(-5,8.6),(-8,4),(-6.4,-2)]; P_=[(x+q.uniform(-1.4,1.4)*crush,y+q.uniform(-1.4,1.4)*crush) for x,y in P_]; p=poly(P_); c.drawPath(p,stroke(INK,2.4)); c.drawPath(p,fill(mix('ffffff',PINK,pink))); c.save(); c.clipPath(p,sk.ClipOp.kIntersect,True)
+    [c.drawPath(poly([(-4.6,-6+i*2.6),(3.4-(i*5%3),-5.6+i*2.6)],False),stroke('9aa6cc',.8,.8)) for i in range(5)]; [c.drawPath(poly([(q.uniform(-7,7),q.uniform(-9,9)),(q.uniform(-7,7),q.uniform(-9,9))],False),stroke(INK,.7,.45)) for _ in range(6)]; c.restore(); c.restore()
+def notebk(c,s=1.,flap=0.):
+    """spiral notebook, centre origin (cm)"""
+    c.save(); c.scale(s,s); R(c,-10.6,-13.6,21,27,1.2,'ffffff',1.6)
+    if abs(flap)>.03: p=poly([(-10,-13),(10*math.cos(flap*3),-13-8*math.sin(flap*3)),(10*math.cos(flap*3),12-8*math.sin(flap*3)),(-10,13)]); c.drawPath(p,stroke(INK,1.6)); c.drawPath(p,fill('fffdf6'))
+    else: R(c,-10,-13,20,26,1.2,'9a6fd0',1.6); st=[(math.cos(a*math.pi/5-math.pi/2)*(5.4 if a%2==0 else 2.4)+1,math.sin(a*math.pi/5-math.pi/2)*(5.4 if a%2==0 else 2.4)-2) for a in range(10)]; c.drawPath(poly(st),fill('ffd23f')); c.drawPath(poly(st),stroke(INK,1.0))
+    [c.drawPath(spline([(-12,y),(-10,y-1.2),(-8.4,y)],False),stroke(INK,1.2)) for y in range(-11,13,3)]; c.restore()
+def pegp(c,s=1.,open_=0.):
+    """wooden clothespin, spring at the origin, jaws to the left; open_ 0..1"""
+    c.save(); c.scale(s,s)
+    for g in(-1,1):
+        c.save(); c.rotate(-g*13*open_); p=poly([(-46,0),(-42,g*3),(-46,g*8),(-20,g*11),(6,g*9),(48,g*(17)),(50,g*9),(8,g*1.2),(-6,g*.4),(-34,0)]); p=spline([(-46,g*.6),(-44,g*7),(-22,g*10.5),(4,g*9),(50,g*19),(52,g*11),(8,g*1.4),(-18,g*2.2),(-34,g*.6)],True,.10); c.drawPath(p,stroke(INK,4)); c.drawPath(p,fill('e8b46a')); c.drawPath(spline([(-40,g*4),(-10,g*7),(46,g*15)],False),stroke('b9783f',1.4,.8)); c.restore()
+    c.drawCircle(0,0,8.4,stroke(INK,4)); c.drawCircle(0,0,8.4,fill('c9d2e4')); [c.drawCircle(0,0,r_,stroke('7a84b0',1.6)) for r_ in(6,3.4)]; c.restore()
+def ulock(c,s=1.,open_=0.,broken=0.,key=0):
+    """steel U-lock: bar at the bottom (centre origin of the bar), shackle upward; open_ lifts the U; broken pulls one arm out"""
+    c.save(); c.scale(s,s); c.save(); c.translate(0,-11*open_); c.rotate(-16*broken); g=broken
+    U=[(-10,-2),(-10,-24),(-8,-31),(0,-34.6),(8,-31),(10,-24),(10,-2-9*g)]; u=spline(U,False); c.drawPath(u,stroke(INK,8.4,cap=False)); c.drawPath(u,stroke('5a6390',5.0,cap=False)); c.drawPath(spline([(x-1,y) for x,y in U],False),stroke('c9d2e4',1.4,.9))
+    if g>.02: p=poly([(6.6,-3-9*g),(8,-.4-9*g),(9.6,-2.6-9*g),(11.4,.4-9*g),(13.2,-3-9*g)]); c.drawPath(p,stroke(INK,2)); c.drawPath(p,fill('e6ebfa'))
+    c.restore(); R(c,-15,-4,30,9,3.4,'ff8a3c',2.0); R(c,-15,-4,30,3,1.6,'ffb27a',0); c.drawCircle(0,.6,2.6,fill(INK)); c.drawCircle(0,.6,1.4,fill('ffd23f')); [R(c,x-1.6,-5.6,3.2,3,.8,'2b2440',.8) for x in(-10,10)]; c.restore()
+def bikep(c,s=1.,roll=0.,ped=0.,col='2fb7a6',spoke_only=0):
+    """bicycle facing right, origin = ground below the middle (cm)"""
+    c.save(); c.scale(s,s); W1,W2=(-51,-33),(51,-33); BB=(-6,-31); SE=(-17,-76); HD=(37,-80); 
+    for x,y in(W1,W2):
+        c.drawCircle(x,y,32,stroke(INK,6.4)); c.drawCircle(x,y,32,stroke('4a4668',3.6)); c.drawCircle(x,y,29,stroke('e6ebfa',1.6))
+        for i in range(12): a=roll+i*math.pi/6; c.drawPath(poly([(x,y),(x+math.cos(a)*29,y+math.sin(a)*29)],False),stroke('8f99c0',.9))
+        c.drawCircle(x,y,3.4,fill(INK)); c.drawCircle(x,y,2,fill('e6ebfa'))
+    for pts in((W1,BB),(W1,SE),(BB,SE),(BB,(36,-72)),(SE,(36,-74)),((36,-84),W2)): p=limb(list(pts),[1.9,1.9]); c.drawPath(p,stroke(INK,3.2)); 
+    for pts in((W1,BB),(W1,SE),(BB,SE),(BB,(36,-72)),(SE,(36,-74)),((36,-84),W2)): c.drawPath(limb(list(pts),[1.9,1.9]),fill(col))
+    p=limb([SE,(-19,-86)],[1.5,1.5]); c.drawPath(p,stroke(INK,2.6)); c.drawPath(p,fill('c9d2e4')); q=spline([(-34,-88),(-22,-91),(-8,-88),(-12,-84),(-28,-83)],True,.13); c.drawPath(q,stroke(INK,3)); c.drawPath(q,fill('6b3a22'))
+    h=spline([(36,-84),(37,-95),(30,-101),(20,-99)],False); c.drawPath(h,stroke(INK,6)); c.drawPath(h,stroke('c9d2e4',3)); h=limb([(27,-100.6),(18,-98.6)],[2.4,2.4]); c.drawPath(h,stroke(INK,2)); c.drawPath(h,fill('ffc23d'))
+    b=poly([(40,-92),(62,-92),(59,-74),(43,-74)]); c.drawPath(b,stroke(INK,3)); c.drawPath(b,fill('d8a060')); [c.drawPath(poly([(41,-88+i*5),(61,-88+i*5)],False),stroke('9a5e2c',1.4)) for i in range(3)]; [c.drawPath(poly([(45+i*5,-91),(45.6+i*4.4,-75)],False),stroke('9a5e2c',1.4)) for i in range(4)]
+    c.drawCircle(*BB,7,stroke(INK,3)); c.drawCircle(*BB,7,stroke('ffc23d',1.6)); 
+    for g in(0,math.pi): e=(BB[0]+math.cos(ped+g)*15,BB[1]+math.sin(ped+g)*15); c.drawPath(poly([BB,e],False),stroke(INK,4.4)); c.drawPath(poly([BB,e],False),stroke('c9d2e4',2)); R(c,e[0]-5,e[1]-1.4,10,2.8,1,'4a4668',1.2)
+    c.restore()
+def rainy(s,n=150,a=.55,wind=-.16,seed=4,ground=None,layer='screen'):
+    q=random.Random(seed); D_=[(q.uniform(-200,2200),q.uniform(0,1),q.uniform(.7,1.3)) for _ in range(n)]; G=[(q.uniform(-4.6,4.6),q.uniform(-.7,1.5),q.uniform(0,1)) for _ in range(46)]
+    def f(c,t):
+        for x,ph,k in D_: y=((t*1.9*k+ph)%1)*1300-120; l=62*k; xx=x+wind*y; c.drawPath(poly([(xx,y),(xx+wind*l,y+l)],False),stroke('e6f0ff',2.6*k,a*k*.8))
+    s.prop(f,'screen')
+    def g(c,t):
+        for X,Y,ph in G:
+            u=(t*1.7+ph)%1; j=int(t*1.7+ph); X2=X+((j*37)%11-5)*.13; x,y,p=pk(s,X2+(ground or 0),Y,.03); r=p*.055*u; c.drawOval(sk.Rect.MakeXYWH(x-r,y-r*.3,2*r,.6*r),stroke('ffffff',2,.75*(1-u)))
+            if u<.35: [c.drawCircle(x+d*p*.03*u*3,y-p*.10*4*(u/.35)*(1-u/.35)*.5,2.2,fill('ffffff',.8)) for d in(-1,1)]
+    s.prop(g,'back'); s.prop(lambda c,t:c.drawRect(sk.Rect.MakeWH(1920,1080),fill('5a78c0',.10)),'screen')
+def wheelp(c,s=1.,rot=0.,flat=0.):
+    """tyre + pink hub cap, centre origin, r 36 cm"""
+    c.save(); c.scale(s,s); c.rotate(rot); c.drawCircle(0,0,34,stroke(INK,6)); c.drawCircle(0,0,34,fill('4a4668')); [c.drawPath(poly([(math.cos(a)*31,math.sin(a)*31),(math.cos(a)*35,math.sin(a)*35)],False),stroke(INK,1.8)) for a in np.arange(0,6.28,math.pi/12)]; c.drawCircle(0,0,22,stroke(INK,3)); c.drawCircle(0,0,22,fill('e6ebfa')); c.drawCircle(0,0,18,stroke('8f99c0',1.6))
+    for i in range(5): a=i*2*math.pi/5; c.drawCircle(math.cos(a)*11,math.sin(a)*11,2.6,fill(INK)); c.drawCircle(math.cos(a)*11,math.sin(a)*11,1.6,fill('ffc23d'))
+    c.drawCircle(0,0,5,stroke(INK,2)); c.drawCircle(0,0,5,fill('ee6f8f')); c.restore()
+def wrenchp(s=1.,rot=0):
+    def f(c,a=None,h=None,ang=0): c.save(); c.scale(s,s); c.rotate(rot); [ (c.drawPath(poly(p,False),stroke(INK,6)),c.drawPath(poly(p,False),stroke('c9d2e4',3.2))) for p in([(-15,0),(15,0)],[(0,-15),(0,15)])]; [ (c.drawCircle(x,y,3.4,fill(INK)),c.drawCircle(x,y,2.1,fill('8f99c0'))) for x,y in((-15,0),(15,0),(0,-15),(0,15))]; c.restore()
+    return f
+def walnut(c,s=1.,crack=0.):
+    c.save(); c.scale(s,s)
+    for g in(-1,1):
+        c.save(); c.translate(g*3*crack,0); c.rotate(g*14*crack); c.clipRect(sk.Rect.MakeLTRB(-20 if g<0 else 0,-20,0 if g<0 else 20,20)); p=spline([(-7,0),(-5.6,-5),(0,-7.6),(5.6,-5),(7,0),(5,5),(0,6.6),(-5,5)],True,.17); c.drawPath(p,stroke(INK,2.4)); c.drawPath(p,fill('c98a4a')); [c.drawPath(spline(q_,False),stroke('8a5530',1.1)) for q_ in([(-5,-2),(-3,0),(-4.4,3)],[(5,-2),(3,0),(4.4,3)],[(-2,-6),(-1.4,-2),(-2.4,2),(-1.4,5)],[(2,-6),(1.4,-2),(2.4,2),(1.4,5)])]; c.restore()
+    if crack<.05: c.drawPath(poly([(0,-7.4),(0,6.4)],False),stroke(INK,1.2))
+    c.restore()
+def stopw(s=1.,hand=lambda t:0.,rot=0):
+    """stopwatch, no digits"""
+    def f(c,a=None,h=None,ang=0,t=0):
+        c.save(); c.scale(s,s); c.rotate(rot); R(c,-2.4,-15.6,4.8,5,1.2,'c9d2e4',1.6); c.save(); c.rotate(38); R(c,-1.7,-14,3.4,4,1,'c9d2e4',1.4); c.restore(); c.drawCircle(0,0,11,stroke(INK,3.4)); c.drawCircle(0,0,11,fill('ff5d5d')); c.drawCircle(0,0,8.4,fill('ffffff')); c.drawCircle(0,0,8.4,stroke(INK,1.1)); [c.drawPath(poly([(math.sin(k)*6.6,-math.cos(k)*6.6),(math.sin(k)*8,-math.cos(k)*8)],False),stroke(INK,1.2 if i%3==0 else .7)) for i,k in enumerate(np.arange(0,6.2,math.pi/6))]
+        g=hand(t); 
+        if g>0: W_=sk.Path(); W_.moveTo(0,0); W_.arcTo(sk.Rect.MakeLTRB(-6.2,-6.2,6.2,6.2),-90,min(359,g),False); W_.close(); c.drawPath(W_,fill('ffc23d',.75))
+        k=math.radians(g); c.drawPath(poly([(0,0),(math.sin(k)*7,-math.cos(k)*7)],False),stroke('e8344a',1.6)); c.drawCircle(0,0,1.3,fill(INK)); c.restore()
+    return f
+def sofa(c,s=1.,col='ee6f8f'):
+    """three seater from the front, origin = bottom centre (cm), 190 wide"""
+    c.save(); c.scale(s,s); [R(c,x-4,-9,8,9,1.5,'8a5530',2) for x in(-78,78)]; R(c,-88,-82,176,60,16,mix(col,INK,.10),2.6)
+    for x in(-52,0,52): R(c,x-26,-78,52,44,10,col,2)
+    for x in(-52,0,52): R(c,x-26,-40,52,18,7,mix(col,'ffffff',.18),2)
+    R(c,-92,-24,184,16,6,mix(col,INK,.16),2.6)
+    for g in(-1,1): R(c,g*92-13,-58,26,50,12,mix(col,'ffffff',.08),2.6)
+    for x,cc in((-58,'ffd23f'),(56,'4fb8d8')): c.save(); c.translate(x,-52); c.rotate(12 if x<0 else -14); R(c,-13,-13,26,26,5,cc,2); c.restore()
+    c.restore()
+def groundbag(c,s=1.,mud=0.,rot=0.):
+    """the blue school bag, origin = bottom centre (cm)"""
+    c.save(); c.scale(s,s); c.rotate(rot); hd=spline([(-6,-42),(-5,-49),(5,-49),(6,-42)],False); c.drawPath(hd,stroke(INK,5)); c.drawPath(hd,stroke('2f4fa8',2.4)); b=spline([(-13,-40),(0,-43),(13,-40),(18,-30),(18.6,-6),(15,0),(-15,0),(-18.6,-6),(-18,-30)],True,.13); c.drawPath(b,stroke(INK,3.4)); c.drawPath(b,fill('4f7fe0')); c.save(); c.clipPath(b,sk.ClipOp.kIntersect,True); q2=sk.Path(b); q2.offset(-4,-3); c.drawPath(b,fill('3a62c0')); c.drawPath(q2,fill('4f7fe0'))
+    if mud>0:
+        q=random.Random(3); [c.drawCircle(q.uniform(-18,18),q.uniform(-24*min(1,mud)-6,2),q.uniform(2.4,7)*min(1,mud*1.4),fill('6a4430' if i%3 else '8a5c40')) for i in range(16)]
+    c.restore(); k=spline([(-12,-22),(12,-22),(12.6,-5),(-12.6,-5)],True,.08); c.drawPath(k,fill('6f9af0',1 if mud<.4 else .55)); c.drawPath(k,stroke(INK,1.6)); c.drawPath(poly([(-14,-30),(14,-30)],False),stroke(INK,1.5)); c.drawCircle(0,-12,3,fill('ffc23d')); c.drawCircle(0,-12,3,stroke(INK,1.2)); c.restore()
+def glueb(s=1.):
+    def f(c,a=None,h=None,ang=0): c.save(); c.scale(s,s); R(c,-4.6,-12,9.2,16,2.4,'fff3da',1.8); R(c,-4.6,-7,9.2,6,.6,'f08a3c',.8); p=poly([(-2.6,-12),(2.6,-12),(1,-19),(-1,-19)]); c.drawPath(p,stroke(INK,2)); c.drawPath(p,fill('f08a3c')); c.restore()
+    return f
+def camphone(c,s=1.,t=0.,face=None):
+    """phone back toward us: rec dot, lens; no words"""
+    R(c,-6.4*s,-15*s,12.8*s,27*s,2.6*s,'2b2440',1.7*s); R(c,-5.6*s,-14*s,6.6*s,8*s,1.8*s,'46406a',.8*s)
+    for x,y,r_ in((-3.8,-12,1.5),(-.8,-10,1.5),(-3.8,-8.2,1.1)): c.drawCircle(x*s,y*s,r_*s,fill('8fd0ff')); c.drawCircle(x*s,y*s,r_*.6*s,fill('1c1838')); c.drawCircle((x-.4)*s,(y-.5)*s,.35*s,fill('ffffff'))
+    c.drawCircle(3.8*s,-11.6*s,1.1*s,fill('ff3048',.55+.45*math.sin(t*8)))
+JK=('j1','j2','j3','j4')
+def kira(s,at,**k): d=dict(emo='angry',smear=1); d.update(k); return s.actor('kira',at,**d)
+def ty(s,at,**k): d=dict(emo='worried',gl=1,pack=1); d.update(k); return s.actor('tum',at,**d)
+def idle(a,i,D): a.wob(i*.23,D+1,'hpitch',3,1.1+.17*i); a.wob(i*.31,D+1,'sway',1.0,.8+.1*i); return a
+def pin(y,ky,h='R',off=(0,1,13),t=-1): """forearm of ky laid across y's collarbone"""; ky.touch(t,h,lambda tt:y.bone('neck',tt,off),.01 if t<0 else .16,'fist'); return y
+def cold(s,k,a=.30): s.prop(lambda c,t:c.drawRect(sk.Rect.MakeWH(1920,1080),fill('2a4fc0',a*smooth((t-k)/.4))),'screen')
+def wallcrack(s,X,Y,Z,k,seed=7,L=46,layer='back'):
+    """cracks in the brick wall (vertical plane), k(t) 0..1"""
+    def f(c,t):
+        g=k(t)
+        if g<=0: return
+        x,y,p=pk(s,X,Y,Z); c.save(); c.translate(x,y); c.scale(p/100,p/100); q=random.Random(seed); R0=L*.78*g
+        c.drawOval(sk.Rect.MakeLTRB(-R0*1.25,-R0*1.25,R0*1.25,R0*1.25),sk.Paint(AntiAlias=True,Shader=sk.GradientShader.MakeRadial((0,0),R0*1.25,[skc('7a2f1e',.62),skc('7a2f1e',.34),skc('7a2f1e',0)],[0,.62,1])))
+        for i in range(16):
+            a=i*2*math.pi/16+q.uniform(-.16,.16); d=R0*q.uniform(.62,.98); c.save(); c.translate(math.cos(a)*d,math.sin(a)*d); c.rotate(q.uniform(-16,16)); w_=q.uniform(8,13); R(c,-w_/2+.8,-2.4+1.2,w_,5,.7,'7a2f1e',0); R(c,-w_/2,-2.4,w_,5,.7,['ef7f45','e06a34','f29358'][i%3],.7); c.restore()
+        for i in range(13):
+            a=i*2*math.pi/13+q.uniform(-.2,.2); r0=R0*.30; r1=R0*q.uniform(1.05,1.75); n=5; P_=[(math.cos(a+q.uniform(-.13,.13))*lerp(r0,r1,u/n),math.sin(a+q.uniform(-.13,.13))*lerp(r0,r1,u/n)) for u in range(n+1)]
+            for u in range(n): c.drawPath(poly([P_[u],P_[u+1]],False),stroke('5a1f1e',2.0*(1-u/n*.75)))
+        c.restore()
+    s.prop(f,layer)
+def ledfin(s,a0=.55): s.fade(s.dur-.14,s.dur,0,a0,col='fff3dc')
+CL=Light((-.42,-.86),shade=(.90,.88,.97),rim=(1,1,1))
+def pinned(s,ky=True,h=.16,t0=-1,face='scared',kemo='angry',at=(4.72,3.22),**k):
+    """she hangs against the bricks, Kira's forearm on her collarbone, the other hand on the strap"""
+    y=ty(s,(at[0],at[1],0),yaw=4,emo=face,look=(-.6,.1),lift=h,fRp=-46,fLp=-40,R=(5,-36,6,'open',0),smear=0,**k); y.wob(-1,s.dur+1,'fRf',3,1.3); y.wob(-1,s.dur+1,'fLf',3.4,1.1,1.5)
+    kk=kira(s,(at[0]-.62,at[1]-.36,0),yaw=60,emo=kemo,look='tum',lean=7,smw=1.35,order=3) if ky else None
+    if ky:
+        kk.touch(-1,'R',lambda t:y.bone('neck',t,(13,-5,13)),.01,'fist'); kk.touch(-1,'L',lambda t:y.bone('chest',t,(-15,-2,15)),.01,'fist'); y.do(-1,dur=.01,tug=.5)
+        y.touch(-1,'L',lambda t:y.bone('neck',t,(9,-10,19)),.01,'relax')
+    return y,kk
+def crew(s,at,emo='smug',**k):
+    out=[]
+    for i,(n,p) in enumerate(zip(JK,at)):
+        if p is None: out.append(None); continue
+        d=dict(emo=emo,speaker=n.upper(),seed=i+3); d.update(k); a=s.actor(n,(p[0],p[1],0),yaw=p[2],**d); idle(a,i,s.dur); out.append(a)
+    return out
+def fallp(s,fn,A,v,t0,g=9.8,spin=0.,z0=.02,layer='mid',b=.25,sc=1.):
+    """ballistic prop: starts at A (m) at t0 with velocity v (m/s), one small bounce, then stays"""
+    tl=(v[2]+math.sqrt(v[2]**2+2*g*(A[2]-z0)))/g
+    def f(c,t):
+        u=t-t0
+        if u<0: return
+        w=min(u,tl); X=A[0]+v[0]*w; Y=A[1]+v[1]*w; Z=A[2]+v[2]*w-.5*g*w*w; r=spin*w
+        if u>tl:
+            q=u-tl; vz=b*abs(v[2]-g*tl); T2=2*vz/g; w2=min(q,T2); X+=v[0]*.4*w2; Y+=v[1]*.4*w2; Z=z0+max(0,vz*w2-.5*g*w2*w2); r+=spin*.25*w2
+        x,yy,p=pk(s,X,Y,Z); c.save(); c.translate(x,yy); c.rotate(r); c.scale(p/100*sc,p/100*sc); fn(c,t); c.restore()
+    s.prop(f,layer); return t0+tl
+def leaves(s,n=7,seed=2,v=.9):
+    q=random.Random(seed); D_=[(q.uniform(-6,6),q.uniform(.4,2.2),q.uniform(0,2.6),q.uniform(.7,1.4),q.choice(['f0952c','e0503a','ffc23d'])) for _ in range(n)]
+    def f(c,t):
+        for X,Y,Z,k,col in D_: x,y,p=pk(s,s.cx0+(X+v*k*t*1.6+6)%12-6,Y,(Z-.42*k*t)%2.6); c.save(); c.translate(x+14*math.sin(t*2.4*k+X),y); c.rotate(60*math.sin(t*2*k+X)); c.scale(p/100,p/100); leafp(c,1.,col); c.restore()
+    s.prop(f,'mid')
+MF={}
+def mayaface(c,t,r):
+    """little live portrait of Maya in a circle, origin centre"""
+    from sheet import defq
+    a=MF.setdefault('a',Actor('maya')); p=sk.Path(); p.addCircle(0,0,r); c.drawCircle(0,0,r,stroke(INK,r*.16)); c.save(); c.clipPath(p,sk.ClipOp.kIntersect,True); c.drawCircle(0,0,r,fill('ffc23d')); k=r/34; c.translate(0,r*3.55); c.scale(k,k); a.draw(c,defq(yaw=10+4*math.sin(t*2),emo='grin',hroll=5*math.sin(t*3)),Light((-.42,-.86),shade=(.93,.92,.985),rim=(1,1,1))); c.restore()
+TRK={'rack_oak':[(286,0),(294,90),(301,160),(301,330),(297,380),(292,440),(275,500),(200,540),(612,540),(600,516),(540,512),(492,495),(484,440),(478,370),(473,250),(478,120),(484,0)],'rack_wide':[(125,0),(126,170),(131,230),(131,270),(129,320),(126,370),(118,392),(52,415),(150,415),(240,416),(290,404),(288,398),(240,390),(232,370),(226,310),(224,250),(229,160),(230,0)]}
+def trunk(s,layer='mid'):
+    """the oak again, in front of whoever hides behind it"""
+    nm=s.pname; k=PW/960; p=poly([(x*k,y*k) for x,y in TRK[nm]])
+    def f(c,t): c.save(); c.clipPath(p,sk.ClipOp.kIntersect,True); c.drawImageRect(load(f'{W}/plates/{nm}.png'),sk.Rect.MakeWH(PW,PH),sk.SamplingOptions(sk.FilterMode.kLinear,sk.MipmapMode.kLinear),sk.Paint()); c.restore()
+    s.prop(f,layer)
+
+# ================================================================ Part 5
+def binf(c):
+    """steel bin, front half, origin = centre of its foot"""
+    p=poly([(-21,-60),(21,-60),(17,0),(-17,0)]); c.drawPath(p,stroke(INK,3.2)); c.drawPath(p,fill('59638f')); c.save(); c.clipPath(p,sk.ClipOp.kIntersect,True); c.drawRect(sk.Rect.MakeXYWH(-22,-60,9,60),fill('8590c0',.8)); c.drawRect(sk.Rect.MakeXYWH(10,-60,12,60),fill('3a4070',.55)); c.restore(); [c.drawPath(spline([(-19.6+k,-y),(0,-y+4),(19.6-k,-y)],False),stroke('3a4070',1.4)) for y,k in((44,1),(16,2.6))]; r=spline([(-22.5,-61),(0,-56),(22.5,-61)],False); c.drawPath(r,stroke(INK,7)); c.drawPath(r,stroke('c3cbda',3.6))
+def binb(c): e=sk.Rect.MakeLTRB(-22,-66,22,-56); c.drawOval(e,stroke(INK,3.2)); c.drawOval(e,fill('2b2f55'))
+def at3(s,X,Y,Z,fn,layer='mid',t0=None,t1=None,sc=1.):
+    """prop fn(c,t) in cm at a world point (numbers or functions of t)"""
+    v=lambda a,t:a(t) if callable(a) else a
+    def f(c,t): x,y,p=pk(s,v(X,t),v(Y,t),v(Z,t)); c.save(); c.translate(x,y); c.scale(p/100*sc,p/100*sc); fn(c,t); c.restore()
+    s.prop(f,layer,t0,t1)
+def dent5(c,k=1.,a=1.):
+    """five finger dents in painted steel (cm)"""
+    for x,y,rx,ry,r in((-7.6,-1,1.5,2.7,-18),(-3.2,-5.4,1.5,3.1,-6),(1.2,-6.2,1.5,3.2,2),(5.4,-4.6,1.45,3.0,10),(9.4,3.4,1.9,2.5,42)):
+        c.save(); c.translate(x,y); c.rotate(r); c.scale(k,k); c.drawOval(sk.Rect.MakeLTRB(-rx*1.7,-ry*1.5,rx*1.7,ry*1.5),fill('123a72',.35*a,blur=1.1)); c.drawOval(sk.Rect.MakeLTRB(-rx,-ry,rx,ry),fill('12305e',.92*a)); c.drawOval(sk.Rect.MakeLTRB(-rx*.72,-ry*.45,rx*.72,ry*.9),fill('2a63a8',.9*a)); c.drawArc(sk.Rect.MakeLTRB(-rx*1.05,-ry*1.05,rx*1.05,ry*1.05),35,110,False,stroke('d6ecff',.55,.95*a)); c.restore()
+    for q_ in(((-7,3),(-10,9),(-9,14)),((2,-10),(4,-15),(3,-19)),((10,0),(15,-3),(18,-2))): c.drawPath(poly(q_,False),stroke('1d4a86',.55,.8*a))
+JAG=[(0,-19),(1.6,-15.6),(-1.2,-12.4),(1.9,-9.2),(-.8,-5.8),(1.4,-2.4),(-1.7,1.2),(1.3,4.6),(-1.,8.2),(1.8,11.6),(-.7,15.2),(.8,19)]
+def sketch(c):
+    """what Maya drew: the two of them, charcoal"""
+    g='4a4660'
+    for x,y,r in((-5,-3,5.2),(5.2,-2.2,5.2)): c.drawCircle(x,y,r,stroke(g,.95)); c.drawCircle(x+.3,y+.2,r*1.02,stroke(g,.4,.7))
+    c.drawPath(spline([(-9.8,-5),(-7.4,-9.2),(-2,-8.6),(-.2,-4.6)],False),stroke(g,2.2)); c.drawPath(spline([(-9.4,-6),(-13,-3),(-12,3)],False),stroke(g,2.0)); c.drawPath(spline([(.2,-3),(2.4,-8.2),(8.6,-8),(10.8,-1),(10.2,3)],False),stroke(g,2.4))
+    [c.drawCircle(x,y,.75,fill(g)) for x,y in((-6.8,-3.2),(-3.4,-3),(3.6,-2.4),(7,-2.2))]; [c.drawPath(spline([(x-1.6,y),(x,y+1.4),(x+1.6,y)],False),stroke(g,.8)) for x,y in((-5,-.6),(5.2,.2))]
+    c.drawPath(spline([(-11,15.5),(-8.4,5.6),(-5,3.4),(-1.4,5.6),(0,9),(1.6,5.8),(5.2,4),(8.6,6),(11,15.5)],False),stroke(g,1.3)); [c.drawPath(poly([(-10+i*1.4,14.6),(-8.6+i*1.4,9.6)],False),stroke(g,.5,.7)) for i in range(5)]; [c.drawPath(poly([(5+i*1.3,14.6),(6.2+i*1.3,10)],False),stroke(g,.5,.7)) for i in range(4)]; c.drawOval(sk.Rect.MakeLTRB(-12.4,12.4,-7,16.4),fill(g,.22,blur=1.2)); c.drawOval(sk.Rect.MakeLTRB(6,12,12,16),fill(g,.20,blur=1.2))
+def draw_(c,half=0,s=1.):
+    """the drawing: 0 whole, -1 left half, +1 right half; 28 x 38 cm"""
+    c.save(); c.scale(s,s)
+    P=[(-14,-19),(14,-19),(14,19),(-14,19)] if not half else ([(half*14,-19)]+JAG+[(half*14,19)])
+    p=poly(P); c.drawPath(p,stroke(INK,2.4)); c.drawPath(p,fill('fffdf4')); c.save(); c.clipPath(p,sk.ClipOp.kIntersect,True); sketch(c); c.restore()
+    if half: c.drawPath(poly([(x+half*.7,y) for x,y in JAG],False),stroke('e3ddc8',1.3))
+    c.restore()
+def tubep(c,col='e2574c',s=1.,rot=0,open_=1):
+    c.save(); c.rotate(rot); c.scale(s,s); p=poly([(-9,-3.4),(6,-2.8),(6,2.8),(-9,3.4)]); c.drawPath(p,stroke(INK,2.4)); c.drawPath(p,fill('eef2fb')); q=poly([(-5,-3.2),(2.6,-2.9),(2.6,2.9),(-5,3.2)]); c.drawPath(q,fill(col)); c.drawPath(poly([(-9,-3.6),(-9,3.6)],False),stroke(INK,1.6)); R(c,6,-1.7,3.2,3.4,.6,'fff8ea' if open_ else col,1.4); c.drawPath(poly([(-6,-1.8),(4,-1.4)],False),stroke('ffffff',.9,.8)); c.restore()
+TUB=[(-2.02,1.22,'e2574c',20),(-1.70,.98,'4f86d8',-35),(-1.12,1.05,'f2b33d',8),(-.52,1.22,'3fa9a0',150),(-.28,.92,'9a6fd0',70),(-1.42,.72,'7fb04a',-12),(-3.05,1.10,'ee8fb0',110),(.10,1.35,'f08a3c',-60)]
+def tubes(s,layer='back'):
+    for i,(x,y,c_,r) in enumerate(TUB):
+        def f(c,t,c_=c_,r=r,i=i):
+            c.save(); c.scale(1,.62); q=spline([(9+math.cos(a)*(5+2*math.sin(a*3+i))+4,math.sin(a)*(3.6+math.sin(a*2+i))) for a in np.linspace(0,6.28,10,endpoint=False)],True,.17); c.rotate(r); c.drawPath(q,fill(c_)); c.drawCircle(11,-1,1.3,fill('ffffff',.6)); c.restore(); tubep(c,c_,1.05,r*.8)
+        at3(s,x,y,.02,f,layer)
+def scraps(s,layer='back',pts=((-2.0,.62,-14,0),(-.85,.86,24,0))):
+    for x,y,r,_ in pts: decal(s,x,y,lambda c,t:draw_(c,0,.95),rot=r,layer=layer)
+def portf(c,s=1.,rot=0):
+    """art portfolio, black with colour tabs"""
+    c.save(); c.scale(s,s); c.rotate(rot); R(c,-20,-28,40,28,1.6,'2f3560',2.4); R(c,-17,-25,34,22,1,'3d4580',.8); [R(c,-14+i*7,-30.6,5,3.4,.6,q,1.) for i,q in enumerate(('e2574c','f2b33d','3fa9a0','ee8fb0'))]; h=spline([(-5,-28),(-4,-32),(4,-32),(5,-28)],False); c.drawPath(h,stroke(INK,3.4)); c.drawPath(h,stroke('c98a4a',1.6)); sp=poly([(13*math.sin(i*math.pi/5)*(.28 if i%2 else .62),-14-13*math.cos(i*math.pi/5)*(.28 if i%2 else .62)) for i in range(10)]); c.drawPath(sp,fill('ffd23f')); c.restore()
+def teac(c,s=1.,lv=1.,sl=0.):
+    """iced tea in a clear cup, origin = bottom centre"""
+    c.save(); c.scale(s,s); st_=limb([(1.5,-4),(4.4,-24)],[.9,.9]); p=poly([(-6,-17),(6,-17),(4.6,0),(-4.6,0)]); c.drawPath(p,stroke(INK,2.4)); c.drawPath(p,fill('eaf6ff')); c.save(); c.clipPath(p,sk.ClipOp.kIntersect,True); y=-14*lv; c.drawPath(poly([(-7,y+sl),(7,y-sl),(7,1),(-7,1)]),fill('e08a2c')); c.drawPath(poly([(-7,y+sl),(7,y-sl),(7,y+2.2-sl),(-7,y+2.2+sl)]),fill('f7b552')); [(c.save(),c.translate(x,yy+sl*.4),c.rotate(r),R(c,-1.7,-1.7,3.4,3.4,.7,'fff2dc',.8),c.restore()) for x,yy,r in((-2.6,-11,12),(1.6,-12,-20),(-.4,-7.6,34))]; c.drawRect(sk.Rect.MakeXYWH(-4.6,-17,1.5,17),fill('ffffff',.55)); c.restore(); c.drawPath(st_,stroke(INK,1.8)); c.drawPath(st_,fill('e2574c')); d=spline([(-6.6,-17),(-5,-19.4),(5,-19.4),(6.6,-17)],True,.1); c.drawPath(d,stroke(INK,2.)); c.drawPath(d,fill('ffffff',.92)); le=sk.Path(); le.addCircle(-5.4,-18,2.9); c.drawPath(le,stroke(INK,1.6)); c.drawPath(le,fill('ffe05a')); c.restore()
+def teaprop(s=1.,lv=1.): return lambda c,a=None,h=None,ang=0:(c.translate(0,5),teac(c,s*1.35,lv))
+def ripple(s,X,Y,t0,n=6,R0=.75,per=.16,layer='back',dur=.9):
+    """rings running over the puddle"""
+    def f(c,t):
+        for i in range(n):
+            u=(t-t0-i*per)/dur
+            if 0<u<1: 
+                pts=[s.project(X+R0*u*math.cos(a),Y+R0*.52*u*math.sin(a),.02) for a in np.linspace(0,6.283,28,endpoint=False)]; c.drawPath(spline(pts),stroke('ffffff',7*(1-u)+1,.9*(1-u))); c.drawPath(spline(pts),stroke('4f8fd0',3*(1-u)+.5,.6*(1-u)))
+    s.prop(f,layer)
+def frec(s,t0=0,dot=1):
+    """viewfinder: thin corners and a red light (no words)"""
+    def f(c,t):
+        for x,y,a,b in((90,80,1,1),(1830,80,-1,1),(90,1000,1,-1),(1830,1000,-1,-1)): c.drawPath(poly([(x,y+70*b),(x,y),(x+90*a,y)],False),stroke('ffffff',9,.95))
+        if dot and int(t*2)%2==0: c.drawCircle(1750,150,20,fill('ff3048'))
+    s.prop(f,'screen',t0)
+def phframe(s,t0=None,t1=None,col='2b2440',icons=1,like=lambda t:0):
+    """the whole picture is a clip on a phone held sideways"""
+    def f(c,t):
+        p=sk.Path(); p.addRect(sk.Rect.MakeWH(1920,1080)); q=sk.RRect.MakeRectXY(sk.Rect.MakeLTRB(150,70,1770,1010),46,46); p.addRRect(q); p.setFillType(sk.PathFillType.kEvenOdd); c.drawPath(p,fill('3f4a86')); b=sk.Path(); b.addRRect(sk.RRect.MakeRectXY(sk.Rect.MakeLTRB(118,38,1802,1042),70,70)); b.addRRect(q); b.setFillType(sk.PathFillType.kEvenOdd); c.drawPath(b,fill(col)); c.drawRRect(q,stroke(INK,8)); c.drawCircle(135,540,9,fill('8fd0ff'))
+        if icons:
+            u=clamp(t/max(.1,s.dur)); c.drawPath(poly([(230,948),(1690,948)],False),stroke('ffffff',10,.45)); c.drawPath(poly([(230,948),(230+1460*u,948)],False),stroke('ff4a5a',10)); c.drawCircle(230+1460*u,948,17,fill('ffffff'))
+        for i in range(int(like(t))): 
+            u=(t*.8+i*.137)%1; x=1650+40*math.sin(i*2.1+t*3); y=900-560*u; c.save(); c.translate(x,y); k=2.4*(1-.5*u); c.scale(k,k); c.drawCircle(0,0,13,fill('ffd23f',1-u)); c.drawPath(spline([(-6,-3),(-4,-6),(-2,-3)],False),stroke(INK,2,1-u)); c.drawPath(spline([(2,-3),(4,-6),(6,-3)],False),stroke(INK,2,1-u)); c.drawPath(spline([(-6,2),(0,9),(6,2)],True,.2),fill(INK,1-u)); c.restore()
+    s.prop(f,'screen',t0,t1)
+def tb(s,xf=None,where='back',t0=None,t1=None): layer(s,'tb',xf or (lambda t:(0,0,0,-1.2,2.3,0)),where,t0,t1)
+def tt(s,where='back',t0=None,t1=None): layer(s,'tt',None,where,t0,t1)
+def kiraf(s,at,**k): d=dict(emo='angry',smear=0,gl=1,gly=34); d.update(k); return s.actor('kira',at,**d)
+SGL=dict(dn=0.,mid=-13.,up=34.)
+def rip(s,t0,d=.35,col='fffdf4',y0=.0):
+    """the picture itself is torn, top to bottom"""
+    q=random.Random(5); J=[(q.uniform(-46,46),i*1160/22-40) for i in range(23)]
+    def f(c,t):
+        u=(t-t0)/d
+        if u<=0: return
+        k=min(1,u); n=max(2,int(len(J)*k)); w=170*k*max(0,u-.0)
+        L_=[(960+x-w*(1-i/len(J)*.7),y) for i,(x,y) in enumerate(J[:n])]; R_=[(960+x+14+w*(1-i/len(J)*.7),y) for i,(x,y) in enumerate(J[:n])]; e=(960+J[n-1][0],J[n-1][1]+30)
+        p=poly(L_+[e]+R_[::-1]); c.drawPath(p,fill('1b1240')); c.drawPath(poly(L_+[e],False),stroke(col,24)); c.drawPath(poly(R_+[e],False),stroke(col,24)); c.drawPath(poly([(x+14,y) for x,y in L_]+[e],False),stroke(INK,4)); c.drawPath(poly([(x-14,y) for x,y in R_]+[e],False),stroke(INK,4))
+    s.prop(f,'screen')
+def hush(s,t0,a=.55,cx=.5,cy=.42,r=620):
+    """the room goes dark around one face"""
+    s.prop(lambda c,t:c.drawRect(sk.Rect.MakeWH(1920,1080),sk.Paint(Shader=sk.GradientShader.MakeRadial((1920*cx,1080*cy),r*1.9,[skc('1b1240',0),skc('1b1240',0),skc('1b1240',a*smooth((t-t0)/.6))],[0,.42,1]))),'screen')
+def sknl(a,b,w=(9,8),col='3d4a86',o=3.): 
+    def f(c): g=limb([a,b],list(w)); c.drawPath(g,stroke(INK,2*o)); c.drawPath(g,fill(col))
+    return f
+WD=dict(exit=(-4.7,2.4,0),maya=(-1.50,1.52,0),chloe=(-2.45,1.02,0),sienna=(-.80,1.62,0),bree=(.25,.85,0))
+def leaf2(s,ang,closed='wing_l',X=-4.7,layer_='back',inw=1,Y=2.47):
+    """both exit doors; ang(t) >0 = pushed into the room"""
+    swing(s,closed,(X-.99,Y),(X-.005,Y),2.22,lambda t:-inw*ang(t),layer_,'7a2f2c'); swing(s,closed,(X+.99,Y),(X+.005,Y),2.22,lambda t:inw*ang(t),layer_,'7a2f2c')
+def steel(s):
+    def f(c,t):
+        c.drawRect(sk.Rect.MakeLTRB(-900,-600,2900,1700),sk.Paint(Shader=sk.GradientShader.MakeLinear([(0,0),(1920,1080)],[skc('4d93dc'),skc('2f6db8')]))); 
+        for x in(300,1960): c.drawRect(sk.Rect.MakeXYWH(x,-500,26,2200),fill('1d4a86')); c.drawRect(sk.Rect.MakeXYWH(x+26,-500,8,2200),fill('8cc0f2',.8))
+        for i in range(4): R(c,700,-90+i*62,860,26,13,'1d4a86',0); c.drawRect(sk.Rect.MakeXYWH(715,-67+i*62,830,5),fill('8cc0f2',.7))
+        c.drawRect(sk.Rect.MakeLTRB(-900,-600,2900,1700),sk.Paint(BlendMode=sk.BlendMode.kPlus,Shader=sk.GradientShader.MakeRadial((620,300),900,[skc('ffffff',.20),skc('ffffff',0)])))
+    s.color_bg('3f84cc','3f84cc'); s.prop(f,'back')
+def hphone(s,scrfn,x=1020,y=600,sc=25,ang=-6,rise=.0,who=None):
+    """your phone in your hand, big; scrfn(c,t,w,h) draws the screen"""
+    def f(c,t):
+        u=back(clamp((t-rise+.05)/.28),1.2) if rise is not None else 1; c.save(); c.translate(x,y+(1-u)*900+6*math.sin(t*1.7)); c.rotate(ang+1.2*math.sin(t*1.3)); bighand(c,CL,60,430,sc,-88,'open',side='R',sleeve='a9b0c4',cuff='ffffff',who='tum')
+        R(c,-215,-400,430,800,58,'2b2f63',9); r=sk.RRect.MakeRectXY(sk.Rect.MakeLTRB(-190,-372,190,372),38,38); c.save(); c.clipRRect(r,True); scrfn(c,t); c.restore(); c.drawRRect(r,stroke(INK,5)); c.drawCircle(0,-386,6,fill('8fd0ff'))
+        for j,yj in enumerate((40,140,238)): g_=limb([(236,yj+16),(190,yj),(126,yj+4)],[33,33,29]); c.drawPath(g_,stroke(INK,15)); c.drawPath(g_,fill('ffffff'))
+        c.restore()
+    s.prop(f,'screen')
+def vmscr(c,t,v,ring=1.):
+    """calling Maya; v = 0 ringing .. 1 straight to the tape"""
+    c.drawRect(sk.Rect.MakeLTRB(-200,-380,200,380),fill(mix('4f86d8','5b4a8a',v)))
+    for i in range(3): u=((t*1.1+i/3)%1); c.drawCircle(0,-120,95+110*u,stroke('ffffff',9*(1-u),.7*(1-u)*(1-v)))
+    c.save(); c.translate(0,-120-90*v); c.scale(1-.35*v,1-.35*v); mayaface(c,0,96); c.drawCircle(0,0,97,fill('2a2450',.35*v)); c.restore()
+    if v>0: c.save(); c.translate(0,75); u=back(v,1.7); c.scale(u,u); [ (c.drawCircle(g*62,0,44,stroke('ffffff',17)),c.drawPath(poly([(g*62,0),(g*62+30*math.cos(t*4),30*math.sin(t*4))],False),stroke('ffffff',7,.6))) for g in(-1,1)]; c.drawPath(poly([(-62,46),(62,46)],False),stroke('ffffff',17)); c.restore()
+def floorsit(a,t=-9,**k):
+    d=dict(seat=.10,fwd=26,fside=8,fpit=30,lean=2,flift=2,sitting=1); d.update(k); a.do(t,dur=.01,**d); return a
+def mayaf(s,pin=1,emo='cry',at=None,yaw=16,**k):
+    """Maya on the floor against the lockers"""
+    m=s.actor('maya',at or WD['maya'],yaw=yaw,sit=.10,sitting=1,emo=emo,order=2,**k); floorsit(m)
+    if pin: m.do(-5,dur=.01,R=(-8,-26,-15,'fist',0),L=(-8,-26,-15,'fist',0),lean=8)
+    return m
+def sienp(s,m,at=None,**k):
+    """Sienna crouched beside Maya, both hands behind Maya's back"""
+    d=dict(emo='smug',look='maya',yaw=-58); d.update(k); n=s.actor('sienna',at or WD['sienna'],sit=.36,sitting=1,order=1,**d); n.do(-9,dur=.01,seat=.36,fwd=-10,lean=20,flift=0,fpit=-40,fside=9,hyaw=24); n.touch(-5,'R',lambda t:m.bone('chest',t,(12,-24,-4)),.01,'fist'); n.touch(-5,'L',lambda t:m.bone('chest',t,(15,-12,-5)),.01,'fist'); return n
+def cart(s,ch,u,off=(0,-15,30),sp=1.,rotk=1.):
+    """a drawing between Chloe's hands; u(t) 0 whole .. 1 torn"""
+    P0=lambda t:bpx(ch,'chest',off)(max(t,.0))
+    for h,g in(('R',-1),('L',1)): ch.touch(-5,h,lambda t,g=g:ch.bone('chest',t,(off[0]+g*(12.5+9*u(t)*sp),off[1]+7-6*u(t),off[2]+2)),.01,'pinch')
+    def f(c,t):
+        x,y,p=P0(t); k=p/100*ch.look.h; v=u(t); c.save(); c.translate(x,y); c.scale(k,k)
+        if v<=.01: draw_(c,0,.92)
+        else:
+            for g in(-1,1): c.save(); c.translate(g*9*v*sp,-3*v); c.rotate(g*24*v*rotk); draw_(c,g,.92); c.restore()
+        c.restore()
+    s.prop(f,'mid'); return P0
+CHH=Look(**{**LOOKS['chloe'].__dict__,'outfit':'hoodie','top':'d92b4b','inner':'ffffff','sleeve':None})
+TRK['court_r']=[((1336+.576*x)/2.4,(259+.576*y)/2.4) for x,y in((285,240),(300,400),(318,700),(328,1030),(300,1118),(395,1135),(497,1125),(460,1010),(450,700),(430,470),(424,260))]
+def chh(s,at,**k): return s.actor('chloe',at,cast=CHH,speaker='CHLOE',**k)
+def students(s,L,emo='happy'):
+    out=[]
+    for i,(X,Y,yw,sd) in enumerate(L): k=s.actor('viewer',(X,Y,0),cast=crowd_look(sd),yaw=yw,emo=emo,speaker=f'ST{i}',pose=('rest','pockets','clasp','hips')[i%4]); idle(k,i,s.dur); out.append(k)
+    return out
+def kphone(c,t,face=None,s=1.):
+    """phone seen from the front, live picture"""
+    c.save(); c.scale(s,s); R(c,-6,-11,12,22,2.2,'2b2440',2.); R(c,-5,-9.6,10,19,1.4,'bfe4ff',.8); 
+    if face: face(c,t)
+    c.restore()
+def dangle(s,k,c_,h=.34,t=-1,at=None):
+    """Kira's right fist in the front of Chloe's hoodie, feet off the grass"""
+    k.touch(t,'R',lambda tt:c_.bone('neck',tt,(0,-8,14)),.01 if t<0 else .15,'fist')
+def bench3(s,emo='worried',chl_=True):
+    """the three of them on the front bench of the concrete table"""
+    c_=chh(s,(-1.25,1.55,0),yaw=0,sit=.46,sitting=1,emo=emo,order=3) if chl_ else None; n=s.actor('sienna',(-2.0,1.58,0),yaw=8,sit=.46,sitting=1,emo=emo,order=2); r=bree(s,(-.52,1.58,0),yaw=-8,sit=.46,sitting=1,emo=emo,order=2); return c_,n,r
+KX,CXX=(1.52,1.35,0),(2.36,1.45,0)
+def hoist(s,pose='mid',emo='scared',look=(.7,0),lift=.26,korder=5,**k):
+    """Kira holding Chloe up by the hoodie on the lawn, the standard tableau"""
+    c_=chh(s,CXX,yaw=k.pop('cyaw',10),emo=emo,look=look,order=3,lift=lift,pose=pose,mopen=0); c_.do(-1,dur=.01,fRp=-20,fLp=-16); kk=kiraf(s,KX,yaw=52,hyaw=-18,look='chloe',order=korder,**k); kk.touch(-1,'R',lambda t:c_.bone('neck',t,(0,-9,14)),.01,'fist'); [c_.wob(-1,s.dur+1,q_,20,2.1,ph) for q_,ph in(('fRf',0),('fLf',3.1))]; return kk,c_
+def heap(s,emo='hurt'):
+    """Sienna and Bree where the table left them"""
+    n=s.actor('sienna',(-1.75,1.5,0),yaw=30,sit=.10,sitting=1,emo=emo,look=(.6,.3),order=1); r=bree(s,(-.75,1.7,0),yaw=30,sit=.10,sitting=1,emo=emo,look=(.6,.3),order=1); [(floorsit(a),a.do(-1,dur=.01,R=(20,-32,4,'open',0),L=(20,-32,4,'open',0))) for a in(n,r)]; return n,r
+def crackg(s,X,Y,k,seed=4,L=60): decal(s,X,Y,lambda c,t:crackd(c,clamp((t-k)/.12),seed,L,9,1.3) if t>k else None,layer='back')
+TX,KX6=(3.40,.25,0),(2.42,.25,0)
+KF=Look(**{**LOOKS['kira'].__dict__,'arm':27})
+def tq6(s,at=TX,**k): d=dict(yaw=-50,hyaw=16,emo='bored',look=(-.5,.05),order=5,gl=1,pack=0); d.update(k); return s.actor('tum',at,**d)
+def kq6(s,at=KX6,fl=.35,**k): d=dict(yaw=54,hyaw=-18,emo='angry',look=(.6,0),order=4,gl=1,gly=34,smear=0,flush=fl); d.update(k); a=s.actor('kira',at,cast=KF,speaker='KIRA',**d); a.do(-1,dur=.01,R=(14,-6,24,'fist',0),L=(20,-2,22,'fist',0),fRf=-10,fLf=12,fLu=8); return a
+def bag6(s,X=4.75,Y=.75): at3(s,X,Y,0,lambda c,t:groundbag(c,1.12),'mid'); crackg(s,X,Y,-1,4,60)
+def near(a,off): return lambda t:a.bone('head',t,off)
+def past(y,dx=1.,dy=0.,sg=1):
+    """a point on the far side of where her head was"""
+    return lambda t:(lambda n,h,p:('px',h[1]+p*dx,h[2]+p*dy,60))(None,y.bone('head',-.9,(0,0,0)),abs(y.bone('head',-.9,(0,0,0))[2]-y.bone('pel',-.9,(0,0,0))[2])*.62)
+def punch(k,t,tgt,h='R',hold=.10,wind=.14,tw=22):
+    """wind-up, snap, recover; the fist passes tgt(t)"""
+    sg=1 if h=='R' else -1
+    x0,y0,z0=k.pos.at(t-wind-.01); k.do(t-wind,dur=wind+.03,ease='in',at=(max(x0,2.66),y0,z0)); k.do(t+hold+.02,dur=.2,at=(x0,y0,z0)); k.do(t-.035,dur=.001,armh=1 if h=='R' else 2); k.do(t-.03,dur=.06,armx=.7); k.do(t+hold,dur=.10,armx=0); k.do(t-wind,dur=wind*.9,twist=-sg*tw*.7,lean=0); k.touch(t-.03,h,tgt,.05,'fist'); k.do(t-.03,dur=.07,twist=sg*tw,lean=13); k.touch(t+hold,h,None,.12); k.do(t+hold,dur=.16,twist=0,lean=3)
+def smearl(s,a,h,t0,t1,col='ffffff',w=26):
+    """speed arc behind a fast fist"""
+    def f(c,t):
+        if not t0<=t<=t1+.10: return
+        P=[bpx(a,'wr'+h,(0,0,0))(u)[:2] for u in np.linspace(max(t0,t-.12),min(t,t1),8)]
+        if math.dist(P[0],P[-1])>120: c.drawPath(limb(P,[1+w*i/8 for i in range(8)]),fill(col,.55))
+    s.prop(f,'mid')
+def swoosh(c,x,y,t,L=260,ang=0,col='ffffff'):
+    if not 0<t<.4: return
+    u=t/.4; c.save(); c.translate(x,y); c.rotate(ang)
+    for i,dy in enumerate((-34,0,30)): c.drawPath(limb([(-L*(1-u*.6)+40*i,dy),(L*.2+L*u,dy)],[1,9*(1-u)]),fill(col,.9*(1-u)))
+    c.restore()
+def bench6(s,**k):
+    """Maya with the tea on the overturned bench (mid plate)"""
+    d=dict(yaw=-14,hyaw=16,emo='smug',look=(.7,0),order=3); d.update(k); m=s.actor('maya',(-.35,2.05,.36),**d); m.do(-1,dur=.01,R=(4,-12,32,'grip',0)); m.hold(-1,'R',teaprop(1.)); return m
+def oakchloe(s,**k):
+    d=dict(yaw=-24,emo='scared',look=(-.6,0),order=0,pose='hug',side=-5,hroll=-8); d.update(k); c_=chh(s,(5.46,4.95,0),**d); trunk(s,'mid'); return c_
+def tball(c,r=6.5,a=0.):
+    c.save(); c.rotate(a); c.drawCircle(0,0,r,stroke(INK,2.2)); c.drawCircle(0,0,r,fill('d7f03c')); p=sk.Path(); p.addCircle(0,0,r); c.clipPath(p,sk.ClipOp.kIntersect,True); [c.drawCircle(g*r*1.25,0,r*.95,stroke('ffffff',1.1)) for g in(-1,1)]; c.restore()
+def ringw(s,fn,t0,n=3,R=1500,layer='screen',w=46):
+    def f(c,t):
+        for i in range(n):
+            u=(t-t0-.13*i)/.8
+            if 0<u<1: x,y=fn(t); c.drawCircle(x,y,60+R*(1-(1-u)**2),stroke('ffffff',w*(1-u)+2,.75*(1-u)))
+    s.prop(f,layer)
+def cuffcu(s,folds,x=1000,y=600):
+    """close-up: left hand, the sleeve that is too long, and the other hand folding it back. folds = times"""
+    def f(c,t):
+        n=sum(smooth((t-k)/.28) for k in folds); x1=lerp(x+300,x+20,min(1,n/2)); c.save(); c.translate(x,y); c.rotate(-7); c.translate(-x,-y); bighand(c,CL,x+90,y,27,0,'open',side='L',sleeve='a9b0c4')
+        a=poly([(x-1100,y-215),(x1,y-172),(x1,y+172),(x-1100,y+215)]); c.drawPath(a,stroke(INK,16)); c.drawPath(a,fill('a9b0c4')); c.save(); c.clipPath(a,sk.ClipOp.kIntersect,True); c.drawPath(poly([(x-1100,y+100),(x1,y+74),(x1,y+260),(x-1100,y+260)]),fill('8790b4',.5)); [c.drawPath(poly([(x-1100,y-190+i*48),(x1,y-150+i*38)],False),stroke('8d95b5',5,.6)) for i in range(9)]; c.restore()
+        m=1+int(n>.5)+int(n>1.5)
+        for j in range(m): 
+            w=74; bx=x1-26-j*16; g=12+9*j; p=sk.Path(); p.addRRect(sk.RRect.MakeRectXY(sk.Rect.MakeLTRB(bx-w/2,y-172-g,bx+w/2,y+172+g),26,26)); c.drawPath(p,stroke(INK,14)); c.drawPath(p,fill('c6ccdd' if j%2==0 else 'b4bbd0')); [c.drawPath(poly([(bx-w/2+8,y-130+i*44),(bx+w/2-8,y-130+i*44)],False),stroke('8d95b5',4,.7)) for i in range(7)]
+        c.restore()
+        v=max([0]+[math.sin(math.pi*clamp((t-k+.10)/.5)) for k in folds]); nr=clamp((t-folds[0]+.55)/.3)*(1-smooth((t-folds[-1]-.45)/.3)); bighand(c,CL,lerp(x+900,x1+210-90*v,nr),lerp(-300,y-300-30*v,nr),22,128,'pinch',side='R',sleeve='a9b0c4')
+    s.prop(f,'screen')

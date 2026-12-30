@@ -1,0 +1,14 @@
+{"bed":-6.5,"duck":-7,"music":[
+{"name":"tension","from":0,"to":"a02:explodes-0.05","offset":14,"gain":1,"in":0.05,"out":0.05},
+{"name":"hook","from":"b01-0.1","to":"b05:the#3-0.1","offset":0,"gain":2,"in":0.05,"out":0.1},
+{"name":"caper","from":"b05:the#3-0.05","to":"b06.end+0.1","offset":0,"gain":1,"in":0.05,"out":0.2},
+{"name":"party","from":"c01-0.05","to":"c03:see-0.05","offset":0,"gain":-1,"in":0.05,"out":0.05},
+{"name":"alone","from":"c04-0.05","to":"c06.end-0.05","offset":0,"gain":2,"in":0.1,"out":0.2},
+{"name":"home","from":"d01+0.6","to":"d02-0.1","offset":18,"gain":2,"in":0.3,"out":0.2},
+{"name":"caper2","from":"d02-0.05","to":"d06.end+0.1","offset":0,"gain":0,"in":0.05,"out":0.3},
+{"name":"tension","from":"e01-0.05","to":"e03.end+0.1","offset":28,"gain":2,"in":0.05,"out":0.1},
+{"name":"caper","from":"e07-0.1","to":"f02.end+0.1","offset":12,"gain":0,"in":0.1,"out":0.2},
+{"name":"business","from":"f03-0.1","to":"f03.end-0.1","offset":0,"gain":-1,"in":0.1,"out":0.1},
+{"name":"business","from":"f04-0.1","to":"f04.end+0.1","offset":9.5,"gain":-1,"in":0.1,"out":0.15},
+{"name":"hook","from":"f05-0.1","to":"f06.end+1.4","offset":0,"gain":2,"in":0.05,"out":0.3}],
+"ambience":[{"name":"birds_day","from":0,"to":"f06.end+1.6","gain":-33}]}

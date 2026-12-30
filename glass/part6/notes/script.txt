@@ -1,0 +1,43 @@
+## A
+a01 | NARR | | Kira's face snaps tight.
+a02 | NARR | | Her first right jab explodes out so fast Maya squeezes her eyes shut—
+a03 | NARR | | SWISH! Empty air.
+a04 | NARR | | Your head is tilted two inches to the left.
+## B
+b01 | NARR | | Kira fires a left hook— you lean back.
+b02 | NARR | | A spinning backfist— you duck under.
+b03 | NARR | | A brutal high roundhouse kick that whistles half an inch past your ear—
+b04 | NARR | | and your sneakers haven't left the single square of concrete you started on!
+b05 | NARR | | Right in the middle of the flurry, the only thing bothering you is that one sleeve of your gray cardigan slipped over your wrist;
+b06 | NARR | | between dodging a jab and slipping a hook, you casually fold the cuff back twice so it matches the other side.
+## C
+c01 | MATES | | KIRA, STOP PLAYING WITH HER, PUT HER DOWN!
+c02 | NARR | | her teammates yell—
+c03 | NARR | | until they step around and see Kira's face from the front.
+c04 | NARR | | Crimson red.
+c05 | NARR | | Sweat pouring down her temples.
+c06 | NARR | | Gasping for air while you haven't even broken a sweat.
+## D
+d01 | NARR | | You actually turn your back to her... and slide both hands into your cardigan pockets.
+d02 | NARR | | Chloe screams from behind the oak tree,
+d03 | CHLOE | | WATCH OUT!
+d04 | NARR | | Maya yells back,
+d05 | MAYA | | Relax, she knows what she's doing!
+d06 | NARR | | Chloe snaps,
+d07 | CHLOE | | I WASN'T TALKING TO HER, I WAS TALKING TO KIRA!
+## E
+e01 | NARR | | TOO LATE!
+e02 | NARR | | Kira takes a three-step running start
+e03 | NARR | | and drives a full-force, bone-rattling kick straight into the middle of your spine!
+e04 | NARR | | BOOM!
+e05 | NARR | | A hollow shockwave echoes off the cafeteria windows.
+e06 | NARR | | A stray tennis ball by the bleachers rolls three inches from the vibration—
+e07 | NARR | | and you haven't moved half a millimeter.
+e08 | NARR | | Behind you, Kira drops to one knee, clutching her shin and biting back a scream like she just kicked a concrete wall!
+## F
+f01 | NARR | | You glance back over your shoulder.
+f02 | TUM | | Oh... did you start already?
+f03 | NARR | | Across the yard, Noah turns to the P.E. coach and deadpans,
+f04 | NOAH | | Coach... remember when they picked me in a walking boot instead of her?
+f05 | NARR | | The other four girls from St. Jude's exchange one panicked look
+f06 | NARR | | and charge at the exact same second!

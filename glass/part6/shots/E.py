@@ -1,0 +1,53 @@
+import sys; sys.path.insert(0,'/root/cartoon/films/glass6/shots')
+from _pp import *
+@shot('E01','e01-0.12')
+def _(s):   # too late
+    s.plate('court_cu',blur=3); W0=s.T; D=s.dur; k=s.actor('kira',px=(1000,1700),ppm=900,yaw=20,emo='angry',look=(.4,0),smear=0,gl=1,gly=34,flush=1.); k.do(-1,dur=.01,mopen=0); k.do(.05,dur=.15,emo='yell',lean=10); k.do(.05,dur=.05,mopen=0,teeth=1); k.do(.5,dur=.3,lean=-8); k.wob(0,D,'sway',1.5,9); speed(s,.52,.42,.1,1e9,a=.6); tint(s,'c01030',.10); s.sfx(.05,'dong_low',4); s.sfx(.05,'whoosh_fast',0); s.shake(.08,10,.3); s.cam(0,.54,.42,1.15); s.cam(.02,.54,.41,1.6,dur=.5)
+@shot('E02','e02-0.12')
+def _(s):   # one, two, three
+    s.plate('court_wide',fg=False); s.cx0=1.2; W0=s.T; D=s.dur; tt(s); a=W0('e02:takes')-.1; k=kq6(s,(-1.4,.25,0),fl=.9); k.do(-.5,dur=.4,lean=-8,crouch=.10); k.walk(a,D+.12,(1.75,.25,0),run=True); y=tq6(s,yaw=42,hyaw=-8,look=(.4,-.1)); y.do(-1,dur=.01,pose='pockets',pkt=1); bag6(s); L=[s.actor(n,(x,2.0+.2*(i%2),0),yaw=-30,emo='shock',look=(-.5,0),speaker='MATES',order=1,mopen=0) for i,(n,x) in enumerate((('j1',4.6),('j2',5.2),('j3',5.8),('j4',6.4)))]; n_=max(.3,(D-a)/3)
+    [(s.sfx(a+.1+n_*i,'thump',5),s.shake(a+.1+n_*i,9,.22)) for i in range(3)]; [s.prop(lambda c,t,i=i:dust(c,*pk(s,-1.2+1.05*i,.25,.03)[:2],t-a-.1-n_*i,90,12,'fff3dc') if t>a+.1+n_*i else None,'mid') for i in range(3)]; speed(s,.55,.5,a,1e9,a=.35,r0=820); ap(s,0,-.2,.3,1.15,1.7); ap(s,a,1.9,.3,1.1,1.7,dur=D-a)
+def rib(s,L):
+    s.prop(lambda c,t:[c.drawPath(limb([(200+90*i,y0+3*math.sin(t*9+i)),(900+60*i,y0)],[1,7]),fill('ffffff',.6)) for i,y0 in enumerate((420,560,700,830))],'screen')
+def bkick(s,k,j,X=2.62,wait=0.):
+    """flying side kick, foot in the middle of the spine at j"""
+    k.do(j-.9,dur=.3,yaw=76,hyaw=-30,emo='yell'); k.do(j-.9,dur=.05,mopen=0,teeth=1); k.do(j-.55,dur=.45,ease='out',lift=.20,lean=-26,fRf=60,fRu=80,fRp=0,fLf=-22,fLu=60,R=(26,-10,-14,'fist',0),L=(20,4,20,'fist',0))
+@shot('E03','e03-0.12')
+def _(s):   # full force
+    s.plate('court_r',fg=False); s.cx0=3; W0=s.T; D=s.dur; r=W0('e03:bone-rattling')-.1; j=D-.02; k=kq6(s,(.7,.25,0),fl=.95); k.walk(-.5,.55,(1.25,.25,0),run=True); y=tq6(s,yaw=42,hyaw=-8,look=(.4,-.15)); y.do(-1,dur=.01,pose='pockets',pkt=1); bag6(s); k.do(.55,dur=.3,yaw=78,hyaw=-32,emo='yell'); k.do(.55,dur=.05,mopen=0,teeth=1); k.do(.5,dur=.5,ease='out',lift=.26,lean=-14,fRf=70,fRu=88,fLf=-20,fLu=66,R=(26,-6,-12,'fist',0),L=(20,4,20,'fist',0)); k.do(1.0,dur=j-1.0,ease='lin',at=(2.44,.25,0)); k.do(j-1.0,dur=.95,ease='in',fRf=92,fRu=66,lean=-30,lift=.24); y.do(r+.6,dur=.05,lid=.1); y.do(1.6,dur=.5,emo='gentle'); speed(s,.6,.48,.6,1e9,a=.35,r0=760); s.sfx(.05,'footsteps_run',4); s.sfx(.55,'whoosh_fast',4); s.sfx(.8,'timewarp',0); [s.sfx(1.5+.85*i,'heartbeat',5) for i in range(4)]; ap(s,0,1.8,.3,1.1,1.6); ap(s,.6,2.4,.3,1.2,1.9,dur=.6); ap(s,1.3,2.95,.3,1.10,2.9,dur=D-1.5)
+@shot('E04','e04-0.10')
+def _(s):   # BOOM
+    s.plate('court_r',fg=False); s.cx0=3; W0=s.T; D=s.dur; j=.07; k=kq6(s,(2.44,.25,0),fl=1.); k.do(-1,dur=.01,yaw=78,hyaw=-32,emo='yell',lift=.24,lean=-30,fRf=92,fRu=66,fLf=-20,fLu=66,R=(26,-6,-12,'fist',0),L=(20,4,20,'fist',0)); k.do(-1,dur=.01,mopen=0,teeth=1); k.do(j,dur=.12,emo='shock',mopen=0); k.wob(j,D,'rot',3.5,13); k.wob(j,D,'fRf',3,17); y=tq6(s,yaw=42,hyaw=-8,look=(.4,-.1),emo='gentle'); y.do(-1,dur=.01,pose='pockets',pkt=1); y.do(j,dur=.25,wind=1.); bag6(s); hit=lambda t:pk(s,3.16,.25,.86)[:2]
+    s.prop(lambda c,t:PR.burst(c,*hit(t),t-j,r=640,n=26,col='ffe27a'),'mid'); s.prop(lambda c,t:shine(c,*hit(t),520,.9*math.exp(-7*max(0,t-j))),'mid'); ringw(s,lambda t:(960,540),j,4,1500); s.fade(0,.16,.85,0,col='ffffff'); [s.prop(lambda c,t,g=g:dust(c,pk(s,3.4,.25,.03)[0]+g*150,pk(s,3.4,.25,.03)[1],t-j,150,16,'fff3dc') if t>j else None,'mid') for g in(-1,1)]; s.prop(lambda c,t:[(lambda u,a:(c.save(),c.translate(pk(s,3.4,.6,.05)[0]+math.cos(a)*900*u,pk(s,3.4,.6,.05)[1]-260*u*abs(math.sin(a))-60*u+160*u*u),c.rotate(500*u+i*40),c.scale(1.7,1.7),leafp(c,1.,('f0952c','e0503a','ffc23d')[i%3]),c.restore()))((t-j)*1.3,i*.42) for i in range(15)] if t>j else None,'mid'); s.sfx(j,'thump',12); s.sfx(j,'dong_low',9); s.sfx(j,'crack1',4); s.sfx(j+.05,'thump',8); s.shake(j,38,.7); ap(s,0,2.95,.3,1.10,2.9); ap(s,.05,2.95,.3,1.15,1.75,dur=.22)
+@shot('E05','e05-0.12')
+def _(s):   # the windows heard it
+    s.plate('court_caf'); s.cx0=7.3; W0=s.T; D=s.dur; q=W0('e05:echoes')-.25; ringw(s,lambda t:(960,1500),.0,4,2100,w=60); 
+    def rattle(c,t):
+        a=math.exp(-1.2*t); 
+        for X0,X1 in((4.72,5.92),(6.05,7.25),(7.35,8.55),(8.68,9.88)):
+            x0,y0=pk(s,X0,10.3,2.65)[:2]; x1,y1=pk(s,X1,10.3,.15)[:2]; dx=7*a*math.sin(t*46+X0)
+            c.save(); c.clipRect(sk.Rect.MakeLTRB(x0,y0,x1,y1)); 
+            for i in range(3): u=((t*1.1+i/3+X0*.07)%1); xx=lerp(x0-160,x1+160,u); c.drawPath(poly([(xx,y1),(xx+44,y1),(xx+170,y0),(xx+126,y0)]),fill('ffffff',.34*a+.08))
+            c.restore(); p=poly([(x0+dx,y0),(x1+dx,y0),(x1+dx,y1),(x0+dx,y1)]); c.drawPath(p,stroke('ffffff',10,.9*a)); 
+    s.prop(rattle,'back'); F=[s.actor('viewer',(X,8.6,0),cast=crowd_look(sd),yaw=yw,emo='shock',look=(0,.1),speaker=f'ST{i}',mopen=0,scale=1.1) for i,(X,sd,yw) in enumerate(((5.6,31,20),(9.0,44,-20)))]; [(a.do(.05,dur=.1,lift=.06),a.do(.16,dur=.1,lift=0),a.do(.3,dur=.3,look=(-.7,0),yaw=-30)) for a in F]; s.sfx(0,'dong_low',4); s.sfx(.05,'doorrattle',4); s.sfx(.3,'clink',2); s.sfx(.6,'clink',-2); s.sfx(q+.5,'doorrattle',-6); s.sfx(q+.4,'dong_low',-6); s.shake(0,16,1.2); s.shake(q+.4,6,.6); leaves(s,8,3,1.4); ap(s,0,7.3,9.5,1.5,1.35); ap(s,.03,7.3,9.8,1.5,1.62,dur=D)
+@shot('E06','e06-0.12')
+def _(s):   # three inches
+    s.plate('court_ball'); s.cx0=16.7; W0=s.T; D=s.dur; r=W0('e06:rolls')-.1; e=W0('e06:from')-.05; X=lambda t:16.45+.32*smooth((t-r)/(e-r)); wb=lambda t:.012*math.sin(t*40)*math.exp(-2*t); at3(s,lambda t:X(t)+wb(t),3.3,0,lambda c,t:(c.drawOval(sk.Rect.MakeLTRB(-8,-2,9,2.4),fill('2b2560',.35)),c.translate(0,-8.2),tball(c,8.5,(X(t)-16.45)*860)),'mid')
+    def tape(c,t):
+        u=clamp((t-r)/.2)*(1-smooth((t-D+.2)/.2))
+        if u<=0: return
+        x0,y0,p=pk(s,16.45,3.3,0); x1=pk(s,X(t),3.3,0)[0]; yy=y0+46; [(c.drawPath(poly([(x0,yy),(x1,yy)],False),stroke(a,w)),[c.drawPath(poly([(z,yy-24),(z,yy+24)],False),stroke(a,w)) for z in [x0+(x1-x0)*k/3 for k in range(4)]]) for a,w in((INK,18),('ffe27a',8))]
+    s.prop(tape,'mid'); s.sfx(0,'dong_low',-6); s.sfx(r,'slide',-10); [s.sfx(r+(e-r)*k/3,'pop',-8+2*k) for k in(1,2,3)]; s.shake(0,7,.5); ap(s,0,16.6,2,.30,1.5); ap(s,.03,16.62,2,.22,2.3,dur=r+.8)
+@shot('E07','e07-0.12')
+def _(s):   # half a millimetre
+    s.plate('court_r',fg=False); s.cx0=3; W0=s.T; D=s.dur; q=W0("e07:haven't")-.1; k=kq6(s,(2.44,.25,0),fl=.9); k.do(-1,dur=.01,yaw=78,hyaw=-32,emo='shock',lift=.24,lean=-30,fRf=92,fRu=66,fLf=-20,fLu=66,mopen=0,R=(26,-6,-12,'open',0),L=(20,4,20,'open',0)); k.wob(0,D,'rot',1.6,9); y=tq6(s,yaw=42,hyaw=-20,look=(.2,0),emo='gentle'); y.do(-1,dur=.01,pose='pockets',pkt=1); bag6(s); y.do(q,dur=.05,lid=.1); y.do(q+.08,dur=.08,lid=.5); y.do(q+.5,dur=.3,emo='bored',look=(-.1,0)); decal(s,3.4,.20,lambda c,t:c.drawPath(poly([(-78,-88),(78,-88),(78,88),(-78,88)]),stroke('fff1b0',6,.8*smooth((t-q)/.3)))); s.sfx(.2,'wind_soft',2); s.sfx(q+.05,'pop',-10); ap(s,0,3.1,.3,1.0,2.0); ap(s,.03,3.3,.3,1.2,2.9,dur=D)
+@shot('E08','e08-0.12')
+def _(s):   # the shin
+    s.plate('court_r',fg=False); s.cx0=2.6; W0=s.T; D=s.dur; d=W0('e08:drops')-.15; h=d+.35; g=W0('e08:clutching')-.15; b=W0('e08:biting')-.1; y=tq6(s,yaw=42,hyaw=-14,look=(.3,0),emo='bored',order=3); y.do(-1,dur=.01,pose='pockets',pkt=1); bag6(s); k=s.actor('kira',(2.44,.20,0),yaw=70,hyaw=-26,emo='shock',look=(.4,.2),order=5,gl=1,gly=34,smear=0,flush=.9,sit=.15,sitting=0,lift=.24,lean=-30,mopen=0); k.do(-1,dur=.01,fRf=92,fRu=66,fLf=-20,fLu=66,R=(26,-6,-12,'open',0),L=(20,4,20,'open',0)); k.do(d-.35,dur=.35,ease='in',lift=0,lean=-4,at=(2.12,.20,0),fRf=0,fRu=0,fLf=0,fLu=0); floorpose(k,h-.05,'kneel',.25); k.do(h,dur=.3,yaw=34,hyaw=-6,lean=16,emo='hurt'); k.touch(g,'R',lambda t:k.bone('knR',t,(0,-9,3)),.2,'grip'); k.touch(g+.05,'L',lambda t:k.bone('knR',t,(5,-5,4)),.2,'grip'); k.do(b,dur=.15,emo='closed',hpitch=-8,sh=6); k.do(b,dur=.1,mopen=.0,teeth=1); k.do(b,dur=.5,flush=1.3); k.wob(b,D,'hroll',5,8); k.wob(b,D,'sway',1.4,11); sweatp(s,k,b,D,4); s.prop(lambda c,t:[(lambda u,a_:(c.save(),c.translate(*bpx(k,'knR',(0,-6,10))(t)[:2]),c.rotate(a_),c.drawPath(limb([(60+30*u,0),(100+44*u,0)],[3,9]),fill('ff4a4a',.95*(1-u))),c.restore()))((t*2.4)%1,-150+i*40) for i in range(6)] if t>g+.2 else None,'mid'); s.prop(lambda c,t:dust(c,*pk(s,2.12,.2,.03)[:2],t-h,90,12,'fff3dc') if t>h else None,'mid'); s.sfx(h,'thump',5); s.shake(h,8,.25); s.sfx(g,'crack2',-6); s.sfx(b,'breath',4); s.sfx(b+.2,'sad_hit',-4); ap(s,0,2.8,.3,1.1,1.9); ap(s,h,2.4,.3,.85,2.5,dur=.5); ap(s,b-.1,2.3,.3,.74,2.45,dur=.5)
+@shot('E08b','e08:like-0.10')
+def _(s):   # an artist's impression
+    s.plate('corner_wall'); s.cx0=4.7; W0=s.T; D=s.dur; j=W0('e08:kicked')+.02; k=kq6(s,(4.15,2.0,0),yaw=66,hyaw=-24,fl=.9,order=3); k.do(j-.3,dur=.18,lean=-8,fRf=-26,fRu=30); k.do(j-.10,dur=.10,ease='in',fRf=84,fRu=6,lean=-22,emo='yell'); k.do(j-.1,dur=.05,mopen=0,teeth=1); k.do(j+.08,dur=.08,emo='shock',mopen=0); k.wob(j,D,'rot',4,14); k.wob(j,D,'sway',2.5,15)
+    def wall(c,t):    # a block of concrete exactly her size
+        x0,y0=pk(s,4.98,1.85,1.62)[:2]; x1,y1=pk(s,5.62,1.85,0)[:2]; dx=4*math.sin(t*60)*math.exp(-6*max(0,t-j)) if t>j else 0; c.save(); c.translate(dx,0); p=sk.Path(); p.addRRect(sk.RRect.MakeRectXY(sk.Rect.MakeLTRB(x0,y0,x1,y1),16,16)); q_=poly([(x1-6,y0+6),(x1+46,y0-28),(x1+46,y1-34),(x1-6,y1-4)]); r_=poly([(x0+8,y0+4),(x0+58,y0-28),(x1+46,y0-28),(x1-6,y0+4)]); [(c.drawPath(z,stroke(INK,12))) for z in(p,q_,r_)]; c.drawPath(q_,fill('8f90a6')); c.drawPath(r_,fill('e6e4ec')); c.drawPath(p,fill('c4c3cf')); [c.drawCircle(lerp(x0,x1,(i*.37+.12)%1*.86+.07),lerp(y0,y1,(i*.61+.07)%1*.9+.05),4+i%3*2,fill('a5a4b6')) for i in range(16)]
+        gx,gy=(x0+x1)/2,lerp(y0,y1,.22); [c.drawCircle(gx+g*46,gy,30,stroke('c08a2a',9)) for g in(-1,1)]; c.drawPath(poly([(gx-16,gy),(gx+16,gy)],False),stroke('c08a2a',9)); [c.drawPath(poly([(gx+g*46-14,gy+2),(gx+g*46+14,gy+2)],False),stroke(INK,8)) for g in(-1,1)]; c.drawPath(poly([(gx-20,gy+62),(gx+20,gy+62)],False),stroke(INK,8)); c.restore()
+    s.prop(wall,'mid'); s.prop(lambda c,t:PR.burst(c,*pk(s,4.98,1.85,.85)[:2],t-j,r=300,n=16,col='ffe27a'),'mid'); s.sfx(0,'timewarp',-10); s.sfx(j,'thump',6); s.sfx(j,'clang',0); s.sfx(j+.05,'boing',-4); s.shake(j,14,.3); dream(s,.6); ap(s,0,4.8,2,1.05,1.75); ap(s,.03,4.8,2,1.05,1.95,dur=D)

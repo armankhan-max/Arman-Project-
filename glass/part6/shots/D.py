@@ -1,0 +1,14 @@
+import sys; sys.path.insert(0,'/root/cartoon/films/glass6/shots')
+from _pp import *
+@shot('D01','d01-0.06')
+def _(s):   # she turns her back
+    s.plate('court_r',fg=False); s.cx0=3; W0=s.T; D=s.dur; q=W0('d01:turn')-.1; p=W0('d01:slide')-.1; k=kq6(s,(2.25,.25,0),fl=1.,emo='tired'); k.do(-1,dur=.01,lean=20,crouch=.06,mopen=0); k.wob(-1,q,'lean',5,1.7); k.do(q+.6,dur=.25,emo='shock',lean=2,crouch=0); k.do(q+.6,dur=.05,mopen=0); k.do(p+1.0,dur=.4,emo='angry',lean=7); k.tremble(p+1.0,D+1,1.) if hasattr(k,'tremble') else None; bag6(s); y=tq6(s,yaw=-30,hyaw=8); y.do(q,dur=.7,yaw=42,hyaw=-10,look=(.4,0)); y.do(p,dur=.45,pose='pockets',pkt=1); y.do(p+.6,dur=.4,emo='gentle',look=(.3,-.2),hpitch=-4); y.do(p+1.3,dur=.05,emo='bored'); s.sfx(q,'shoe_squeak',-8); s.sfx(p,'sigh_cloth',2); s.sfx(p+1.1,'dong_low',-2); leaves(s,5,4); ap(s,0,2.9,.3,1.15,2.0); ap(s,q,3.1,.3,1.15,2.2,dur=.7); ap(s,p,3.0,.3,1.0,2.35,dur=1.2)
+@shot('D02','d02-0.12')
+def _(s):   # the oak has an opinion
+    s.plate('court_r',fg=False); s.cx0=3.6; W0=s.T; D=s.dur; q=W0('d03:watch')-.08; c_=oakchloe(s); c_.do(-1,dur=.01,mopen=0); c_.do(q-.3,dur=.2,crouch=.03); c_.do(q,dur=.13,emo='yell',lean=8,side=2,at=(5.66,4.95,0),crouch=0,R=(24,10,16,'open',0),L=(18,16,16,'open',0)); leaves(s,6,8); s.sfx(q,'whoosh_soft',0); s.shake(q,8,.25); ap(s,0,4.6,3.2,1.2,1.7); ap(s,.03,5.0,4.2,1.25,2.6,dur=q-.2); ap(s,q-.05,5.15,4.4,1.40,3.6,dur=.16)
+@shot('D04','d04-0.12')
+def _(s):   # a relaxed professional opinion
+    s.plate('court_mid',fg=False); s.cx0=-.6; W0=s.T; D=s.dur; tt(s); q=W0('d05:relax')-.06; e=W0('d05:she')-.1; m=bench6(s,emo='gentle'); n,r=heap(s,'worried'); m.do(q-.7,dur=.3,L=(15,4,24,'cup' if 0 else 'open',0),look=(.8,.05)); m.do(q,dur=.2,emo='happy',lean=3); m.do(e,dur=.25,L=(20,-6,18,'open',0),emo='smug',hroll=5); [a.do(e,dur=.3,look=(.7,.0)) for a in(n,r)]; ap(s,0,-.7,1.9,1.15,1.75); ap(s,.03,-.4,2,1.5,2.9,dur=q+.2); ap(s,q+.3,-.35,2,1.55,3.2,dur=D-q)
+@shot('D06','d06-0.12')
+def _(s):   # a correction
+    s.plate('court_r',fg=False); s.cx0=3.6; W0=s.T; D=s.dur; q=W0('d07:i')-.10; i2=W0('d07:i#2')-.05; z=W0('d07:kira')-.12; c_=oakchloe(s,emo='angry',look=(-.7,.05)); c_.do(-1,dur=.01,mopen=0); c_.do(.9,dur=.4,emo='dry',look=(0,0)); c_.do(1.7,dur=.4,look=(-.6,0),emo='tired'); c_.do(1.7,dur=.05,mopen=0); c_.do(q-.25,dur=.2,crouch=.03,emo='determined'); c_.do(q,dur=.14,crouch=0,emo='yell',lean=6,side=2,at=(5.64,4.95,0),R=(20,14,18,'claw',0),L=(18,14,18,'claw',0)); c_.wob(q,i2-.3,'hroll',6,2.2); c_.do(i2-.7,dur=.2,emo='scared',lean=0); c_.do(i2,dur=.14,emo='yell',lean=8); c_.touch(z,'R',lambda t:('px',c_.bone('head',t,(0,0,0))[1]-190,c_.bone('head',t,(0,0,0))[2]+90,40),.12,'point'); s.sfx(z,'whoosh_fast',-2); s.sfx(1.0,'wind_soft',-4); s.sfx(1.4,'clock_ticks',-10); leaves(s,4,14); ap(s,0,5.1,4.4,1.38,3.0); ap(s,.03,5.1,4.4,1.38,3.25,dur=q-.2); ap(s,q,5.12,4.4,1.40,3.9,dur=.18); ap(s,z-.05,4.95,4.4,1.36,3.4,dur=.2)
