@@ -1,0 +1,114 @@
+## A
+a01 | NARR | | Usually, you fly backward into the trash can.
+a02 | NARR | | Today? You don't even blink.
+a03 | TUM | | Chloe, move. I'm late for math.
+a04 | NARR | | Chloe shoves again— harder, throwing her whole body into it—
+a05 | NARR | | and stumbles backward onto her own heels while you walk calmly past.
+a06 | NARR | | When she reaches out to steady herself against the locker behind you... she freezes.
+a07 | NARR | | Pressed straight into the painted steel door are five deep, unmistakable finger dents.
+## B
+b01 | NARR | | For four whole days, nobody touches you.
+b02 | NARR | | Chloe crosses to the other side of the hallway whenever she sees your gray cardigan.
+b03 | NARR | | You think it's finally over.
+b04 | NARR | | Wait... why is Maya skipping lunch?
+b05 | NARR | | First Monday she's late.
+b06 | NARR | | Tuesday she texts she's busy.
+b07 | NARR | | Wednesday... her phone goes straight to voicemail.
+b08 | NARR | | A cold dread drops into your stomach.
+b09 | NARR | | You leave your tray and sprint toward the art wing— RIIIIP!
+## C
+c01 | NARR | | The sound of heavy paper tearing echoes down the empty hall, followed by Maya's voice, shaking and broken:
+c02 | MAYA | | STOP IT, PLEASE! That's my scholarship portfolio— I worked on those pieces for eight months!
+c03 | NARR | | You shove the double doors open.
+c04 | NARR | | Maya is on the floor against the lockers, paint tubes scattered across the tiles.
+c05 | NARR | | Bree is filming.
+c06 | NARR | | Sienna has Maya's wrists pinned behind her back.
+c07 | NARR | | And Chloe is standing over her, tearing a charcoal drawing straight down the middle.
+c08 | NARR | | In one second, everything makes sense.
+c09 | NARR | | They were too scared to touch YOU. So they went after the ONE person you care about.
+## D
+d01 | NARR | | Chloe hears the door click and smirks, though her hand shakes slightly.
+d02 | CHLOE | | Oh, look... her bodyguard is here. What are you gonna do, Tripwire? Drop your binder on us?
+d03 | NARR | | You don't yell. You don't even breathe fast.
+d04 | NARR | | Your voice is quieter than you've ever heard it.
+d05 | NARR | | You set your bag down, walk straight past Chloe, kneel beside Maya,
+d06 | NARR | | and gently gather the torn halves of her drawings.
+d07 | TUM | | Wait outside for me, Maya.
+d08 | NARR | | Chloe steps in front of the exit.
+d09 | CHLOE | | Wait a second— you really think you're taking all three of us?
+d10 | NARR | | You unclip your watch so you don't scratch the glass.
+d11 | TUM | | If you want to call the rest of the track team... I can wait.
+## E
+e01 | NARR | | Sienna lunges forward to grab your hair— the exact dirty move she uses in scrimmages.
+e02 | NARR | | As her fingers reach your shoulder, you step half an inch aside,
+e03 | NARR | | catch her wrist between two fingers,
+e04 | NARR | | and guide her own momentum straight into the open supply closet behind you. CLICK.
+e05 | NARR | | You shut the door— not locked, just closed.
+e06 | NARR | | Bree gasps, drops her phone hand, and swings a wild, screaming slap straight at your face!
+e07 | NARR | | You lean back two inches, let her hand slice empty air,
+e08 | NARR | | snatch her phone right out of her grip mid-swing,
+e09 | NARR | | tap twice to delete the video of Maya,
+e10 | NARR | | and press it gently back into her shaking palm.
+e11 | NARR | | Bree backs into the corner, staring at her own screen in shock.
+## F
+f01 | NARR | | Now it's just Chloe.
+f02 | NARR | | She lowers her shoulder and charges you like a rugby tackle— full speed!
+f03 | NARR | | One second later, you pivot, catch her cleanly around the waist in mid-charge,
+f04 | NARR | | lift her off the tiles,
+f05 | NARR | | and set her down flat on the padded gymnastics mat leaning against the wall...
+f06 | NARR | | slipping your left hand carefully behind the back of her head so she doesn't even bump the plaster.
+f07 | NARR | | That is the detail Chloe is going to remember all night:
+f08 | NARR | | while she was trying to hurt you, you were already making sure she didn't get hurt.
+f09 | NARR | | You stand over all three of them, eyes locked onto Chloe's.
+f10 | TUM | | Leave Maya alone. If I ever see anyone touch her stuff again... I won't bother being gentle.
+f11 | NARR | | They nod frantically.
+f12 | NARR | | When you step outside, Maya is wiping tears off her cheeks—
+f13 | NARR | | until she sees Chloe and Bree peeking out the door like startled rabbits, and lets out a shaky, disbelieving laugh.
+## G
+g01 | NARR | | Unfortunately, Chloe had already made a much bigger mistake the week before:
+g02 | NARR | | uploading slow-motion video of Kira tripping at the regional track finish line,
+g03 | NARR | | complete with a cartoon slip sound effect,
+g04 | NARR | | and tagging St. Jude's entire varsity account.
+g05 | NARR | | By Friday at lunch, nobody in the Oakridge courtyard is laughing.
+g06 | NARR | | Five black-and-gold varsity jackets march straight through the front gates,
+g07 | NARR | | led by Kira herself— wearing that spotless white satin jacket, taped knuckles, and murder in her eyes.
+## H
+h01 | KIRA | | Alright, who runs the senior meme page?!
+h02 | NARR | | Kira barks as freshmen scatter.
+h03 | NARR | | Chloe tries to puff out her chest—
+h04 | NARR | | right until Kira kicks the heavy concrete picnic table sideways, dumping Chloe, Sienna, and Bree straight onto the grass!
+h05 | NARR | | Two massive St. Jude's girls block the main building doors
+h06 | NARR | | while Kira hauls Chloe upright by the front of her hoodie and forces a phone camera into her face.
+h07 | KIRA | | Look at the lens and apologize loud enough for the second floor to hear!
+h08 | NARR | | Chloe's eyes dart frantically everywhere— the gate, the gym,
+h09 | NARR | | and finally the glass doors of the cafeteria, where you just stepped outside with Maya holding an iced tea.
+## I
+i01 | CHLOE | | NO, NOT THE COACH— HER! THE GIRL IN THE GRAY SWEATER!
+i02 | NARR | | Chloe screams, dangling four inches off the grass and pointing straight at you!
+i03 | NARR | | You look at Chloe kicking in midair.
+i04 | NARR | | You see Kira's white satin jacket.
+i05 | NARR | | Something inside you finally clicks into place.
+i06 | NARR | | You hand Maya your cup.
+i07 | TUM | | Hold this. Don't spill.
+i08 | NARR | | You slip off your backpack and drop it onto the concrete— THUD!
+i09 | NARR | | The ground vibrates so hard a nearby puddle ripples,
+i10 | NARR | | making Bree whisper from the grass,
+i11 | BREE | | Okay... that is definitely NOT textbooks.
+## J
+j01 | NARR | | Maya grabs your sleeve—
+j02 | MAYA | | Are you crazy?!
+j03 | NARR | | right as Kira turns around, squints behind her sunglasses, and bursts out laughing!
+j04 | KIRA | | NO WAY! IT'S SMOOTHIE GIRL!
+j05 | NARR | | Kira laughs so hard she literally drops Chloe onto the grass,
+j06 | NARR | | telling her four friends how you smeared strawberry-kiwi on her jacket
+j07 | NARR | | and cried on the sidewalk like a baby.
+j08 | NARR | | All four of her teammates double over laughing
+j09 | NARR | | while Chloe scrambles backward behind an oak tree—
+j10 | NARR | | and Maya casually steps onto the overturned bench and takes a sip of your iced tea.
+## K
+k01 | NARR | | Towering over you by half a foot, Kira steps right into your face.
+k02 | KIRA | | Did you already forget how you begged me last week, Tripwire?
+k03 | NARR | | You reach up, adjust your plain round glasses, look her dead in the eyes...
+k04 | NARR | | and say quietly:
+k05 | TUM | | You misunderstood something that day. I was apologizing to the smoothie.
+k06 | NARR | | Nobody in the courtyard is laughing anymore.
