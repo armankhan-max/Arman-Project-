@@ -1,0 +1,74 @@
+a01 | MOM | You're back!
+a02 | NARR | your mom says, rushing out from the hallway with a towel in her hands...
+a03 | NARR | and then she stops dead.
+a04 | NARR | She sees your scraped palms.
+a05 | NARR | She sees the mud on your jeans, the red swollen mark on Lily's knee,
+a06 | NARR | and the bright red ZERO flashing on your ankle in the kitchen light.
+a07 | NARR | For a second, nobody breathes.
+b01 | NARR | Your mom drops the towel, sinks to her knees right beside your chair,
+b02 | NARR | and wraps both arms around you and Lily so tightly your ribs ache.
+b03 | MOM | What happened?
+b04 | NARR | she whispers, her voice breaking.
+b05 | MOM | Tell me what happened.
+c01 | NARR | You don't tell her about the gym.
+c02 | NARR | You don't tell her about the coach yelling in front of eighty kids,
+c03 | NARR | or Zoe looking at the floor, or Tessa laughing by the lockers.
+c04 | NARR | You just pull the small white prescription bag out of your wet jacket
+c05 | NARR | and set it on the kitchen table.
+c06 | TUM | Lily's okay,
+c07 | NARR | you say softly.
+c08 | TUM | I got her medicine.
+d01 | NARR | Your mom stares at the bag, then down at your locked ankle,
+d02 | NARR | and buries her face in your shoulder.
+d03 | NARR | That's when the real tears finally come—
+d04 | NARR | not in front of the school, not in the rain,
+d05 | NARR | but right there at your own kitchen table,
+d06 | NARR | where nobody is recording and nobody is calling you crazy.
+e01 | NARR | The next morning, you wake up expecting the usual routine.
+e02 | NARR | Thick socks. Sliding across the floor.
+e03 | NARR | Calculating every inch before your feet hit the ground.
+e04 | NARR | Except when you look down at your ankle...
+e05 | NARR | the silver band isn't blinking red anymore.
+e06 | NARR | It isn't even locked.
+f01 | NARR | Sitting right on your nightstand next to a hot mug of tea
+f02 | NARR | is a plain white envelope with your name written in neat, shaky handwriting—
+f03 | NARR | and beside it, a heavy stack of crisp, folded bills.
+f04 | NARR | Not from a bank. Not from a charity.
+f05 | NARR | You walk to the front window—wait. Hold on.
+f06 | NARR | You just took four steps across your bedroom, and the band didn't beep ONCE.
+f07 | NARR | You freeze. You stare down at your ankle.
+f08 | NARR | The screen is completely blank. No numbers. No red light.
+f09 | NARR | Just a tiny green line pulsing softly...
+g01 | NARR | and when you open the front door, Zoe is sitting on the bottom step of your porch,
+g02 | NARR | holding two iced coffees and looking terrified that you're going to slam the door in her face.
+g03 | ZOE | Before you yell at me,
+g04 | NARR | Zoe says quickly, standing up with her hands raised,
+g05 | ZOE | I didn't come alone.
+g06 | NARR | You look past her shoulder—and your jaw drops.
+h01 | NARR | Standing at the end of your driveway is Tessa.
+h02 | NARR | No designer boots. No shiny coat.
+h03 | NARR | Just plain sneakers, a soaked hoodie...
+h04 | NARR | and locked tightly around her right ankle is a gleaming silver band,
+h05 | NARR | flashing a bright, terrifying ONE HUNDRED.
+h06 | ZOE | She went to her dad's office last night,
+h07 | NARR | Zoe says quietly.
+h08 | ZOE | She told him everything.
+h09 | ZOE | She made him shut down the tracker on your account...
+h10 | ZOE | and she asked him to put a test band on her own ankle for a week,
+h11 | ZOE | so she could finally understand what she spent three years laughing at.
+i01 | NARR | Tessa doesn't walk up the driveway.
+i02 | NARR | She doesn't have the steps to waste.
+i03 | NARR | She just stands there by the mailbox, shivering slightly in the morning air,
+i04 | NARR | and gives you one small, quiet nod.
+i05 | NARR | You look down at your own ankle.
+i06 | NARR | For the first time in three years, it feels light.
+j01 | NARR | You step off the porch—one step, two steps, three steps—
+j02 | NARR | waiting for the beep, waiting for the lock,
+j03 | NARR | waiting for the world to charge you just for existing.
+j04 | NARR | Nothing.
+j05 | NARR | Only the sound of your sneakers hitting the concrete, free as the wind.
+j06 | NARR | You walk down the steps, take one of the iced coffees out of Zoe's hand,
+j07 | NARR | and look back toward Tessa at the end of the driveway.
+j08 | TUM | Don't waste your steps standing out there,
+j09 | NARR | you call out, taking a slow sip.
+j10 | TUM | Walk home before you hit zero.

@@ -1,0 +1,185 @@
+{
+"bed": -6.5,
+"duck": -7,
+"music": [
+{
+"name": "tension",
+"from": 0,
+"to": "a04-0.05",
+"offset": 14,
+"gain": 0,
+"in": 0.2,
+"out": 0.4
+},
+{
+"name": "alone",
+"from": "a04-0.1",
+"to": "b02-0.1",
+"offset": 0,
+"gain": 2,
+"in": 0.4,
+"out": 0.4
+},
+{
+"name": "home",
+"from": "b02-0.1",
+"to": "c01-0.1",
+"offset": 0,
+"gain": 0,
+"in": 0.4,
+"out": 0.4
+},
+{
+"name": "tension",
+"from": "c01-0.1",
+"to": "c04-0.1",
+"offset": 14,
+"gain": 0,
+"in": 0.2,
+"out": 0.4
+},
+{
+"name": "home",
+"from": "c04-0.1",
+"to": "d03-0.1",
+"offset": 30,
+"gain": 0,
+"in": 0.4,
+"out": 0.5
+},
+{
+"name": "alone",
+"from": "d03-0.1",
+"to": "d06.end+0.15",
+"offset": 34,
+"gain": 2,
+"in": 0.5,
+"out": 0.5
+},
+{
+"name": "caper",
+"from": "e01-0.1",
+"to": "e04-0.1",
+"offset": 0,
+"gain": 0,
+"in": 0.2,
+"out": 0.1
+},
+{
+"name": "tension",
+"from": "e04-0.1",
+"to": "f01-0.1",
+"offset": 30,
+"gain": 0,
+"in": 0.2,
+"out": 0.3
+},
+{
+"name": "home",
+"from": "f01-0.1",
+"to": "f05:windowwait+0.6",
+"offset": 58,
+"gain": 0,
+"in": 0.3,
+"out": 0.05
+},
+{
+"name": "tension",
+"from": "f06-0.05",
+"to": "f09-0.1",
+"offset": 14,
+"gain": 1,
+"in": 0.3,
+"out": 0.4
+},
+{
+"name": "relief",
+"from": "f09-0.05",
+"to": "g02-0.1",
+"offset": 0,
+"gain": 0,
+"in": 0.2,
+"out": 0.4
+},
+{
+"name": "caper2",
+"from": "g02-0.1",
+"to": "g06:jaw-0.1",
+"offset": 0,
+"gain": 0,
+"in": 0.2,
+"out": 0.1
+},
+{
+"name": "alone",
+"from": "h01-0.1",
+"to": "h06-0.1",
+"offset": 16,
+"gain": 2,
+"in": 0.4,
+"out": 0.4
+},
+{
+"name": "tension",
+"from": "h06-0.1",
+"to": "h11-0.1",
+"offset": 0,
+"gain": 1,
+"in": 0.3,
+"out": 0.4
+},
+{
+"name": "alone",
+"from": "h11-0.1",
+"to": "i05-0.1",
+"offset": 48,
+"gain": 2,
+"in": 0.4,
+"out": 0.4
+},
+{
+"name": "home",
+"from": "i05-0.1",
+"to": "j02-0.1",
+"offset": 16,
+"gain": 0,
+"in": 0.4,
+"out": 0.2
+},
+{
+"name": "tension",
+"from": "j02-0.1",
+"to": "j04-0.1",
+"offset": 30,
+"gain": 1,
+"in": 0.2,
+"out": 0.08
+},
+{
+"name": "relief",
+"from": "j05-0.1",
+"to": "j08-0.1",
+"offset": 16,
+"gain": 1,
+"in": 0.2,
+"out": 0.3
+},
+{
+"name": "hook",
+"from": "j08-0.1",
+"to": "j10.end+2.3",
+"offset": 0,
+"gain": 0,
+"in": 0.1,
+"out": 0.6
+}
+],
+"ambience": [
+{
+"name": "wind_soft",
+"from": "g01-0.1",
+"to": "j10.end+2.3",
+"gain": -30
+}
+]
+}
