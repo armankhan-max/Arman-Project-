@@ -1,0 +1,79 @@
+a01 | NARR | Tessa's parents own three car dealerships.
+a02 | NARR | She doesn't even know what a budget looks like.
+a03 | NARR | Every morning she walks to class taking exaggerated, bouncy little steps right beside you, just to mock you.
+a04 | TESSA | Morning, Statue! Still pretending the floor costs money?
+a05 | NARR | She laughs, hooks her designer boot behind your ankle, and shoves your shoulder hard.
+a06 | NARR | Step. Step. STEP!
+a07 | NARR | Three sharp beeps ring inside your head.
+a08 | NARR | Three dollars gone in half a second.
+b01 | NARR | Your jaw locks so tight your teeth ache.
+b02 | NARR | Your fists clench at your sides until your nails dig into your palms.
+b03 | NARR | You stare straight at Tessa's smiling face...
+b04 | NARR | and for one second, every ounce of anger you've swallowed for three years rises straight into your throat.
+b05 | NARR | You want to grab her by the collar, slam her against the lockers, and scream until your lungs give out.
+b06 | NARR | Instead, you look down at your phone screen. Two hundred and thirty-seven steps left.
+b07 | NARR | You can't afford a fight.
+b08 | NARR | You can't afford the five steps it would take to shove her back.
+b09 | NARR | So you turn around without a word and limp into class.
+c01 | NARR | Then comes fifth-period P.E.
+c02 | NARR | The coach blows his whistle and yells,
+c03 | COACH | Alright, everybody on the baseline! Two laps around the gym, NOW!
+c04 | NARR | Everyone groans and starts jogging, laughing, shoving each other,
+c05 | NARR | burning three hundred steps in two minutes like it's air.
+c06 | NARR | You stay standing against the bleachers.
+c07 | NARR | The coach turns around, spots you, and blows his whistle right in your face.
+d01 | COACH | I said RUN! What is wrong with you?! Move your feet!
+d02 | TUM | I can't,
+d03 | NARR | you say quietly, your voice tight.
+d04 | TUM | Please... just let me sit out.
+d05 | COACH | I'm sick of your excuses!
+d06 | NARR | he barks in front of the entire gym.
+d07 | COACH | Every single day it's the same attitude!
+d08 | COACH | Take five steps onto that court RIGHT NOW or you fail this semester!
+e01 | NARR | Wait... look around the bleachers.
+e02 | NARR | Every single classmate is staring at you.
+e03 | NARR | Tessa is smirking.
+e04 | NARR | Even your friend Zoe is looking at the floor, embarrassed to be standing next to you.
+e05 | NARR | Nobody is stepping up. Nobody cares.
+f01 | NARR | Screw it! What if we didn't need any of them?
+f02 | NARR | Every single person watching right now who hits like and subscribes puts one free step on your ankle counter.
+f03 | NARR | Look! There's one person stepping onto the gym floor!
+f04 | NARR | Two! Ten! Fifty!
+f05 | NARR | A hundred of you crowding behind you until the coach drops his whistle screaming,
+f06 | COACH | Hey! What is this? I said one class at a time!
+g01 | NARR | Back in reality, nobody is coming to save you.
+g02 | NARR | You stand there on the baseline.
+g03 | NARR | Staring at the coach, staring at Tessa, staring at Zoe,
+g04 | NARR | who won't even meet your eyes, and something inside you finally snaps.
+g05 | TUM | You want me to walk?
+g06 | NARR | you scream, so loud the basketballs stop bouncing across the entire gym.
+g07 | NARR | Dead silence.
+g08 | TUM | You think I'm lazy?
+g09 | NARR | Your voice shakes, raw with three years of holding everything in.
+g10 | TUM | Do you have any idea what it feels like to calculate whether you can afford to walk to the bathroom
+g11 | TUM | while all of you stomp around this building for free?
+g12 | TUM | Laughing, pacing, wasting steps like they grow on trees!
+g13 | TUM | I have to choose between walking to class and buying my sister's medicine!
+h01 | ZOE | Stop yelling, you're making a scene,
+h02 | NARR | Zoe whispers, reaching for your arm.
+h03 | NARR | You yank your arm back.
+h04 | TUM | Don't touch me!
+h05 | TUM | You watched Tessa trip me this morning and you didn't say a word.
+h06 | TUM | You sit there pretending you're my friend,
+h07 | TUM | and the second things get uncomfortable, you look at your shoes.
+h08 | TUM | You're all the same.
+i01 | NARR | Tears burn at the corners of your eyes, not from sadness,
+i02 | NARR | from pure boiling disappointment.
+i03 | NARR | You spent three years trying to be quiet, trying not to bother anyone,
+i04 | NARR | shrinking yourself into a corner so nobody would call you crazy.
+i05 | NARR | And this is what it got you.
+j01 | NARR | You take one step toward the exit.
+j02 | NARR | Two hundred and thirty-six.
+j03 | COACH | Come back here!
+j04 | NARR | the coach yells. You don't turn around.
+j05 | NARR | You walk straight out the double doors.
+j06 | NARR | Two hundred thirty-five. Thirty-four. Thirty-three.
+j07 | NARR | Straight out into the pouring rain,
+j08 | NARR | because you would rather freeze in the street than spend one more minute
+j09 | NARR | in a room full of people who will never understand
+j10 | NARR | what it costs just to stand next to them.
