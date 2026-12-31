@@ -1,0 +1,304 @@
+#C COLD OPEN
+Three days after Christmas, in the early hours of a Monday morning, the city of Havana was asleep. || A:harbor;HAVANA HARBOR;28 DEC 2026 · EARLY MORNING
+Then four American F-35 stealth jets opened their weapons bays. || A:jets;FOUR F-35s;U.S. AIR FORCE · 28 DEC 2026
+Thirty-two bombs fell on a shipyard in the harbor. || N:32;GUIDED BOMBS;GBU-39 SMALL DIAMETER BOMB · HAVANA SHIPYARD
+The Council on Foreign Relations called it the most direct American attack on Cuba since the Bay of Pigs, in nineteen sixty-one. || T:U.S. ATTACKS ON CUBA;1961~BAY OF PIGS/2026~HAVANA SHIPYARD;1
+Sixty-five years. Ten other presidents came and went after that failure. None of them sent jets to bomb Havana. || B:65/*YEARS;FROM ONE ATTACK TO THE NEXT;APRIL 1961 — DECEMBER 2026
+So why did Donald Trump? || B:WHY/*TRUMP?;THE QUESTION THIS FILE ANSWERS
+He gave a simple answer. He said it was about weapons. || Q:This was not some remote or theoretical danger. It was a direct threat to our homeland.;PRESIDENT DONALD TRUMP;28 DEC 2026 · NEWS CONFERENCE
+But within two days, American officials were telling reporters something very different. || B:BUT.;WHAT U.S. OFFICIALS TOLD REPORTERS
+According to CBS News, the CIA itself had assessed that Cuba's homemade drones could not reach the United States. || D:INTELLIGENCE ASSESSMENT;AS REPORTED BY CBS NEWS · 30 DEC 2026;Subject: Cuban-made drones/*Could not reach the United States.;REPORTED
+So if the drones could not reach America, what was this really about? || M:straits;NINETY MILES;FLORIDA — CUBA;dist
+The answer starts long before December. It runs through an oil tanker, a captured president, a thirty-year-old murder case, and a secret offer of exile. || F:WHY CUBA;AN OIL BLOCKADE/A CAPTURED PRESIDENT/A MURDER INDICTMENT/AN OFFER OF EXILE
+In this video we will go through all of it, in order. What was hit. What was claimed. What the evidence shows. And what nobody knows yet. || C:IN THIS FILE;WHAT WAS HIT~01/WHAT WAS CLAIMED~02/WHAT THE EVIDENCE SHOWS~03/WHAT NOBODY KNOWS~04
+One note before we begin. This story is only days old. Everything here comes from reporting available up to the end of December, and where the facts are disputed, we will say so. || D:EDITOR'S NOTE;REPORTING THROUGH 30 DEC 2026;Claims are attributed to whoever made them./*Disputed facts are marked as disputed.;DEVELOPING
+This is the story of why Trump attacked Cuba. || X:WHY TRUMP/ATTACKED CUBA;THE STRIKE · THE STORY · THE EVIDENCE
+#C THE STRIKE
+|| H:FILE 01;THE STRIKE;HAVANA · 28 DECEMBER 2026
+Let's start with what actually happened. || M:cuba;CUBA;28 DEC 2026;pulse
+The target was in the Port of Havana, inside the harbor that has served the city for five centuries. || M:havana;PORT OF HAVANA;NAVAL SHIPYARD;pulse
+General Dan Caine, chairman of the Joint Chiefs of Staff, laid out the operation at a briefing the same day. || P:DC;GEN. DAN CAINE;CHAIRMAN, JOINT CHIEFS OF STAFF;UNITED STATES
+Four F-35A jets. Each one carrying eight bombs, four in each of its two internal bays. || G:THE LOADOUT;JETS~4/BOMBS PER JET~8/TOTAL BOMBS~32;SOURCE: GEN. DAN CAINE · U.S. BRIEFING
+The weapon was the GBU-39, known as the Small Diameter Bomb. It weighs roughly two hundred and fifty pounds. || N:250;POUNDS EACH;GBU-39 · APPROXIMATE WEIGHT
+It has small wings that fold out after release, so it can glide toward its target from dozens of miles away. || A:glide;GLIDE BOMB;WINGS UNFOLD AFTER RELEASE
+That matters. It means the jets did not need to fly directly over downtown Havana to hit it. || B:NO NEED/*TO FLY OVERHEAD;WHY A GLIDE BOMB
+Caine said no shots were fired at the American aircraft. || B:NO SHOTS/*FIRED BACK;ACCORDING TO GEN. CAINE
+Why so many small bombs, instead of a few big ones? Because small bombs let you hit many separate points, while limiting the blast around them. || B:MANY SMALL/*NOT ONE BIG;THE LOGIC OF THE SMALL DIAMETER BOMB
+And that harbor is not empty desert. It sits right beside one of the most crowded cities in the Caribbean. About two million people live in Havana. || M:havana;A CROWDED CITY;ABOUT TWO MILLION PEOPLE;pulse
+The F-35 was chosen for a reason too. It is built to be hard to see on radar, and Cuba's air defenses are largely Soviet-era equipment. || A:jets;STEALTH;AGAINST SOVIET-ERA AIR DEFENSES
+From American bases in Florida, the flight is short. For a modern jet, ninety miles is a matter of minutes. || M:straits;MINUTES AWAY;FLORIDA — HAVANA;arc
+American officials said the bombs hit four warehouses. || A:warehouses;FOUR WAREHOUSES;HAVANA SHIPYARD · ACCORDING TO U.S. OFFICIALS
+Defense Secretary Pete Hegseth said they held what he called offensive weapons, including air and sea attack drones. || P:PH;PETE HEGSETH;U.S. SECRETARY OF DEFENSE;"AIR AND SEA ATTACK DRONES"
+By the time most Americans woke up, it was over. Congress was on its holiday recess. || A:capitol;CONGRESS IN RECESS;28 DEC 2026
+Trump announced it himself, calling it a precision strike to eliminate Cuba's offensive drone and missile program. || D:THE ANNOUNCEMENT;PRESIDENT DONALD TRUMP · 28 DEC 2026;A precision strike to eliminate Cuba's/*offensive drone and missile program.;ANNOUNCED
+And the president declared complete success. || Q:Everything was destroyed. The attack was totally successful.;PRESIDENT DONALD TRUMP;28 DEC 2026
+Cuba described the same event very differently. || B:HAVANA'S/*VERSION;THE SAME NIGHT, TOLD DIFFERENTLY
+President Miguel Díaz-Canel said one person was injured, and that firefighters put out a limited fire. || N:1;PERSON INJURED;ACCORDING TO CUBA'S GOVERNMENT · NO DEATHS REPORTED
+Washington's ambassador to the United Nations, Mike Waltz, went further. He said there were zero casualties. || V:WASHINGTON;ZERO CASUALTIES/FOUR WAREHOUSES/DRONES DESTROYED;HAVANA;ONE PERSON INJURED/A LIMITED FIRE/NO OFFENSIVE WEAPONS
+Neither side has reported anyone killed. || B:NO DEATHS/*REPORTED;BY EITHER GOVERNMENT
+On what was inside those buildings, the two sides are not even close. || B:WHAT WAS/*INSIDE?;THE CENTRAL DISPUTE
+Trump said drones, and torpedoes, and that America had hit, in his words, the mother lode. || Q:We got the mother lode.;PRESIDENT DONALD TRUMP;28 DEC 2026
+Díaz-Canel said the drones were mostly commercial. He said the buildings that were hit included plants that assemble kitchen appliances. || Q:Totally slanderous and false.;PRESIDENT MIGUEL DÍAZ-CANEL;ON THE U.S. JUSTIFICATION
+Both of those are claims by governments with every reason to shape the story. Neither has been independently confirmed. || C:INDEPENDENTLY CONFIRMED?;BOMBS HIT THE SHIPYARD~YES/A DRONE FACTORY WAS INSIDE~NO/A KITCHEN APPLIANCE PLANT~NO
+As one analyst at the Council on Foreign Relations pointed out, there was no independent confirmation that the site was a drone facility at all, beyond the word of the administration. || B:NO INDEPENDENT/*CONFIRMATION;COUNCIL ON FOREIGN RELATIONS · 28 DEC 2026
+Trump also made clear that this might not be the end. || Q:If it doesn't happen to our satisfaction, we're not finished.;PRESIDENT DONALD TRUMP;28 DEC 2026
+In Havana, the government called its supporters into the streets. Protesters gathered outside the American embassy, behind a banner that read: homeland or death, we will prevail. || B:HOMELAND/*OR DEATH;BANNER OUTSIDE THE U.S. EMBASSY · HAVANA
+In Miami, two hundred and thirty miles away, other Cubans were dancing. || M:straits;TWO CROWDS;HAVANA PROTESTS · MIAMI CELEBRATES;call
+One strike. One people. Two completely opposite reactions. To understand that, you need the history. || B:ONE STRIKE/*TWO REACTIONS;28 DECEMBER 2026
+Not finished with what, exactly? To understand that, you have to know what these two countries have done to each other. || B:NOT FINISHED/*WITH WHAT?;THE HISTORY BEHIND THE STRIKE
+#C THE OLD WOUND
+|| H:FILE 02;THE OLD WOUND;1898 — 2016
+Cuba sits about ninety miles from Florida. For American presidents, that number has always mattered. || M:straits;NINETY MILES;KEY WEST — CUBA;dist
+In eighteen ninety-eight, the United States went to war with Spain, and Spain lost Cuba. || T:CUBA AND WASHINGTON;1898~WAR WITH SPAIN/1901~PLATT AMENDMENT/1903~GUANTÁNAMO/1934~PLATT REPEALED;0
+But independence came with conditions. Under the Platt Amendment of nineteen oh one, Washington claimed the right to intervene in Cuba. || D:THE PLATT AMENDMENT;1901 · WRITTEN INTO CUBA'S CONSTITUTION;The United States may exercise/*the right to intervene;PARAPHRASED
+Two years later, America leased a piece of land in the southeast. It never left. That is Guantánamo Bay. || M:gitmo;GUANTÁNAMO BAY;U.S. NAVAL BASE · LEASED SINCE 1903;pulse
+For decades, American companies held huge stakes in Cuban sugar, utilities and mines. || A:sugar;SUGAR AND SMOKE;CUBA BEFORE 1959
+Then came January first, nineteen fifty-nine. The dictator Fulgencio Batista fled, and Fidel Castro's revolution took power. || B:1 JANUARY/*1959;BATISTA FLEES · CASTRO TAKES POWER
+There was a darker side to the revolution as well. Opponents were jailed, and some were executed. Independent newspapers were shut. Hundreds of thousands of people fled, most of them to Florida. || A:sea;THE EXILES;AFTER 1959
+Cuba became a one-party state, and it still is. The Communist Party is the only legal party. || B:ONE PARTY/*SINCE THE REVOLUTION;CUBA'S POLITICAL SYSTEM
+That is why this story has no simple hero. A government can be repressive, and an attack on it can still be unlawful. Both things can be true at once. || V:TRUE;THE GOVERNMENT IS REPRESSIVE;ALSO TRUE;AN ATTACK CAN STILL BE UNLAWFUL
+Castro's government seized American-owned property. Washington answered with trade restrictions. Moscow stepped in to buy the sugar and sell the oil. || F:HOW IT BROKE;CUBA SEIZES U.S. PROPERTY/WASHINGTON CUTS TRADE/MOSCOW STEPS IN
+In January nineteen sixty-one, the United States broke off diplomatic relations. || T:THE BREAK;1959~REVOLUTION/1960~SEIZURES/JAN 1961~RELATIONS CUT/APR 1961~BAY OF PIGS;2
+Three months later came the invasion. || B:THE/*INVASION;APRIL 1961
+About fourteen hundred Cuban exiles, trained and armed by the CIA, landed at the Bay of Pigs. || M:pigs;BAY OF PIGS;17 APRIL 1961;arrows
+It collapsed in under three days. More than a hundred of the invaders were killed, and well over a thousand were captured. || N:1,400;CUBAN EXILES LANDED;APPROXIMATE · DEFEATED IN UNDER 72 HOURS
+For Cuba's leaders, it proved that Washington would use force to remove them. That belief has never gone away. || B:NEVER/*FORGOTTEN;WHAT HAVANA LEARNED IN 1961
+After the failed invasion, the Kennedy administration did not give up. It launched a secret program of sabotage against Cuba, called Operation Mongoose. || D:OPERATION MONGOOSE;AUTHORIZED NOVEMBER 1961;Covert sabotage against Cuba./*Goal: remove Castro.;DECLASSIFIED
+A Senate investigation in nineteen seventy-five found evidence of at least eight CIA plots to assassinate Fidel Castro. || N:8;CIA PLOTS TO KILL CASTRO;AT LEAST · CHURCH COMMITTEE, U.S. SENATE · 1975
+So when Cuban officials say that Washington wants them gone, they are not inventing a fear. They are quoting American records. || B:NOT/*A MYTH;WHAT THE DECLASSIFIED RECORD SHOWS
+And it led straight to the most dangerous moment of the Cold War. || A:missile;OCTOBER 1962;THE CUBAN MISSILE CRISIS
+In October nineteen sixty-two, American spy planes photographed Soviet nuclear missile sites in Cuba. || M:range;MISSILES IN CUBA;OCTOBER 1962 · APPROX. 1,100-MILE RANGE;range
+President Kennedy put a naval ring around the island. The crisis lasted thirteen days, and the world held its breath. || N:13;DAYS;16 — 28 OCTOBER 1962
+The missiles were withdrawn. In return, Kennedy pledged not to invade Cuba, and secretly agreed to take American missiles out of Turkey. || F:HOW IT ENDED;SOVIET MISSILES LEAVE CUBA/U.S. PLEDGES NO INVASION/U.S. MISSILES LEAVE TURKEY
+Remember that ring of ships. It matters again later. || B:REMEMBER/*THE BLOCKADE;IT COMES BACK IN 2026
+The embargo, imposed in full in nineteen sixty-two, stayed. It outlived Kennedy. It outlived the Soviet Union. It outlived Fidel Castro. || G:YEARS OF EMBARGO;SOVIET UNION FALLS~29/FIDEL CASTRO DIES~54/TODAY~64;YEARS SINCE FEBRUARY 1962
+When the Soviet Union collapsed in nineteen ninety-one, Cuba lost its patron overnight. The economy shrank by about a third. || G:CUBA'S ECONOMY;1990~100/1993~65;INDEX, 1990 = 100 · APPROXIMATE
+Cubans called it the Special Period. Buses stopped. Food ran short. Power went out for hours each day. || A:blackout;THE SPECIAL PERIOD;CUBA · 1990s
+Many outsiders predicted that the government would fall within months. It did not. || B:IT DID/*NOT FALL;THE 1990s
+Hold on to that thought, because the same prediction is being made today. || B:THE SAME/*PREDICTION;THIRTY YEARS LATER
+Then, on February twenty-fourth, nineteen ninety-six, something happened that would come back thirty years later. || A:cessna;24 FEBRUARY 1996;BROTHERS TO THE RESCUE
+Cuban fighter jets shot down two small civilian planes flown by an exile group from Miami called Brothers to the Rescue. || N:2;CIVILIAN PLANES SHOT DOWN;BROTHERS TO THE RESCUE · 24 FEB 1996
+Four men were killed. Cuba said the group had violated its airspace. International investigators found the planes were hit over international waters. || N:4;MEN KILLED;24 FEBRUARY 1996
+At the time, Cuba's defense minister was Fidel's younger brother, Raúl Castro. || P:RC;RAÚL CASTRO;DEFENSE MINISTER IN 1996;LATER PRESIDENT OF CUBA
+Keep that name in mind. || B:KEEP THAT/*NAME;RAÚL CASTRO
+Weeks after the shootdown, Congress wrote the embargo into law. From then on, no president could simply switch it off. || D:HELMS-BURTON ACT;SIGNED MARCH 1996;The embargo becomes law./*Only Congress can fully lift it.;1996
+There was one real attempt at peace. In December twenty fourteen, Barack Obama and Raúl Castro announced they would restore relations. || T:THE THAW;DEC 2014~DEAL ANNOUNCED/JUL 2015~EMBASSIES REOPEN/MAR 2016~OBAMA IN HAVANA/JUN 2017~TRUMP REVERSES;0
+Embassies reopened. Obama walked through Old Havana. Cruise ships came. || A:harbor;OLD HAVANA;MARCH 2016
+And then a new president took office, and began to undo it. || T:THE THAW;DEC 2014~DEAL ANNOUNCED/JUL 2015~EMBASSIES REOPEN/MAR 2016~OBAMA IN HAVANA/JUN 2017~TRUMP REVERSES;3
+#C MAXIMUM PRESSURE
+|| H:FILE 03;MAXIMUM PRESSURE;2017 — JANUARY 2026
+In June twenty seventeen, Trump stood in a theater in Miami's Little Havana and announced he was cancelling Obama's Cuba deal. || M:miami;LITTLE HAVANA;MIAMI · JUNE 2017;pulse
+In the last days of his first term, his administration put Cuba back on the list of state sponsors of terrorism. || T:THE TERROR LIST;JAN 2021~TRUMP ADDS CUBA/14 JAN 2025~BIDEN REMOVES IT/20 JAN 2025~TRUMP RESTORES IT;0
+Joe Biden moved to take it off in his final week. Trump reversed that on his first day back. || T:THE TERROR LIST;JAN 2021~TRUMP ADDS CUBA/14 JAN 2025~BIDEN REMOVES IT/20 JAN 2025~TRUMP RESTORES IT;2
+Inside Cuba, meanwhile, frustration was building. In July twenty twenty-one, thousands of people marched in the largest protests in decades, over food, medicine and freedom. || B:JULY/*2021;THE LARGEST PROTESTS IN DECADES
+The government answered with mass arrests, and long prison sentences. || C:AFTER THE PROTESTS;HUNDREDS TRIED~YES/LONG SENTENCES~YES/POLITICAL REFORM~NO
+Then people began to leave. According to the Council on Foreign Relations, the island may have lost up to a quarter of its population since twenty twenty. || N:25;PERCENT OF THE POPULATION;UP TO · LOST SINCE 2020 · COUNCIL ON FOREIGN RELATIONS
+But the biggest change was not the list. It was the man he picked to run foreign policy. || B:THE MAN/*HE PICKED;SECRETARY OF STATE
+Marco Rubio was born in Miami to Cuban parents. He has spent his whole career arguing that the government in Havana has to go. || P:MR;MARCO RUBIO;U.S. SECRETARY OF STATE;BORN IN MIAMI TO CUBAN PARENTS
+In a second Trump term, that was no longer a campaign speech. It was policy. || B:NOT A SPEECH/*A POLICY;2025 — 2026
+But Cuba had a lifeline, and its name was Venezuela. || M:venezuela;THE LIFELINE;VENEZUELAN OIL TO CUBA;arc
+For a quarter of a century, Venezuela sent Cuba oil on friendly terms. In return, Cuba sent doctors, advisers and security men. || F:THE EXCHANGE;VENEZUELA SENDS OIL/CUBA SENDS DOCTORS/CUBA SENDS SECURITY
+By twenty twenty-five, the flow had shrunk to something around thirty thousand barrels a day. Estimates vary. But the island could not run without it. || N:30,000;BARRELS A DAY;APPROXIMATE · ESTIMATES RANGE FROM 27,000 TO 35,000
+In December twenty twenty-five, America had already begun seizing tankers that carried Venezuelan oil. || A:tanker;TANKERS SEIZED;DECEMBER 2025 · CARIBBEAN SEA
+On January third, twenty twenty-six, that lifeline was cut. || B:3 JANUARY/*2026;THE LIFELINE IS CUT
+American forces struck Venezuela, raided Caracas, and captured President Nicolás Maduro. || M:caracas;CARACAS;3 JANUARY 2026;strike
+Maduro and his wife were taken to face criminal charges in the United States. || P:NM;NICOLÁS MADURO;PRESIDENT OF VENEZUELA;CAPTURED 3 JAN 2026
+And here is a detail that many people missed. Cuba's government said thirty-two of its own military and police officers were killed in that raid. || N:32;CUBAN OFFICERS KILLED;IN VENEZUELA · ACCORDING TO CUBA'S GOVERNMENT
+So Cubans had already died in this confrontation, almost a full year before a bomb fell on Havana. || B:A YEAR/*BEFORE HAVANA;THE FIRST CUBAN DEATHS OF 2026
+Trump saw what came next. He said Cuba was ready to fall. || Q:Ready to fall.;PRESIDENT DONALD TRUMP ON CUBA;JANUARY 2026
+Eight days after Caracas, he posted this. || Q:There will be no more oil or money going to Cuba. Zero!;PRESIDENT DONALD TRUMP;11 JAN 2026 · TRUTH SOCIAL
+And he added a warning: make a deal, before it is too late. || B:MAKE A DEAL/*BEFORE IT IS TOO LATE;11 JANUARY 2026
+This was the plan, in one sentence. Not an invasion. Turn off the oil, and wait. || B:TURN OFF/*THE OIL;AND WAIT
+#C THE OIL SIEGE
+|| H:FILE 04;THE OIL SIEGE;JANUARY — SEPTEMBER 2026
+On January twenty-ninth, Trump signed an executive order declaring a national emergency over Cuba. || D:EXECUTIVE ORDER;29 JANUARY 2026;The government of Cuba is/*an unusual and extraordinary threat.;SIGNED
+It said any country that sold oil to Cuba could be hit with American tariffs. || B:SELL OIL TO CUBA/*PAY A TARIFF;EXECUTIVE ORDER · 29 JAN 2026
+The order gave its reasons. It accused Cuba of working with Russia, China and Iran, and of hosting a major Russian listening post. || F:THE ORDER'S ACCUSATIONS;TIES TO RUSSIA/TIES TO CHINA/TIES TO IRAN/A RUSSIAN LISTENING POST
+Notice what was not the headline in January. Drones. || B:NOT YET/*DRONES;THE JUSTIFICATION IN JANUARY 2026
+The pressure was aimed squarely at Mexico, which had become one of Cuba's last big suppliers. || M:mexico;MEXICO;ONE OF CUBA'S LAST SUPPLIERS;arc
+Mexico stopped its shipments. President Claudia Sheinbaum called it a sovereign decision. || Q:A sovereign decision.;PRESIDENT CLAUDIA SHEINBAUM;JANUARY 2026
+In February, a tanker heading for the island was turned away by the U.S. Coast Guard. || A:tanker;TURNED AWAY;FEBRUARY 2026 · CARIBBEAN SEA
+The New York Times called it the first effective American blockade of Cuba since the missile crisis. || B:FIRST BLOCKADE/*SINCE 1962;AS DESCRIBED BY THE NEW YORK TIMES
+There is that ring again. This time, it was not keeping missiles out. It was keeping fuel out. || M:blockade;THE RING;1962 · MISSILES — 2026 · FUEL;ring
+The effect on ordinary Cubans was fast, and it was brutal. || A:blackout;LIGHTS OUT;CUBA · 2026
+In February, Cuba stopped refueling foreign aircraft. Airlines cancelled flights. || F:FEBRUARY 2026;NO FUEL FOR FOREIGN AIRCRAFT/AIRLINES SUSPEND FLIGHTS/GARBAGE TRUCKS STOP
+In Havana, only forty-four of a hundred and six garbage trucks were still running. || G:HAVANA'S GARBAGE TRUCKS;IN THE FLEET~106/STILL RUNNING~44;FEBRUARY 2026
+In March, the entire national power grid collapsed. || A:blackout;GRID COLLAPSE;16 MARCH 2026
+Think about what that means in practice. Refrigerators do not run, so food spoils. Electric pumps stop, so water stops too. || F:WHEN THE POWER STOPS;FOOD SPOILS/WATER PUMPS STOP/CLINICS GO DARK/PHONES DIE
+Foreign visitors, one of the few sources of hard currency, fell by about fifty-eight percent. || N:58;PERCENT FEWER VISITORS;BY MID-2026 · AS REPORTED BY THE BBC
+At times, some areas went without electricity for twenty hours a day or more. || N:20;HOURS A DAY WITHOUT POWER;IN SOME AREAS · AT THE WORST POINTS
+Hospitals rationed care. State companies cut the working week to four days. Farm output plunged. || C:THE TOLL;HOSPITALS~RATIONED/WORKING WEEK~4 DAYS/FARM OUTPUT~PLUNGED/TOURISM~COLLAPSING
+Who is to blame? That is argued over fiercely. || B:WHO IS/*TO BLAME?;TWO ANSWERS
+Washington says decades of communist mismanagement broke the economy. Havana says it is being strangled. || V:WASHINGTON SAYS;DECADES OF MISRULE/A FAILED ECONOMY/CORRUPT LEADERS;HAVANA SAYS;A FUEL BLOCKADE/SANCTIONS/ECONOMIC WAR
+Both can be true. The grid was already failing before twenty twenty-six. Cutting the fuel pushed it over the edge. || B:ALREADY FAILING/*THEN PUSHED;CUBA'S POWER GRID
+Rubio offered a hundred million dollars in humanitarian aid, but said that Cuba's government could not be allowed to touch it. || Q:It can't be that the government steals it.;SECRETARY OF STATE MARCO RUBIO;MAY 2026 · ON HUMANITARIAN AID
+To Washington, that was generosity with a safeguard. To Havana, it was an offer of a bandage, from the hand holding the knife. || V:HOW WASHINGTON SAW IT;HELP WITH SAFEGUARDS;HOW HAVANA SAW IT;HELP FROM THE BLOCKADER
+And all the while, the two governments were talking. || B:SECRETLY/*TALKING;WASHINGTON AND HAVANA · 2026
+In February, the Miami Herald reported contacts with a man few outsiders knew: Raúl Guillermo Rodríguez Castro, the grandson of Raúl Castro. || P:RG;RAÚL G. RODRÍGUEZ CASTRO;GRANDSON OF RAÚL CASTRO;THE BACK CHANNEL
+Trump began to speak of a friendly takeover of Cuba. || Q:A friendly takeover.;PRESIDENT DONALD TRUMP;FEBRUARY 2026
+In March, Díaz-Canel publicly confirmed the talks. After contacts with the Vatican, Cuba announced the release of fifty-one prisoners. In April, it announced pardons for more than two thousand more. || G:PRISONER RELEASES;MARCH~51/APRIL~2000;AS ANNOUNCED BY CUBA · APRIL FIGURE: MORE THAN 2,000
+But according to the New York Times, Washington wanted something bigger. It wanted the president himself gone. || D:THE DEMAND;REPORTED BY THE NEW YORK TIMES · MARCH 2026;Prisoners. Reforms. And one more thing./*The president has to go.;REPORTED
+Díaz-Canel refused to resign. || P:MD;MIGUEL DÍAZ-CANEL;PRESIDENT OF CUBA;REFUSED TO STEP DOWN
+There was one crack in the blockade. On March thirtieth, a Russian tanker docked with about seven hundred and thirty thousand barrels of crude. || N:730,000;BARRELS OF RUSSIAN CRUDE;TANKER ANATOLY KOLODKIN · 30 MARCH 2026
+It bought the island a little time. Not much. || A:tanker;A LITTLE TIME;30 MARCH 2026
+Another tanker, the Universal, set out from Russia in May. It turned back in the Atlantic. Why it turned back was never publicly established. || A:tanker;THE UNIVERSAL;TURNED BACK · MAY 2026
+By May fourteenth, Cuba's energy ministry said the country had run out of oil and diesel. || B:OUT OF/*FUEL;CUBA'S ENERGY MINISTRY · 14 MAY 2026
+And that same day, an unusual visitor landed in Havana. || B:THE SAME/*DAY;14 MAY 2026
+#C THE THREATS
+|| H:FILE 05;THE THREATS;MAY — DECEMBER 2026
+It was John Ratcliffe, the director of the CIA. || P:JR;JOHN RATCLIFFE;DIRECTOR, CENTRAL INTELLIGENCE AGENCY;IN HAVANA · MAY 2026
+According to Al Jazeera, his message was blunt. Don't let what happened to Maduro happen to you. || D:THE MESSAGE;AS REPORTED BY AL JAZEERA · MAY 2026;Don't let what happened to Maduro/*happen to you.;REPORTED
+Think about how strange that meeting was. A CIA director, sitting in Havana, across from the security services of a government that the CIA had once tried to overthrow. || B:THE CIA/*IN HAVANA;MAY 2026
+Three days later, the word drones entered the story. || A:drone;THE DRONES;MAY 2026
+Axios reported that, according to classified American intelligence, Cuba had acquired more than three hundred attack drones from Russia and Iran since twenty twenty-three. || N:300;ATTACK DRONES;REPORTED BY AXIOS · CITING U.S. INTELLIGENCE · MAY 2026
+But the same reporting carried a line that is easy to miss. American officials did not see an imminent threat. || D:THE FINE PRINT;AXIOS · MAY 2026;More than 300 drones since 2023./*No imminent threat.;SAME REPORT
+Cuba called the report fraudulent, and said it was being used to build a pretext for war. || B:"FRAUDULENT";CUBA'S GOVERNMENT ON THE DRONE REPORT · MAY 2026
+Then, on May twentieth, the past came back. || B:THE PAST/*CAME BACK;20 MAY 2026
+The Justice Department unsealed an indictment against Raúl Castro, over those two planes shot down in nineteen ninety-six. || D:UNITED STATES v. RAÚL CASTRO;UNSEALED 20 MAY 2026 · MIAMI;Conspiracy to kill U.S. nationals./*Four counts of murder.;INDICTED
+Cuba's president dismissed it as political theater. || B:POLITICAL/*THEATER;DÍAZ-CANEL ON THE INDICTMENT
+But look at the pattern. Maduro, too, was under American indictment before he was seized. The raid on Caracas was described as an operation to bring him to trial. || T:THE MADURO PATTERN;STEP 1~INDICTMENT/STEP 2~BLOCKADE/STEP 3~STRIKE/STEP 4~CAPTURE;0
+There is one large difference, though. Raúl Castro is in his mid-nineties. He holds no formal office. But he is still widely seen as the most powerful living symbol of the revolution. || P:RC;RAÚL CASTRO;BORN JUNE 1931;NO FORMAL OFFICE · INDICTED MAY 2026
+An indictment. A blockade. By the summer, Cuba had both. || C:THE PATTERN · CUBA, SUMMER 2026;INDICTMENT~YES/OIL BLOCKADE~YES/AIR STRIKE~NOT YET/CAPTURE~NO
+In June, Hegseth went to Guantánamo Bay and warned Cuba directly. New sanctions hit the state oil company, and then the president himself. || M:gitmo;GUANTÁNAMO BAY;HEGSETH VISITS · JUNE 2026;pulse
+Cuba tried to bend without breaking. Its parliament approved reforms, including private banks and foreign investment. || D:CUBA'S PARLIAMENT;JUNE 2026 · UNANIMOUS VOTE;Private banks permitted./*Foreign investment opened.;APPROVED
+Washington was not satisfied. || B:NOT/*ENOUGH;SUMMER 2026
+In June, Washington threatened to go after payment systems, including Visa and Mastercard, to choke off tourist money. || B:EVEN THE/*CREDIT CARDS;JUNE 2026
+In September, CBS News reported that the Army Reserve was checking which units could be available in ninety to a hundred and twenty days. The message did not name Cuba. But officials told CBS it was part of planning aimed at the island. || N:90;TO 120 DAYS;ARMY RESERVE AVAILABILITY CHECK · SEPT 2026 · CBS NEWS
+Count forward ninety days from late September. You land in the last week of December. || T:COUNT FORWARD;25 SEP~UNITS CHECKED/24 DEC~90 DAYS LATER/28 DEC~THE STRIKE;1
+That does not prove the date was fixed in advance. But it does show the option was being prepared for months. || B:AN OPTION/*NOT YET AN ORDER;AUTUMN 2026
+In October, the United Nations voted, as it does every year, to condemn the American embargo. A hundred and thirty countries in favor. Seventeen against. || G:UN VOTE TO END THE EMBARGO;IN FAVOR~130/AGAINST~17/ABSTAINED~25;28 OCTOBER 2026
+A huge majority. And yet Cuba's weakest result in thirty years. Its friends were drifting away. || B:WEAKEST SUPPORT/*IN 30 YEARS;UN GENERAL ASSEMBLY · 28 OCT 2026
+Then came December, and events began to speed up. || T:DECEMBER 2026;11 DEC~EXILE OFFER/12 DEC~"SOMETHING"/24 DEC~"DRAMATIC"/28 DEC~STRIKE;0
+On December eleventh, the New York Times reported an extraordinary offer. Cuba's top leaders could go into exile, in Turkey. || M:turkey;THE EXIT;EXILE IN TURKEY · REPORTED 11 DEC 2026;arc
+Díaz-Canel. Raúl Castro. And the grandson. Leave, or risk what happened to Maduro. || F:THE REPORTED OFFER;DÍAZ-CANEL/RAÚL CASTRO/THE GRANDSON
+Cuba's deputy foreign minister called the reports tall tales. || Q:Tall tales.;CARLOS FERNÁNDEZ DE COSSÍO;CUBA'S DEPUTY FOREIGN MINISTER
+The next day, Trump said this about Cuba. || Q:Something will probably happen.;PRESIDENT DONALD TRUMP;12 DEC 2026 · FLORIDA
+Around the middle of the month, reports described more troops heading to train at Guantánamo, and a planning meeting at the Pentagon. || M:gitmo;TROOPS TO GUANTÁNAMO;MID-DECEMBER 2026 · AS REPORTED;pulse
+Díaz-Canel answered with a warning of his own. If Cuba was attacked, he said, it would be hell on earth. || B:"HELL/*ON EARTH";DÍAZ-CANEL'S WARNING · DECEMBER 2026
+On Christmas Eve, he promised that something very dramatic and positive was coming, within a couple of weeks. || Q:Something very dramatic and positive.;PRESIDENT DONALD TRUMP TO NBC;24 DEC 2026
+On December twenty-sixth, seventy thousand gallons of diesel bound for Cuba were seized in the Dominican Republic. || N:70,000;GALLONS OF DIESEL SEIZED;MV GRACE · DOMINICAN REPUBLIC · 26 DEC 2026
+In those same days, lawmakers from both parties warned against attacking Cuba without a vote in Congress. || A:capitol;A WARNING;CONGRESS · LATE DECEMBER 2026
+One of them was a Republican. Senator Bill Cassidy said there had been zero effort to make the case that Cuba was a significant national security risk. || P:BC;SEN. BILL CASSIDY;REPUBLICAN · LOUISIANA;"ZERO EFFORT TO MAKE THE CASE"
+On December twenty-seventh, Caribbean nations offered to mediate between the two sides. || M:caribbean;AN OFFER TO MEDIATE;CARICOM · 27 DECEMBER 2026;pulse
+Hours later, the jets were in the air. || A:jets;HOURS LATER;28 DECEMBER 2026
+It did not take a couple of weeks. It took four days. || N:4;DAYS;FROM "SOMETHING DRAMATIC" TO THE STRIKE
+#C THE CASE FOR WAR
+|| H:FILE 06;THE CASE;CLAIM AGAINST EVIDENCE
+So now we can come back to the question. Was Cuba a threat to the United States? || B:WAS CUBA/*A THREAT?;THE CLAIM, TESTED
+Let's take the administration's case seriously, and put it as strongly as we can. || C:THE CASE FOR THE STRIKE;CUBA HAD DRONES~CLAIM/FOREIGN PARTNERS HELPED~CLAIM/ONLY 90 MILES AWAY~FACT/WAITING WAS RISKY~CLAIM
+Rubio put it this way. He called it a very dangerous regime, with sophisticated offensive drone capabilities, ninety miles from America's shores. || Q:Sophisticated offensive drone capabilities, 90 miles from our shores.;SECRETARY OF STATE MARCO RUBIO;DECEMBER 2026
+At the United Nations, Ambassador Waltz said America would not let Cuba become the Houthis of the Caribbean. || Q:The Houthis of the Caribbean.;AMBASSADOR MIKE WALTZ;UN SECURITY COUNCIL · 29 DEC 2026
+There was foreign intelligence too. Reuters reported that Israeli intelligence had told Trump, last year, that Iran was delivering drones to Cuba that were able to attack the United States. || D:ISRAELI INTELLIGENCE;AS REPORTED BY REUTERS · DEC 2026;Iran was delivering drones to Cuba/*able to attack the United States.;REPORTED
+If that is accurate, it would be the strongest single piece of the case. But the intelligence itself has not been made public. || B:STRONG/*IF TRUE;THE INTELLIGENCE HAS NOT BEEN RELEASED
+Rubio also suggested that other countries had supplied weapons. Asked which ones, he declined to say. || B:WHICH/*COUNTRIES?;RUBIO DECLINED TO NAME THEM
+That comparison has real weight. The Houthis in Yemen used fairly cheap drones and missiles to disrupt one of the busiest shipping lanes on earth. || M:redsea;THE COMPARISON;YEMEN AND THE RED SEA;pulse
+And after Ukraine, no military can laugh at cheap drones. That is the best version of the argument. || A:drone;CHEAP AND DANGEROUS;THE LESSON OF RECENT WARS
+Now the evidence. || B:NOW THE/*EVIDENCE;WHAT WAS SHOWN
+Trump and Hegseth released photographs of drones and equipment. ABC News said it could not immediately verify them. || D:THE PHOTOGRAPHS;POSTED ONLINE BY THE ADMINISTRATION;Images of drones and equipment./*Not immediately verified.;ABC NEWS
+Asked for more proof, Trump said there were pictures the reporters would never have. || Q:We have a lot of pictures that you'll never have.;PRESIDENT DONALD TRUMP;28 DEC 2026
+Weapons experts studied the pictures that were released. || B:THE EXPERTS/*LOOKED;AS REPORTED BY PBS NEWS
+One, from the Institute for Science and International Security, said an aircraft in the photos looked like a modified version of a commercial Chinese model. || A:drone;A HOBBY AIRFRAME?;ONE EXPERT'S READING OF THE PHOTOS
+He put its likely range at somewhere between thirty-seven and eighty miles. || G:RANGE AGAINST DISTANCE;LOW ESTIMATE~37/HIGH ESTIMATE~80/TO FLORIDA~90;MILES · SPENCER FARAGASSO, VIA PBS
+Cuba to Florida is about ninety. || M:straits;OUT OF REACH?;ESTIMATED DRONE RANGE · 37 TO 80 MILES;drange
+He did say such drones could threaten Guantánamo Bay, or ships close to Cuba. That is a real risk. It is not the same as a threat to the American homeland. || V:POSSIBLY AT RISK;GUANTÁNAMO BAY/SHIPS NEAR CUBA;NOT LIKELY AT RISK;THE U.S. MAINLAND
+There is a gap to notice here. The reported intelligence describes drones from Russia and Iran. The photographs, according to these experts, showed something much cruder. || V:THE INTELLIGENCE REPORTS;300+ DRONES/FROM RUSSIA AND IRAN;THE RELEASED PHOTOS;CRUDE AIRFRAMES/COMMERCIAL PARTS?
+PBS noted that the government had not released evidence of long-range drones, like the ones Russia and Iran build. || B:NO LONG-RANGE/*DRONES SHOWN;PBS NEWS · 28 DEC 2026
+Another expert, from the Dutch peace group PAX, said one design was decades old, and mostly used for surveillance. || B:DECADES/*OLD;WIM ZWIJNENBURG, PAX · VIA PBS
+A former American ambassador, John Feeley, was even more direct. || Q:There is no real military threat that I can think of.;JOHN FEELEY, FORMER U.S. AMBASSADOR;VIA PBS NEWS
+Another former ambassador, Frank Mora, made a simpler point. For Cuba to attack the United States would be an act of suicide. || Q:I don't believe that the regime is suicidal.;FRANK MORA, FORMER U.S. AMBASSADOR;VIA PBS NEWS
+And then there is the CIA. CBS News, citing two American officials, reported the agency had assessed that Cuban-made drones could not reach the United States. CNN's sources were more cautious. Some drones might get there in theory, they said, but Cuba seemed to lack the ability to aim them. || D:U.S. INTELLIGENCE;AS REPORTED BY CBS NEWS AND CNN;CBS: could not reach the United States./*CNN: maybe in theory, but no way to aim them.;REPORTED
+Even Trump described the Cuban-built weapons as not very sophisticated. Though he said they were very powerful. || Q:Not very sophisticated, but very powerful.;PRESIDENT DONALD TRUMP;28 DEC 2026
+And on the question of intent, he conceded there was no statement from Cuba threatening to attack. What he had, he said, was a very strong indication. || Q:A very strong indication.;PRESIDENT DONALD TRUMP;ON WHETHER CUBA PLANNED TO ATTACK
+Waltz was asked about it on CNN. He said the president did not have a red-hot letter about something happening in the next hour. || B:NO/*RED-HOT LETTER;AMBASSADOR WALTZ, ON WHETHER AN ATTACK WAS IMMINENT
+There is a reason that people push hard on this point. In two thousand and three, America invaded Iraq over weapons of mass destruction. The stockpiles were never found. || T:WHY PROOF MATTERS;2002~THE CLAIM/2003~IRAQ INVADED/2004~NO STOCKPILES FOUND;2
+That does not mean the Cuba claim is false. It means that a claim is not the same thing as proof. || B:A CLAIM/*IS NOT PROOF;THE LESSON OF IRAQ
+That word, imminent, is not a technicality. It is the legal heart of this whole story. || B:IMMINENT;THE WORD EVERYTHING TURNS ON
+Under the United Nations Charter, a country may use force in self-defense against an armed attack, or with approval from the Security Council. || D:UNITED NATIONS CHARTER;ARTICLES 2(4) AND 51;Force is banned, except/*in self-defense, or with UN approval.;SUMMARY
+The UN secretary-general called the strike a violation of international law. || A:un;UNITED NATIONS;SECRETARY-GENERAL · DECEMBER 2026
+The administration's answer is that waiting would have been reckless. Waltz told the Council that Trump did his duty as commander in chief. || Q:Did his duty as commander in chief.;AMBASSADOR MIKE WALTZ, ON TRUMP;UN SECURITY COUNCIL · 29 DEC 2026
+Inside America, the Constitution gives Congress the power to declare war. A president can respond to an attack, but must notify Congress within forty-eight hours. || N:48;HOURS TO NOTIFY CONGRESS;WAR POWERS RESOLUTION · 1973
+The White House did send that letter. It called the strikes limited, measured and planned. || D:LETTER TO CONGRESS;WAR POWERS NOTIFICATION · DECEMBER 2026;The strikes were/*limited, measured, planned.;SENT
+Republican leaders said Rubio had informed them. The top Senate Democrat, Chuck Schumer, said he was not consulted, and saw no proof of a threat. || V:REPUBLICAN LEADERS;INFORMED BY RUBIO;DEMOCRATIC LEADERS;NOT CONSULTED/NO PROOF OF A THREAT
+So, let's score it honestly. || C:THE SCORECARD;CUBA HAS SOME DRONES~LIKELY/DRONES CAN REACH FLORIDA~DOUBTED/ATTACK WAS IMMINENT~NOT SHOWN/SITE WAS A DRONE FACTORY~UNCONFIRMED
+Cuba very probably has military drones. But nobody has publicly shown that it was about to use them, or that they could reach America. || B:A CAPABILITY/*IS NOT AN ATTACK;WHAT THE PUBLIC EVIDENCE SHOWS
+So if the stated reason is thin, what are the others? || B:SO WHAT ELSE?;THE OTHER REASONS
+#C THE REAL REASONS
+|| H:FILE 07;THE REAL REASONS?;FIVE EXPLANATIONS
+We cannot see inside the president's head. What we can do is look at five explanations offered by analysts and reporters, and weigh them. || F:FIVE EXPLANATIONS;REGIME CHANGE/A BARGAINING MOVE/THE RUBIO FACTOR/POLITICS AT HOME/THE VENEZUELA MODEL
+Explanation one. Regime change. || B:ONE/*REGIME CHANGE;EXPLANATION 1 OF 5
+This one barely needs an analyst, because Trump keeps saying it. He wants, ideally, a free Cuba. He called the strike the beginning of freedom for Cuba. || Q:The beginning of freedom for Cuba.;PRESIDENT DONALD TRUMP;DECEMBER 2026
+Back in January, the Wall Street Journal reported that the administration was aiming for a change of government in Havana by the end of the year. || D:THE DEADLINE;REPORTED BY THE WALL STREET JOURNAL · JAN 2026;Goal: a new government in Havana/*by the end of 2026.;REPORTED
+The strike landed on December twenty-eighth. Three days before that deadline. || N:3;DAYS BEFORE YEAR'S END;28 DECEMBER 2026
+That may be a coincidence. But one historian of Cuba told Al Jazeera the goal was always clear. || Q:The goal was always clear: regime change in Cuba.;ALEJANDRO DE LA FUENTE;VIA AL JAZEERA · DEC 2026
+There is a weakness in this explanation, though. Four warehouses do not bring down a government. If regime change was the goal, this strike alone could not deliver it. || B:FOUR WAREHOUSES/*ARE NOT A REVOLUTION;THE WEAK POINT
+Explanation two. A bargaining move. || B:TWO/*A BARGAINING MOVE;EXPLANATION 2 OF 5
+Will Freeman, at the Council on Foreign Relations, argued that the strike was more likely meant to jump-start stalled negotiations with Cuba's elite. || P:WF;WILL FREEMAN;COUNCIL ON FOREIGN RELATIONS;"JUMP-STARTING STALLED NEGOTIATIONS"
+Look at how it was done. Four warehouses, at night. No strike on the leadership. No troops on the ground. || C:WHAT WAS NOT HIT;LEADERSHIP~SPARED/POWER GRID~SPARED/ARMY BASES~SPARED/WAREHOUSES~HIT
+And right after the bombs, came the terms. Trump said Rubio had been sent to deliver them. || Q:Dispatched to deliver our terms.;PRESIDENT DONALD TRUMP, ON RUBIO;29 DEC 2026
+On this reading, the strike was a message. We can reach you. Now sign. || A:glide;A MESSAGE;THE BARGAINING THEORY
+The weak point here is the result. Within a day, Cuba had cut off relations. Bombs can bring people to the table. They can also make it impossible to be seen sitting there. || B:OR BREAK/*THE TABLE;THE WEAK POINT
+Explanation three. The Rubio factor. || B:THREE/*THE RUBIO FACTOR;EXPLANATION 3 OF 5
+For Rubio, Cuba is personal, and it is political. South Florida's Cuban American voters are a powerful force, and he is widely discussed as a candidate for president in twenty twenty-eight. || M:miami;SOUTH FLORIDA;HOME OF THE CUBAN EXILE COMMUNITY;pulse
+In Little Havana, after the strike, people celebrated in the streets, chanting homeland and life. || B:PATRIA/*Y VIDA;"HOMELAND AND LIFE" · LITTLE HAVANA, MIAMI
+For many of them, this is not strategy. They or their parents lost homes, businesses and family members to that government. Their pain is real, and it shapes American policy. || A:sea;THE CROSSING;GENERATIONS OF CUBAN EXILES
+But Rubio does not give the order. Trump does. And Rubio himself insists the aim is not to rule the island. || Q:We don't want dominion. We don't want domination.;SECRETARY OF STATE MARCO RUBIO;29 DEC 2026
+Explanation four. Politics at home. || B:FOUR/*POLITICS AT HOME;EXPLANATION 4 OF 5
+In November, Trump's party suffered a heavy defeat in the midterm elections. An analysis by Al Jazeera suggested he may have wanted to project strength, and to draw attention away from demands to release the Epstein files. || T:THE CALENDAR;3 NOV~MIDTERM DEFEAT/28 DEC~STRIKE/JAN 2027~NEW CONGRESS;1
+Others pointed to Iran. One analyst, at the think tank Defense Priorities, linked the attack to what he called the humiliating failure of the Iran war. || D:ONE ANALYST'S VIEW;CHRIS MCCALLION · DEFENSE PRIORITIES;A strike on Cuba, after/*"the humiliating failure of the Iran war."
+But we should be careful here. These are theories about motive. No document or testimony has been made public that proves them. || B:THEORY/*NOT PROOF;EXPLANATION 4 REMAINS UNPROVEN
+And if it was meant to win over the public, the early polls say it did not work. || B:DID IT/*WORK?;THE FIRST POLLS
+YouGov found fifty-two percent of Americans disapproved. Only twenty-six percent approved. || G:YOUGOV · 28 DEC 2026;DISAPPROVE~52/APPROVE~26/NOT SURE~22;PERCENT OF U.S. ADULTS
+A Washington Post poll found fifty-eight percent opposed, and twenty-seven percent in support. || G:WASHINGTON POST POLL;OPPOSE~58/SUPPORT~27/UNSURE~15;PERCENT OF 1,019 U.S. ADULTS
+Explanation five. The Venezuela model. || B:FIVE/*THE VENEZUELA MODEL;EXPLANATION 5 OF 5
+In January, Trump used force against a hostile government in Latin America, and from his point of view, it worked. It was quick, and the president of that country ended up in American custody. || M:caracas;THE PRECEDENT;CARACAS · JANUARY 2026;strike
+When something works once, the temptation is to try it again. || B:IT WORKED/*ONCE;THE LOGIC OF A PRECEDENT
+Axios reported that Trump's interest in Cuba grew as his focus moved away from Iran. One adviser called the island the best target of opportunity. || B:TARGET OF/*OPPORTUNITY;HOW ONE ADVISER SAW IT · AXIOS · 29 DEC 2026
+But Cuba is not Venezuela. Its ruling system has survived an invasion, the fall of its Soviet patron, and more than six decades of embargo. || C:WHAT CUBA'S SYSTEM SURVIVED;AN INVASION~1961/SOVIET COLLAPSE~1991/DEATH OF FIDEL CASTRO~2016/THE EMBARGO~64 YRS
+So which explanation is right? || B:SO WHICH/*ONE?;WEIGHING THE FIVE
+They do not cancel each other out. The most honest reading is that they overlap. || F:THEY OVERLAP;THE GOAL: A NEW GOVERNMENT/THE METHOD: PRESSURE/THE TRIGGER: DRONES/THE MODEL: VENEZUELA
+A long-held goal. A year of pressure that had not produced a surrender. A model that had worked once. And a stated trigger, the drones, that the public evidence only partly supports. || B:PRESSURE FAILED/*SO IT ESCALATED;THE THREAD THROUGH ALL OF 2026
+#C THE FALLOUT
+|| H:FILE 08;THE FALLOUT;28 — 30 DECEMBER 2026
+So what happened next? || M:world;THE REACTION;28 — 30 DEC 2026;pulse
+Cuba cut diplomatic relations with the United States, and told American diplomats to leave. || B:RELATIONS/*CUT;CUBA · 28 DECEMBER 2026
+It was the second time those ties had been severed. The first was in January, nineteen sixty-one. || T:TIES CUT;1961~BY WASHINGTON/2015~RESTORED/2026~BY HAVANA;2
+In New York, the Security Council met in an emergency session. It lasted about three and a half hours. It ended with no action. || A:un;NO ACTION;UN SECURITY COUNCIL · 29 DEC 2026
+Cuba's ambassador called the strikes illegal, unjustified and unprovoked. China rejected American claims that it runs intelligence operations from Cuba. || Q:Totally illegal, unjustified, and unprovoked military aggression.;AMBASSADOR ERNESTO SOBERÓN;UN SECURITY COUNCIL · 29 DEC 2026
+The Caribbean bloc said it deeply regretted the attack, though not every member agreed. Trinidad and Tobago distanced itself from the statement. || M:caribbean;THE CARIBBEAN;CARICOM "DEEPLY REGRETS" THE ATTACK;pulse
+Latin America split. Mexico and Brazil condemned the strike. Argentina's president, Javier Milei, stood with Trump. So did Colombia. || V:CONDEMNED IT;MEXICO/BRAZIL;STOOD WITH TRUMP;ARGENTINA/COLOMBIA
+Britain's prime minister said he had not seen evidence to justify the strikes. || B:BRITAIN/*UNCONVINCED;PRIME MINISTER'S REMARKS · AS REPORTED BY CBS NEWS
+The Pope called for sincere and constructive dialogue. || Q:Sincere and constructive dialogue.;POPE LEO XIV;30 DEC 2026
+There were practical consequences as well. Cuba said it would stop accepting people deported from the United States. American airlines rerouted, until most of the airspace reopened on December thirtieth. || F:THE KNOCK-ON EFFECTS;DEPORTATIONS HALTED/FLIGHTS REROUTED/DIPLOMATS TOLD TO LEAVE
+And are the two sides talking? That depends on who you ask. || B:ARE THEY/*TALKING?;TWO ANSWERS
+Trump says Rubio has delivered American terms. The New York Times reported that Rubio spoke by phone with that same grandson, Raúl Guillermo Rodríguez Castro. || M:straits;THE PHONE CALL;WASHINGTON — HAVANA · REPORTED BY THE NEW YORK TIMES;call
+Cuba's deputy foreign minister says there is no negotiation. Only communication. || V:WASHINGTON;TERMS DELIVERED/TALKS UNDER WAY;HAVANA;NO NEGOTIATION/ONLY COMMUNICATION
+In public, Díaz-Canel was defiant. || Q:We are not prepared to be branded cowards, much less to surrender and kneel before the empire.;PRESIDENT MIGUEL DÍAZ-CANEL;30 DEC 2026 · RADIO REBELDE
+In Washington, House Democrats are seeking a vote in early January, on a resolution to block further military action against Cuba. || A:capitol;THE NEXT VOTE;HOUSE DEMOCRATS SEEK 5 JANUARY
+Even if it passes, the president could veto it. Overriding a veto takes two thirds of both chambers. || B:TWO THIRDS;NEEDED IN BOTH CHAMBERS TO OVERRIDE A VETO
+There is also a clock. Under the War Powers law, a president has sixty days to end hostilities that Congress has not approved, with up to thirty more to withdraw. || N:60;DAYS;WAR POWERS RESOLUTION · LIMIT WITHOUT APPROVAL
+Though presidents of both parties have argued their way around that clock before. || B:A CLOCK/*OFTEN IGNORED;WAR POWERS SINCE 1973
+So where could this go? There are three broad paths. || F:THREE PATHS;A DEAL/A LONG SIEGE/A WIDER WAR
+The first is a deal. Someone inside the Cuban system decides that survival means compromise, and the fuel starts to flow again. || A:tanker;PATH ONE · A DEAL;THE FUEL RETURNS
+What would a deal look like? Based on what has been reported, Washington wants new leadership. Havana wants the oil back, and its system left standing. || V:WASHINGTON WANTS;NEW LEADERSHIP/POLITICAL CHANGE;HAVANA WANTS;THE OIL BACK/ITS SYSTEM INTACT
+Those two lists barely touch. That is why a year of talks has not produced an agreement. || B:THE LISTS/*BARELY TOUCH;WHY TALKS STALLED
+The second is a long siege. No more bombs, but no more oil either. The government survives, and ordinary people pay for it. || A:blackout;PATH TWO · A LONG SIEGE;THE LIGHTS STAY OFF
+And there is another cost. When life becomes impossible, people leave. Another wave of migration would land on Florida's own beaches. || M:straits;ANOTHER EXODUS?;CUBA — FLORIDA;call
+The third is a wider war. Trump has said the United States may go all the way. And if Cuba hits back, Hegseth has promised overwhelming force. || A:jets;PATH THREE · A WIDER WAR;"ALL THE WAY"
+Cuba is not a small target. It is almost eight hundred miles long, with mountains, cities, and a military built for one purpose: to resist an American invasion. || M:cuba;780 MILES LONG;MORE THAN 40,000 SQUARE MILES;pulse
+Right now, nobody can honestly tell you which one it will be. || B:NOBODY/*KNOWS YET;AS OF 30 DECEMBER 2026
+#C THE ANSWER
+|| H:FILE 09;THE ANSWER;WHAT WE KNOW · WHAT WE DON'T
+So let's return to the question we started with. Why did Trump attack Cuba? || B:WHY DID TRUMP/*ATTACK CUBA?;THE ANSWER, IN THREE PARTS
+The official answer is drones. To destroy weapons that, he says, directly threatened America. || D:THE OFFICIAL ANSWER;THE WHITE HOUSE;To eliminate Cuba's/*drone and missile program.;STATED
+The evidence made public so far does not show that those weapons could reach the American mainland, or that an attack was coming. || C:PUBLIC EVIDENCE;COULD REACH THE MAINLAND~NOT SHOWN/ATTACK WAS IMMINENT~NOT SHOWN
+The larger answer is the one Trump gives when he is not talking about drones. He wants a different government in Havana. || B:A DIFFERENT/*GOVERNMENT;THE LARGER ANSWER
+He tried cutting off the money. He tried cutting off the oil. He tried an indictment. He reportedly tried an offer of exile. || T:THE LADDER;JAN~OIL CUT/MAY~INDICTMENT/DEC 11~EXILE OFFER/DEC 28~BOMBS;2
+None of it made them leave. And then he used bombs. || T:THE LADDER;JAN~OIL CUT/MAY~INDICTMENT/DEC 11~EXILE OFFER/DEC 28~BOMBS;3
+There are still things we do not know. What was truly in those warehouses. What the terms say. And whether there is a second phase. || C:STILL UNKNOWN;WHAT WAS IN THE WAREHOUSES~?/WHAT THE U.S. TERMS SAY~?/WHETHER MORE STRIKES COME~?
+In nineteen sixty-one, an American president believed one sharp push would bring down the government in Havana. || M:pigs;1961;ONE SHARP PUSH;arrows
+Instead, it hardened that government for sixty-five years, and helped set the stage for the missile crisis. || A:missile;WHAT FOLLOWED;1962
+Maybe this time is different. Cuba is poorer, darker and more alone than it has been in generations. || A:blackout;POORER · DARKER · ALONE;CUBA · DECEMBER 2026
+Or maybe a country that has been told for six decades that the Americans are coming, has just been handed the proof. || B:OR MAYBE/*THE PROOF;SIX DECADES OF WAITING
+Tonight, in Havana, and across the island, millions of Cubans are waiting to find out. And most of them had no vote in any of this. Not in Washington. And not in Havana. || A:harbor;HAVANA TONIGHT;DECEMBER 2026
+If this helped you understand the story, subscribe, and tell us in the comments. Was this about drones, or was it always about Cuba itself? || B:DRONES?/*OR CUBA ITSELF?;TELL US IN THE COMMENTS
+Every source is listed in the description. Thank you for watching. || E:THANK YOU FOR WATCHING;SOURCES IN THE DESCRIPTION
