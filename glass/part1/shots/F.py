@@ -1,4 +1,4 @@
-import sys; sys.path.insert(0,'/root/cartoon/films/glass/shots')
+import sys; sys.path.insert(0,'/root/cartoon/films/glass1b/shots')
 from _pp import *
 @shot('F01','f01-0.1')
 def _(s):   # gulp

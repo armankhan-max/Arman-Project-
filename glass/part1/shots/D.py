@@ -1,4 +1,4 @@
-import sys; sys.path.insert(0,'/root/cartoon/films/glass/shots')
+import sys; sys.path.insert(0,'/root/cartoon/films/glass1b/shots')
 from _pp import *
 def glow(s,X,Y,Z,col='9fd4ff',r=620,a=.30): s.prop(lambda c,t:(lambda x,y:c.drawCircle(x,y,r,sk.Paint(BlendMode=sk.BlendMode.kPlus,Shader=sk.GradientShader.MakeRadial((x,y),r,[sk.Color(159,212,255,int(255*a*(.9+.1*math.sin(t*17)))),sk.Color(159,212,255,0)],[0,1]))))(*s.project(X,Y,Z)),'front')
 @shot('D01',72.30)

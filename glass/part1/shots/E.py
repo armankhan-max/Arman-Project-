@@ -1,4 +1,4 @@
-import sys; sys.path.insert(0,'/root/cartoon/films/glass/shots')
+import sys; sys.path.insert(0,'/root/cartoon/films/glass1b/shots')
 from _pp import *
 @shot('E01',95.42)
 def _(s):   # rewind

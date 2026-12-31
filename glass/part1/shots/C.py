@@ -1,4 +1,4 @@
-import sys; sys.path.insert(0,'/root/cartoon/films/glass/shots')
+import sys; sys.path.insert(0,'/root/cartoon/films/glass1b/shots')
 from _pp import *
 import copy
 @shot('C01',42.36)
@@ -70,8 +70,8 @@ def _(s):   # queen of the second floor
     ap(s,0,X,Y,1.35,1.75); ap(s,.35,X+.05,Y,.98,1.22,dur=2.6)
 @shot('C04','c04-0.28')
 def _(s):   # laughs, kicks the yogurt away
-    s.plate('oak_mid'); vmshadow(s); W0=s.T; k=W0('c04:spilled')+.02
-    y=fallen(s,'hurt',.55,.75,66); y.do(k+.3,look=(-.8,-.2),dur=.3,emo='sad'); c=s.actor('chloe',(.0,.95,0),yaw=-10,emo='laugh',look='cam',pose='hips',order=2); c.laugh(0,k-.7,1.3); c.do(k-.75,dur=.3,yaw=-72,emo='smug',look='down'); 
+    s.plate('oak_mid'); vmshadow(s); W0=s.T; D_=s.dur; k=W0('c04:spilled')+.02
+    y=s.actor('tum',(.52,.80,0),yaw=-8,sit=.10,sitting=1,emo='hurt',order=3,look='chloe'); floorsit(y,-9,fwd=22,fside=9,lean=9); y.do(-5,dur=.01,side=6,hroll=6); y.touch(-5,'L',lambda t:y.bone('chest',t,(12,-24,10)),.01,'claw'); y.touch(-5,'R',lambda t:y.bone('chest',t,(5,-29,16)),.01,'claw'); y.do(k-.1,look=(-.9,-.3),dur=.15,emo='shock'); y.do(k+.02,dur=.10,ease='out',lean=-6,lid=.9); y.do(k+.5,dur=.4,lean=9,lid=0,emo='sad'); y.wob(0,D_,'sh',2.2,1.1); c=s.actor('chloe',(.0,.95,0),yaw=-10,emo='laugh',look='cam',pose='hips',order=2); c.laugh(0,k-.7,1.3); c.do(k-.75,dur=.3,yaw=-72,emo='smug',look='down'); 
     c.do(k-.42,dur=.28,fRf=-34,fRu=14,fRp=-40,lean=8); c.do(k-.12,dur=.14,ease='grav',fRf=36,fRu=5,fRp=16,lean=-9); c.do(k+.15,dur=.2,fRf=44,fRu=22,fRp=30); c.do(k+.5,dur=.35,fRf=0,fRu=0,fRp=0,lean=0,emo='laugh',yaw=-30,look='cam'); c.laugh(k+.8,s.dur,1.2)
     px=lambda t:-.52 if t<k else -.52-.5*(1-math.exp(-5*(t-k))); py=lambda t:.95 if t<k else .95+1.0*(1-math.exp(-5*(t-k)))
     decal(s,-.52,.95,lambda c_,t:splatd(c_,1,17)); 
@@ -84,8 +84,8 @@ def _(s):   # laughs, kicks the yogurt away
         for vx,vz,r in DR:
             if u<0: continue
             T=2*vz/9.8; w=min(u,T); x,yy,p=pk(s,-.55+vx*w*.7,1.0+.5*w,max(0,vz*w-4.9*w*w)+.02); c_.save(); c_.translate(x,yy); c_.scale(1.15 if u>=T else 1,.42 if u>=T else 1); c_.drawCircle(0,0,r*p+2.5,fill(INK)); c_.drawCircle(0,0,r*p,fill('ffe3ee')); c_.restore()
-    s.prop(dr,'mid'); s.sfx(k,'thump',2); s.sfx(k,'splat',2); s.sfx(k+.3,'clang',-10); s.sfx(.1,'crowd_laugh',-10); s.shake(k,8,.3)
-    ap(s,0,.1,.9,1.05,1.25); ap(s,k-.5,-.25,.95,.75,1.45,dur=.7); ap(s,k+.6,-.1,.95,.95,1.3,dur=1.0)
+    s.prop(dr,'mid'); s.sfx(k,'thump',2); s.sfx(k,'splat',2); s.sfx(k+.3,'clang',-10); s.sfx(.1,'crowd_laugh',-10); s.shake(k,20,.35); s.sfx(k-.1,'whoosh_fast',0); impact(s,k,(-.50,.95,.08),170)
+    cm(s,0,.05,.9,1.0,1.75,rot=-2); cm(s,.02,.12,.9,1.0,1.95,dur=k-.8,ease='lin'); cm(s,k-.55,-.15,.95,.62,1.75,dur=.45); cm(s,k,-.25,.95,.55,1.95,dur=.12,ease='out',rot=3); cm(s,k+.45,.02,.95,.85,1.55,dur=.9,rot=0)
 @shot('C05','c05-0.05')
 def _(s):   # heel across the page
     s.plate('oak_floor'); W0=s.T; g=W0('c05:grinds')+.12; r=W0('c05:front')
@@ -99,40 +99,88 @@ def _(s):   # heel across the page
         for vx,vy,d,sz in SC:
             u=t-g-.1-d
             if 0<u<1.2: x,y,p=pk(s,.02+.32*vx*u,-.02+.26*vy*u,max(0,.9*u-1.4*u*u)); c_.save(); c_.translate(x,y); c_.rotate(u*300*vx); c_.drawPath(poly([(-sz,-sz*.7),(sz,-sz*.4),(sz*.5,sz*.8)]),stroke(INK,3)); c_.drawPath(poly([(-sz,-sz*.7),(sz,-sz*.4),(sz*.5,sz*.8)]),fill('ffffff',1)); c_.restore()
-    s.prop(scr,'front'); s.sfx(g,'thump',5); [s.sfx(g+.2+.45*i,'crinkle%d'%(1+i%4),3) for i in range(7)]; s.sfx(r+.2,'seam_rip',0); s.shake(g,14,.35)
-    ap(s,0,.0,.05,.05,1.45); ap(s,g,.05,.03,.05,2.05,dur=2.8)
+    s.prop(scr,'front'); s.sfx(g,'thump',5); [s.sfx(g+.2+.45*i,'crinkle%d'%(1+i%4),3) for i in range(7)]; s.sfx(r+.2,'seam_rip',0); s.shake(g,30,.4); s.shake(g+.9,8,.3); s.shake(g+1.8,8,.3)
+    cm(s,0,.0,.05,.05,1.35); cm(s,g-.02,.05,.03,.05,1.75,dur=.10,ease='out'); cm(s,g+.12,.05,.03,.05,2.15,dur=s.dur-g-.2,rot=4)
+
+def grabbed(s,y,c,off=(-7,-1,-6),t=-1,d=.01,sh='fist'): c.touch(t,'R',lambda tt:y.bone('neck',tt,off),d,sh)
 @shot('C06','c06-0.2')
-def _(s):   # one long take: grab, yank, shove, DONG
-    s.plate('oak_side'); vmshadow(s); W0=s.T; gr=W0('c06:back')-.1; yk=W0('c07:yanks'); sh=W0('c08:shoves'); hit=W0('c09')+.06; D=s.dur
-    y=s.actor('tum',(-.10,1.18,0),yaw=70,sit=.15,sitting=1,emo='hurt',order=2,look=(.5,-.4)); floorpose(y,-9,'prone'); y.touch(-5,'R',(.40,1.02,.03),.01,'flat'); y.touch(-5,'L',(.46,1.34,.03),.01,'flat')
-    c=s.actor('chloe',(-1.75,1.02,0),yaw=70,emo='smug',look='tum',order=1); c.walk(0,gr-.25,(-.62,1.10,0),turn=70)
-    nape=lambda t:y.bone('neck',t,(-7,-1,-6))
-    c.do(gr-.3,dur=.35,lean=40,crouch=.32,fRf=10,fLf=-8,look='tum'); c.touch(gr-.28,'R',nape,.30,'claw'); c.do(gr+.02,dur=.1,R=(4,-10,30,'fist',0)); y.do(gr,emo='shock',dur=.12); y.do(gr+.03,dur=.1,hpitch=4); s.sfx(gr,'sigh_cloth',4)
-    c.do(gr+.3,emo='angry',dur=.2); y.do(gr+.35,emo='scared',dur=.2)
-    y.wob(gr+.6,yk-.1,'lean',2.6,1.1); c.wob(gr+.6,yk-.1,'lean',2.2,1.1,.4); c.wob(gr+.5,yk-.1,'crouch',.03,1.1); y.do(gr+1.2,look='cam',dur=.2,emo='dry'); y.do(gr+2.0,look=(.4,.3),emo='scared',dur=.2)
-    # yank: halfway up, knees off the floor
-    y.do(yk,dur=.30,ease='out',at=(-.12,1.18,0),seat=.52,fwd=-20,lean=16,hpitch=-14,lift=.05); y.do(yk+.3,dur=.2,lift=.0); y.touch(yk,'R',None,.2); y.touch(yk,'L',None,.2); y.do(yk,dur=.25,R=(10,-4,26,'open',0),L=(14,4,26,'open',0)); c.do(yk-.12,dur=.12,crouch=.42); c.do(yk,dur=.30,ease='out',lean=4,crouch=.05); s.sfx(yk,'whoosh_fast',3); s.sfx(yk+.1,'seam_rip',-2); s.shake(yk+.05,9,.3)
-    y.wob(yk+.3,sh-.1,'sway',2.0,2.0)
-    # shove: she braces with her hands, then the last push
-    c.do(sh-.18,dur=.18,lean=-8); y.do(sh-.18,dur=.18,lean=8); X1=.36; c.do(sh,dur=.42,ease='smooth',at=(-.18,1.10,0),lean=20,fRf=22,fLf=-24); y.do(sh,dur=.42,ease='smooth',at=(X1,1.18,0),lean=20,hpitch=-6,seat=.50); s.sfx(sh,'whoosh_fast',2)
-    y.touch(sh+.22,'R',(.90,1.16,.86),.2,'flat',-70); y.touch(sh+.22,'L',(.90,1.42,.90),.2,'flat',-70); s.sfx(sh+.42,'thump',0); s.sfx(sh+.42,'shoe_squeak',-6)
-    y.do(sh+.45,emo='scared',dur=.15); y.tremble(sh+.45,hit-.1,.5); c.tremble(sh+.45,hit-.1,.35); c.do(sh+.5,emo='angry',dur=.2); y.wob(sh+.6,hit-.3,'lean',1.6,.9); c.wob(sh+.6,hit-.3,'lean',1.8,.9); y.do(sh+1.6,look='cam',emo='worried',dur=.2); y.do(sh+2.5,look=(.6,-.1),emo='scared',dur=.2); c.wob(sh+.7,hit-.3,'fLf',3,1.6); y.do(sh+.6,dur=hit-sh-.9,ease='lin',at=(X1+.06,1.18,0),lean=25); c.do(sh+.6,dur=hit-sh-.9,ease='lin',at=(-.12,1.10,0),lean=26)
-    c.do(hit-.26,dur=.16,lean=16); y.do(hit-.26,dur=.16,lean=19,at=(X1,1.18,0)); c.do(hit-.10,dur=.10,ease='grav',lean=33,at=(-.06,1.10,0)); y.do(hit-.10,dur=.10,ease='grav',lean=33,hpitch=14,at=(X1+.10,1.18,0))
-    y.do(hit,dur=.05,squash=.10,emo='hurt',lid=1); y.do(hit+.05,dur=.3,ease='back',lean=20,squash=0,hpitch=-6,at=(X1,1.18,0)); c.do(hit+.05,dur=.25,lean=12); y.wob(hit+.05,hit+1.0,'hyaw',7,9); c.touch(hit+.35,'R',None,.3); c.do(hit+.4,dur=.35,pose='hips',lean=-4,emo='smug',fRf=0,fLf=0,at=(-.35,1.05,0)); y.do(hit+.5,dur=.7,seat=.40,at=(X1-.02,1.18,0),lean=14,hpitch=6); y.do(hit+.6,lid=.4,dur=.4); y.touch(hit+.8,'R',(.66,1.0,.03),.4,'flat'); 
-    c.do(hit+1.5,emo='laugh',dur=.2)
-    rattle(s,hit,24,2.3,2.4); s.shake(hit,40,.7); s.sfx(hit,'dong',9); s.sfx(hit,'thump',7); s.sfx(hit+.25,'vending_drop',2); s.sfx(hit+.9,'vending_drop',-4)
+def _(s):   # she reaches for her binder; a hand lands on the back of the cardigan
+    s.plate('oak_side'); vmshadow(s); W0=s.T; D=s.dur; g=W0('c06:grabs')+.08; p=W0('c06:back'); ov=W0('c06:oversized'); q=W0('c06:cardigan')
+    y=s.actor('tum',(.10,1.05,0),yaw=62,sit=.15,sitting=1,emo='sad',order=3,look=(.5,-.5)); floorpose(y,-9,'prone'); y.do(-8,dur=.01,hyaw=-30); y.touch(-5,'L',(.62,1.22,.03),.01,'flat'); y.touch(-5,'R',(.50,.88,.03),.01,'flat'); y.touch(0,'R',(.80,.84,.10),g-.05,'open')
+    y.do(0,dur=g,ease='lin',at=(.17,1.05,0)); c=s.actor('chloe',(-1.55,.95,0),yaw=70,emo='smug',look='tum',order=2); c.walk(-.25,g-.16,(-.66,.98,0),turn=64); c.do(g-.26,dur=.24,lean=36,crouch=.22,fRf=12,fLf=-10,emo='angry'); grabbed(s,y,c,(-6,-6,-8),g-.20,.20,'claw')
+    c.do(g,dur=.08,R=(4,-10,30,'fist',0)); c.touch(g+.02,'R',lambda t:y.bone('neck',t,(-7,-5,-9)),.05,'fist'); s.sfx(g,'sigh_cloth',6); s.sfx(g-.12,'whoosh_fast',0); s.sfx(g,'thump',3); s.shake(g,20,.3)
+    # jerked back: hand torn away from the binder
+    y.do(g,dur=.10,emo='shock',look='cam',hyaw=-34); y.do(g+.05,dur=.16,ease='out',at=(-.02,1.05,0),lean=44,hpitch=-14,tug=1); y.touch(g+.04,'R',None,.14); y.do(g+.04,dur=.14,R=(14,8,34,'open',0)); y.touch(g+.35,'R',(.44,.86,.03),.25,'flat'); y.do(g+.35,dur=.3,lean=52,hpitch=-6,emo='scared')
+    for i,t in enumerate((p,ov,q)): sg=1 if i%2 else -1; c.do(t,dur=.12,ease='out',twist=9*sg,lean=32-6*i); y.do(t,dur=.12,ease='out',lean=50-7*(i+1),at=(-.02-.05*(i+1),1.05,0),hroll=8*sg); y.do(t+.16,dur=.25,hroll=0); s.sfx(t,'sigh_cloth',2); s.sfx(t,'seam_rip',-10); s.shake(t,7,.2)
+    y.do(ov+.2,look=(-.7,.5),dur=.2,emo='worried'); c.do(ov,emo='grin',dur=.2); y.tremble(g,D,.6)
+    decal(s,1.0,.55,lambda c_,t:binderd(c_,1,1),rot=-8); dust_=lambda c_,t:dust(c_,*pk(s,.40,.9,.02)[:2],t-g-.05,70,8,'f4f1fb'); s.prop(dust_,'mid')
+    cm(s,0,.0,1.0,.62,1.25); cm(s,.02,.10,1.0,.58,1.45,dur=g-.05); cm(s,g,-.02,1.0,.66,1.40,dur=.12,ease='out',rot=-4); cm(s,g+.2,-.16,1.0,.72,1.62,dur=D-g-.2,rot=2)
+@shot('C07','c07-0.12')
+def _(s):   # hoisted by the collar, shoes off the ground
+    s.plate('oak_side'); vmshadow(s); W0=s.T; D=s.dur; k=W0('c07:yanks')+.08; h=W0('c07:halfway'); u=W0('c07:up')
+    y=s.actor('tum',(-.12,1.10,0),yaw=58,sit=.30,sitting=1,emo='scared',order=3,look='cam'); y.do(-9,dur=.01,seat=.30,fwd=-26,lean=30,fside=9,fpit=-50,tug=1,hyaw=-30); y.do(-5,dur=.01,R=(10,-10,30,'open',0),L=(14,-6,30,'open',0))
+    c=s.actor('chloe',(-.62,.98,0),yaw=60,emo='angry',look='tum',order=2); c.do(-5,dur=.01,lean=34,crouch=.34,fRf=12,fLf=-12); grabbed(s,y,c,(-7,-5,-9))
+    c.do(k-.10,dur=.10,crouch=.44,lean=40); c.do(k,dur=.24,ease='out',lean=-7,crouch=0); y.do(k,dur=.24,ease='out',seat=.62,lean=10,lift=.10,emo='shock',fwd=-4,hpitch=-12,squash=-.05); y.do(k+.24,dur=.2,squash=0,lift=.06); y.do(k,dur=.2,R=(24,24,10,'open',0),L=(26,22,10,'open',0)); y.mcap=.8; y.do(k,dur=.1,mopen=.7); y.do(k+.5,dur=.2,mopen=.2,emo='scared')
+    c.do(u-.05,dur=.16,ease='out',crouch=-.04,lean=-11); y.do(u-.05,dur=.16,ease='out',seat=.68,lift=.12); y.wob(k+.2,D,'sway',3.4,1.9); y.wob(k+.2,D,'fRf',13,3.1); y.wob(k+.2,D,'fLf',13,3.1,3.14); y.wob(k+.2,D,'hroll',5,1.9,.6)
+    s.sfx(k,'whoosh_fast',5); s.sfx(k+.06,'seam_rip',0); s.sfx(u,'sigh_cloth',4); s.shake(k+.06,16,.3); speedl(s,k-.05,k+.12,.9,(.1,1.5),.0) if False else None
+    s.prop(lambda c_,t:[dust(c_,*pk(s,-.1+.3*i,1.0,.02)[:2],t-k,70,7,'f4f1fb',i) for i in range(2)],'mid')
+    cm(s,0,-.16,1.0,.66,1.50); cm(s,k,-.20,1.0,.92,1.22,dur=.20,ease='out',rot=4); cm(s,k+.25,-.20,1.0,.96,1.36,dur=D-k-.2,rot=-1)
+@shot('C08','c08-0.10')
+def _(s):   # driven across the floor, heels skidding
+    s.plate('oak_side'); vmshadow(s); W0=s.T; D=s.dur; k=W0('c08:shoves')+.10
+    y=s.actor('tum',(-.46,1.10,0),yaw=66,emo='scared',order=3,look=(.8,0)); y.do(-9,dur=.01,tug=1,lean=-8,R=(24,20,14,'open',0),L=(26,20,14,'open',0),hyaw=-24,fRf=16,fLf=22,fRp=26,fLp=26); y.mcap=.9; y.do(-1,dur=.01,mopen=.5)
+    c=s.actor('chloe',(-.95,.98,0),yaw=70,emo='angry',look='tum',order=2); grabbed(s,y,c,(-7,-5,-9)); c.do(-5,dur=.01,lean=10); T=D+.12; c.walk(k,T,(-.30,.98,0),run=True); y.do(k,dur=T-k,ease='smooth',at=(.20,1.10,0)); y.do(k,dur=.2,lean=4,hpitch=-14,emo='shock'); y.wob(k,D,'fRf',5,6); y.wob(k,D,'fLf',5,6,2); y.wob(k,D,'sway',1.5,7); y.do(k+.5,dur=.3,R=(14,4,42,'flat',-60),L=(16,8,42,'flat',-60))
+    s.sfx(k,'whoosh_fast',4); s.sfx(k,'shoe_squeak',2); s.sfx(k+.4,'shoe_squeak',1); s.sfx(k+.1,'slide',4); s.sfx(k,'footsteps_run',0); speedl(s,k,D+.1,.8,(.1,1.7),1.1,X0=-3,X1=1.5)
+    def skid(c_,t): # two smoking tracks behind her heels
+        x1=y.pos.at(t)[0]+.10
+        for dy in(-.06,.10):
+            if x1>-.48: P_=[pk(s,x,1.08+dy,.003)[:2] for x in np.linspace(-.52,x1,8)]; c_.drawPath(limb(P_,[pk(s,x1,1.1)[2]*.012]*8),fill('4a4468',.55))
+    s.prop(skid,'back'); s.prop(lambda c_,t:[dust(c_,*pk(s,-.5+.75*(i/9),1.0,.02)[:2],t-k-(T-k)*i/9,80,7,'f4f1fb',i) for i in range(10)],'mid')
+    cm(s,0,-.55,1.0,.80,1.30,rot=-3); cm(s,k,.16,1.0,.78,1.42,dur=T-k,ease='smooth',rot=-6)
+@shot('C08b','c08:into-0.06')
+def _(s):   # hands on the steel. she must not push back
+    s.plate('oak_side'); vmshadow(s); W0=s.T; D=s.dur; b=.10; co=W0('c08:cold'); sd=W0('c08:side'); m=W0('c08:machine')
+    y=s.actor('tum',(.26,1.16,0),yaw=66,emo='shock',order=3,look=(.7,0)); y.do(-9,dur=.01,tug=1,lean=8,hyaw=-26); c=s.actor('chloe',(-.26,1.04,0),yaw=68,emo='angry',look='tum',order=2); grabbed(s,y,c,(-7,-4,-9)); c.do(-5,dur=.01,lean=20,fRf=20,fLf=-22)
+    y.touch(-.2,'R',(.90,1.14,1.02),.28,'flat',-70); y.touch(-.2,'L',(.90,1.44,1.06),.28,'flat',-70); y.do(b,dur=.10,ease='out',lean=13,squash=.04); y.do(b+.1,dur=.2,squash=0); s.sfx(b,'thump',5); s.sfx(b,'clang',-8); rattle(s,b,7,.6,.6); s.shake(b,14,.3)
+    # fingertips begin to sink into the metal, she notices and lets go of her strength
+    dn=lambda t:smooth((t-co)/.35)
+    def dents(c_,t):
+        k=dn(t)
+        if k<=0: return
+        for Yd,Zd in((1.14,1.02),(1.44,1.06)):
+            for i in range(4): x,yy,p=pk(s,.895,Yd+.035*(i-1.5),Zd+.075-.012*abs(i-1.5)); c_.drawOval(sk.Rect.MakeLTRB(x-p*.012,yy-p*.032*k,x+p*.012,yy+p*.026*k),fill(INK,.75*k)); c_.drawOval(sk.Rect.MakeLTRB(x+p*.006,yy-p*.02*k,x+p*.016,yy+p*.03*k),fill('ffffff',.6*k))
+    s.prop(dents,'back'); s.sfx(co,'crinkle1',2); s.sfx(co+.2,'crinkle3',0)
+    y.do(co+.05,emo='shock',look=(.9,.1),dur=.12); y.do(co+.42,look='cam',emo='worried',dur=.2); y.do(sd,dur=.3,emo='scared'); y.touch(sd-.05,'R',(.88,1.10,.90),.3,'open',-70); y.touch(sd-.05,'L',(.88,1.42,.94),.3,'open',-70)
+    for i,t in enumerate((co-.1,sd,m)): c.do(t,dur=.14,ease='out',lean=24+4*i,at=(-.24+.03*i,1.04,0)); y.do(t,dur=.14,ease='out',lean=13+4*(i+1),at=(.27+.02*i,1.16,0)); s.sfx(t,'shoe_squeak',-4); s.shake(t,8,.2)
+    c.do(m,emo='grin',dur=.2); y.tremble(b,D,.6); c.tremble(b,D,.4); sweatp(s,y,co,D,3,.30); s.sfx(m,'heartbeat',2); s.sfx(m+.45,'heartbeat',4)
+    c.do(D-.22,dur=.2,lean=12); y.do(D-.22,dur=.2,lean=16); s.sfx(D-.2,'whoosh_soft',2)
+    cm(s,0,.28,1.1,.95,1.75); cm(s,b,.38,1.1,.98,1.95,dur=.14,ease='out'); cm(s,co-.2,.50,1.12,1.08,2.35,dur=1.6)
+@shot('C09','c09-0.10')
+def _(s):   # DONG
+    s.plate('oak_side'); vmshadow(s); W0=s.T; D=s.dur; hit=W0('c09')+.07; X1=.33
+    y=s.actor('tum',(X1-.10,1.16,0),yaw=66,emo='scared',order=3,look=(.7,0)); y.do(-9,dur=.01,tug=1,lean=8,hpitch=-8,hyaw=-22,R=(20,-14,14,'open',0),L=(22,-12,14,'open',0)); c=s.actor('chloe',(-.34,1.04,0),yaw=68,emo='angry',look='tum',order=2); c.do(-5,dur=.01,lean=2,fRf=16,fLf=-18); grabbed(s,y,c,(-7,-3,-9))
+    c.do(hit-.12,dur=.12,ease='grav',lean=36,at=(-.02,1.04,0)); y.do(hit-.12,dur=.12,ease='grav',lean=22,hpitch=12,at=(X1+.19,1.16,0)); y.do(hit,dur=.04,squash=.14,emo='hurt',lid=1,wind=3); y.do(hit+.12,dur=.12,R=(26,28,4,'open',0),L=(28,28,4,'open',0),ease='out'); y.do(hit+.15,dur=.24,ease='back',lean=12,squash=0,hpitch=-14,wind=0,at=(X1-.10,1.16,0)); y.wob(hit+.05,hit+.9,'hyaw',10,9); y.wob(hit+.05,hit+.8,'hroll',6,11)
+    c.do(hit+.14,dur=.22,lean=14); c.wob(hit+.03,hit+.6,'sway',2.5,12); c.do(hit+.06,emo='shock',dur=.1); c.do(hit+.55,emo='grin',dur=.2); y.do(hit+.4,dur=.3,R=(12,-24,14,'relax',0),L=(12,-26,12,'relax',0)); y.do(hit+.45,lid=.45,dur=.2)
+    rattle(s,hit,34,1.2,3.2); s.shake(hit,70,.75); flash(s,hit,.95,.13); s.sfx(hit,'dong',11); s.sfx(hit,'dong_low',6); s.sfx(hit,'thump',12); s.sfx(hit-.12,'whoosh_fast',4)
     def dn(c_,t):
-        x,yy,p=pk(s,.88,1.2,.93); PR.burst(c_,x,yy,t-hit,r=300,n=14,col='ffffff'); PR.burst(c_,x,yy,t-hit-.05,r=210,n=10,col='ffd95a')
-        for i in range(3): # sound rings
-            u=(t-hit-i*.14)/.7
-            if 0<u<1: c_.drawCircle(x,yy,60+620*u,stroke('ffffff',12*(1-u)+2,.75*(1-u)))
-        if t>hit+.2: hx,hy=y.point('head',t); stars(c_,hx,hy-150,t,110)
-    s.prop(dn,'mid')
-    q=random.Random(8); SN=[(q.uniform(.1,.9),q.uniform(1.2,1.65),q.uniform(-.5,.5),q.uniform(-400,400),q.choice(['e2574c','f2b33d','3fa9a0','4f86d8','9a6fd0','7fb04a'])) for _ in range(9)]
-    def sn(c_,t):
-        for d,X,v,rv,col in SN:
-            u=t-hit-d
-            if u<0: continue
-            z=max(.06,.42-4.9*u*u); T=.27; xx=X+v*min(u,.6)*.6; x,yy,p=pk(s,xx,.92-.45*min(u,.6),z); c_.save(); c_.translate(x,yy); c_.rotate(rv*min(u,.45)); snack(c_,col,p/100*1.2); c_.restore()
-    s.prop(sn,'mid')
-    ap(s,0,-.35,1.1,.72,1.12); ap(s,yk-.2,-.15,1.15,.80,1.30,dur=.7); ap(s,sh,.35,1.15,.86,1.5,dur=.7); ap(s,sh+.8,.55,1.15,.92,1.95,dur=hit-sh-1.0); ap(s,hit,.55,1.15,.90,1.55,dur=.18,ease='out'); ap(s,hit+.3,.55,1.15,.85,1.14,dur=1.4)
+        x,yy,p=pk(s,.88,1.2,1.12); PR.burst(c_,x,yy,t-hit,r=430,n=18,col='ffffff'); PR.burst(c_,x,yy,t-hit-.04,r=300,n=14,col='ffd95a')
+        for i in range(5):
+            u=(t-hit-i*.11)/.62
+            if 0<u<1: c_.drawCircle(x,yy,60+900*u,stroke('ffffff',18*(1-u)+2,.85*(1-u)))
+        if t>hit+.25: hx,hy,p2=bpx(y,'head',(0,34,0))(t); stars(c_,hx,hy,t,110)
+    s.prop(dn,'mid'); s.prop(lambda c_,t:[dust(c_,*pk(s,.92+.25*i,.70,.03)[:2],t-hit,110,9,'f4f1fb',i) for i in range(4)],'mid')
+    cm(s,0,.35,1.1,1.0,1.6,rot=-3); cm(s,hit-.10,.55,1.1,1.02,1.95,dur=.10,ease='in',rot=2); cm(s,hit,.55,1.1,.98,1.62,dur=.08,ease='out',rot=5); cm(s,hit+.1,.50,1.1,.92,1.45,dur=.8,rot=0)
+@shot('C09b','c09:whole-0.04')
+def _(s):   # the whole machine rattles
+    s.plate('oak_mid'); vmshadow(s); W0=s.T; D=s.dur; m=W0('c09:machine'); r=W0('c09:rattles')
+    y=s.actor('tum',(.38,1.05,0),yaw=70,emo='hurt',order=3,look=(.4,-.4)); y.do(-9,dur=.01,tug=1,lean=16,hpitch=6,lid=.6,hyaw=-26,R=(10,-26,12,'relax',0),L=(10,-26,12,'relax',0)); y.touch(-1,'L',(.90,1.35,1.0),.01,'flat',-70); c=s.actor('chloe',(-.22,.95,0),yaw=62,emo='wow',look=(.7,.4),order=2); c.do(-5,dur=.01,lean=8); grabbed(s,y,c,(-7,-4,-9)); c.touch(r-.1,'R',None,.25); c.do(r-.1,dur=.3,pose='hips',emo='smug',lean=-4); y.do(r-.05,dur=.5,crouch=.45,lean=20,emo='sad'); dz(s,y,0,46)
+    q=lambda t:math.exp(-1.1*t); s.vmfn=lambda t:(20*q(t)*math.sin(t*47),-abs(16*q(t)*math.sin(t*23.5)),3.4*q(t)*math.sin(t*23.5))
+    s.sfx(0,'clang',2); s.sfx(.25,'clang',-3); s.sfx(.5,'clang',-6); s.sfx(m,'vending_drop',4); s.sfx(m+.4,'vending_drop',2); s.sfx(r+.1,'vending_drop',0); s.sfx(.1,'crinkle_100',-2); s.shake(0,16,1.1)
+    R_=random.Random(8); SN=[(R_.uniform(0,.8),R_.uniform(1.05,1.75),R_.uniform(-.7,.7),R_.uniform(.8,2.0),R_.uniform(-500,500),R_.choice(['e2574c','f2b33d','3fa9a0','4f86d8','9a6fd0','7fb04a','ee8fb0'])) for _ in range(20)]; [fallp(s,lambda c_,t,col=col:snack(c_,col),(X,.66,.45),(v,-R_.uniform(.3,1.0),vz),.05+d,spin=rv,sc=1.25,b=.35) for d,X,v,vz,rv,col in SN]
+    def zz(c_,t): # shake marks on both sides
+        k=q(t)
+        for sg,X in((-1,.86),(1,2.02)):
+            for i in range(4): x,yy,p=pk(s,X,.72,.45+.42*i); a=(8+4*math.sin(t*40+i))*k; c_.drawPath(spline([(x+sg*(26+a),yy-46),(x+sg*(48+a),yy),(x+sg*(26+a),yy+46)],False),stroke(INK,13*k,.9*k)); c_.drawPath(spline([(x+sg*(26+a),yy-46),(x+sg*(48+a),yy),(x+sg*(26+a),yy+46)],False),stroke('ffffff',7*k,k))
+    s.prop(zz,'back')
+    for i,(X,Y,sd,yw) in enumerate(((-2.0,1.0,34,60),(-2.6,.6,52,60),(2.75,.7,45,-60))): g=s.actor(f'w{i}',(X,Y,0),cast=crowd_look(sd),yaw=yw,emo='shock',look=(.6 if yw>0 else -.6,.2),pose=['up','hidemouth','chest2'][i],order=1); g.do(m+.2*i,emo='worried',dur=.2,lean=6); g.wob(0,.8,'sway',2,7)
+    cm(s,0,.95,.9,.98,1.75,rot=3); cm(s,.02,.70,.9,.95,1.35,dur=.35,ease='out',rot=-1); cm(s,.4,.62,.9,.92,1.55,dur=D-.4,rot=0)
