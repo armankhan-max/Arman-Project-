@@ -1,0 +1,70 @@
+a01 | NARR | By the time you reach the pharmacy on Elm Street, your jeans are soaked through
+a02 | NARR | and your ankle counter is flashing bright red.
+a03 | NARR | Forty-two steps left.
+a04 | NARR | You push open the glass door, hand the pharmacist every wrinkled dollar from your pocket,
+a05 | NARR | and tuck the small white prescription bag inside your jacket so the rain won't ruin it.
+a06 | NARR | Forty-two steps to get home... if you stretch every stride to its absolute limit.
+a07 | NARR | Thirty-five. Thirty. Twenty-five.
+b01 | NARR | Halfway down your block, you hear a scream.
+b02 | NARR | It's Lily.
+b03 | NARR | Your seven-year-old sister—walking home from school without an umbrella,
+b04 | NARR | slipping on the wet curb right as a delivery van skids around the blind corner!
+b05 | NARR | Her knee hits the asphalt.
+b06 | NARR | She's frozen in the middle of the crosswalk, staring at the headlights thirty feet away!
+b07 | NARR | You look down at your ankle. Eighteen steps left.
+b08 | NARR | To reach the crosswalk, grab her, and dive onto the grass...
+b09 | NARR | you need at least twenty-five.
+b10 | NARR | You don't hesitate. You don't calculate.
+b11 | NARR | You tear off down the flooded sidewalk as fast as your legs will carry you—
+c01 | NARR | SPRINTING!
+c02 | NARR | Seventeen! Sixteen! Fifteen!
+c03 | NARR | Your lungs burn. Your throat tastes like copper.
+c04 | NARR | Ten! Five! THREE! TWO! ONE!
+c05 | NARR | You dive straight into the crosswalk right as your ankle counter hits ZERO!
+c06 | NARR | CLICK!
+c07 | NARR | A brutal magnetic lock snaps shut,
+c08 | NARR | bolting your sneakers dead to the wet asphalt—
+c09 | NARR | HALF A SECOND after your arms wrap around Lily's waist and fling her safely onto the grass!
+c10 | NARR | The delivery van screeches past, missing your legs by three inches,
+c11 | NARR | soaking you in dirty rainwater.
+d01 | NARR | For ten full seconds, you can't move.
+d02 | NARR | You're lying flat in the middle of the street with your ankle locked solid to the pavement,
+d03 | NARR | shivering, bleeding from your palms, staring at the gray sky.
+d04 | NARR | Zero steps. Zero dollars. Completely trapped.
+d05 | NARR | And then... footsteps splash through the puddles behind you.
+d06 | NARR | You turn your head—expecting a stranger, expecting a cop,
+d07 | NARR | expecting someone to yell at you for lying in the road.
+e01 | NARR | It's Zoe.
+e02 | NARR | Soaked from head to toe, breathing hard,
+e03 | NARR | holding your backpack in one hand and a crumpled twenty-dollar bill in the other.
+e04 | NARR | Behind her, three steps back, stands Tessa—pale, silent,
+e05 | NARR | staring at the bright red ZERO flashing on your ankle band in the middle of the crosswalk.
+e06 | NARR | Zoe drops to her knees in the puddle beside you,
+e07 | NARR | her hands shaking so badly she can barely push the bill into the silver slot on your ankle.
+f01 | ZOE | I'm sorry,
+f02 | NARR | she chokes out, tears mixing with the rain on her face.
+f03 | ZOE | I'm so sorry I didn't believe you... I'm so sorry I stayed quiet.
+f04 | NARR | The band clicks open. Twenty steps.
+f05 | NARR | You sit up slowly, wipe the rain out of your eyes, and look at Zoe...
+f06 | NARR | then up at Tessa, who looks like she's finally seeing the real world for the first time in her life.
+f07 | NARR | You don't smile. You don't instantly forgive them.
+f08 | NARR | Some things take more than twenty dollars to fix.
+g01 | NARR | You just pick up Lily's medicine from inside your jacket, stand up,
+g02 | NARR | wrap one arm around your little sister...
+g03 | NARR | and take one slow, quiet step toward home.
+g04 | NARR | Nineteen steps left.
+g05 | NARR | You count every single one in your head as you walk down the flooded sidewalk
+g06 | NARR | with Lily's small hand locked around your thumb.
+g07 | NARR | Eighteen. Seventeen. Sixteen.
+h01 | NARR | The rain plasters your hair to your forehead,
+h02 | NARR | and behind you, nobody follows.
+h03 | NARR | Zoe doesn't try to walk beside you, and Tessa doesn't say a word.
+h04 | NARR | They just stand there in the middle of the street, watching you walk away—
+h05 | NARR | small, quiet, and carrying the weight of an entire world they never knew existed.
+i01 | NARR | By the time you reach your front porch, the silver band around your ankle blinks red again.
+i02 | NARR | Three steps left.
+i03 | NARR | You don't even bother taking off your wet shoes on the mat.
+i04 | NARR | You push the front door open, step into the warm kitchen—
+i05 | NARR | two steps, one step—
+i06 | NARR | and collapse onto the nearest wooden chair
+i07 | NARR | right as the counter hits ZERO and clicks shut against the linoleum.
