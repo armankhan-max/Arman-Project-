@@ -1,0 +1,84 @@
+a01 | NARR | Two of them lunge from your left and right at once—
+a02 | NARR | you drop straight into a crouch,
+a03 | NARR | letting the two of them collide chest-to-chest in midair and crash into a tangled heap on the grass!
+a04 | NARR | The third girl swings a wild haymaker—
+a05 | NARR | you step inside her reach, catch her varsity sleeve,
+a06 | NARR | and guide her into a clean, effortless hip throw that lands her squarely on the thick blue gymnastics crash mat airing out by the wall...
+a07 | NARR | even nudging the mat an inch with your heel so she doesn't roll onto the gravel.
+b01 | NARR | The fourth and biggest girl in the crew scoops up a heavy aluminum trash-can lid like a riot shield
+b02 | NARR | and charges like a freight train!
+b03 | NARR | You don't even dodge.
+b04 | NARR | You raise one open palm—
+b05 | NARR | CLANG!—
+b06 | NARR | stop the metal lid dead in its tracks,
+b07 | NARR | and give it a gentle push, sending her stumbling backward straight into the bushes without a single scratch.
+c01 | MAYA | LOOK OUT, BEHIND YOU!
+c02 | NARR | someone screams
+c03 | NARR | as one of the first girls scrambles up and swings a wooden field-hockey stick from the equipment cart!
+c04 | NARR | Before it reaches your shoulder, your left hand snaps up and catches the wooden shaft—
+c05 | NARR | DEAD STILL.
+c06 | NARR | She pulls with both hands, grunting and straining.
+c07 | NARR | You ask politely,
+c08 | TUM | Do you want to let go?
+c09 | NARR | She shakes her head.
+c10 | NARR | So you lift the stick one inch until her sneakers leave the grass,
+c11 | NARR | pluck it effortlessly from her fingers,
+c12 | NARR | and toss it twenty feet cleanly back into the equipment cart.
+d01 | NARR | Twenty seconds.
+d02 | NARR | Five of St. Jude's toughest fighters sitting dazed on the lawn.
+d03 | NARR | And you stand in the middle of the courtyard without a single hair out of place.
+d04 | NARR | Kira looks around at her crew, who are suddenly very interested in staring at the grass.
+d05 | NARR | As you take one calm step toward her, she scrambles backward on her palms, eyes wide with pure terror:
+d06 | KIRA | WAIT, WAIT— I'M SORRY! REALLY, DON'T HIT ME, PLEASE LET ME GO!
+e01 | NARR | For one quiet heartbeat, you're right back on that sidewalk outside the convenience store
+e02 | NARR | with your toes dangling in midair and your backpack kicked into the gutter.
+e03 | NARR | Word for word, the exact same plea...
+e04 | NARR | except this time, you're the one standing over her.
+e05 | NARR | You reach out your arm.
+e06 | NARR | Kira flinches hard, squeezing her eyes shut and throwing both hands up to shield her face.
+e07 | TUM | Hey...
+e08 | NARR | you say softly.
+e09 | TUM | Open your eyes.
+e10 | NARR | She peeks up— and sees your open palm waiting to help her stand.
+e11 | TUM | Do you understand now how it feels?
+f01 | NARR | Kira nods once, slowly, lets you pull her back to her feet,
+f02 | NARR | and limps out the front gates with her crew
+f03 | NARR | just as the principal and two resource officers hurry into the courtyard.
+f04 | NARR | Three hundred students stare at you in absolute, pin-drop silence.
+f05 | NARR | For the first time all semester, not a single phone is pointed at you to laugh.
+f06 | NARR | You walk calmly past Chloe, past Sienna, past the oak tree, and hold out your hand to Maya:
+f07 | TUM | Okay... I'll take my iced tea back now.
+f08 | NARR | Maya hands you the plastic cup— completely empty except for three melting ice cubes.
+f09 | TUM | Maya... where's my tea?
+f10 | MAYA | Hey, you took twenty seconds, and I was thirsty!
+g01 | NARR | The very next morning, it's the same second-floor hallway,
+g02 | NARR | the same row of blue lockers, and the same oversized gray cardigan...
+g03 | NARR | only now Noah hops up on his walking boot holding a black Sharpie and asks if you'll sign his plastic cast.
+g04 | NARR | Overnight, you went from the girl picked last after the injured kids to the student every coach in the building wants on their roster—
+g05 | NARR | volleyball, track, even the art teacher asking if you can help move the kiln next week.
+h01 | NARR | Waiting beside your locker are Chloe, Sienna, and Bree.
+h02 | NARR | Usually when they walk up, phones come out everywhere.
+h03 | NARR | Today, Chloe tells Bree to put hers away, walks straight over to Maya,
+h04 | NARR | and sets a brand-new, unopened box of seventy-two professional artist markers into her hands.
+h05 | CHLOE | I'm sorry about your portfolio,
+h06 | NARR | Chloe says quietly, staring at the floor,
+h07 | NARR | before turning to you to apologize for the vending machine, the restroom video, and everything else.
+i01 | NARR | At lunch, three different varsity tables wave you over, saving you extra cookies and fries...
+i02 | NARR | while back at your tiny corner table by the window, Maya has her paint-stained tote resting on the chair beside her.
+i03 | NARR | You walk straight past the crowd across the cafeteria.
+i04 | TUM | Excuse me, is this seat taken?
+i05 | MAYA | Yeah, saving it for my best friend.
+i06 | TUM | Oh, cool... well, while I wait, I'm stealing one of her fries.
+i07 | NARR | Maya grins, pulls her bag off the chair, and asks what game you're beating tonight.
+j01 | NARR | And later that afternoon in P.E., the coach barely finishes blowing his whistle to say,
+j02 | COACH | Alright, we're picking dodgeball teams!
+j03 | NARR | before both captains shout your name at the exact same time—
+j04 | NARR | arguing over who called it first even though neither one wanted you last week.
+j05 | NARR | The coach sighs, tosses his whistle aside, and points straight at you:
+j06 | COACH | Actually, forget it. Today... YOU'RE the one picking.
+j07 | NARR | Instantly, forty arms shoot into the air—
+j08 | NARR | track stars, basketball players, even Chloe.
+j09 | NARR | You look straight past all of them to the back bleachers,
+j10 | NARR | where Maya is sitting cross-legged tying her shoelace,
+j11 | NARR | smile... and point:
+j12 | TUM | I pick Maya.
