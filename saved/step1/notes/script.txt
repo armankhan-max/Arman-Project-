@@ -1,0 +1,44 @@
+## A
+a01 | NARR | | Every single person on this planet walks for free... except you.
+a02 | NARR | | Before your feet even touch the bedroom floor in the morning,
+a03 | NARR | | the silver band locked around your ankle beeps twice — and charges you one dollar.
+a04 | NARR | | Not per mile. Not per hour.
+a05 | NARR | | ONE DOLLAR... for every single step you take.
+## B
+b01 | NARR | | Walk to the kitchen for a glass of water? Twelve dollars.
+b02 | NARR | | Walk back to grab your charger? Another ten.
+b03 | NARR | | And if your balance ever hits zero...
+b04 | NARR | | the magnetic lock snaps your sneakers straight to the concrete,
+b05 | NARR | | and you cannot move an inch until someone feeds cash into your counter.
+b06 | NARR | | The worst part isn't the pain in your bank account.
+b07 | NARR | | The worst part is that NOBODY ELSE has one.
+## C
+c01 | NARR | | Your mom walks around the kitchen without thinking.
+c02 | NARR | | Your classmates sprint up the stairs two at a time just to beat the bell.
+c03 | NARR | | Your best friend paces in circles while she gossips on the phone,
+c04 | NARR | | burning fifty steps in ten seconds...
+c05 | NARR | | and it costs her nothing. Zero. Not a single cent.
+c06 | NARR | | You are nineteen years old,
+c07 | NARR | | and you are the only human being on earth paying rent just to cross a room.
+## D
+d01 | NARR | | You wear thick wool socks at home so you can slide across the hardwood floor for free.
+d02 | NARR | | You lean against lockers so you don't have to shift your weight.
+d03 | NARR | | You stay seated at your desk all through lunch pretending you aren't hungry,
+d04 | NARR | | just to save the forty dollars it would cost to walk to the cafeteria and back.
+d05 | NARR | | And do you know what people call you when they see you sitting completely still?
+d06 | NARR | | Lazy. Dramatic. Weird.
+## E
+e01 | NARR | | Because when you tried to explain it once—
+e02 | NARR | | when you lifted your pant leg and showed your friends the silver band—
+e03 | NARR | | they laughed.
+e04 | NARR | | They thought it was a fake prop for attention.
+e05 | NARR | | Nobody hears the beep except you.
+e06 | NARR | | Nobody feels the shock in their bank account except you.
+## F
+f01 | NARR | | This morning, you have exactly two hundred and forty dollars left on your counter.
+f02 | NARR | | That's it. Two hundred and forty steps to survive the entire day,
+f03 | NARR | | get to school, get back home,
+f04 | NARR | | and still have enough left over to buy your little sister Lily's medicine
+f05 | NARR | | from the pharmacy on Elm Street.
+f06 | NARR | | Then you walk into the hallway...
+f07 | NARR | | and Tessa is waiting by the lockers.
