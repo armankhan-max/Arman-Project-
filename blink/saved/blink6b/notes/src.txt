@@ -1,0 +1,20 @@
+e02 | NARR | your eyes are darting back and forth trying to squeeze out fifty extra blinks before she blows out the candles.
+e03 | NARR | In every single birthday photo her mom takes, everyone is smiling...
+e04 | NARR | and you're sitting at the end of the table with your eyes half-shut looking like you're about to sneeze.
+f01 | NARR | A few weeks later, you're live on stream when your phone vibrates differently.
+f02 | NARR | Not a deposit. A chime.
+f03 | NARR | The tiny golden eye icon in the corner of your app is flashing:
+f04 | NARR | two million, nine hundred ninety-nine thousand, nine hundred and ninety blinks.
+f05 | NARR | Only ten left until three million.
+f06 | NARR | You're about to blink ten times right there in your living room,
+f07 | NARR | when Nadia bursts through the front door and slaps a pair of pitch-black ski goggles straight over your eyes!
+f08 | NADIA | Don't move! Keep them open!
+f09 | TUM | Nadia, what are you doing, I only have ten left!
+f10 | NADIA | I know! Your dad and I have been planning this for two weeks,
+f11 | NADIA | you are not wasting your three-millionth blink staring at a living room wall!
+g01 | NARR | She wheels you out the door in your desk chair, straight down the elevator and out to the city boardwalk,
+g02 | NARR | and when she pulls the goggles off, your jaw drops.
+g03 | NARR | The entire boardwalk is packed. Your classmates, the boutique cashier, the bank teller, the lunch lady, even Mr. Brooks,
+g04 | NARR | and standing right in front of the fountain is your dad,
+g05 | NARR | holding a massive painted banner that says:
+g06 | NARR | Don't blink yet.

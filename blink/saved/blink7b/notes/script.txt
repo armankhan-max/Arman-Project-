@@ -1,0 +1,11 @@
+## F
+f04 | NARR | | no phone in your pocket, no camera, just holding two cups of hot coffee.
+f05 | TUM | | Hey, Dad,
+f06 | NARR | | you smile.
+f07 | TUM | | Up for a staring contest?
+## G
+g01 | NARR | | You sit together on the porch steps for twenty minutes straight,
+g02 | NARR | | not checking a single balance, not counting a single dollar,
+g03 | NARR | | just watching the morning sun come up,
+g04 | NARR | | laughing when your eyes water,
+g05 | NARR | | and finally seeing everything you almost blinked right past.
