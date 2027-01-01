@@ -15,7 +15,7 @@ for n in ([int(c) for c in sys.argv[2]] if len(sys.argv)>2 else range(1,8)):
     for i in range(m):
         a.append(st(i)*1.3); z.append((at[i]-s0)*1.3)
         v=np.zeros(M); v[i]=1; w=3.2*np.sqrt(D[i]); a.append(v*w); z.append(w); v=np.zeros(M); v[m+i]=1; a.append(v*1.8); z.append(.32*1.8)
-    a.append(st(m-1)*4+np.r_[np.zeros(m-1),D[-1],np.zeros(m)]*4); z.append((dur-.12-s0)*4) if 0 else z.append(min((dur-.12-s0),(at[-1]-s0)+D[-1]*1.05)*4)
+    a.append(st(m-1)*25+np.r_[np.zeros(m-1),D[-1],np.zeros(m)]*25); z.append((dur-.12-s0)*4) if 0 else z.append(min((dur-.12-s0),(at[-1]-s0)+D[-1]*1.05)*25)
     x=lsq_linear(np.array(a),np.array(z),bounds=(np.r_[np.full(m,.87),np.full(m,.14)],np.r_[np.full(m,1.11),np.full(m,3.)])).x; r,g=x[:m],x[m:]
     out=np.zeros(int((dur+.45)*sr)); t=s0; dr=[]
     for i in range(m):
