@@ -7,6 +7,12 @@ T=[x.split('|',1) for x in open(f'{R}tx/{l}.txt').read().splitlines()]; T=[t for
 if len(sys.argv)>2: T=[t for t in T if t[0] in sys.argv[2].split(',')]
 ld=lambda k:np.frombuffer(subprocess.run(['ffmpeg','-v','error','-i',f'{R}raw/{l}/{k}.wav','-ar','16000','-ac','1','-f','f32le','-'],capture_output=True).stdout,'f4')
 m=WhisperModel('deepdml/faster-whisper-large-v3-turbo-ct2',compute_type='int8',cpu_threads=int(os.environ.get('TH','2')))
+if os.environ.get("TAKES"):
+    for k,t in T:
+        for f in sorted(os.listdir(f"{R}takes/{l}")):
+            if f.startswith(k+"_"):
+                x=np.frombuffer(subprocess.run(["ffmpeg","-v","error","-i",f"{R}takes/{l}/{f}","-ar","16000","-ac","1","-f","f32le","-"],capture_output=True).stdout,"f4"); s,_=m.transcribe(x,language=W,beam_size=2); print(f,round(len(x)/16000,2)," ".join(q.text for q in s),flush=True)
+    sys.exit()
 P=[]; cur=[]; n=0
 for k,t in T:
     x=ld(k)
