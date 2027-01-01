@@ -225,14 +225,14 @@ def carry(sec,V=None,over={},skip=(),post={},still=()):
     """all shots of an old section: over = new ones in their place, skip = gone, post = a change after the old staging"""
     for i,x in enumerate(_shots(f'{W}/old/{sec}.py')):
         n=x['name']
-        if n in skip: continue
+        if n in skip or n[0]!=sec: continue   # an old file that imports another section brings that section's shots too
         def f(s,n=n,i=i,x=x):
             if n in over: over[n](s)
             else: x['fn'](s)
             if n in post: post[n](s)
             if V: numb(s,V)
             if n not in still and s.P is not None: drift(s,i+ord(sec))
-        st=post.get(n+'@',x['start']); shot(n,st)(f)
+        st=post.get(n+'@',x['start']); f._sec=sec; shot(n,st)(f)
 def lilybed(s,c=(.45,1.35),emo='tired',z=(1.45,1.95)):
     """Lily in bed, coughing, seen from beside her"""
     s.flip=1; s.plate('morn_front',grade=dict(tint=(1.06,.95,1.0))); s.light(tint=(1.02,.97,.98)); D=s.dur; l=lily(s,(-1.5,2.55,.02),yaw=-4,emo=emo,look=(.1,-.1),order=1,shadow=0,legs=0); l.clipdn=-43; l.do(-1,dur=.01,pose='lap',hroll=6,blush=1); l.mcap=.7
