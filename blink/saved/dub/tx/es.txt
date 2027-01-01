@@ -168,7 +168,7 @@
 7d01|Tu papá mira la pantalla, aguantando las lágrimas, y susurra: De haberlo sabido... nunca te habría enseñado esos concursos de miradas.
 7d03|Espera... un momento. Estás viendo la línea de tiempo de tu vida, y algo te llama la atención.
 7d05|Cada año, cerca de la medianoche de tu cumpleaños, hay un pequeño pico de cientos de parpadeos rápidos, cuando se supone que estabas bien dormida.
-7d07|Haces zoom en el recuerdo... y ves a tu papá sentado en silencio al borde de tu cama, en la oscuridad,
+7d07|Haces zoom en el recuerdo... y ves a tu papá sentado en silencio en la oscuridad, al borde de tu cama.
 7d09|apartándote el pelo de la frente con cariño, susurrando feliz cumpleaños,
 7d10|esperando a que abrieras los ojos lo justo para sonreírle, antes de volver a quedarte dormida.
 7e01|Te alejas de la multitud, encuentras a tu papá detrás del escenario sacudiéndose el confeti de la chaqueta, y le preguntas bajito:
