@@ -1,0 +1,34 @@
+a01 | NARR | You barely open your eyes in the morning, stare up at your ceiling.
+a02 | NARR | Blink once and your phone vibrates on the nightstand.
+a03 | NARR | One dollar deposited.
+a04 | TUM | Wait!
+a05 | TUM | What?
+a06 | NARR | You rub your eyes, squint at the screen and assume it's a glitch.
+a07 | NARR | Until you blink again.
+a08 | NARR | Two dollars.
+a09 | TUM | Hold on.
+a10 | NARR | You sit straight up in bed, staring wide eyed at the bedroom wall without moving a single muscle.
+a11 | NARR | Five seconds.
+a12 | NARR | Ten seconds.
+b01 | NARR | Your eyes start stinging. Nothing.
+b02 | NARR | Zero notifications.
+b03 | NARR | Then finally you let your eyelids drop and snap back open.
+b04 | NARR | Three dollars.
+b05 | NARR | You look at your phone.
+b06 | NARR | You look at the mirror across the room.
+b07 | NARR | Are you seriously telling me you get paid one dollar every single time you blink?
+b08 | NARR | You kick off the blanket, sprint into the bathroom and stare at your own reflection like you've completely lost your mind.
+b09 | NARR | Blink, four dollars. Blink, five dollars. You try winking just your left eye,
+b10 | NARR | nothing. Right eye, still nothing.
+b11 | NARR | Both eyes have to close and open together.
+b12 | NARR | And then, you try blinking as fast as humanly possible.
+c01 | NARR | Your phone starts buzzing so violently, it literally slides off the marble sink straight into your toothbrush cup.
+c02 | NARR | $42 in 10 seconds.
+c03 | NARR | By the time you finish brushing your teeth, you've made $84.
+c04 | NARR | And those wireless headphones you spent all of last night begging your mom to buy?
+c05 | NARR | 85.
+c06 | NARR | You look up at the mirror, give one slow dramatic blink,
+c07 | NARR | 85. Hit buy now, and yell down the hallway,
+c08 | TUM | Mom, I just bought my headphones while brushing my teeth.
+c09 | MOM | Well, start by actually brushing them,
+c10 | NARR | she yells back from the kitchen.

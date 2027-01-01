@@ -1,0 +1,17 @@
+{"bed":-4.5,"duck":-7.5,
+"music":[
+{"name":"home","from":0.1,"to":20.3,"gain":0,"in":1.2,"out":0.25},
+{"name":"caper","from":21.3,"to":41.1,"gain":-1,"in":0.3,"out":0.3},
+{"name":"caper","from":42.2,"to":50.4,"gain":0,"in":0.6,"out":0.25,"offset":20.5},
+{"name":"business","from":50.55,"to":65.9,"gain":-1,"in":0.1,"out":0.2},
+{"name":"business","from":69.6,"to":91.5,"gain":-1,"in":0.5,"out":0.5,"offset":19},
+{"name":"alone","from":92.8,"to":96.3,"gain":1,"in":0.3,"out":0.4},
+{"name":"caper2","from":97.4,"to":102.75,"gain":-1,"in":0.3,"out":0.15},
+{"name":"party","from":104.95,"to":112.0,"gain":-2,"in":0.05,"out":0.15},
+{"name":"caper2","from":114.7,"to":118.5,"gain":-1,"in":0.2,"out":0.6,"offset":8}],
+"ambience":[
+{"name":"birds_day","from":0,"to":52.0,"gain":-31},
+{"name":"hospital_hum","from":52.0,"to":92.9,"gain":-33},
+{"name":"cicadas_evening","from":92.9,"to":96.1,"gain":-27},
+{"name":"hospital_hum","from":96.1,"to":112,"gain":-33},
+{"name":"birds_day","from":111.9,"to":117.5,"gain":-31}]}
