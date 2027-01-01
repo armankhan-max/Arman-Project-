@@ -1,0 +1,138 @@
+{
+ "bed": -4.5,
+ "duck": -7.5,
+ "music": [
+  {
+   "name": "caper2",
+   "from": 0.1,
+   "to": 14.4,
+   "gain": -1,
+   "in": 0.4,
+   "out": 0.3
+  },
+  {
+   "name": "caper2",
+   "from": 15.2,
+   "to": 24.7,
+   "gain": -1,
+   "in": 0.4,
+   "out": 0.3,
+   "offset": 15
+  },
+  {
+   "name": "home",
+   "from": 24.9,
+   "to": 37.9,
+   "gain": 0,
+   "in": 0.3,
+   "out": 0.2
+  },
+  {
+   "name": "caper",
+   "from": 39.0,
+   "to": 57.2,
+   "gain": -1,
+   "in": 0.3,
+   "out": 0.15
+  },
+  {
+   "name": "party",
+   "from": 58.4,
+   "to": 65.6,
+   "gain": -2,
+   "in": 0.05,
+   "out": 0.15
+  },
+  {
+   "name": "business",
+   "from": 66.9,
+   "to": 82.1,
+   "gain": -1,
+   "in": 0.1,
+   "out": 0.08
+  },
+  {
+   "name": "caper",
+   "from": 86.2,
+   "to": 101.3,
+   "gain": -1,
+   "in": 0.4,
+   "out": 0.2,
+   "offset": 20.5
+  },
+  {
+   "name": "home",
+   "from": 104.0,
+   "to": 112.7,
+   "gain": 0,
+   "in": 0.4,
+   "out": 0.1,
+   "offset": 14
+  },
+  {
+   "name": "caper2",
+   "from": 115.3,
+   "to": 127.9,
+   "gain": -1,
+   "in": 0.1,
+   "out": 0.3,
+   "offset": 8
+  },
+  {
+   "name": "business",
+   "from": 128.2,
+   "to": 134.0,
+   "gain": -1,
+   "in": 0.3,
+   "out": 0.2,
+   "offset": 19
+  },
+  {
+   "name": "party",
+   "from": 134.4,
+   "to": 143.9,
+   "gain": -3,
+   "in": 0.1,
+   "out": 0.06,
+   "offset": 7
+  }
+ ],
+ "ambience": [
+  {
+   "name": "hospital_hum",
+   "from": 0,
+   "to": 25,
+   "gain": -33
+  },
+  {
+   "name": "birds_day",
+   "from": 24.9,
+   "to": 77.9,
+   "gain": -31
+  },
+  {
+   "name": "hospital_hum",
+   "from": 77.9,
+   "to": 112.9,
+   "gain": -33
+  },
+  {
+   "name": "birds_day",
+   "from": 112.9,
+   "to": 148.25,
+   "gain": -32
+  },
+  {
+   "name": "wind_soft",
+   "from": 132.2,
+   "to": 144.4,
+   "gain": -14
+  },
+  {
+   "name": "vending_hum",
+   "from": 132.2,
+   "to": 144.4,
+   "gain": -20
+  }
+ ]
+}

@@ -1,0 +1,40 @@
+a01 | NARR | On your banking app, your balance drops right back to zero
+a02 | NARR | and sitting right underneath it, a tiny golden eye icon flashes with a heavy padlock on it:
+a03 | NARR | three million blinks to unlock.
+a04 | NARR | Okay, weird... whatever that means. Right now, you have a much bigger plan.
+b01 | NARR | Ten minutes later, you're walking to school with your best friend Nadia,
+b02 | NARR | and every three seconds your phone buzzes inside your hoodie pocket.
+b03 | NADIA | Okay, who are you texting?
+b04 | NARR | Nadia asks, grabbing your sleeve.
+b05 | NADIA | Because nobody is that popular at seven in the morning.
+b06 | TUM | I'm not texting,
+b07 | NARR | you grin, pointing straight at your own face.
+b08 | TUM | I'm blinking.
+b09 | NARR | Nadia stops dead on the sidewalk, watches your eyelids flutter ten times in a row
+b10 | NARR | while your banking app ticks up, one, two, three, ten dollars,
+b11 | NARR | and her jaw drops straight to the concrete.
+b12 | NADIA | No way! Wait... how much is a vintage convertible?
+b13 | NADIA | Blink faster, we're skipping first period!
+c01 | NARR | Suddenly, every price tag in the world changes inside your head.
+c02 | NARR | An iced matcha? Six blinks.
+c03 | NARR | A brand-new leather jacket? Two hundred blinks.
+c04 | NARR | A penthouse apartment? Five hundred thousand blinks.
+d01 | TUM | Wait... what if every single person watching right now who hits like and subscribes
+d02 | TUM | steals a dollar straight out of my pocket?
+d03 | TUM | Go ahead, try it!
+d04 | TUM | Hey, stop, it actually worked!
+d05 | TUM | Why are there so many of you?
+d06 | TUM | Look at the numbers dropping, two, ten, fifty, three hundred dollars gone!
+d07 | TUM | Wait... if you guys want a part two where I try to survive a whole week without blinking at all,
+d08 | TUM | comment part two down below right now
+d09 | TUM | and tell me the first thing you'd buy if your eyes paid rent!
+e01 | NARR | Okay, back to real life.
+e02 | NARR | After school, Nadia storms into your bedroom carrying a giant cardboard box like she's robbing a bank.
+e03 | NADIA | Move,
+e04 | NARR | she says, snatching your phone.
+e05 | NADIA | I already figured out how we're hitting three million blinks by Friday.
+e06 | NARR | She pulls out a high-powered portable desk fan, plugs it in, and blasts freezing air straight into your face.
+e07 | NARR | Your eyelids flutter like crazy, twenty dollars, forty, sixty,
+e08 | NARR | until your eyes turn bright red like two cherries
+e09 | NARR | and you shove the fan away shouting,
+e10 | TUM | Are you trying to dry my eyeballs out?
