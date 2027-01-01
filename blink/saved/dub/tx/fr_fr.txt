@@ -15,7 +15,7 @@
 1c01|Ton téléphone vibre si fort qu'il glisse du lavabo et tombe droit dans le gobelet des brosses à dents.
 1c02|Quarante-deux dollars en dix secondes.
 1c03|Le temps de finir de te brosser les dents, tu en as quatre-vingt-quatre.
-1c04|Et ce casque sans fil que tu as réclamé à ta mère toute la soirée ? Quatre-vingt-cinq.
+1c04|Et ce casque sans fil que tu as réclamé à ta mère toute la soirée ? Il coûte quatre-vingt-cinq dollars.
 1c06|Face au miroir, tu clignes une fois, lentement, avec style, quatre-vingt-cinq. Tu appuies sur acheter et tu cries dans le couloir :
 1c08|Maman, je viens d'acheter mon casque en me brossant les dents !
 1c09|Commence déjà par les brosser vraiment !, crie-t-elle depuis la cuisine.
