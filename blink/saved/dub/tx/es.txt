@@ -98,7 +98,7 @@
 4e04|Ella te desliza un fajo de billetes de cien sobre el mostrador. Levantas uno a contraluz para revisar la marca de agua.
 4e06|Normalmente soy yo la que revisa si son reales, se ríe.
 4f01|Para el viernes en la noche, el secreto ya se supo. En un café, Nadia te graba haciéndote la misteriosa con un café helado, hasta que alguien comenta:
-4f04|Esperen, hagan zoom a sus lentes. ¡La pantalla de su teléfono se prende cada vez que parpadea!
+4f04|Esperen, hagan zoom a sus lentes. ¡La pantalla de su teléfono se prende cada vez que cierra los ojos.
 4f06|El sábado por la mañana, internet se parte en dos: la mitad grita que es falso, y la otra mitad te ruega que le pagues la universidad.
 4g01|Así que haces un en vivo. Muy bien, le dices a la cámara, junto a Nadia en el sofá. ¿Quieren ponerlo a prueba? Manden sus retos más difíciles.
 4g05|El primer comentario es genial: ¿Qué pasa si parpadeas en oscuridad total?
