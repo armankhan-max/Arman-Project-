@@ -1,0 +1,65 @@
+a01 | NARR | Except you accidentally mutter
+a02 | TUM | Seven thousand two hundred an hour
+a03 | NARR | out loud.
+a04 | NARR | Mr. Brooks picks up your note, reads it,
+a05 | NARR | pulls out his phone to check his own monthly paycheck...
+a06 | NARR | and suddenly starts blinking furiously while grading papers.
+b01 | NARR | At lunch, you walk up to the cafeteria counter first.
+b02 | TUM | Excuse me, how much to buy out every single pizza slice, cookie, and iced tea in this room today?
+b03 | NARR | The lunch lady laughs.
+b04 | LUNCH | Oh, for the whole school? Around four hundred dollars.
+b05 | TUM | Hold my backpack.
+b06 | NARR | You stare straight up at the bright cafeteria skylight for fifty seconds,
+b07 | NARR | eyes watering, blinking like a strobe light,
+b08 | NARR | walk back to the counter, and tap your card. Approved.
+b09 | NARR | The first kid walks up with his tray.
+b10 | TUM | Put your wallet away, it's covered.
+b11 | NARR | The second kid.
+b12 | TUM | Covered.
+b13 | NARR | Word spreads across the cafeteria in ten seconds,
+b14 | NARR | and suddenly a girl from senior year you've never spoken to in your life sits down right next to you and asks,
+b15 | SEN | Hey, bestie... what class do we have next again?
+c01 | NARR | That evening, your parents sit at the kitchen table staring at your banking app:
+c02 | NARR | fourteen thousand dollars earned in a single day.
+c03 | NARR | Your dad leans back in his chair, crosses his arms, and gives you the speech you've heard a hundred times:
+c04 | DAD | You know, when I was your age, we used to have staring contests on the school bus for twenty minutes without blinking once!
+c05 | NARR | For the first time ever, you look at him in pure horror.
+c06 | TUM | Twenty minutes?!
+c07 | TUM | Dad, that's like throwing away two thousand dollars!
+c08 | NARR | Your mom pushes her glasses up her nose and narrows her eyes at your phone.
+c09 | MOM | Hold on... whose bank account is this money actually coming from?
+d01 | NARR | Good question. The next morning, you walk straight into the bank.
+d02 | TUM | Hi, I'd like to withdraw some cash, please.
+d03 | NARR | The bank teller pulls up your account, starts scrolling... and keeps scrolling.
+d04 | NARR | She scrolls through twelve full pages of one dollar deposits, and she's still on this morning.
+d05 | NARR | Slowly, she looks up over her monitor.
+d06 | TELL | What exactly... do you do for a living?
+d07 | TUM | I look at things.
+d08 | TELL | Yes, ma'am, but in what industry?
+d09 | NARR | You stare straight at her, blink three times,
+d10 | NARR | ding, ding, ding!
+d11 | NARR | and three brand-new one dollar deposits pop up live on her screen!
+e01 | NARR | Together, you click open the transaction log,
+e02 | NARR | and written in tiny gray letters at the bottom is:
+e03 | NARR | New currency generated per blink. Zero external accounts debited.
+e04 | NARR | She slides a crisp stack of hundred-dollar bills across the marble counter.
+e05 | NARR | You hold one up to the light, checking the watermark.
+e06 | TELL | Usually I'm the one checking if it's real,
+e07 | NARR | she laughs.
+f01 | NARR | By Friday night, the secret is completely out.
+f02 | NARR | At a local café, Nadia films you trying to look mysterious sipping an iced coffee,
+f03 | NARR | until someone in the comments writes:
+f04 | NARR | Wait, zoom in on her glasses.
+f05 | NARR | Her phone screen is lighting up every single time she blinks!
+f06 | NARR | By Saturday morning, the internet splits in half:
+f07 | NARR | half of the comments screaming it's fake,
+f08 | NARR | and the other half begging you to pay their college tuition.
+g01 | NARR | So you go live.
+g02 | TUM | Alright,
+g03 | NARR | you tell the camera, sitting next to Nadia on your couch.
+g04 | TUM | You guys want to test it? Drop your hardest challenges.
+g05 | NARR | The very first comment is genius:
+g06 | NARR | What happens if you blink in total darkness?
+g07 | NARR | You and Nadia lock yourselves inside your hallway closet with a thick towel shoved under the door.
+g08 | NARR | Pitch black. You blink once,
+g09 | NARR | ding! it still counts!

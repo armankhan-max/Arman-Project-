@@ -1,0 +1,219 @@
+{
+ "bed": -4.5,
+ "duck": -7.5,
+ "music": [
+  {
+   "name": "caper2",
+   "from": 0.1,
+   "to": 13.8,
+   "gain": -1,
+   "in": 0.3,
+   "out": 0.2
+  },
+  {
+   "name": "business",
+   "from": 14.0,
+   "to": 27.0,
+   "gain": -1,
+   "in": 0.2,
+   "out": 0.2
+  },
+  {
+   "name": "caper",
+   "from": 27.2,
+   "to": 37.75,
+   "gain": -1,
+   "in": 0.1,
+   "out": 0.1
+  },
+  {
+   "name": "party",
+   "from": 38.05,
+   "to": 54.9,
+   "gain": -3,
+   "in": 0.05,
+   "out": 0.4
+  },
+  {
+   "name": "home",
+   "from": 55.3,
+   "to": 68.8,
+   "gain": 0,
+   "in": 0.5,
+   "out": 0.3
+  },
+  {
+   "name": "home",
+   "from": 69.1,
+   "to": 75.2,
+   "gain": 0,
+   "in": 0.2,
+   "out": 0.15,
+   "offset": 14
+  },
+  {
+   "name": "tension",
+   "from": 75.7,
+   "to": 79.1,
+   "gain": -2,
+   "in": 0.3,
+   "out": 0.05,
+   "offset": 12
+  },
+  {
+   "name": "caper2",
+   "from": 80.5,
+   "to": 87.0,
+   "gain": -1,
+   "in": 0.2,
+   "out": 0.2,
+   "offset": 15
+  },
+  {
+   "name": "tension",
+   "from": 87.5,
+   "to": 91.3,
+   "gain": -2,
+   "in": 0.3,
+   "out": 0.1
+  },
+  {
+   "name": "business",
+   "from": 92.3,
+   "to": 113.4,
+   "gain": -1,
+   "in": 0.2,
+   "out": 0.1
+  },
+  {
+   "name": "tension",
+   "from": 117.8,
+   "to": 120.2,
+   "gain": -2,
+   "in": 0.3,
+   "out": 0.05,
+   "offset": 12
+  },
+  {
+   "name": "hook",
+   "from": 121.2,
+   "to": 125.1,
+   "gain": -1,
+   "in": 0.05,
+   "out": 0.2
+  },
+  {
+   "name": "caper",
+   "from": 125.4,
+   "to": 139.5,
+   "gain": -2,
+   "in": 0.3,
+   "out": 0.3,
+   "offset": 20.5
+  },
+  {
+   "name": "home",
+   "from": 139.9,
+   "to": 146.4,
+   "gain": 0,
+   "in": 0.3,
+   "out": 0.3
+  },
+  {
+   "name": "party",
+   "from": 146.7,
+   "to": 157.0,
+   "gain": -3,
+   "in": 0.1,
+   "out": 0.15,
+   "offset": 7
+  },
+  {
+   "name": "hook_alt",
+   "from": 157.3,
+   "to": 161.8,
+   "gain": -2,
+   "in": 0.1,
+   "out": 0.15
+  },
+  {
+   "name": "caper2",
+   "from": 162.1,
+   "to": 170.8,
+   "gain": -1,
+   "in": 0.1,
+   "out": 0.15,
+   "offset": 8
+  },
+  {
+   "name": "business",
+   "from": 171.1,
+   "to": 181.3,
+   "gain": -1,
+   "in": 0.1,
+   "out": 0.2,
+   "offset": 8
+  },
+  {
+   "name": "hook_alt",
+   "from": 181.9,
+   "to": 189.4,
+   "gain": -2,
+   "in": 0.2,
+   "out": 0.1
+  },
+  {
+   "name": "party",
+   "from": 192.55,
+   "to": 193.9,
+   "gain": -2,
+   "in": 0.05,
+   "out": 0.3,
+   "offset": 7
+  }
+ ],
+ "ambience": [
+  {
+   "name": "class_murmur",
+   "from": 0,
+   "to": 13.9,
+   "gain": -34
+  },
+  {
+   "name": "vending_hum",
+   "from": 13.9,
+   "to": 55.1,
+   "gain": -32
+  },
+  {
+   "name": "cicadas_evening",
+   "from": 55.1,
+   "to": 92.9,
+   "gain": -34
+  },
+  {
+   "name": "hospital_hum",
+   "from": 92.9,
+   "to": 146.5,
+   "gain": -34
+  },
+  {
+   "name": "vending_hum",
+   "from": 146.5,
+   "to": 162,
+   "gain": -34
+  },
+  {
+   "name": "birds_day",
+   "from": 162,
+   "to": 184.5,
+   "gain": -33
+  },
+  {
+   "name": "hospital_hum",
+   "from": 184.5,
+   "to": 193.9,
+   "gain": -37
+  }
+ ]
+}
