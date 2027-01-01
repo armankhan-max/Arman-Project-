@@ -1,0 +1,55 @@
+a01 | NARR | Next challenge:
+a02 | NARR | Can you earn money while you're asleep?!
+a03 | NARR | That night, you prop a night-vision camera straight at your pillow,
+a04 | NARR | turn off the lights, and go to sleep.
+a05 | NARR | The next morning, you wake up to Nadia shaking your shoulder and screaming:
+a06 | NADIA | Five hundred and eighteen dollars while you were snoring!
+a07 | NARR | Sure enough, on the footage at 3:14 AM, you're fast asleep,
+a08 | NARR | and your eyelids are fluttering nonstop in REM sleep,
+a09 | NARR | racking up dollar after dollar while you dream about pancakes!
+b01 | NARR | The viral clip lands straight on the desk of two sleep-lab researchers.
+b02 | NARR | Three days later, they invite you to their lab,
+b03 | NARR | tape tiny sensors near your eyebrows,
+b04 | NARR | and shine a gentle pulsing light designed to trigger rapid micro-blinks.
+b05 | NARR | Within ten minutes, your phone starts overheating from nonstop notifications,
+b06 | NARR | and the head doctor takes off his glasses in disbelief:
+b07 | DOC | We just witnessed the most profitable fifteen-minute nap in medical history.
+c01 | NARR | A month later, you cross six hundred thousand dollars.
+c02 | NARR | You ask your parents to meet you at the same bank.
+c03 | NARR | Your dad sits down across from the teller, spots the house mortgage folder sitting on the desk,
+c04 | NARR | and goes completely pale.
+c05 | DAD | Wait... did we miss a payment?
+c06 | TELL | You had a hundred and fourteen thousand dollars left on the house,
+c07 | NARR | the teller smiles.
+c08 | TELL | Your daughter just paid off every last cent an hour ago.
+c09 | NARR | Your mom's mouth drops open.
+c10 | NARR | She wraps both arms around you so tight you can barely breathe,
+c11 | NARR | while your dad wipes his eyes, clears his throat, and jokes,
+c12 | DAD | So... how many bottles of eye drops did that take?
+c13 | NARR | You pull out your phone and show him a photo of your bathroom shelf,
+c14 | NARR | fifteen empty bottles of lubricating eye drops lined up in a row like bowling pins.
+d01 | NARR | And then... you finally buy the crazy stuff.
+d02 | NARR | A sleek midnight-blue convertible for Nadia.
+d03 | NARR | A private rooftop loft with floor-to-ceiling windows and a home theater,
+d04 | NARR | except halfway through a two-hour movie,
+d05 | NARR | you realize staring wide-eyed at a screen without blinking is costing you money,
+d06 | NARR | so you sit in the front row blinking in rhythm with the soundtrack!
+e01 | NARR | The next day, that clip ends up on the desk of a massive late-night TV host.
+e02 | NARR | He calls you live on air with an insane offer:
+e03 | HOST | If you can survive ninety minutes,
+e04 | HOST | just an hour and a half, without blinking a single time,
+e05 | HOST | I will hand you a check for one hundred and fifty thousand dollars!
+e06 | NARR | You press the phone tighter to your ear.
+e07 | TUM | Wait... you're gonna pay me a hundred and fifty grand...
+e08 | TUM | to not blink for ninety minutes?
+e09 | HOST | Correct. No sunglasses. No closing your eyes.
+e10 | HOST | One blink, and you walk away with zero.
+e11 | TUM | Nadia, cancel everything. We're training.
+f01 | NARR | For four days, you practice. You stare at blank walls.
+f02 | NARR | You stand in front of open freezers.
+f03 | NARR | Every time your eyes burn, Nadia mists cold water near your cheeks to keep you going.
+f04 | NARR | On Saturday afternoon, the entire city plaza is packed with cameras, news vans,
+f05 | NARR | and a massive digital clock counting down on a towering screen.
+f06 | NARR | Eight million people are watching the livestream.
+f07 | NARR | The buzzer sounds.
+f08 | NARR | Ninety minutes.
