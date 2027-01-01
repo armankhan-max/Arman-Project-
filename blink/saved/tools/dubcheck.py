@@ -7,11 +7,19 @@ T=[x.split('|',1) for x in open(f'{R}tx/{l}.txt').read().splitlines()]; T=[t for
 if len(sys.argv)>2: T=[t for t in T if t[0] in sys.argv[2].split(',')]
 ld=lambda k:np.frombuffer(subprocess.run(['ffmpeg','-v','error','-i',f'{R}raw/{l}/{k}.wav','-ar','16000','-ac','1','-f','f32le','-'],capture_output=True).stdout,'f4')
 m=WhisperModel('deepdml/faster-whisper-large-v3-turbo-ct2',compute_type='int8',cpu_threads=int(os.environ.get('TH','2')))
-if os.environ.get("TAKES"):
+if os.environ.get("TAKES"):       # every take of the given groups is heard; the best one is kept
+    import shutil
+    def hear(f):
+        x=np.frombuffer(subprocess.run(["ffmpeg","-v","error","-i",f,"-ar","16000","-ac","1","-f","f32le","-"],capture_output=True).stdout,"f4"); s,_=m.transcribe(np.r_[x,np.zeros(8000,"f4")],language=W,beam_size=2,condition_on_previous_text=False); return ' '.join(q.text for q in s),len(x)/16000
     for k,t in T:
-        for f in sorted(os.listdir(f"{R}takes/{l}")):
-            if f.startswith(k+"_"):
-                x=np.zeros(0) if 0 else np.frombuffer(subprocess.run(["ffmpeg","-v","error","-i",f"{R}takes/{l}/{f}","-ar","16000","-ac","1","-f","f32le","-"],capture_output=True).stdout,"f4"); s,_=m.transcribe(np.r_[x,np.zeros(8000,"f4")],language=W,beam_size=2); print(f,round(len(x)/16000,2)," ".join(q.text for q in s),flush=True)
+        A=[]; q=nz(t); e=max(2,min(7,len(q)//3)) if l not in('ja','cmn') else 3
+        for f in [f"{R}raw/{l}/{k}.wav"]+sorted(f"{R}takes/{l}/{g}" for g in os.listdir(f"{R}takes/{l}") if g.startswith(k+"_")):
+            h,d=hear(f); H=nz(h); ok=np.zeros(len(q))
+            for i,j,c in difflib.SequenceMatcher(None,q,H,autojunk=False).get_matching_blocks(): ok[i:i+c]=1
+            A.append((round(float(ok.mean()+.5*ok[-e:].mean()-.5*max(0,len(H)/len(q)-1.1)),3),f,round(d,2),h))
+        b=max(A,key=lambda z:z[0]); w=b if b[0]>A[0][0]+.02 else A[0]
+        if w is not A[0]: shutil.copy(w[1],f"{R}raw/{l}/{k}.wav")
+        print('PICK',k,'new' if w is not A[0] else 'kept',[(z[0],z[2]) for z in A],'|',t[-40:],'|',w[3][-44:],flush=True)
     sys.exit()
 P=[]; cur=[]; n=0
 for k,t in T:
