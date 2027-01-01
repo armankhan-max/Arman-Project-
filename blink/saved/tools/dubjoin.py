@@ -5,7 +5,7 @@ from scipy.optimize import lsq_linear
 sys.argv=[sys.argv[0]]+sys.argv[1:]; l=sys.argv[1]; R='/root/glassgirl/films/'; sr=48000
 T=[x.split('|',1)[0] for x in open(f'{R}dub/tx/{l}.txt').read().splitlines()]; rep=[]
 def ld(p,r=1.):
-    f=f'rubberband=tempo={1/r:.5f}:transients=smooth:formant=preserved:pitchq=quality' if abs(r-1)>.006 else 'anull'
+    f=f'atempo={1/r:.5f}' if abs(r-1)>.006 else 'anull'
     return np.frombuffer(subprocess.run(['ffmpeg','-v','error','-i',p,'-af',f,'-ar',str(sr),'-ac','1','-f','f32le','-'],capture_output=True).stdout,'f4').copy()
 def rms(x): e=np.convolve(x*x,np.ones(960)/960,'same')[::480]; return np.sqrt(e[e>np.percentile(e,95)*1e-3].mean())
 for n in ([int(c) for c in sys.argv[2]] if len(sys.argv)>2 else range(1,8)):

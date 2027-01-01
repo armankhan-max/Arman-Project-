@@ -38,7 +38,7 @@ for i in range(n_):
 r=lsq_linear(np.array(A),np.array(z),bounds=(np.r_[np.full(n_,.97),np.full(n_,Gmin)],np.r_[np.full(n_,1.09),np.full(n_,3.)])).x; R,G=r[:n_],r[n_:]; out=np.zeros(int(dur*sr)+sr); st=s0; drift=[]; W=[]
 for i,c in enumerate(ch):
     p=f'/tmp/rt_{N}_{i}.wav'; sf.write(p,y[int(c['a']*sr):int(c['b']*sr)],sr,subtype='FLOAT')
-    o=subprocess.run(['ffmpeg','-v','error','-i',p,'-af',f'rubberband=tempo={1/R[i]:.5f}:transients=smooth:formant=preserved:pitchq=quality:window=long' if abs(R[i]-1)>.004 else 'anull','-ar',str(sr),'-f','f32le','-'],capture_output=True); w=np.frombuffer(o.stdout,'f4').copy(); os.remove(p); assert len(w)>100,o.stderr
+    o=subprocess.run(['ffmpeg','-v','error','-i',p,'-af',f'atempo={1/R[i]:.5f}' if abs(R[i]-1)>.004 else 'anull','-ar',str(sr),'-f','f32le','-'],capture_output=True); w=np.frombuffer(o.stdout,'f4').copy(); os.remove(p); assert len(w)>100,o.stderr
     f=int(.012*sr); w[:f]*=np.linspace(0,1,f); w[-f:]*=np.linspace(1,0,f); k=max(0,int(st*sr)); w=w[:len(out)-k]; out[k:k+len(w)]+=w; drift.append(st-at[i]); W.append((c['id'],round(st,2),round(R[i],3),round(G[i],2))); st+=D[i]*R[i]+G[i]
 end=(k+len(w))/sr; sf.write(F+'vo/fixed.wav',out[:int((dur+.45)*sr)],sr); d=np.array(drift)
 json.dump(W,open(F+'build/retime.json','w')); print(N,'chunks',n_,'len',round(dur,2),'voice ends',round(end,2),'| drift max',round(abs(d).max(),2),'mean',round(abs(d).mean(),2),'| rate mean',round((R*D).sum()/D.sum(),3),'max',round(R.max(),3),'| gaps >.6:',[(w[0],w[3]) for w in W[:-1] if w[3]>.6])
