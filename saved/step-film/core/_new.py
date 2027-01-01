@@ -70,16 +70,18 @@ def pj(P,X): v=P@np.array([*X,1.]); return float(v[0]/v[2]),float(v[1]/v[2]),flo
 def povfeet(s,floor,org,g,num,ang=0.,sock=0,H=1.30,f=1480,pitch=80.,sit=0,lift=None,tint_=(1,1,1),pants='3d4a86',shoe='ffffff',band=1,flashk=(),hands=None,dark=0.,soft=0.,zoom=None,extra=None,wid=.105,lean=.0,lockk=None,walls=()):
     """through your own eyes, down at your legs. org=(x,y) of the start on the floor picture, ang = walking direction (deg, 0 = +y). num(t) = number"""
     im,(X0,X1,Y0,Y1)=floorim(floor); s.color_bg('2a1f55'); s.P=None; s.hand=1.; W_,H_=im.width(),im.height(); D=s.dur; L=Light((-.5,-.8),shade=(.80,.74,.90),tint=tint_)
+    FL=np.ascontiguousarray(im.toarray(colorType=sk.kRGBA_8888_ColorType)); FL=np.clip(FL.astype('float32')*np.array([*tint_,1.],'float32'),0,255).astype('uint8')
     ks=list(flashk); ca,sa=math.cos(math.radians(ang)),math.sin(math.radians(ang))
     def draw(c,t):
         by=g.body(t); T=t+s.t0; ld=[k for k in g.land if k<=t]; kick=sum(math.exp(-9*(t-k))*math.sin(26*(t-k)) for k in ld if t-k<.6); mv=clamp((g.body(t+.05)-g.body(t-.05))/.1/.9)
+        if not isinstance(g,Slide): by-=.5*g.st*mv   # your head is over the middle of the stride, not over the front foot
         ph=by/g.st*math.pi; cam=(.018*math.sin(ph)*mv+.006*math.sin(T*.8),by+(.12 if sit else .02)+lean+.01*math.sin(T*.6),H+.018*abs(math.cos(ph))*mv-.012*kick); zf=zoom(t) if zoom else 1.; P=povP(cam,pitch+1.2*math.sin(T*.7)+.5*kick,f*zf,1.3*math.sin(ph)*mv+.5*math.sin(T*.5))
         # floor
         A=np.array([[ca,-sa,0],[sa,ca,0],[0,0,1.]]) # world -> walking frame (x right, y forward)
         iA=np.linalg.inv(A[:2,:2]); tex=np.array([[(X1-X0)/W_,0,X0-org[0]],[0,-(Y1-Y0)/H_,Y1-org[1]],[0,0,1.]]); Rr=np.eye(3); Rr[:2,:2]=A[:2,:2]; G=P[:,[0,1,3]]@Rr@tex; G=G/G[2,2]; m=sk.Matrix(); m.setAll(*[float(v) for v in G.flatten()])
-        c.save(); c.concat(m); pt=sk.Paint(AntiAlias=True); pt.setColorFilter(cmat(tint=tint_));
-        if soft: pt.setImageFilter(sk.ImageFilters.Blur(soft*.4,soft*.4))
-        pt.setShader(im.makeShader(sk.TileMode.kMirror,sk.TileMode.kMirror,sk.SamplingOptions(sk.CubicResampler.Mitchell()))); c.drawRect(sk.Rect.MakeLTRB(-W_*.6,-H_*.9,W_*1.6,H_*1.9),pt); c.restore()
+        MX,MY=100,60; Gm=np.array([[1,0,MX],[0,1,MY],[0,0,1.]])@G; fl=cv2.warpPerspective(FL,Gm,(1920+2*MX,1080+2*MY),flags=cv2.INTER_CUBIC,borderMode=cv2.BORDER_REFLECT)
+        if soft: fl=cv2.GaussianBlur(fl,(0,0),soft*.8)
+        c.drawImage(sk.Image.fromarray(fl,colorType=sk.kRGBA_8888_ColorType),-MX,-MY,sk.SamplingOptions(sk.FilterMode.kLinear))
         for X_,col in walls:
             Y_=(by-.5,by+5.); near=lambda z0,z1,co:c.drawPath(poly([pj(P,(X_,y_,z_))[:2] for y_,z_ in((Y_[1],z0),(Y_[1],z1),((by-.42),z1),((by-.42),z0))]),fill(co)); near(0,1.0,col); near(0,.13,'fff6e6'); near(.13,.145,mix(col,INK,.35)); c.drawPath(poly([pj(P,(X_,Y_[1],0))[:2],pj(P,(X_,(by-.42),0))[:2]],False),stroke(INK,16,.35)); c.drawPath(poly([pj(P,(X_,Y_[1],0))[:2],pj(P,(X_,(by-.42),0))[:2]],False),stroke(INK,5,.8))
         if extra: extra(c,t,P)

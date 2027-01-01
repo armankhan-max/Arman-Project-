@@ -57,25 +57,32 @@ def dzlay(name,P_):
 def bgfill(path,name,P_,blur):
     """the plate with everything near removed near its edges: colours of the background pulled in"""
     a=platearr(path,blur); z,far,near=dzlay(name,P_); m=cv2.resize(cv2.dilate(near.astype(np.uint8),np.ones((9,9),np.uint8)),(576,324),interpolation=cv2.INTER_NEAREST); s=cv2.resize(a[...,:3],(576,324),interpolation=cv2.INTER_AREA); return cv2.inpaint(s,m,5,cv2.INPAINT_TELEA)
+@functools.lru_cache(6)
+def dzedge(name,P):
+    z=dzlay(name,P)[0]; return cv2.dilate((cv2.dilate(z,np.ones((3,3),np.uint8))-cv2.erode(z,np.ones((3,3),np.uint8))>.07*z+.006).astype(np.uint8),np.ones((3,3),np.uint8)).astype(np.float32),float(np.percentile(z,99.8))*1.03,float(z.min())*.97
+_C=None
+def _march():
+    global _C
+    if _C is None:
+        import ctypes,os,subprocess; d=os.path.dirname(os.path.abspath(__file__)); so=d+'/relief.so'
+        if not os.path.exists(so): subprocess.run(['gcc','-O3','-march=native','-ffast-math','-shared','-fPIC','-o',so,d+'/relief.c','-lm'],check=True)
+        _C=ctypes.CDLL(so).march; f=np.ctypeslib.ndpointer(np.float32,flags='C'); D=ctypes.c_double; _C.argtypes=[f,f,ctypes.c_int,ctypes.c_int,D,np.ctypeslib.ndpointer(np.float64,flags='C'),ctypes.c_int,D,D,D,D,D,D,D,D,f,f,np.ctypeslib.ndpointer(np.uint8,flags='C')]; _C.restype=None
+    return _C
 def relief(name,P,A,b):
     """for every output pixel: which plate pixel is seen from the moved camera (first surface from near to far); holes get what lies behind"""
-    z,far,_=dzlay(name,P); A=[[float(v) for v in r] for r in np.asarray(A)]; b=[float(v) for v in b]; near,fr=float(np.percentile(z,99.8))*1.03,float(z.min())*.97
+    z,far,_=dzlay(name,P); A=[[float(v) for v in r] for r in np.asarray(A)]; b=[float(v) for v in b]; edge,near,fr=dzedge(name,P)
     sh=lambda k:(lambda o:np.stack([np.array([_HX[0,0],_HX[0,-1]])*o/A[0][0]-A[0][2]*(o-0)/A[0][0]*0-b[0]*k,np.array([_HY[0,0],_HY[-1,0]])*o/A[1][1]-b[1]*k]))(1+b[2]*k)
-    n=int(np.clip(np.abs(sh(near)-sh(fr)).max()/_S/1.3,8,90)); ks=np.linspace(near,fr,n); stp=(near-fr)/max(1,n-1); X=np.zeros_like(z); Y=np.zeros_like(z); hit=np.zeros(z.shape,bool); pf=px_=py_=None
-    edge=cv2.dilate((cv2.dilate(z,np.ones((3,3),np.uint8))-cv2.erode(z,np.ones((3,3),np.uint8))>.07*z+.006).astype(np.uint8),np.ones((3,3),np.uint8)).astype(np.float32); rm=lambda m,x,y,i:cv2.remap(m,x/_S-.5,y/_S-.5,i,borderMode=cv2.BORDER_REPLICATE)
-    for k in map(float,ks):
-        o=max(.15,1+b[2]*k); x=(_HX*o-A[0][2]*o)/A[0][0]-b[0]*k; y=(_HY*o-A[1][2]*o)/A[1][1]-b[1]*k; f=rm(z,x,y,cv2.INTER_NEAREST)-k
-        if pf is not None:
-            cr=(pf<0)&(f>=0)&~hit
-            if cr.any():
-                big=f>stp*2.2+.04*k; ok=cr&~(big&(rm(edge,x,y,cv2.INTER_NEAREST)+rm(edge,px_,py_,cv2.INTER_NEAREST)>0)); u=pf/np.minimum(pf-f,-1e-9); X=np.where(ok,px_+(x-px_)*u,X); Y=np.where(ok,py_+(y-py_)*u,Y); hit|=ok
-        pf,px_,py_=f,x,y
+    n=int(np.clip(np.abs(sh(near)-sh(fr)).max()/_S/1.3,8,90)); ks=np.linspace(near,fr,n); stp=(near-fr)/max(1,n-1); X=np.zeros(z.shape,np.float32); Y=np.zeros(z.shape,np.float32); ht=np.zeros(z.shape,np.uint8); _march()(np.ascontiguousarray(z,np.float32),edge,HW_,HH_,_S,ks.astype(np.float64),n,stp,A[0][0],A[0][2],A[1][1],A[1][2],b[0],b[1],b[2],X,Y,ht); hit=ht>0
     hole=~hit
     if hole.any():
         x,y=_HX,_HY
         for _ in range(4): k=cv2.remap(far,(x/_S-.5).astype(np.float32),(y/_S-.5).astype(np.float32),cv2.INTER_LINEAR,borderMode=cv2.BORDER_REPLICATE); o=np.maximum(.15,1+b[2]*k); x=(_HX*o-A[0][2]*o)/A[0][0]-b[0]*k; y=(_HY*o-A[1][2]*o)/A[1][1]-b[1]*k
         X=np.where(hole,x,X); Y=np.where(hole,y,Y)
     return X.astype(np.float32),Y.astype(np.float32),hole
+def rough(name,P,A,b,rect):
+    """how torn the picture gets (share of broken pixels) inside the visible rectangle: smears beside near things"""
+    if A is None or np.abs(b).max()<1e-3: return 0.
+    X,Y,_=relief(name,P,A,b); x0,y0,x1,y1=rect; a=slice(max(0,int(y0/_S)),int(y1/_S)); c=slice(max(0,int(x0/_S)),int(x1/_S)); X=X[a,c]; Y=Y[a,c]; return float((np.abs(np.diff(X,2,axis=1))>5).mean()+(np.abs(np.diff(Y,2,axis=0))>5).mean())
 def warped(path,name,key,P,A,b,blur,flip=False):
     bl=round(blur,1); a=platearr(path,bl); Pk=tuple(np.asarray(P).ravel()); iz=dzmap(name,key,Pk) if A is not None else None
     if iz is not None and np.abs(b).max()>1e-3:

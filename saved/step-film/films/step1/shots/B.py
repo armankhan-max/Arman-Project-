@@ -26,7 +26,7 @@ def _(s):   # the charger on her desk, her own hand
         u=smooth(t/(k-.02)); v=smooth((t-k-.06)/.5); x=lerp(cx-620,cx-20,u)-260*v; yy=lerp(cy+560,cy+10,u)+330*v
         if t>=k: c.save(); c.translate(x+18,yy-10); c.scale(4.2,4.2); c.rotate(40); charger(c); c.restore()
         bighand(c,s.getlight(t),x-40,yy+30,11.5,-38,shapemix('open','pinch',smooth((t-k+.14)/.16)),'R')
-    s.prop(hd,'front'); s.sfx(k,'pop',0); s.sfx(k,'sigh_cloth',-8); s.cam(0,cx+40,cy-120,1.45); s.cam(0,cx-10,cy-60,1.85,dur=D); s.dolly(0,-.1,.12,0); s.dolly(0,.05,0,.15,dur=D); bob(s,1.9,.8,t1=k-.2)
+    s.prop(hd,'front'); s.sfx(k,'pop',0); s.sfx(k,'sigh_cloth',-8); s.cam(0,cx+40,cy-120,1.45); s.cam(0,cx-10,cy-60,1.85,dur=D); s.dolly(0,-.03,.04,0); s.dolly(0,.02,0,.05,dur=D); bob(s,1.9,.8,t1=k-.2)
 @shot('B06','b02:Another-0.14')
 def _(s):   # another ten; the thought arrives
     y=scu(s,'tum','morn_side',x=1150,y=1960,ppm=980,blur=8,z0=1.18,z1=1.34,cy=.48,yaw=12,emo='warm',look=(.5,-.1)); s.light(tint=(1.02,.99,.97)); W0=s.T; k=W0('b02:ten'); fgon(s); y.do(-1,dur=.01,R=(25,2,30,'pinch',0)); y.hold(-1,'R',charger); y.do(k-.05,dur=.14,emo='shock',look=(-.1,-.8),mopen=0); y.do(k+.45,dur=.3,emo='worried'); [s.sfx(k-.1+.07*i,'coin_ding',-1) for i in range(5)]; s.sfx(k+.25,'beep_low',0)

@@ -365,11 +365,13 @@ class Shot:
         """how much of the written camera move fits on this plate (1 = all of it)"""
         if getattr(s,'_safe',None) is None:
             zf=s.zfocus()[0]; T_=np.linspace(0,s.dur,7); ok=0.
-            for g in(1.,.85,.7,.55,.42,.3,.2,.1):
+            lim=.004 if s.blur<4 else .012
+            for g in(1.,.85,.7,.55,.42,.3,.2,.1,.05):
                 good=True
                 for t in T_:
                     d=tuple(v*g for v in s.eye(t)); d=(-d[0],d[1],d[2]) if s.flip else d; Pn,A,b=C3.shift(s.P0,d,zf); cx,cy,z,r=s.camat(t); w,h=960/z,540/z; x0,x1=cx-w,cx+w; (x0,x1)=(PW-x1,PW-x0) if s.flip else (x0,x1)
                     if not C3.inside(s.pname,Pn,A,b,(max(0,x0),max(0,cy-h),min(PW,x1),min(PH,cy+h))): good=False; break
+                    if t in(T_[0],T_[3],T_[-1]) and C3.rough(s.pname,tuple(np.asarray(s.P0).ravel()),A,b,(max(0,x0),max(0,cy-h),min(PW,x1),min(PH,cy+h)))>lim: good=False; break
                 if good: ok=g; break
             s._safe=ok
         return s._safe

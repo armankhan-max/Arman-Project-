@@ -3,9 +3,14 @@ import sys,os,subprocess,time
 from concurrent.futures import ProcessPoolExecutor
 W=os.path.dirname(os.path.dirname(os.path.abspath(__file__))); os.chdir(W); sys.path.insert(0,W+'/anim'); import stage, numpy as np, skia as sk
 O=W+'/build/m'; os.makedirs(O,exist_ok=True); FPS=24; K=.5; w,h=960,540; PW,PH=stage.PW,stage.PH
-def frame(s,c,e,t):
-    s.now=t
+def frame(s,c,e,t):   # same moving 3D camera as the picture (stage.Shot.frame), or the people at other depths slip out of their masks
+    C3=stage.C3; s.now=t; s.AB=None; P0=s.P
     if getattr(s,'retime',None): t=s.retime(t)
+    if s.img is not None and s.P is not None and s.c3>0 and not getattr(s,'mir',False):
+        s.P0=P0; g=s.safe(); d=tuple(v*g for v in s.eye(t)); d=(-d[0],d[1],d[2]) if s.flip else d; Pn,A,b=C3.shift(P0,d,s.zfocus()[0]); s.AB=(Pn,A,b); s.P=C3.moveP(Pn,A,b)
+    try: frame_(s,c,e,t)
+    finally: s.P=P0
+def frame_(s,c,e,t):
     L=s.getlight(t); cx,cy,z,r=s.camat(t)
     for q in(c,e): q.save(); q.scale(K,K); q.translate(960,540); q.scale(z,z); q.rotate(r); q.translate(-cx,-cy)
     def P_(layer):
@@ -15,9 +20,10 @@ def frame(s,c,e,t):
     for a in A:
         if a.layer==0: s.drawactor(c,a,t,L)
     P_('mid')
-    for im in s.fg:
-        p=sk.Paint(); p.setBlendMode(sk.BlendMode.kDstOut)
-        if s.blur: p.setImageFilter(sk.ImageFilters.Blur(s.blur,s.blur,sk.TileMode.kDecal))
+    for i in range(len(s.fg)):
+        for a in A:
+            if a.layer==10+i: s.drawactor(c,a,t,L)
+        P_(f'mid{i}'); p=sk.Paint(); p.setBlendMode(sk.BlendMode.kDstOut); im=s.bgimg(s.fgp[i][0],s.pname,s.fgp[i][1],False)
         for q in(c,e): q.drawImageRect(im,sk.Rect.MakeWH(PW,PH),sk.SamplingOptions(sk.FilterMode.kLinear,sk.MipmapMode.kLinear),p)
     P_('front')
     for a in A:

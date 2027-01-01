@@ -17,7 +17,7 @@ def _(s):   # the usual face
     y=face(s,emo='tired',look=(.1,.1)); W0=s.T; k=W0('e01:usual')-.05; y.do(.35,dur=.10,lid=1); y.do(.48,dur=.12,lid=.3); y.do(k,dur=.2,emo='dry',look=(-.2,-.8),hpitch=6); s.sfx(k,'breath',0); s.sfx(.2,'clock_ticks',-4)
 @shot('E02','e02-0.10')
 def _(s):   # every morning for three years: socks on, and slide
-    D=s.dur; g=Slide(lambda t:2.0*smooth(clamp((t-.45)/(D*.98-.45)))); povfeet(s,'hall',(-3.6,-2.85),g,lambda t:240,ang=90,sock=1,walls=((-.44,'f7dcb8'),(.45,'f2d3ae')),zoom=lambda t:1.02+.07*t/D); s.sfx(.05,'sigh_cloth',3); s.sfx(.5,'slide',6); s.sfx(D*.85,'shoe_squeak',-6)
+    D=s.dur; g=Slide(lambda t:2.0*smooth(clamp((t-.45)/(D*.98-.45)))); povfeet(s,'hall',(-3.26,-2.85),g,lambda t:240,ang=90,sock=1,walls=((-.44,'f7dcb8'),(.45,'f2d3ae')),zoom=lambda t:1.02+.07*t/D); s.sfx(.05,'sigh_cloth',3); s.sfx(.5,'slide',6); s.sfx(D*.85,'shoe_squeak',-6)
 @shot('E03','e03-0.10')
 def _(s):   # on the edge of the bed, toes over the floor, doing the sum
     mplate(s,'wideb'); D=s.dur; W0=s.T; k=W0('e03:hit')-.05; y=sitbed(s,yaw=24,emo='worried',look='down'); y.do(-1,dur=.01,pose='brace',lean=12,hpitch=8,flift=12,fwd=22); y.wob(0,k-.1,'flift',1.6,1.3); y.do(.5,dur=.2,look=(.5,-.6)); y.do(1.0,dur=.2,look=(-.3,-.7)); y.do(k-.15,dur=.25,flift=0,fwd=8); y.do(k+.05,dur=.12,emo='closed',lean=5,sh=6); s.sfx(k,'thump',-2); s.sfx(.1,'heartbeat',3); cm(s,0,-.95,2,.72,1.55); cm(s,.02,-.95,2,.66,1.95,dur=D); s.dolly(0,.3,0,0); s.dolly(0,-.05,0,.1,dur=D)

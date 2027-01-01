@@ -1,6 +1,6 @@
 # copies everything that is new (no voice, no films) to the branch and pushes
 R=/home/user/Arman-Project-/saved/step-film; B=~/glassgirl; mkdir -p $R/fl $R/films
-cp -r $B/core $R/; cp $B/*.sh $B/floorgen.py $R/ 2>/dev/null; cp $B/depthgen.py $R/ 2>/dev/null
+cp -r $B/core $R/; cp $B/*.sh $B/floorgen.py $R/ 2>/dev/null; cp $B/*.py $B/youtube.txt $R/ 2>/dev/null
 cp $B/fl/*.json $R/fl/; for f in $B/fl/*.png; do [ $(stat -c%s $f) -lt 20000000 ] && cp $f $R/fl/; done
 for n in 1 2 3 4; do mkdir -p $R/films/step$n/shots; cp $B/films/step$n/shots/[A-Z]*.py $R/films/step$n/shots/; done; cp $B/films/step1/grid.py $R/films/step1/
 find $R -name __pycache__ -prune -exec rm -rf {} +

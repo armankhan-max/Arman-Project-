@@ -11,7 +11,7 @@ def _(s):   # down the hallway towards us, not one beep
     s.sfx(0,'slide',6); s.sfx(.02,'whoosh_soft',2); a,b=s.project(-3.3,-2.78,.9),s.project(-1.2,-2.75,.95); s.cam(0,a[0]+40,a[1]+20,1.75); s.cam(0,b[0]+20,b[1]+10,1.20,dur=D); s.dolly(0,0,-.10,.35); s.dolly(0,0,-.05,-.20,dur=D)
 @shot('D01c','d01:hardwood-0.12')
 def _(s):   # the same slide through her own eyes: the number does not move
-    D=s.dur; g=Slide(lambda t:2.15*(1-(1-clamp(t/(D*.95)))**2)); povfeet(s,'hall',(-3.6,-2.85),g,lambda t:262,ang=90,sock=1,walls=((-.44,'f7dcb8'),(.45,'f2d3ae')),zoom=lambda t:1.04+.05*t/D); s.sfx(0,'slide',7); s.sfx(D*.8,'shoe_squeak',-5); s.sfx(D*.85,'magic_shimmer',-6)
+    D=s.dur; g=Slide(lambda t:2.15*(1-(1-clamp(t/(D*.95)))**2)); povfeet(s,'hall',(-3.26,-2.85),g,lambda t:262,ang=90,sock=1,walls=((-.44,'f7dcb8'),(.45,'f2d3ae')),zoom=lambda t:1.04+.05*t/D); s.sfx(0,'slide',7); s.sfx(D*.8,'shoe_squeak',-5); s.sfx(D*.85,'magic_shimmer',-6)
 @shot('D02','d02-0.12')
 def _(s): old(s,'D','D02',((-.3,0,-.05),(.15,0,.15)),240)
 @shot('D02b','d02:have-0.08')
