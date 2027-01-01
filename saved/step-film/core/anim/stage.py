@@ -337,6 +337,7 @@ class Shot:
         x=x/PW if x>1.5 else x; y=y/PH if y>1.5 else y; s.camk.append((s.T(t),(x,y,math.log(z),rot),dur,ease)); return s
     def push(s,z0=1.06,z1=1.16,x=.5,y=.5,x1=None,y1=None): s.cam(0,x,y,z0); s.cam(0,x if x1 is None else x1,y if y1 is None else y1,z1,dur=s.dur,ease='lin'); return s
     def dolly(s,t,dx=0,dy=0,dz=0,dur=0,ease='smooth'):
+        s._dol=1
         """a real camera move in metres: right, up, forward (on top of the automatic one). First call = start position"""
         s.dk.append((s.T(t),(dx,dy,dz),dur,ease)); return s
     def zfocus(s):

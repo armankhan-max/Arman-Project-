@@ -79,7 +79,7 @@ def povfeet(s,floor,org,g,num,ang=0.,sock=0,H=1.30,f=1480,pitch=80.,sit=0,lift=N
         iA=np.linalg.inv(A[:2,:2]); tex=np.array([[(X1-X0)/W_,0,X0-org[0]],[0,-(Y1-Y0)/H_,Y1-org[1]],[0,0,1.]]); Rr=np.eye(3); Rr[:2,:2]=A[:2,:2]; G=P[:,[0,1,3]]@Rr@tex; G=G/G[2,2]; m=sk.Matrix(); m.setAll(*[float(v) for v in G.flatten()])
         c.save(); c.concat(m); pt=sk.Paint(AntiAlias=True); pt.setColorFilter(cmat(tint=tint_));
         if soft: pt.setImageFilter(sk.ImageFilters.Blur(soft*.4,soft*.4))
-        c.drawImage(im,0,0,sk.SamplingOptions(sk.CubicResampler.Mitchell()),pt); c.restore()
+        pt.setShader(im.makeShader(sk.TileMode.kMirror,sk.TileMode.kMirror,sk.SamplingOptions(sk.CubicResampler.Mitchell()))); c.drawRect(sk.Rect.MakeLTRB(-W_*.6,-H_*.9,W_*1.6,H_*1.9),pt); c.restore()
         for X_,col in walls:
             Y_=(by-.5,by+5.); near=lambda z0,z1,co:c.drawPath(poly([pj(P,(X_,y_,z_))[:2] for y_,z_ in((Y_[1],z0),(Y_[1],z1),((by-.42),z1),((by-.42),z0))]),fill(co)); near(0,1.0,col); near(0,.13,'fff6e6'); near(.13,.145,mix(col,INK,.35)); c.drawPath(poly([pj(P,(X_,Y_[1],0))[:2],pj(P,(X_,(by-.42),0))[:2]],False),stroke(INK,16,.35)); c.drawPath(poly([pj(P,(X_,Y_[1],0))[:2],pj(P,(X_,(by-.42),0))[:2]],False),stroke(INK,5,.8))
         if extra: extra(c,t,P)
@@ -135,7 +135,11 @@ def leg(c,P,L,x,fy,z,pi,sg,h,by,t,n,F_,sock,sit,pants,shoe,cam):
     # the window: near side is the side of her body (bottom of the picture)
     up_=(V3+V2)/2-(V0+V1)/2; e=(V1-V0)/np.linalg.norm(V1-V0); d=np.array([e[1],-e[0]]); mid=(V0+V1+V2+V3)/4; HW=np.linalg.norm(V1-V0)/2; hgt=HW*1.06
     q4=[mid-e*HW+d*hgt*.5,mid+e*HW+d*hgt*.5,mid+e*HW-d*hgt*.5,mid-e*HW-d*hgt*.5]; wb=spline([mid+e*(u*HW*1.16)+d*(v*hgt*.66) for u,v in((-1,.9),(0,1),(1,.9),(1.04,0),(1,-.9),(0,-1),(-1,-.9),(-1.04,0))],True,.10); I.outline(wb,4); c.drawPath(wb,fill('5a648f')); wn=spline([mid+e*(u*HW*1.0)+d*(v*hgt*.50) for u,v in((-1,.9),(0,1),(1,.9),(1.02,0),(1,-.9),(0,-1),(-1,-.9),(-1.02,0))],True,.08); c.drawPath(wn,fill('120c30')); c.drawPath(wn,stroke(INK,3))
-    col=hue(n); m=sk.Matrix(); m.setAll(float(e[0]),float(-d[0]),float(mid[0]),float(e[1]),float(-d[1]),float(mid[1]),0,0,1); c.save(); c.concat(m); glow(c,0,0,HW*1.1,col,.25+.5*F_); hh=hgt*.68; seg7(c,str(int(round(n))),0,0,hh,mix(col,'ffffff',.15+.6*F_)); c.drawPath(poly([(-HW*.8,-hgt*.44),(-HW*.45,-hgt*.44),(-HW*.72,hgt*.40),(-HW*.94,hgt*.40)]),fill('ffffff',.10)); c.restore()
+    col=hue(n); m=sk.Matrix(); m.setAll(float(e[0]),float(-d[0]),float(mid[0]),float(e[1]),float(-d[1]),float(mid[1]),0,0,1); c.save(); c.concat(m)
+    if n<-1: c.restore(); return
+    if n<0:   # asleep: no number, one thin green line that breathes
+        uu=.55+.45*math.sin(t*3.2); glow(c,0,0,HW*.9,'5dff9a',.30*uu); c.drawPath(poly([(-HW*.62,0),(HW*.62,0)],False),stroke('5dff9a',max(3,hgt*.075),.5+.5*uu)); c.restore(); return
+    glow(c,0,0,HW*1.1,col,.25+.5*F_); hh=hgt*.68; seg7(c,str(int(round(n))),0,0,hh,mix(col,'ffffff',.15+.6*F_)); c.drawPath(poly([(-HW*.8,-hgt*.44),(-HW*.45,-hgt*.44),(-HW*.72,hgt*.40),(-HW*.94,hgt*.40)]),fill('ffffff',.10)); c.restore()
 def feesnd(s,ks,g=-3,beep_=1,foot=1):
     for i,k in enumerate(ks):
         if foot: s.sfx(k,'thump',g-5)
@@ -166,9 +170,6 @@ def track(s,a,z=.8,zm=1.5,dx=0.,zm1=None,lag=.0,rot=0):
 def reuse(src):
     """the old shots of a section as functions, without putting them on the timeline"""
     return _reuse(src)
-@functools.lru_cache(None)
-def _reuse(path):
-    import stage as ST; keep=list(ST.SHOTS); ST.SHOTS.clear(); ns={'__name__':'old','__file__':path}; exec(compile(open(path).read(),path,'exec'),ns); d={x['name']:x['fn'] for x in ST.SHOTS}; ST.SHOTS.clear(); ST.SHOTS.extend(keep); return d
 
 def fgon(s,a=None):
     """close-up in front of a plate that has a loose layer (the blanket): put the layer back behind her"""
@@ -194,3 +195,52 @@ def noprop(s,*ix):
     """leave out the i-th drawn extra of an old shot"""
     for i in sorted(ix,reverse=True): del s.props[i]
     return s
+# ------------------------------------------------------------- the old film's staging, without its random graphics
+_NO=lambda *a,**k:None
+def _feewalk(s,a,t0,n,per,val=1,snd=-3,**k): [(flashb(a,t0+per*i,.15),s.sfx(t0+per*i,'beep',snd-3),s.sfx(t0+per*i+.02,'coin_ding',snd-4)) for i in range(n)]
+def _fee(s,a,t,*b,**k): s.sfx(t,'coin_ding',-5)
+def clean(ns):
+    """no rays, steam, flying bills, painted footprints"""
+    ns.update(rays=lambda *a,**k:_NO,steam=_NO,shoeprint=_NO,gfx_bill_leaf=_NO,bigbill=_NO,feewalk=_feewalk,fee=_fee,speedl=_NO); return ns
+@functools.lru_cache(None)
+def _shots(path):
+    import stage as ST; keep=list(ST.SHOTS); ST.SHOTS.clear(); ns={'__name__':'old','__file__':path}; exec(compile(open(path).read(),path,'exec'),ns); clean(ns); L=list(ST.SHOTS); ST.SHOTS.clear(); ST.SHOTS.extend(keep); return L
+def _reuse(path): return {x['name']:x['fn'] for x in _shots(path)}
+MOVES=(((-.30,0,-.05),(.18,0,.14)),((.25,-.06,0),(-.18,0,.10)),((-.15,-.10,.0),(.12,.05,.20)),((.30,0,.10),(-.10,0,-.12)))
+def drift(s,i=0,k=1.):
+    """a real camera move on a shot that has none"""
+    if getattr(s,'_dol',0): return s
+    cu=any(a.px is not None for a in s.actors); k*=.32 if cu else 1.; a,b=MOVES[i%4]; s.dolly(0,*[v*k for v in a]); s.dolly(0,*[v*k for v in b],dur=s.dur,ease='lin'); return s
+def numb(s,V):
+    """the number on her band, from the clock of the whole part: V(T)"""
+    for a in s.actors:
+        if a.name=='tum' and V(s.t0+.1)>=0: ydo(a,lambda t:int(V(s.t0+t)))
+        elif a.name=='tum' and V(s.t0+.1)==-1: a.do(-9,dur=.001,bndn=-2); [f[1].__setitem__('bndn',-2) for f in a.flags if 'bndn' in f[1]]
+        if a.name=='tesn': ydo(a,lambda t:100); a.do(.002,dur=.001,bndl=.04)
+    return s
+def dropf(s,*names): s.props=[p for p in s.props if p[1].__name__ not in names]; return s
+def carry(sec,V=None,over={},skip=(),post={},still=()):
+    """all shots of an old section: over = new ones in their place, skip = gone, post = a change after the old staging"""
+    for i,x in enumerate(_shots(f'{W}/old/{sec}.py')):
+        n=x['name']
+        if n in skip: continue
+        def f(s,n=n,i=i,x=x):
+            if n in over: over[n](s)
+            else: x['fn'](s)
+            if n in post: post[n](s)
+            if V: numb(s,V)
+            if n not in still and s.P is not None: drift(s,i+ord(sec))
+        st=post.get(n+'@',x['start']); shot(n,st)(f)
+def lilybed(s,c=(.45,1.35),emo='tired',z=(1.45,1.95)):
+    """Lily in bed, coughing, seen from beside her"""
+    s.flip=1; s.plate('morn_front',grade=dict(tint=(1.06,.95,1.0))); s.light(tint=(1.02,.97,.98)); D=s.dur; l=lily(s,(-1.5,2.55,.02),yaw=-4,emo=emo,look=(.1,-.1),order=1,shadow=0,legs=0); l.clipdn=-43; l.do(-1,dur=.01,pose='lap',hroll=6,blush=1); l.mcap=.7
+    for k in [v+d for v in c for d in(0,.27)]: l.do(k,dur=.07,ease='out',lean=5,hpitch=10,emo='closed',mopen=.5,R=(-9,8,26,'fist',0)); l.do(k+.10,dur=.14,lean=0,hpitch=0,mopen=0); s.sfx(k,'breath',1); s.sfx(k,'thump',-9)
+    a=s.project(-1.5,2.62,.95); s.cam(0,a[0],a[1],z[0]); s.cam(0,a[0],a[1],z[1],dur=D); s.dolly(0,.2,.08,-.1); s.dolly(0,0,0,0,dur=D); return l
+def phonenum(s,v,plate,blur=12):
+    """her phone in her own hand: the number of steps left"""
+    s.plate(plate,blur=blur,fg=False); D=s.dur
+    def p(c,t):
+        c.save(); c.translate(960,560+14*math.sin(t*1.6)); c.rotate(-5+1.2*math.sin(t*1.3)); z=1.05+.05*t; c.scale(z,z); R(c,-250,-470,500,1000,64,'241c44',16); R(c,-222,-440,444,940,44,'120c30',3); R(c,-60,-424,120,24,12,'241c44',0); col=hue(v(t)); glow(c,0,-20,330,col,.35); c.drawCircle(0,-20,190,stroke(mix(col,'000000',.55),20)); c.drawPath(arc(0,-20,190,-90,330),stroke(col,20)); seg7(c,str(int(v(t))),0,-20,120,mix(col,'ffffff',.2))
+        for sg in(-1,1): c.drawOval(sk.Rect.MakeLTRB(sg*34-20,250+sg*16,sg*34+20,320+sg*16),fill(col)); c.drawOval(sk.Rect.MakeLTRB(sg*34-14,328+sg*16,sg*34+14,356+sg*16),fill(col))
+        c.drawPath(poly([(-210,-430),(-40,-430),(-190,500),(-210,500)]),fill('ffffff',.05)); c.restore(); bighand(c,s.getlight(t),700+4*math.sin(t*1.6),960+14*math.sin(t*1.6),19,-58,'grip','R')
+    s.prop(p,'screen'); return s

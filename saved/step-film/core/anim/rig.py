@@ -390,10 +390,10 @@ class Actor:
         P_=lambda u,v:tuple(m+e*u+d*v); b=spline([P_(-w,-3.6),P_(0,-3.0),P_(w,-3.6),P_(w+.5,0),P_(w,3.6),P_(0,4.4),P_(-w,3.6),P_(-w-.5,0)],True,.12)
         I.outline(b,min(1.35,I.ol*1.25)); g0,g1=P_(-w,0),P_(w,0); c.drawPath(b,sk.Paint(AntiAlias=True,Shader=sk.GradientShader.MakeLinear([g0,g1],[fill(x).getColor() for x in('8f9bc0','f8fbff','c3cde4','ffffff','7f8ab4')],[0,.22,.5,.72,1])))
         c.save(); c.clipPath(b,sk.ClipOp.kIntersect,True); c.drawPath(spline([P_(-w-1,2.1),P_(0,2.9),P_(w+1,2.1)],False),stroke('6a74a0',.8,.8)); c.drawPath(spline([P_(-w-1,-2.4),P_(0,-1.8),P_(w+1,-2.4)],False),stroke('ffffff',.7,.9)); c.restore()
-        x0=float(np.clip(toe[0],-1,1))*1.2; wh=2.35 if q.get("bndn",-1)>=0 else 1.9; win=poly([P_(x0-4.7,.2-wh),P_(x0+4.7,.2-wh),P_(x0+4.7,.2+wh),P_(x0-4.7,.2+wh)]); c.drawPath(win,stroke(INK,min(1.5,I.ol*1.4))); c.drawPath(win,fill('1c1440')); sg=1 if e[0]>0 else -1
+        x0=float(np.clip(toe[0],-1,1))*1.2; wh=2.35 if q.get("bndn",-1)!=-1 else 1.9; win=poly([P_(x0-4.7,.2-wh),P_(x0+4.7,.2-wh),P_(x0+4.7,.2+wh),P_(x0-4.7,.2+wh)]); c.drawPath(win,stroke(INK,min(1.5,I.ol*1.4))); c.drawPath(win,fill('1c1440')); sg=1 if e[0]>0 else -1
         if q.get('bndn',-1)>=0: # the number of dollars left
             co=mix(col,'ffffff',.35+.5*F_); c.save(); m_=sk.Matrix(); e_=e*sg; z=np.array(P_(x0,.2)); m_.setAll(float(e_[0]),float(d[0]),float(z[0]),float(e_[1]),float(d[1]),float(z[1]),0,0,1); c.concat(m_); seg7(c,str(int(round(q['bndn']))),0,0,3.1,co); c.restore()
-        else:
+        elif q.get('bndn',-1)!=-2:
          for i in range(5): z=P_(x0+sg*(i-2)*1.75,.2); on=lv*5>i+.02; c.drawPath(poly([tuple(np.array(z)+e*x+d*y) for x,y in((-.6,-1.2),(.6,-1.2),(.6,1.2),(-.6,1.2))]),fill(mix(col,'ffffff',.55*F_) if on else mix('3a3470','ff3b4e',F_ if lv<.03 else 0)))
         z=P_(sg*(w-.9),.2); c.drawCircle(*map(float,z),1.05,fill(INK)); c.drawCircle(*map(float,z),.65,fill('ffc23d'))
     def tp(s,phi,t):

@@ -343,7 +343,7 @@ def runfeet(s,plate,who='tum',per=.27,x=1130,y=1120,ppm=1250,yaw=62,blur=8,col=N
     a.wob(0,D,'bob',4 if not walk else 1.4,1/per); s.prop(lambda c,t:(c.drawRect(sk.Rect.MakeLTRB(0,y-20,PW,PH),fill('8fb0dc',.55)),[c.drawPath(limb([(PW/2+mirror*(PW/2-((t*(2600 if not walk else 700)+i*470)%2900)),y+i*24),(PW/2+mirror*(PW/2-((t*(2600 if not walk else 700)+i*470)%2900)+(420 if not walk else 160)),y+i*24)],[7,1]),fill('ffffff',.8 if not walk else .5)) for i in range(6)]),'back'); return a
 def slotband(c,t,lit=0.,col=RED,blink=1,sq=0.):
     """the band seen very large: a small window of lights on the left, the money slot on the right. origin = the slot"""
-    c.save(); c.translate(-790,-20); c.scale(.92,.92); counter(c,lit,t,0,1.,blink=blink,hot=col); c.restore(); R(c,-58,-250,116,470,40,'8b95b6',14); R(c,-30,-214,60,400,26,'17103a',10); glow(c,0,-14,250,col,.35+.25*math.sin(t*9))
+    from _new import nband; c.save(); c.translate(-690,-40); c.scale(.92,.92); nband(c,t,0,0,1.,red=col,blink=0); c.restore(); R(c,-58,-250,116,470,40,'8b95b6',14); R(c,-30,-214,60,400,26,'17103a',10); glow(c,0,-14,250,col,.35+.25*math.sin(t*9))
 def hugpose(a,b,t=-1,dur=.01): a.touch(t,'R',lambda tt:b.bone('chest',tt,(-9,0,-8)),dur,'flat'); a.touch(t,'L',lambda tt:b.bone('chest',tt,(9,-6,-8)),dur,'flat'); return a
 def scuffs(c,x,y,k,t=0): 
     q=random.Random(4); [c.drawPath(poly([(x+dx*k,y+dy*k),(x+(dx+6)*k,y+(dy+2)*k)],False),stroke('f0708a',max(3,k*1.2),.85)) for dx,dy in((-7,-4),(-2,0),(-6,4),(1,-6),(2,5))]; c.drawOval(sk.Rect.MakeLTRB(x-11*k,y-9*k,x+11*k,y+9*k),fill('ff8aa0',.35,blur=k*3))
