@@ -1,0 +1,164 @@
+{
+ "bed": -3.5,
+ "duck": -7.5,
+ "music": [
+  {
+   "name": "tension",
+   "from": 0.1,
+   "to": 27.1,
+   "gain": -3,
+   "in": 0.3,
+   "out": 0.2,
+   "offset": 0
+  },
+  {
+   "name": "tension",
+   "from": 27.3,
+   "to": 46.6,
+   "gain": -1,
+   "in": 0.05,
+   "out": 0.03,
+   "offset": 12
+  },
+  {
+   "name": "hook_alt",
+   "from": 53.0,
+   "to": 55.3,
+   "gain": -2,
+   "in": 0.1,
+   "out": 0.03,
+   "offset": 0
+  },
+  {
+   "name": "alone",
+   "from": 61.5,
+   "to": 68.8,
+   "gain": 0,
+   "in": 0.3,
+   "out": 0.2,
+   "offset": 0
+  },
+  {
+   "name": "caper",
+   "from": 69.0,
+   "to": 75.5,
+   "gain": -2,
+   "in": 0.1,
+   "out": 0.05,
+   "offset": 20.5
+  },
+  {
+   "name": "party",
+   "from": 75.7,
+   "to": 82.2,
+   "gain": -3,
+   "in": 0.05,
+   "out": 0.3,
+   "offset": 7
+  },
+  {
+   "name": "home",
+   "from": 82.5,
+   "to": 90.6,
+   "gain": 0,
+   "in": 0.2,
+   "out": 0.2,
+   "offset": 0
+  },
+  {
+   "name": "alone",
+   "from": 90.8,
+   "to": 97.3,
+   "gain": -1,
+   "in": 0.3,
+   "out": 0.3,
+   "offset": 10
+  },
+  {
+   "name": "home",
+   "from": 97.6,
+   "to": 105.9,
+   "gain": 0,
+   "in": 0.3,
+   "out": 0.3,
+   "offset": 14
+  },
+  {
+   "name": "caper2",
+   "from": 106.1,
+   "to": 111.2,
+   "gain": -3,
+   "in": 0.1,
+   "out": 0.1,
+   "offset": 8
+  },
+  {
+   "name": "alone",
+   "from": 111.4,
+   "to": 121.3,
+   "gain": 0,
+   "in": 0.3,
+   "out": 0.3,
+   "offset": 0
+  },
+  {
+   "name": "home",
+   "from": 121.6,
+   "to": 126.5,
+   "gain": -1,
+   "in": 0.2,
+   "out": 0.3,
+   "offset": 20
+  }
+ ],
+ "ambience": [
+  {
+   "name": "crowd_murmur",
+   "from": 0,
+   "to": 26.8,
+   "gain": -33
+  },
+  {
+   "name": "crowd_murmur",
+   "from": 27.3,
+   "to": 46.6,
+   "gain": -29
+  },
+  {
+   "name": "wind_soft",
+   "from": 50.8,
+   "to": 61,
+   "gain": -33
+  },
+  {
+   "name": "crowd_murmur",
+   "from": 65.8,
+   "to": 82.3,
+   "gain": -33
+  },
+  {
+   "name": "birds_day",
+   "from": 82.4,
+   "to": 90.8,
+   "gain": -34
+  },
+  {
+   "name": "birds_day",
+   "from": 90.8,
+   "to": 97.4,
+   "gain": -36
+  },
+  {
+   "name": "birds_day",
+   "from": 97.4,
+   "to": 121.5,
+   "gain": -32
+  },
+  {
+   "name": "crowd_murmur",
+   "from": 121.5,
+   "to": 126.5,
+   "gain": -30
+  }
+ ]
+}

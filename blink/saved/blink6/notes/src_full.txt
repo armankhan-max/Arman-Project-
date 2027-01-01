@@ -1,0 +1,56 @@
+a01 | NARR | You lock your eyes onto a single golden tip on top of the courthouse roof across the street.
+a02 | NARR | Twenty minutes in, your eyes start watering.
+a03 | NARR | Forty minutes in, a breeze blows dust straight across your face,
+a04 | NARR | you don't even twitch.
+a05 | NARR | At seventy minutes, a tiny ladybug lands right on the bridge of your nose.
+a06 | NARR | Nadia freezes, holding her breath.
+a07 | NARR | Eight million viewers stop breathing.
+a08 | NARR | You stare straight past that ladybug until it gets bored and flies away.
+b01 | NARR | Eighty-nine fifty... Eighty-nine fifty-five...
+b02 | NARR | The TV host walks right up in front of you holding a giant cardboard check for one hundred and fifty thousand dollars, grinning at the cameras.
+b03 | HOST | Five seconds left! Four! Three! Two!
+b04 | NARR | Suddenly, a kid in the front row accidentally lets go of a giant silver helium balloon,
+b05 | NARR | pop!
+b06 | NARR | and the gust of wind and stray confetti blasts straight into your face!
+b07 | NARR | With zero point four seconds left on the clock...
+b08 | NARR | your eyelids snap shut and open.
+c01 | NARR | Ding! One dollar deposited.
+c02 | NARR | Dead silence across the entire plaza.
+c03 | NARR | The TV host lowers the giant check, looking genuinely heartbroken.
+c04 | NARR | Your eyes are bright red, stinging like fire.
+c05 | NARR | And then Nadia grabs the microphone straight out of his hand,
+c06 | NARR | throws an arm around your shoulders, and yells to the crowd:
+c07 | NADIA | Congratulations! You just earned the most expensive dollar in human history!
+c08 | NARR | The whole plaza bursts out laughing and cheering.
+d01 | NARR | The next morning, the engineers from the sleep lab deliver a custom pair of blue-light glasses to your loft,
+d02 | NARR | and everything feels amazing...
+d03 | NARR | except something starts bothering you.
+d04 | NARR | Because ever since you got rich, you stopped actually looking at people.
+d05 | NARR | When your dad drops by your new loft on Sunday morning holding a warm box of homemade cinnamon rolls,
+d06 | NARR | wanting to sit on the fire escape and talk like you used to,
+d07 | NARR | you're too busy staring up at the streetlamp watching your phone tick up,
+d08 | NARR | ding, ding, ding,
+d09 | NARR | counting blinks instead of listening.
+d10 | NARR | Your dad looks at your phone, slowly closes the cardboard box, and says quietly,
+d11 | DAD | It's okay, kiddo. Maybe next Sunday.
+e01 | NARR | And at Nadia's nineteenth birthday dinner, while everyone is singing around the cake,
+e02 | NARR | your eyes are darting back and forth trying to squeeze out fifty extra blinks before she blows out the candles.
+e03 | NARR | In every single birthday photo her mom takes, everyone is smiling...
+e04 | NARR | and you're sitting at the end of the table with your eyes half-shut looking like you're about to sneeze.
+f01 | NARR | A few weeks later, you're live on stream when your phone vibrates differently.
+f02 | NARR | Not a deposit. A chime.
+f03 | NARR | The tiny golden eye icon in the corner of your app is flashing:
+f04 | NARR | two million, nine hundred ninety-nine thousand, nine hundred and ninety blinks.
+f05 | NARR | Only ten left until three million.
+f06 | NARR | You're about to blink ten times right there in your living room,
+f07 | NARR | when Nadia bursts through the front door and slaps a pair of pitch-black ski goggles straight over your eyes!
+f08 | NADIA | Don't move! Keep them open!
+f09 | TUM | Nadia, what are you doing, I only have ten left!
+f10 | NADIA | I know! Your dad and I have been planning this for two weeks,
+f11 | NADIA | you are not wasting your three-millionth blink staring at a living room wall!
+g01 | NARR | She wheels you out the door in your desk chair, straight down the elevator and out to the city boardwalk,
+g02 | NARR | and when she pulls the goggles off, your jaw drops.
+g03 | NARR | The entire boardwalk is packed. Your classmates, the boutique cashier, the bank teller, the lunch lady, even Mr. Brooks,
+g04 | NARR | and standing right in front of the fountain is your dad,
+g05 | NARR | holding a massive painted banner that says:
+g06 | NARR | Don't blink yet.
