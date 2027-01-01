@@ -1,0 +1,56 @@
+a01 | NADIA | Okay, okay, Plan B!
+a02 | NARR | Nadia sprints into your kitchen and comes back holding a cutting board and three fresh jalapeños.
+a03 | NADIA | Chop these and rub near your cheeks!
+a04 | NARR | Five minutes later, you're sitting at the kitchen table sobbing your eyes out,
+a05 | NARR | dicing spicy peppers while your phone buzzes nonstop on the counter.
+a06 | NARR | Two hundred dollars. Three hundred.
+a07 | NARR | Your mom walks into the kitchen, sees you crying over a mountain of chopped jalapeños
+a08 | NARR | with a desk fan pointed at your face, and quietly backs out of the room.
+a09 | MOM | I'm not even gonna ask.
+b01 | NARR | That night, you figure out the real trick: no fans, no peppers, just pure rhythm.
+b02 | NARR | While Nadia sits on your bed scrolling on her phone, you sit beside her blinking in rapid double-taps,
+b03 | NARR | earning ten dollars every three seconds without even breaking a sweat.
+c01 | NARR | The next afternoon outside the downtown mall,
+c02 | NARR | Nadia points through the glass window of a luxury streetwear boutique at a shiny four hundred eighty dollar designer jacket.
+c03 | NADIA | Alright, here's the dare. You walk in with zero dollars.
+c04 | NADIA | You can't leave the store until you buy it.
+c05 | NARR | Standing right on the doormat, you transfer every cent in your account to your mom for bills.
+c06 | NARR | Nadia checks your screen: zero dollars.
+c07 | NARR | Two seconds later, your mom texts:
+c08 | MOM | Sweetheart, did you just send me four hundred ten dollars? Did you rob a piggy bank?!
+d01 | NARR | You walk up to the boutique register.
+d02 | NARR | The cashier looks at you, looks at the price tag on the jacket, and asks politely,
+d03 | CASH | How will you be paying today?
+d04 | TUM | With my eyes.
+d05 | CASH | Excuse me?
+d06 | TUM | Give me... three minutes.
+d07 | NARR | You stand dead center in front of the counter, staring straight up at the buzzing neon store sign,
+d08 | NARR | blinking like a malfunctioning robot.
+d09 | NARR | The cashier slowly takes half a step back.
+d10 | NARR | A woman browsing the shoe rack asks if someone should call security.
+d11 | NARR | Nadia just leans against the display glass eating sour gummies, counting out loud:
+d12 | NADIA | One hundred ninety... three hundred forty... four hundred seventy-nine!
+e01 | NARR | You step forward, tap your card, declined.
+e02 | NARR | The entire line behind you groans. The cashier raises an eyebrow.
+e03 | NARR | Nadia peeks at your screen:
+e04 | NADIA | four hundred seventy-nine dollars. You're short by one.
+e05 | NARR | You look straight into the cashier's eyes, give one slow, deliberate, heavy blink,
+e06 | NARR | ding! tap your card again, and the receipt prints out.
+e07 | NARR | As the heavy glass doors swing shut behind you, Nadia elbows your ribs.
+e08 | NADIA | Turn around.
+e09 | NARR | Behind the counter, the cashier is looking left and right to make sure nobody is watching...
+e10 | NARR | and blinking as fast as she possibly can at the neon sign.
+f01 | NARR | Monday morning at school, you realize first period is basically a goldmine.
+f02 | NARR | During a two-hour biology exam, the classroom is dead silent,
+f03 | NARR | except for the faint buzz... buzz... buzz coming from your backpack every few seconds.
+f04 | NARR | You're staring at your test paper, blinking ten times per question.
+f05 | NARR | Halfway through the exam, your teacher, Mr. Brooks, walks down the aisle,
+f06 | NARR | stops right beside your desk, and squints down at you.
+f07 | BROOKS | Are you... feeling alright? Do you have allergies?
+f08 | TUM | No, sir,
+f09 | NARR | you say, staring straight ahead.
+f10 | TUM | Just... really passionate about photosynthesis.
+g01 | NARR | Five minutes later, Nadia slides a folded sticky note across the aisle:
+g02 | NARR | If you blink twice a second, how much is that an hour?
+g03 | NARR | You flip the paper over and scribble the math:
+g04 | NARR | two dollars a second equals one hundred twenty a minute equals seven thousand two hundred dollars an hour.
