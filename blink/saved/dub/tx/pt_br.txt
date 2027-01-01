@@ -134,7 +134,7 @@
 6a02|Aos vinte minutos, seus olhos lacrimejam. Aos quarenta, um vento joga poeira na sua cara, e você nem se mexe.
 6a05|Aos setenta minutos, uma joaninha minúscula pousa bem no seu nariz. A Nadia congela, prendendo a respiração.
 6a07|Oito milhões de pessoas param de respirar. Você continua olhando pra frente até a joaninha se entediar e ir embora.
-6b01|Oitenta e nove e cinquenta... Oitenta e nove e cinquenta e cinco...
+6b01|Oitenta e nove e cinquenta. E agora, cinquenta e cinco.
 6b02|O apresentador para bem na sua frente com um cheque gigante de papelão de cento e cinquenta mil dólares, sorrindo pras câmeras.
 6b03|Faltam cinco segundos! Quatro! Três! Dois!
 6b04|De repente, um menino da primeira fila solta sem querer um balão prateado enorme, pou!

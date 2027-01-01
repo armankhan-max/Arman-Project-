@@ -98,7 +98,7 @@
 4e04|Sie schiebt dir ein Bündel Hundertdollarscheine über den Marmor. Du hältst einen ins Licht und prüfst das Wasserzeichen.
 4e06|Normalerweise prüfe ich, ob die echt sind, lacht sie.
 4f01|Freitagabend ist das Geheimnis raus. Im Café filmt Nadia, wie du geheimnisvoll deinen Eiskaffee schlürfst, bis jemand kommentiert:
-4f04|Wartet, zoomt mal auf ihre Brille. Ihr Handy leuchtet jedes Mal auf, wenn sie blinzelt!
+4f04|Wartet, zoomt mal auf ihre Brille. Ihr Handy leuchtet jedes Mal auf, wenn sie die Augen zumacht.
 4f06|Samstagmorgen ist das Internet gespalten: Die eine Hälfte schreit Fake, die andere bettelt, dass du ihr Studium bezahlst.
 4g01|Also gehst du live. Na gut, sagst du neben Nadia auf dem Sofa in die Kamera. Ihr wollt es testen? Her mit euren härtesten Challenges.
 4g05|Der erste Kommentar ist genial: Was passiert, wenn du im Stockdunkeln blinzelst?
@@ -134,7 +134,7 @@
 6a02|Nach zwanzig Minuten tränen deine Augen. Nach vierzig bläst dir der Wind Staub ins Gesicht, und du zuckst nicht mal.
 6a05|Nach siebzig Minuten landet ein kleiner Marienkäfer genau auf deiner Nase. Nadia erstarrt und hält die Luft an.
 6a07|Acht Millionen Zuschauer halten den Atem an. Du starrst einfach am Käfer vorbei, bis ihm langweilig wird und er wegfliegt.
-6b01|Neunundachtzig fünfzig... Neunundachtzig fünfundfünfzig...
+6b01|Neunundachtzig fünfzig. Und jetzt: fünfundfünfzig.
 6b02|Der Moderator stellt sich direkt vor dich, mit einem riesigen Pappscheck über hundertfünfzigtausend Dollar, und grinst in die Kameras.
 6b03|Noch fünf Sekunden! Vier! Drei! Zwei!
 6b04|Plötzlich lässt ein Kind in der ersten Reihe aus Versehen einen riesigen Silberballon los, peng!
@@ -172,7 +172,7 @@
 7d09|dir sanft die Haare aus der Stirn streicht und "alles Gute zum Geburtstag" flüstert,
 7d10|und wartet, bis du die Augen gerade weit genug öffnest, um ihn anzulächeln, bevor du wieder einschläfst.
 7e01|Du lässt die Menge hinter dir, findest deinen Papa hinter der Bühne, wie er Konfetti von der Jacke wischt, und fragst leise:
-7e03|Papa... warum hast du an meinem Geburtstag um Mitternacht immer nach mir gesehen?
+7e03|Papa... warum hast du an meinem Geburtstag um Mitternacht immer in mein Zimmer gekommen?
 7e04|Er hält kurz inne, lächelt sanft und legt dir die Hand auf die Schulter.
 7e05|Weil du so schnell groß geworden bist. Ich wollte es nur nicht verpassen... in einem Wimpernschlag.
 7f01|Am nächsten Sonntag, um acht Uhr morgens, klopft es an der Haustür deiner Eltern.
