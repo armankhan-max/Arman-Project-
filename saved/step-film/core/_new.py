@@ -16,7 +16,7 @@ def ydo(y,v):
     last=None
     for i in range(int(y.sh.dur*24)+3):
         n=v(i/24)
-        if n!=last: y.do(i/24,dur=.001,bndn=n); y.do(i/24,dur=.001,bndl=clamp(n/240.)); last=n
+        if n!=last: t=i/24-.01 if i else -9; y.do(t,dur=.001,bndn=n if n>=0 else -2); y.do(t,dur=.001,bndl=clamp(n/240.)); last=n   # already there on the very first frame
     return y
 def nband(c,t,val,F=0.,s=1.,red=None,blink=0,roll=0.):
     """the window of the band, huge, with the number. origin = centre, about 1000 x 420"""
@@ -218,7 +218,7 @@ def numb(s,V):
     for a in s.actors:
         if a.name=='tum' and V(s.t0+.1)>=0: ydo(a,lambda t:int(V(s.t0+t)))
         elif a.name=='tum' and V(s.t0+.1)==-1: a.do(-9,dur=.001,bndn=-2); [f[1].__setitem__('bndn',-2) for f in a.flags if 'bndn' in f[1]]
-        if a.name=='tesn': ydo(a,lambda t:100); a.do(.002,dur=.001,bndl=.04)
+        if a.name=='tesn': ydo(a,getattr(s,'tnum',lambda t:100)); a.do(-8,dur=.001,bndl=.04)
     return s
 def dropf(s,*names): s.props=[p for p in s.props if p[1].__name__ not in names]; return s
 def carry(sec,V=None,over={},skip=(),post={},still=()):
