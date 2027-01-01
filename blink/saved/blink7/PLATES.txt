@@ -1,0 +1,1 @@
+Plates that are the same as in earlier parts are not repeated here: restore them from ../blink1 ... ../blink6 plates. blink6b and blink7b use these plates too.

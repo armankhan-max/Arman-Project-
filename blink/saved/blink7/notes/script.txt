@@ -1,0 +1,53 @@
+## A
+a01 | NARR | | The crowd starts counting out loud with every single blink you take:
+a02 | CROWD | | One! Two! Three!
+a03 | NARR | | You look at Nadia cheering.
+a04 | CROWD | | Four! Five! Six!
+a05 | NARR | | You look at your mom wiping a tear.
+a06 | CROWD | | Seven! Eight! Nine!
+a07 | NARR | | You stop at two million, nine hundred ninety-nine thousand, nine hundred and ninety-nine.
+a08 | NARR | | Everyone holds their breath.
+a09 | NARR | | A thousand people staring straight at your eyes in pin-drop silence.
+a10 | NARR | | You look at your dad, smile... and give one slow, peaceful blink.
+a11 | CROWD | | Three million!
+## B
+b01 | NARR | | Confetti explodes over the fountain!
+b02 | NARR | | On the giant screen behind the crowd, the golden padlock snaps open,
+b03 | NARR | | and a single message appears:
+b04 | NARR | | Would you like to receive one dollar for every time you blinked from the day you were born...
+b05 | NARR | | until the morning your power began?
+b06 | NARR | | Nadia grabs your shoulders.
+b07 | NADIA | | Wait... it counted before?! Press yes!
+b08 | NARR | | You tap yes.
+## C
+c01 | NARR | | Suddenly, the giant screen rewinds your entire life in reverse.
+c02 | NARR | | Every late-night study session.
+c03 | NARR | | Every laugh with Nadia on the sidewalk.
+c04 | NARR | | Every time you cried over a scraped knee as a kid.
+c05 | NARR | | Getting smaller and smaller...
+c06 | NARR | | until the screen stops inside a quiet hospital room,
+c07 | NARR | | on a tiny newborn baby opening her eyes for the very first time and blinking at her dad.
+c08 | NARR | | The counter stops at:
+c09 | NARR | | one hundred twenty-four million, eight hundred ten thousand, four hundred and fifty dollars.
+## D
+d01 | NARR | | Your dad stares up at the screen, blinking back tears, and whispers,
+d02 | DAD | | If I'd known... I never would've taught you those staring contests.
+d03 | NARR | | Wait... hold on.
+d04 | NARR | | You're looking at the timeline of your life on the screen, and something catches your eye.
+d05 | NARR | | Every single year, around midnight on your birthday, there's a tiny spike of hundreds of rapid blinks,
+d06 | NARR | | even when you were supposed to be fast asleep.
+d07 | NARR | | You zoom in on the memory log...
+d08 | NARR | | and see your dad sitting quietly at the edge of your bed in the dark,
+d09 | NARR | | softly brushing hair off your forehead, whispering happy birthday,
+d10 | NARR | | waiting until your eyes fluttered open just enough to smile back at him before you drifted back to sleep.
+## E
+e01 | NARR | | You walk away from the crowd, find your dad behind the stage wiping confetti off his jacket,
+e02 | NARR | | and ask quietly,
+e03 | TUM | | Dad... why did you always come check on me at midnight on my birthday?
+e04 | NARR | | He freezes for a second, smiles softly, and puts a hand on your shoulder.
+e05 | DAD | | Because you grew up so fast.
+e06 | DAD | | I just wanted to make sure I didn't miss it... in the blink of an eye.
+## F
+f01 | NARR | | The next Sunday at eight in the morning, someone knocks on your parents' front door.
+f02 | NARR | | Your dad opens it,
+f03 | NARR | | and there you are, wearing your old oversized hoodie,
