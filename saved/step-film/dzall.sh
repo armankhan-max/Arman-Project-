@@ -1,0 +1,3 @@
+run(){ timeout 110 python depthgen.py films/blink1 $1 $2 2>&1 | grep -E "^dz|MISSING|Error" ; }
+export -f run
+printf '%s\n' "morn wide,wideb,side,top,night,ceil,front,wall,clock,mirr,lap" "kit mom,ddoor,dfront,dside,dwide" "kitchen wide,table,cu_l,cu_r,floor,day_wide" "home couch,live,ccu,hallo,hallc" "bathm hall,hallcu" "aft room,door,face,rev" "class front,cu,board,two,bag,top,teach" "stair mid,cu" "elm side,wide,run,walk,long,longr,top,low,rev,porch,lawn" "dawn out,step,stepm,end,side,low,wide" "pharm ext,extm,in,ct,door,top" "kitchen_am am,amt" "court wide,mid" "corner wide" "bleach bl,blw,court,rev" "house wide,mid" "caf lane,cu,wide,table" "front mid,wide" "town side,long" "rack wide,mid" "street wide" | xargs -P3 -L1 bash -c 'run $0 $1'
