@@ -1,0 +1,179 @@
+1a01|Por la mañana, apenas abres los ojos y miras el techo.
+1a02|Parpadeas una vez y tu teléfono vibra en la mesita. Un dólar depositado.
+1a04|¡Espera! ¿Qué? Te frotas los ojos, miras la pantalla y piensas que es un error.
+1a07|Hasta que parpadeas otra vez. Dos dólares.
+1a09|Un momento. Te sientas de golpe en la cama, con los ojos clavados en la pared, sin mover ni un músculo.
+1a11|Cinco segundos. Diez segundos.
+1b01|Te empiezan a arder los ojos. Nada. Cero notificaciones.
+1b03|Hasta que por fin dejas caer los párpados y los abres de golpe. Tres dólares.
+1b05|Miras tu teléfono. Miras el espejo al otro lado del cuarto.
+1b07|¿Me estás diciendo en serio que me pagan un dólar cada vez que parpadeo?
+1b08|Tiras la cobija, corres al baño y te quedas mirando tu propio reflejo, como si hubieras perdido la cabeza.
+1b09|Parpadeo, cuatro dólares. Parpadeo, cinco dólares. Pruebas a guiñar solo el ojo izquierdo,
+1b10|nada. El derecho, tampoco. Los dos ojos tienen que cerrarse y abrirse juntos.
+1b12|Y entonces intentas parpadear lo más rápido humanamente posible.
+1c01|El teléfono vibra con tanta fuerza que se resbala del lavabo y cae directo en el vaso de los cepillos.
+1c02|Cuarenta y dos dólares en diez segundos.
+1c03|Cuando terminas de cepillarte los dientes, ya llevas ochenta y cuatro.
+1c04|¿Y esos audífonos que anoche le rogaste a tu mamá que te comprara? Ochenta y cinco.
+1c06|Te miras al espejo, das un parpadeo lento y dramático, ochenta y cinco. Le das a comprar y gritas por el pasillo:
+1c08|¡Mamá, acabo de comprar mis audífonos mientras me cepillaba los dientes!
+1c09|¡Pues empieza por cepillártelos de verdad!, te grita desde la cocina.
+2a01|En la app del banco, tu saldo vuelve directo a cero,
+2a02|y justo debajo, parpadea un pequeño ojo dorado con un candado enorme encima:
+2a03|tres millones de parpadeos para desbloquear.
+2a04|Okey, qué raro... sea lo que sea. Ahora mismo tienes un plan mucho más grande.
+2b01|Diez minutos después, vas a la escuela con tu mejor amiga, Nadia, y cada tres segundos te vibra el teléfono en el bolsillo.
+2b03|A ver, ¿con quién chateas?, pregunta Nadia, agarrándote la manga.
+2b05|Porque nadie es tan popular a las siete de la mañana.
+2b06|No estoy chateando, sonríes, señalándote la cara. Estoy parpadeando.
+2b09|Nadia se para en seco y ve cómo tus párpados se agitan diez veces seguidas,
+2b10|mientras tu app va subiendo, uno, dos, tres, diez dólares, y la mandíbula se le cae hasta el suelo.
+2b12|¡No puede ser! Espera... ¿cuánto cuesta un convertible clásico?
+2b13|¡Parpadea más rápido, nos saltamos la primera clase!
+2c01|De repente, todos los precios del mundo cambian dentro de tu cabeza.
+2c02|¿Un matcha helado? Seis parpadeos.
+2c03|¿Una chaqueta de cuero nueva? Doscientos parpadeos.
+2c04|¿Un penthouse? Quinientos mil parpadeos.
+2d01|Espera... ¿y si cada persona que está viendo esto, al dar like y suscribirse, me roba un dólar del bolsillo?
+2d03|¡Anda, inténtalo! ¡Oye, para, que sí funcionó!
+2d05|¿Por qué son tantos? ¡Mira cómo bajan los números, dos, diez, cincuenta, trescientos dólares menos!
+2d07|Si quieren una parte dos, donde intento pasar una semana entera sin parpadear, comenten "parte dos" ahora mismo,
+2d09|¡y díganme qué sería lo primero que comprarían si sus ojos pagaran la renta!
+2e01|Bueno, de vuelta a la vida real. Después de clases, Nadia irrumpe en tu cuarto con una caja gigante, como si fuera a asaltar un banco.
+2e03|Quítate, dice, y te arrebata el teléfono. Ya sé cómo vamos a llegar a tres millones de parpadeos para el viernes.
+2e06|Saca un ventilador potentísimo, lo enchufa y te lanza aire helado directo a la cara.
+2e07|Tus párpados se agitan como locos, veinte dólares, cuarenta, sesenta, hasta que los ojos te quedan rojos como cerezas.
+2e09|Empujas el ventilador y gritas: ¿Me quieres secar los ojos o qué?
+3a01|¡Okey, okey, plan B! Nadia corre a la cocina y vuelve con una tabla de cortar y tres jalapeños frescos.
+3a03|¡Pica esto y frótatelo cerca de las mejillas!
+3a04|Cinco minutos después, estás en la mesa llorando a mares, picando chiles, mientras tu teléfono vibra sin parar. Doscientos dólares. Trescientos.
+3a07|Tu mamá entra a la cocina, te ve llorando sobre una montaña de jalapeños, con un ventilador en la cara, y retrocede en silencio.
+3a09|No voy ni a preguntar.
+3b01|Esa noche descubres el verdadero truco: sin ventiladores, sin chiles, puro ritmo.
+3b02|Mientras Nadia mira su teléfono en tu cama, tú parpadeas a su lado de dos en dos, diez dólares cada tres segundos, sin sudar ni una gota.
+3c01|La tarde siguiente, frente al centro comercial, Nadia señala en la vitrina de una boutique de lujo una chaqueta de diseñador de cuatrocientos ochenta dólares.
+3c03|Bueno, este es el reto. Entras con cero dólares, y no puedes salir hasta que la compres.
+3c05|Parada en el tapete de la entrada, le transfieres hasta el último centavo a tu mamá para las cuentas. Nadia revisa: cero dólares.
+3c07|Dos segundos después, tu mamá escribe: Mi amor, ¿me acabas de mandar cuatrocientos diez dólares? ¿Asaltaste una alcancía?
+3d01|Llegas a la caja. La cajera te mira, mira la etiqueta del precio y pregunta con amabilidad: ¿Cómo va a pagar hoy?
+3d04|Con los ojos. ¿Perdón? Deme... tres minutos.
+3d07|Te plantas frente al mostrador, mirando fijo el letrero de neón, y parpadeas como un robot descompuesto.
+3d09|La cajera da medio paso atrás, despacito. Una señora que mira zapatos pregunta si hay que llamar a seguridad.
+3d11|Nadia, recargada en la vitrina, come gomitas ácidas y cuenta en voz alta: ciento noventa... trescientos cuarenta... ¡cuatrocientos setenta y nueve!
+3e01|Das un paso, pasas la tarjeta, rechazada. Toda la fila se queja. La cajera levanta una ceja.
+3e03|Nadia mira tu pantalla: cuatrocientos setenta y nueve. Te falta uno.
+3e05|Miras a la cajera a los ojos y das un parpadeo lento, firme, pesado, ¡din! Pasas la tarjeta otra vez, y sale el recibo.
+3e07|Mientras las puertas de vidrio se cierran detrás de ti, Nadia te da un codazo. Voltea.
+3e09|Detrás del mostrador, la cajera mira a los lados para asegurarse de que nadie la ve... y parpadea lo más rápido que puede frente al letrero de neón.
+3f01|El lunes, en la escuela, te das cuenta de que la primera clase es una mina de oro.
+3f02|En un examen de biología de dos horas, el salón está en silencio total, salvo por un leve bzz... bzz... bzz que sale de tu mochila.
+3f04|Miras fijo tu examen, diez parpadeos por pregunta.
+3f05|A la mitad, tu profesor, el señor Brooks, camina por el pasillo, se detiene junto a tu mesa y te mira con los ojos entrecerrados.
+3f07|¿Te... sientes bien? ¿Tienes alergia?
+3f08|No, señor, dices, mirando al frente. Es que... me apasiona la fotosíntesis.
+3g01|Cinco minutos después, Nadia te pasa una notita doblada: Si parpadeas dos veces por segundo, ¿cuánto es por hora?
+3g03|Le das la vuelta y haces la cuenta: dos dólares por segundo son ciento veinte por minuto, o sea, siete mil doscientos dólares por hora.
+4a01|Solo que, sin querer, murmuras "siete mil doscientos por hora" en voz alta.
+4a04|El señor Brooks toma tu nota, la lee, y saca su teléfono para revisar su sueldo del mes...
+4a06|y de pronto empieza a parpadear como loco mientras califica.
+4b01|En el almuerzo, llegas primera al mostrador. Disculpe, ¿cuánto cuesta comprar toda la pizza, las galletas y el té helado que hay hoy aquí?
+4b03|La señora de la cafetería se ríe. ¿Para toda la escuela? Unos cuatrocientos dólares.
+4b05|Tenme la mochila. Miras fijo el tragaluz durante cincuenta segundos, con los ojos llorosos, parpadeando como luz de discoteca,
+4b08|vuelves al mostrador y pasas la tarjeta. Aprobada.
+4b09|Llega el primer chico con su bandeja. Guarda tu cartera, ya está pagado. El segundo. Pagado.
+4b13|La noticia corre por la cafetería en diez segundos, y una chica de último año con la que jamás has hablado se sienta a tu lado y pregunta:
+4b15|Hola, bestie... ¿qué clase nos toca ahora?
+4c01|Esa noche, tus papás miran tu app del banco en la mesa de la cocina: catorce mil dólares en un solo día.
+4c03|Tu papá se recuesta en la silla, cruza los brazos y suelta el discurso que has oído cien veces:
+4c04|¡A tu edad, hacíamos concursos de miradas en el autobús escolar, veinte minutos sin parpadear ni una vez!
+4c05|Por primera vez en tu vida, lo miras con puro horror. ¿Veinte minutos? ¡Papá, eso es tirar dos mil dólares a la basura!
+4c08|Tu mamá se acomoda los lentes y mira tu teléfono con sospecha. Un momento... ¿de la cuenta de quién sale este dinero?
+4d01|Buena pregunta. A la mañana siguiente, vas directo al banco. Hola, quisiera retirar efectivo, por favor.
+4d03|La cajera abre tu cuenta y empieza a bajar... y a bajar. Doce páginas enteras de depósitos de un dólar, y apenas va en esta mañana.
+4d05|Poco a poco, levanta la vista del monitor. ¿A qué se dedica usted... exactamente?
+4d07|Miro cosas. Sí, señorita, pero ¿en qué industria?
+4d09|La miras fijo, parpadeas tres veces, ¡din, din, din!, y en su pantalla aparecen en vivo tres depósitos nuevos de un dólar.
+4e01|Juntas abren el registro, y abajo, en letritas grises, dice: Nueva moneda generada por parpadeo. Ninguna cuenta externa afectada.
+4e04|Ella te desliza un fajo de billetes de cien sobre el mostrador. Levantas uno a contraluz para revisar la marca de agua.
+4e06|Normalmente soy yo la que revisa si son reales, se ríe.
+4f01|Para el viernes en la noche, el secreto ya se supo. En un café, Nadia te graba haciéndote la misteriosa con un café helado, hasta que alguien comenta:
+4f04|Esperen, hagan zoom a sus lentes. ¡La pantalla de su teléfono se prende cada vez que parpadea!
+4f06|El sábado por la mañana, internet se parte en dos: la mitad grita que es falso, y la otra mitad te ruega que le pagues la universidad.
+4g01|Así que haces un en vivo. Muy bien, le dices a la cámara, junto a Nadia en el sofá. ¿Quieren ponerlo a prueba? Manden sus retos más difíciles.
+4g05|El primer comentario es genial: ¿Qué pasa si parpadeas en oscuridad total?
+4g07|Nadia y tú se encierran en el clóset del pasillo, con una toalla gruesa tapando la puerta.
+4g08|Negro total. Parpadeas una vez, ¡din! ¡También cuenta!
+5a01|Siguiente reto: ¿puedes ganar dinero dormida?
+5a03|Esa noche, pones una cámara de visión nocturna frente a tu almohada, apagas la luz y te duermes.
+5a05|A la mañana siguiente, Nadia te sacude del hombro gritando: ¡Quinientos dieciocho dólares mientras roncabas!
+5a07|Y sí, en el video, a las tres y catorce de la mañana, estás profundamente dormida, tus párpados tiemblan sin parar, y sumas dólar tras dólar mientras sueñas con panqueques.
+5b01|El clip viral llega al escritorio de dos investigadores del sueño. Tres días después te invitan a su laboratorio,
+5b03|te pegan sensores cerca de las cejas y encienden una luz suave que pulsa para provocar microparpadeos rápidos.
+5b05|En diez minutos, tu teléfono se calienta de tantas notificaciones, y el médico jefe se quita los lentes, sin poder creerlo:
+5b07|Acabamos de presenciar la siesta de quince minutos más rentable de la historia de la medicina.
+5c01|Un mes después, pasas los seiscientos mil dólares. Citas a tus papás en el mismo banco.
+5c03|Tu papá se sienta, ve la carpeta de la hipoteca sobre el escritorio y se pone pálido. Espera... ¿se nos pasó un pago?
+5c06|Les quedaban ciento catorce mil dólares de la casa, sonríe la cajera. Su hija acaba de pagar hasta el último centavo hace una hora.
+5c09|Tu mamá se queda con la boca abierta. Te abraza tan fuerte que casi no puedes respirar,
+5c11|mientras tu papá se seca los ojos, se aclara la garganta y bromea: Y... ¿cuántos frascos de gotas para los ojos costó eso?
+5c13|Sacas el teléfono y le muestras una foto de tu repisa del baño: quince frascos vacíos de gotas, en fila, como pinos de boliche.
+5d01|Y entonces... por fin compras las locuras. Un convertible azul medianoche para Nadia.
+5d03|Un loft privado en la azotea, con ventanales de piso a techo y cine en casa,
+5d04|solo que, a la mitad de una película de dos horas, te das cuenta de que mirar la pantalla sin parpadear te cuesta dinero, ¡así que te sientas en primera fila parpadeando al ritmo de la música!
+5e01|Al día siguiente, ese clip le llega a un famosísimo presentador de televisión. Te llama en vivo con una oferta de locos:
+5e03|Si aguantas noventa minutos, solo hora y media, sin parpadear ni una sola vez, ¡te doy un cheque de ciento cincuenta mil dólares!
+5e06|Te pegas más el teléfono a la oreja. Espera... ¿me vas a pagar ciento cincuenta mil... por no parpadear noventa minutos?
+5e09|Correcto. Sin lentes de sol. Sin cerrar los ojos. Un parpadeo, y te vas con cero.
+5e11|Nadia, cancela todo. Vamos a entrenar.
+5f01|Practicas cuatro días. Miras paredes vacías. Te paras frente a congeladores abiertos.
+5f03|Cada vez que te arden los ojos, Nadia te rocía agua fría cerca de las mejillas para que aguantes.
+5f04|El sábado por la tarde, la plaza está repleta de cámaras, camionetas de noticias y un enorme reloj digital en cuenta regresiva sobre una pantalla gigante.
+5f06|Ocho millones de personas ven la transmisión. Suena la chicharra. Noventa minutos.
+6a01|Clavas la mirada en una sola punta dorada, en lo alto del techo del juzgado de enfrente.
+6a02|A los veinte minutos, te lloran los ojos. A los cuarenta, una brisa te sopla polvo en la cara, y ni te inmutas.
+6a05|A los setenta minutos, una mariquita diminuta se posa justo en tu nariz. Nadia se congela, sin respirar.
+6a07|Ocho millones de espectadores dejan de respirar. Tú sigues mirando de frente hasta que la mariquita se aburre y se va volando.
+6b01|Ochenta y nueve cincuenta... Ochenta y nueve cincuenta y cinco...
+6b02|El presentador se para justo frente a ti con un cheque gigante de cartón por ciento cincuenta mil dólares, sonriendo a las cámaras.
+6b03|¡Quedan cinco segundos! ¡Cuatro! ¡Tres! ¡Dos!
+6b04|De pronto, a un niño de la primera fila se le escapa un enorme globo plateado de helio, ¡pum!
+6b06|¡Y la ráfaga de aire y confeti te da de lleno en la cara!
+6b07|Con cero punto cuatro segundos en el reloj... tus párpados se cierran y se abren.
+6c01|¡Din! Un dólar depositado. Silencio absoluto en toda la plaza.
+6c03|El presentador baja el cheque gigante, con el corazón roto de verdad. Tus ojos están rojos y arden como fuego.
+6c05|Y entonces Nadia le arranca el micrófono de la mano, te pasa el brazo por los hombros y le grita a la multitud:
+6c07|¡Felicidades! ¡Acabas de ganar el dólar más caro de la historia de la humanidad!
+6c08|Toda la plaza estalla en risas y aplausos.
+6d01|A la mañana siguiente, los ingenieros del laboratorio te llevan al loft unos lentes de luz azul hechos a medida, y todo es increíble...
+6d03|excepto que algo te empieza a molestar. Desde que eres rica, dejaste de mirar de verdad a la gente.
+6d05|Cuando tu papá pasa por tu loft el domingo en la mañana, con una caja tibia de roles de canela caseros, queriendo sentarse a platicar en la escalera como antes,
+6d07|tú estás demasiado ocupada mirando el farol y viendo subir tu teléfono, din, din, din, contando parpadeos en vez de escuchar.
+6d10|Tu papá mira tu teléfono, cierra la caja despacio y dice en voz baja: No pasa nada, mi niña. Quizás el próximo domingo.
+6e01|Y en la cena del cumpleaños diecinueve de Nadia, mientras todos cantan alrededor del pastel,
+7a01|La multitud empieza a contar en voz alta cada uno de tus parpadeos: ¡Uno! ¡Dos! ¡Tres!
+7a03|Miras a Nadia, que te anima. ¡Cuatro! ¡Cinco! ¡Seis!
+7a05|Miras a tu mamá secándose una lágrima. ¡Siete! ¡Ocho! ¡Nueve!
+7a07|Te detienes en dos millones, novecientos noventa y nueve mil, novecientos noventa y nueve.
+7a08|Todos contienen el aliento. Mil personas te miran a los ojos en un silencio total.
+7a10|Miras a tu papá, sonríes... y das un parpadeo lento, lleno de paz.
+7a11|¡Tres millones!
+7b01|¡El confeti estalla sobre la fuente! En la pantalla gigante, el candado dorado se abre de golpe, y aparece un solo mensaje:
+7b04|¿Quieres recibir un dólar por cada vez que parpadeaste desde el día en que naciste... hasta la mañana en que empezó tu poder?
+7b06|Nadia te agarra de los hombros. Espera... ¿contaba desde antes? ¡Dale que sí!
+7b08|Tocas "sí". De repente, la pantalla gigante rebobina toda tu vida.
+7c02|Cada noche de estudio. Cada risa con Nadia en la banqueta. Cada vez que lloraste de niña por una rodilla raspada.
+7c05|Cada vez más pequeña... hasta que la pantalla se detiene en un cuarto de hospital tranquilo, en una bebé recién nacida que abre los ojos por primera vez y le parpadea a su papá.
+7c08|El contador se detiene en: ciento veinticuatro millones, ochocientos diez mil, cuatrocientos cincuenta dólares.
+7d01|Tu papá mira la pantalla, aguantando las lágrimas, y susurra: De haberlo sabido... nunca te habría enseñado esos concursos de miradas.
+7d03|Espera... un momento. Estás viendo la línea de tiempo de tu vida, y algo te llama la atención.
+7d05|Cada año, cerca de la medianoche de tu cumpleaños, hay un pequeño pico de cientos de parpadeos rápidos, cuando se supone que estabas bien dormida.
+7d07|Haces zoom en el recuerdo... y ves a tu papá sentado en silencio al borde de tu cama, en la oscuridad,
+7d09|apartándote el pelo de la frente con cariño, susurrando feliz cumpleaños,
+7d10|esperando a que abrieras los ojos lo justo para sonreírle, antes de volver a quedarte dormida.
+7e01|Te alejas de la multitud, encuentras a tu papá detrás del escenario sacudiéndose el confeti de la chaqueta, y le preguntas bajito:
+7e03|Papá... ¿por qué siempre venías a verme a medianoche en mi cumpleaños?
+7e04|Se queda quieto un segundo, sonríe con ternura y te pone la mano en el hombro.
+7e05|Porque creciste muy rápido. Solo quería asegurarme de no perdérmelo... en un abrir y cerrar de ojos.
+7f01|El domingo siguiente, a las ocho de la mañana, alguien toca a la puerta de tus papás.
+7f02|Tu papá abre, y ahí estás tú, con tu vieja sudadera enorme de siempre.

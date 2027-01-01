@@ -1,0 +1,3 @@
+# bash remux.sh blinkN : puts the new build/mix.wav under the finished picture (picture is not re-encoded)
+cd ~/glassgirl/films/$1; T=$(ffprobe -v error -show_entries stream=duration -select_streams v -of csv=p=0 build/film.mp4 | tr -d ,)
+ffmpeg -v error -y -i build/film.mp4 -i build/mix.wav -map 0:v -map 1:a -c:v copy -c:a aac -b:a 160k -t $T -movflags +faststart build/film_new.mp4 && mv build/film_new.mp4 build/film.mp4; ffprobe -v error -show_entries stream=nb_frames,duration -of csv build/film.mp4 | tr '\n' ' '; ffmpeg -hide_banner -i build/film.mp4 -af ebur128=peak=true -vn -f null - 2>&1 | grep -E "I:|Peak:" | tr -d '\n'; echo " $1"

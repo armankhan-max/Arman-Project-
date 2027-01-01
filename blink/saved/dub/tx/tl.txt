@@ -1,0 +1,179 @@
+1a01|Umaga pa lang, halos hindi mo pa maidilat ang mata mo, nakatitig ka sa kisame.
+1a02|Kumurap ka nang isang beses, at nag-vibrate ang cellphone mo. Isang dolyar, pumasok.
+1a04|Teka! Ano? Kinusot mo ang mata mo, tiningnan ang screen, at inisip mong sira lang ito.
+1a07|Hanggang sa kumurap ka ulit. Dalawang dolyar.
+1a09|Sandali. Umupo ka agad sa kama, dilat na dilat na nakatitig sa pader, at hindi gumagalaw kahit konti.
+1a11|Limang segundo. Sampung segundo.
+1b01|Humahapdi na ang mata mo. Wala. Walang kahit anong notification.
+1b03|Tapos sa wakas, ipinikit mo ang mata mo at mabilis mong idinilat. Tatlong dolyar.
+1b05|Tiningnan mo ang cellphone. Tiningnan mo ang salamin sa kabila.
+1b07|Seryoso ba 'to, may isang dolyar ako tuwing kukurap ako?
+1b08|Sinipa mo ang kumot, tumakbo ka sa banyo, at tinitigan mo ang sarili mo sa salamin na parang nababaliw ka na.
+1b09|Kurap, apat na dolyar. Kurap, limang dolyar. Sinubukan mong kumindat, kaliwang mata lang,
+1b10|wala. Kanang mata, wala pa rin. Dapat sabay na sumara at bumukas ang dalawa.
+1b12|At pagkatapos, kumurap ka nang pinakamabilis na kaya ng tao.
+1c01|Sobrang lakas ng vibrate ng cellphone mo, dumulas ito sa lababo at nahulog sa baso ng sipilyo.
+1c02|Apatnapu't dalawang dolyar sa sampung segundo.
+1c03|Pagkatapos mong magsipilyo, walumpu't apat na dolyar na ang kinita mo.
+1c04|At 'yung headphones na buong gabi mong hiningi kay Mama? Walumpu't lima.
+1c06|Tumingin ka sa salamin, isang mabagal at madramang kurap, walumpu't lima. Pinindot mo ang bilhin, at sumigaw ka sa pasilyo,
+1c08|Ma, nabili ko na 'yung headphones ko habang nagsisipilyo!
+1c09|Magsipilyo ka muna nang maayos!, sigaw niya mula sa kusina.
+2a01|Sa banking app mo, biglang bumalik sa zero ang pera mo,
+2a02|at sa ilalim nito, may maliit na gintong mata na kumikislap, na may mabigat na kandado:
+2a03|tatlong milyong kurap para mabuksan.
+2a04|Okay, ang weird... kung ano man 'yan. Ngayon, may mas malaki kang plano.
+2b01|Makalipas ang sampung minuto, naglalakad ka papuntang school kasama ang best friend mong si Nadia, at kada tatlong segundo, nagba-vibrate ang cellphone sa bulsa mo.
+2b03|Okay, sino ba ang ka-text mo? tanong ni Nadia, sabay hila sa manggas mo.
+2b05|Kasi walang ganyan ka-sikat nang alas-siyete ng umaga.
+2b06|Hindi ako nagte-text, ngumiti ka at itinuro ang mukha mo. Kumukurap ako.
+2b09|Napahinto si Nadia sa bangketa, at pinanood kang kumurap nang sampung beses na sunod-sunod,
+2b10|habang umaakyat ang pera sa app mo, isa, dalawa, tatlo, sampung dolyar, at nalaglag ang panga niya.
+2b12|Hindi nga! Teka... magkano ba ang vintage na convertible?
+2b13|Bilisan mo ang kurap, hindi tayo papasok sa first period!
+2c01|Bigla, nagbago sa isip mo ang presyo ng lahat ng bagay sa mundo.
+2c02|Iced matcha? Anim na kurap.
+2c03|Bagong leather jacket? Dalawang daang kurap.
+2c04|Penthouse? Limang daang libong kurap.
+2d01|Teka... paano kung bawat nanonood ngayon na nag-like at nag-subscribe, nakakanakaw ng isang dolyar sa bulsa ko?
+2d03|Sige, subukan n'yo! Hoy, tama na, gumagana nga!
+2d05|Bakit ang dami n'yo? Tingnan n'yo, bumababa na, dalawa, sampu, limampu, tatlong daang dolyar, wala na!
+2d07|Kung gusto n'yo ng part two, kung saan isang buong linggo akong hindi kukurap, mag-comment ng part two ngayon na,
+2d09|at sabihin n'yo kung ano ang una n'yong bibilhin kung ang mata n'yo ang nagbabayad ng renta!
+2e01|Okay, balik sa totoong buhay. Pagkatapos ng klase, sumugod si Nadia sa kuwarto mo, may dalang malaking karton na parang manghoholdap ng bangko.
+2e03|Tabi, sabi niya, sabay agaw sa cellphone mo. Alam ko na kung paano tayo aabot ng tatlong milyong kurap bago mag-Biyernes.
+2e06|Naglabas siya ng napakalakas na electric fan, isinaksak, at itinapat ang malamig na hangin sa mukha mo.
+2e07|Parang baliw ang mga talukap mo, dalawampung dolyar, apatnapu, animnapu, hanggang sa mamula ang mata mo na parang cherry.
+2e09|Itinulak mo ang fan at sumigaw ka, Gusto mo bang matuyo ang mata ko?
+3a01|Okay, okay, Plan B! Tumakbo si Nadia sa kusina at bumalik na may sangkalan at tatlong sariwang sili.
+3a03|Hiwain mo 'to at ipahid malapit sa pisngi mo!
+3a04|Makalipas ang limang minuto, humahagulgol ka sa mesa habang naghihiwa ng sili, at walang tigil ang vibrate ng cellphone mo. Dalawang daang dolyar. Tatlong daan.
+3a07|Pumasok si Mama, nakita kang umiiyak sa harap ng bundok ng sili, may electric fan sa mukha, at dahan-dahan siyang umatras palabas.
+3a09|Hindi na lang ako magtatanong.
+3b01|Nang gabing 'yon, nalaman mo ang totoong sikreto: walang fan, walang sili, ritmo lang.
+3b02|Habang nagse-cellphone si Nadia sa kama mo, nasa tabi ka niya, pakurap-kurap nang dalawahan, sampung dolyar kada tatlong segundo, hindi ka man lang pinapawisan.
+3c01|Kinabukasan ng hapon, sa labas ng mall, itinuro ni Nadia sa salamin ng mamahaling boutique ang isang designer jacket, apat na raan at walumpung dolyar.
+3c03|O sige, ito ang dare. Papasok ka nang zero ang pera, at hindi ka lalabas hangga't hindi mo nabibili.
+3c05|Sa may pinto pa lang, ipinadala mo ang lahat ng pera mo kay Mama, pambayad ng bills. Tiningnan ni Nadia: zero.
+3c07|Makalipas ang dalawang segundo, nag-text si Mama: Anak, nagpadala ka ba ng apat na raan at sampung dolyar? Nangholdap ka ba ng alkansiya?
+3d01|Lumapit ka sa kahera. Tiningnan ka niya, tiningnan ang presyo ng jacket, at magalang na nagtanong, Paano po kayo magbabayad?
+3d04|Gamit ang mata ko. Ano po? Bigyan mo ako... ng tatlong minuto.
+3d07|Tumayo ka sa harap ng counter, nakatingala sa neon sign, kumukurap na parang sirang robot.
+3d09|Dahan-dahang umatras ang kahera. May babaeng tumitingin ng sapatos ang nagtanong kung tatawag na ba ng guard.
+3d11|Nakasandal lang si Nadia, kumakain ng maasim na gummies, at nagbibilang nang malakas: isang daan at siyamnapu... tatlong daan at apatnapu... apat na raan at pitumpu't siyam!
+3e01|Lumapit ka, tinap mo ang card, declined. Napabuntong-hininga ang buong pila. Tumaas ang kilay ng kahera.
+3e03|Sinilip ni Nadia ang screen: apat na raan at pitumpu't siyam. Kulang ng isa.
+3e05|Tiningnan mo ang kahera sa mata, isang mabagal at mabigat na kurap, ding! Tinap mo ulit ang card, at lumabas ang resibo.
+3e07|Pagsara ng mabigat na pintong salamin, siniko ka ni Nadia. Lumingon ka.
+3e09|Sa likod ng counter, tumitingin ang kahera sa kaliwa't kanan kung may nakakakita... at kumukurap nang sobrang bilis sa neon sign.
+3f01|Lunes ng umaga sa school, na-realize mong minahan pala ng ginto ang first period.
+3f02|Sa dalawang oras na biology exam, tahimik na tahimik ang klase, maliban sa mahinang bzz... bzz... bzz mula sa bag mo.
+3f04|Nakatitig ka sa papel mo, sampung kurap bawat tanong.
+3f05|Sa kalagitnaan, naglakad ang teacher mong si Mister Brooks, huminto sa tabi ng mesa mo, at tiningnan ka nang mabuti.
+3f07|Ayos ka... lang ba? May allergy ka ba?
+3f08|Wala po, sir, sabi mo, diretso ang tingin. Mahal ko lang po talaga... ang photosynthesis.
+3g01|Makalipas ang limang minuto, nag-abot si Nadia ng nakatuping papel: Kung dalawang kurap kada segundo, magkano sa isang oras?
+3g03|Binaligtad mo ang papel at nagkuwenta: dalawang dolyar kada segundo, isang daan at dalawampu kada minuto, kaya pitong libo at dalawang daang dolyar kada oras.
+4a01|Kaso, hindi mo sinasadyang masabi nang malakas, pitong libo't dalawang daan kada oras.
+4a04|Kinuha ni Mister Brooks ang papel mo, binasa, naglabas ng cellphone para tingnan ang buwanang sahod niya...
+4a06|at bigla na lang kumurap nang sobrang bilis habang nagche-check ng papel.
+4b01|Pagdating ng lunch, ikaw ang una sa counter. Excuse me po, magkano kung bibilhin ko ang lahat ng pizza, cookies, at iced tea dito ngayon?
+4b03|Natawa ang tindera. Ay, para sa buong school? Mga apat na raang dolyar.
+4b05|Pahawak ng bag ko. Tumitig ka sa maliwanag na bubong nang limampung segundo, naluluha, kumukurap na parang disco light,
+4b08|bumalik ka sa counter, at tinap ang card. Approved.
+4b09|Dumating ang unang bata, may dalang tray. Itago mo na 'yang pera mo, bayad na. Ang pangalawa. Bayad na rin.
+4b13|Kumalat ang balita sa loob ng sampung segundo, at isang senior na babae na ni minsan hindi mo pa nakausap ang biglang tumabi sa 'yo,
+4b15|Hi, bestie... ano nga ulit ang next class natin?
+4c01|Nang gabing 'yon, nakatitig ang mga magulang mo sa banking app mo: labing-apat na libong dolyar sa isang araw.
+4c03|Sumandal si Papa, humalukipkip, at sinimulan ang kuwentong isang daang beses mo nang narinig:
+4c04|Alam mo, noong kaedad mo ako, nagtititigan kami sa school bus, dalawampung minuto, walang kurap-kurap!
+4c05|Sa unang pagkakataon, tiningnan mo siya nang may takot. Dalawampung minuto? Pa, parang nagtapon ka ng dalawang libong dolyar!
+4c08|Inayos ni Mama ang salamin niya at tiningnan ang cellphone mo. Teka... kaninong account ba galing ang perang 'to?
+4d01|Magandang tanong. Kinabukasan, dumiretso ka sa bangko. Hi, gusto ko pong mag-withdraw ng cash.
+4d03|Binuksan ng teller ang account mo, nag-scroll... at nag-scroll pa. Labindalawang pahinang puro tig-iisang dolyar, at nasa umaga pa lang siya ngayon.
+4d05|Dahan-dahan siyang tumingin sa 'yo. Ano po ba talaga... ang trabaho ninyo?
+4d07|Tumitingin po ako ng mga bagay. Opo, ma'am, pero sa anong industriya?
+4d09|Tinitigan mo siya, kumurap ng tatlong beses, ding, ding, ding! At tatlong bagong dolyar ang lumabas sa screen niya!
+4e01|Sabay ninyong binuksan ang transaction log, at sa ilalim, sa maliliit na letra: Bagong pera, nalikha sa bawat kurap. Walang account na nabawasan.
+4e04|Iniabot niya ang isang bungkos ng tig-iisang daang dolyar. Itinapat mo ang isa sa ilaw para tingnan kung totoo.
+4e06|Kadalasan, ako ang nagche-check niyan, natawa siya.
+4f01|Pagdating ng Biyernes ng gabi, buking na ang sikreto. Sa isang café, kinukunan ka ni Nadia habang nagpapa-misteryoso ka sa iced coffee, hanggang may nag-comment:
+4f04|Teka, i-zoom n'yo ang salamin niya. Umiilaw ang cellphone niya tuwing kumukurap siya!
+4f06|Sabado ng umaga, nahati sa dalawa ang internet: kalahati, sumisigaw na peke, at kalahati, nagmamakaawang bayaran mo ang tuition nila.
+4g01|Kaya nag-live ka. O sige, sabi mo sa camera, katabi si Nadia sa sofa. Gusto n'yong i-test? Ibigay n'yo ang pinakamahirap na challenge.
+4g05|Ang galing ng unang comment: Paano kung kumurap ka sa sobrang dilim?
+4g07|Nagkulong kayo ni Nadia sa aparador, at sinaksakan ninyo ng makapal na tuwalya ang ilalim ng pinto.
+4g08|Sobrang dilim. Kumurap ka nang isa, ding! Bilang pa rin!
+5a01|Susunod na challenge: kaya mo bang kumita habang tulog?
+5a03|Nang gabing 'yon, itinapat mo ang night vision camera sa unan mo, pinatay ang ilaw, at natulog.
+5a05|Kinabukasan, niyuyugyog ka ni Nadia at sumisigaw: Limang daan at labingwalong dolyar habang humihilik ka!
+5a07|At totoo nga, sa video, alas-tres katorse ng madaling-araw, tulog na tulog ka, walang tigil ang galaw ng talukap mo, dolyar nang dolyar, habang nananaginip ka ng pancakes!
+5b01|Nakarating ang viral na clip sa dalawang sleep researcher. Makalipas ang tatlong araw, inimbitahan ka nila sa lab,
+5b03|dinikitan ng maliliit na sensor ang kilay mo, at tinapatan ka ng banayad na ilaw na nagpapakurap nang mabilis.
+5b05|Sa loob ng sampung minuto, nag-init ang cellphone mo sa dami ng notification, at tinanggal ng doktor ang salamin niya, hindi makapaniwala:
+5b07|Nasaksihan natin ang pinakamalaking kinita sa labinlimang minutong idlip sa kasaysayan ng medisina.
+5c01|Makalipas ang isang buwan, lampas ka na sa anim na raang libong dolyar. Pinapunta mo ang mga magulang mo sa parehong bangko.
+5c03|Umupo si Papa, nakita ang folder ng utang sa bahay, at namutla siya. Teka... may nakalimutan ba kaming bayaran?
+5c06|May isang daan at labing-apat na libong dolyar pa po kayong utang sa bahay, ngiti ng teller. Binayaran na po lahat ng anak ninyo, isang oras na ang nakaraan.
+5c09|Napanganga si Mama. Niyakap ka niya nang sobrang higpit, halos hindi ka na makahinga,
+5c11|habang nagpupunas ng luha si Papa at nagbiro, So... ilang bote ng eye drops ang naubos mo diyan?
+5c13|Inilabas mo ang cellphone at ipinakita ang litrato ng istante sa banyo, labinlimang basyong bote ng eye drops, nakahilera na parang bowling pins.
+5d01|At pagkatapos... binili mo na rin ang mga nakakabaliw na bagay. Isang dark blue na convertible para kay Nadia.
+5d03|Sarili mong loft sa rooftop, malalaking bintanang salamin, at home theater,
+5d04|kaso, sa gitna ng dalawang oras na pelikula, na-realize mong nalulugi ka kapag hindi ka kumukurap, kaya umupo ka sa harap at kumurap sa tugtog ng pelikula!
+5e01|Kinabukasan, nakarating ang clip sa isang sikat na sikat na TV host. Tinawagan ka niya nang live, may nakakabaliw na alok:
+5e03|Kung kaya mong tumagal ng siyamnapung minuto, isang oras at kalahati lang, na walang kahit isang kurap, bibigyan kita ng tseke, isang daan at limampung libong dolyar!
+5e06|Idiniin mo ang cellphone sa tainga mo. Teka... babayaran mo ako ng isang daan at limampung libo... para hindi kumurap ng siyamnapung minuto?
+5e09|Tama. Bawal ang shades. Bawal pumikit. Isang kurap lang, at uuwi kang walang-wala.
+5e11|Nadia, i-cancel mo lahat. Magte-training tayo.
+5f01|Apat na araw kang nag-practice. Tumitig ka sa blangkong pader. Tumayo ka sa harap ng bukas na freezer.
+5f03|Tuwing humahapdi ang mata mo, nag-i-spray si Nadia ng malamig na tubig sa pisngi mo para makatagal ka.
+5f04|Sabado ng hapon, punong-puno ang plaza, mga camera, mga news van, at isang dambuhalang orasan na nagbibilang pababa sa malaking screen.
+5f06|Walong milyong tao ang nanonood. Tumunog ang buzzer. Siyamnapung minuto.
+6a01|Itinutok mo ang mata mo sa isang gintong tulis sa bubong ng korte sa kabilang kalsada.
+6a02|Dalawampung minuto, naluluha ka na. Apatnapung minuto, hinipan ng hangin ang alikabok sa mukha mo, hindi ka man lang gumalaw.
+6a05|Sa ikapitumpung minuto, may maliit na ladybug na dumapo mismo sa ilong mo. Nanigas si Nadia, pigil ang hininga.
+6a07|Walong milyong manonood ang hindi humihinga. Diretso lang ang titig mo hanggang sa nainip ang ladybug at lumipad.
+6b01|Walumpu't siyam, limampu... Walumpu't siyam, limampu't lima...
+6b02|Lumapit ang TV host sa harap mo, hawak ang dambuhalang karton na tseke, isang daan at limampung libong dolyar, nakangiti sa mga camera.
+6b03|Limang segundo na lang! Apat! Tatlo! Dalawa!
+6b04|Bigla, may batang nakabitaw ng malaking pilak na lobo, pop!
+6b06|At ang ihip ng hangin at confetti, diretso sa mukha mo!
+6b07|Zero point four segundo na lang sa orasan... pumikit at dumilat ang mata mo.
+6c01|Ding! Isang dolyar, pumasok. Biglang tumahimik ang buong plaza.
+6c03|Ibinaba ng TV host ang tseke, halatang nadurog ang puso niya. Pulang-pula ang mata mo, parang nasusunog sa hapdi.
+6c05|At biglang inagaw ni Nadia ang mikropono, inakbayan ka, at sumigaw sa mga tao:
+6c07|Congratulations! Kinita mo ang pinakamahal na dolyar sa kasaysayan ng tao!
+6c08|Nagtawanan at naghiyawan ang buong plaza.
+6d01|Kinabukasan, naghatid ang mga engineer ng sleep lab ng espesyal na salamin sa loft mo, at parang perpekto na ang lahat...
+6d03|pero may bumabagabag sa 'yo. Mula nang yumaman ka, hindi mo na talaga tinitingnan ang mga tao.
+6d05|Nang dumaan si Papa sa loft mo isang Linggo ng umaga, may dalang mainit na cinnamon rolls na siya mismo ang gumawa, gustong umupo sa hagdan at makipagkuwentuhan tulad ng dati,
+6d07|abala ka sa pagtitig sa poste ng ilaw, pinapanood ang cellphone mo, ding, ding, ding, nagbibilang ng kurap sa halip na makinig.
+6d10|Tiningnan ni Papa ang cellphone mo, dahan-dahang isinara ang kahon, at mahinang sinabi, Ayos lang, anak. Baka sa susunod na Linggo.
+6e01|At sa ikalabinsiyam na birthday dinner ni Nadia, habang kumakanta ang lahat sa paligid ng cake,
+7a01|Nagsimulang magbilang nang malakas ang mga tao sa bawat kurap mo: Isa! Dalawa! Tatlo!
+7a03|Tiningnan mo si Nadia, sumisigaw sa tuwa. Apat! Lima! Anim!
+7a05|Tiningnan mo si Mama, nagpupunas ng luha. Pito! Walo! Siyam!
+7a07|Huminto ka sa dalawang milyon, siyam na raan at siyamnapu't siyam na libo, siyam na raan at siyamnapu't siyam.
+7a08|Pigil ang hininga ng lahat. Isang libong tao ang nakatitig sa mata mo, sobrang tahimik.
+7a10|Tiningnan mo si Papa, ngumiti ka... at isang mabagal, payapang kurap.
+7a11|Tatlong milyon!
+7b01|Sumabog ang confetti sa ibabaw ng fountain! Sa malaking screen, bumukas ang gintong kandado, at lumabas ang isang mensahe:
+7b04|Gusto mo bang tumanggap ng isang dolyar sa bawat kurap mo, mula nang araw na ipinanganak ka... hanggang sa umagang nagsimula ang kapangyarihan mo?
+7b06|Hinawakan ni Nadia ang balikat mo. Teka... nagbibilang na pala dati pa? Pindutin mo ang yes!
+7b08|Pinindot mo ang yes. Bigla, umatras sa screen ang buong buhay mo.
+7c02|Bawat gabing nagpupuyat sa pag-aaral. Bawat tawa kasama si Nadia. Bawat iyak mo noong bata ka dahil sa gasgas sa tuhod.
+7c05|Paliit nang paliit... hanggang sa huminto ang screen sa isang tahimik na kuwarto ng ospital, sa isang bagong silang na sanggol na unang beses nagmulat ng mata, at kumurap sa papa niya.
+7c08|Huminto ang bilang sa: isang daan at dalawampu't apat na milyon, walong daan at sampung libo, apat na raan at limampung dolyar.
+7d01|Nakatingala si Papa sa screen, pinipigil ang luha, at bumulong, Kung alam ko lang... hindi na sana kita tinuruan ng titigan.
+7d03|Teka... sandali. Tinitingnan mo ang timeline ng buhay mo, at may napansin ka.
+7d05|Taon-taon, bandang hatinggabi ng birthday mo, may maliit na pagtaas, daan-daang mabilis na kurap, kahit dapat tulog na tulog ka na.
+7d07|Zinoom mo ang alaala... at nakita mo si Papa, tahimik na nakaupo sa gilid ng kama mo sa dilim,
+7d09|marahang hinahawi ang buhok sa noo mo, bumubulong ng happy birthday,
+7d10|naghihintay na dumilat ka nang konti, para ngumiti sa kanya, bago ka muling makatulog.
+7e01|Lumayo ka sa mga tao, nakita mo si Papa sa likod ng stage, nagpapagpag ng confetti sa jacket, at mahina mong tinanong,
+7e03|Pa... bakit lagi mo akong sinisilip tuwing hatinggabi ng birthday ko?
+7e04|Natigilan siya sandali, ngumiti nang marahan, at ipinatong ang kamay sa balikat mo.
+7e05|Kasi ang bilis mong lumaki. Gusto ko lang masigurong hindi ko ito mapapalampas... sa isang kisap-mata.
+7f01|Sumunod na Linggo, alas-otso ng umaga, may kumatok sa pinto ng mga magulang mo.
+7f02|Binuksan ni Papa, at nandoon ka, suot ang luma at maluwag mong hoodie.

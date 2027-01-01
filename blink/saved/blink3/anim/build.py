@@ -32,11 +32,14 @@ def rd(p):
     x,r=sf.read(p,dtype='float32',always_2d=True)
     if r!=SR: x=resample_poly(x,SR,r,axis=0).astype('float32')
     return np.repeat(x,2,1) if x.shape[1]==1 else x[:,:2]
+from scipy.signal import butter,sosfilt,sosfiltfilt
+# sound effects that are sharp to the ear: (low-pass Hz, extra dB)
+SOFT=dict(coin_ding=(2300,-7),clink=(2600,-8),bell=(2400,-6),clock_ticks=(2600,-7),shoe_squeak=(1500,-12),whoosh_fast=(3000,-4),seat_creak=(1800,-9),magic_shimmer=(3200,-5),flash=(2500,-6),crack2=(2500,-6),crinkle1=(2800,-6),crinkle2=(2800,-6),crinkle3=(2800,-6),crinkle_100=(2800,-6),rip_paper=(3000,-6),bills_flutter=(3200,-4),bills_pour=(3200,-4),phone_typing=(2800,-5),metalsqueeze=(1800,-10),metalsnap=(2600,-4),soup_spoon=(2500,-5),sigh_cloth=(3200,-5),splash=(3200,-4),faucet=(3000,-5),heartbeat=(900,-4),thump=(900,-3),pop=(2600,-3),record_scratch=(2400,-5),slip_whistle=(1800,-5),phone_buzz=(1200,-3),clang=(2200,-5),elevator_ding=(2400,-5),message_send=(2800,-4),buzzer=(1400,-6),crowd_cheer=(4500,-3))
 def audio():
     D=timeline(); N=int((D['_end'])*SR)+SR; vo=np.zeros((N,2),'float32'); fx=np.zeros((N,2),'float32'); mu=np.zeros((N,2),'float32')
     def put(b,x,t,g): i=int(t*SR); 
-    whole=os.path.exists(f'{W}/vo/clean.wav')
-    if whole: x=rd(f'{W}/vo/clean.wav'); vo[:len(x)]+=x[:N]
+    VOX=os.environ.get('VOX','vo/clean.wav'); OUT=os.environ.get('OUTN',''); whole=os.path.exists(f'{W}/{VOX}'); FX0=pickle.load(open(f'{W}/build/fx_orig.pkl','rb')) if os.path.exists(f'{W}/build/fx_orig.pkl') else None
+    if whole: x=rd(f'{W}/{VOX}')[:N]; vo[:len(x)]+=x
     for k,l in D.items():
         if k=='_end' or whole: continue
         p=f'{W}/vo/{k}.wav'
@@ -44,7 +47,9 @@ def audio():
         else: print('no vo',k)
     I={e['name']:e for e in json.load(open(f'{W}/sfx/INDEX.json'))}; miss=set(); C=json.load(open(f'{W}/notes/cues.json')) if os.path.exists(f'{W}/notes/cues.json') else {}
     def add(b,p,t,g,fi=0.,fo=0.,length=None,loop=False):
-        x=rd(p)
+        x=rd(p); q_=SOFT.get(os.path.basename(p)[:-4])
+        x=sosfilt(butter(2,(q_ or (5500,0))[0],'low',fs=SR,output='sos'),x,axis=0).astype('float32') if b is fx else x
+        if q_ and b is fx: g+=q_[1]; r_=min(len(x),int(.006*SR)); x[:r_]*=np.linspace(0,1,r_)[:,None]
         if length:
             n=int(length*SR)
             if loop and len(x)<n: x=np.concatenate([x]*(n//len(x)+1))
@@ -52,12 +57,15 @@ def audio():
         if fi: n=min(len(x),int(fi*SR)); x[:n]*=np.linspace(0,1,n)[:,None]**1.3
         if fo: n=min(len(x),int(fo*SR)); x[-n:]*=np.linspace(1,0,n)[:,None]**1.3
         i=max(0,int(t*SR)); x=x[:max(0,N-i)]; b[i:i+len(x)]+=x*10**(g/20)
+    last={}
     for d in load_shots():
-        for t,n,g in pickle.load(open(f"{SEG}/{d['name']}.fx",'rb')):
+        for t,n,g in (FX0[1][d['name']] if FX0 else pickle.load(open(f"{SEG}/{d['name']}.fx",'rb'))):
             if n not in I: miss.add(n); continue
             p=I[n]['file']; p=p if os.path.isabs(p) else f'{W}/sfx/{os.path.basename(p)}'; L=sf.info(p).duration
             t-=.38 if n=='crinkle_100' else .2 if n.startswith('crinkle') else 0 # snap lands on the cue
             g+={'phone_buzz':-13,'coin_ding':-5,'slide':-5,'heartbeat':-3,'splash':-3}.get(n,0)
+            if n in('coin_ding','clink','pop','bell','phone_buzz','clock_ticks','rip_paper'):
+                k_=last.get(n,(-9,0)); m_=min(4,k_[1]+1) if abs(t-k_[0])<.45 else 0; last[n]=(t,m_); g-=3*m_
             add(fx,p,t,g-9,length=min(L,d['t1']-t+(.5 if L>4 else 9)) if L>4 else None,fo=.5 if L>4 else 0,fi=.2 if L>8 else 0)
     print('missing sfx',miss)
     for a in C.get('ambience',[]): add(fx,f"{W}/sfx/{a['name']}.wav",when(a['from']),a.get('gain',-24),1.,1.2,when(a['to'])-when(a['from']),True)
@@ -67,12 +75,13 @@ def audio():
         t0,t1=when(m['from']),when(m['to']); p=f"{W}/music/{m['name']}.wav"; x=rd(p)[int(m.get('offset',0)*SR):]; n=int((t1-t0)*SR); xf=int(2*SR)
         while len(x)<n: y=rd(p); k=min(xf,len(x),len(y)); r=np.linspace(0,1,k)[:,None]; x=np.concatenate([x[:-k],x[-k:]*(1-r)+y[:k]*r,y[k:]])
         x=x[:n].copy(); a,b=int(m.get('in',1.)*SR),int(m.get('out',1.5)*SR); x[:a]*=np.linspace(0,1,a)[:,None]; x[-b:]*=np.linspace(1,0,b)[:,None]**1.4; i=int(t0*SR); x=x[:N-i]; mu[i:i+len(x)]+=x*10**(m.get('gain',0)/20)
+    e_=np.sqrt(np.convolve((fx**2).mean(1),np.ones(960)/960,'same')+1e-12); lim=.075; gl=np.minimum(1,lim/np.maximum(e_,1e-6))**.7; gl=np.convolve(np.pad(gl,480,'edge'),np.ones(961)/961,'valid')[:N]; fx*=gl[:,None].astype('float32')
     # duck music under the voice
     e=np.abs(vo).max(1); hop=480; e=e[:len(e)//hop*hop].reshape(-1,hop).max(1); e=(e>.02).astype(float); k=np.ones(25)/25; e=np.convolve(e,np.ones(17),'same')>0; g=np.convolve(e.astype(float),k,'same'); g=np.repeat(g,hop); g=np.pad(g,(0,N-len(g)),'edge')[:N]
     duck=C.get('duck',-9); base=C.get('bed',-7); mu*=(10**((base+duck*g)/20))[:,None].astype('float32')
     fx*=(10**((-3.5*g)/20))[:,None].astype('float32')
-    mix=vo+fx+mu; sf.write(f'{W}/build/mix_raw.wav',mix,SR,subtype='FLOAT'); sf.write(f'{W}/build/vo_only.wav',vo,SR,subtype='FLOAT')
-    subprocess.run(['ffmpeg','-v','error','-y','-i',f'{W}/build/mix_raw.wav','-af','acompressor=threshold=-16dB:ratio=2.2:attack=8:release=160,loudnorm=I=-14:TP=-1.5:LRA=13,alimiter=limit=0.80:level=disabled','-ar','48000',f'{W}/build/mix.wav'],check=True); print('audio ok',N/SR)
+    mix=vo+fx+mu; sf.write(f'{W}/build/mix_raw{OUT}.wav',mix,SR,subtype='FLOAT'); sf.write(f'{W}/build/vo_only{OUT}.wav',vo,SR,subtype='FLOAT')
+    subprocess.run(['ffmpeg','-v','error','-y','-i',f'{W}/build/mix_raw{OUT}.wav','-af','acompressor=threshold=-16dB:ratio=2.2:attack=8:release=160,loudnorm=I=-14:TP=-1.5:LRA=13,alimiter=limit=0.80:level=disabled','-ar','48000',f'{W}/build/mix{OUT}.wav'],check=True); print('audio ok',N/SR)
 def mux(out,scale=1.):
     ds=load_shots(); open(f'{W}/build/list.txt','w').write(''.join(f"file '{SEG}/{scale}_{d['name']}.mp4'\n" for d in ds)); T=ds[-1]['f1']/FPS
     subprocess.run(['ffmpeg','-v','error','-y','-f','concat','-safe','0','-i',f'{W}/build/list.txt','-c','copy',f'{W}/build/v.mp4'],check=True)

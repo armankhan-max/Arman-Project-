@@ -1,0 +1,179 @@
+1a01|Le matin, tu ouvres à peine les yeux et tu fixes le plafond.
+1a02|Tu clignes une fois, et ton téléphone vibre sur la table de nuit. Un dollar déposé.
+1a04|Attends ! Quoi ? Tu te frottes les yeux, tu regardes l'écran et tu te dis que c'est un bug.
+1a07|Jusqu'à ce que tu clignes encore. Deux dollars.
+1a09|Une seconde. Tu te redresses d'un coup, les yeux grands ouverts face au mur, sans bouger un muscle.
+1a11|Cinq secondes. Dix secondes.
+1b01|Tes yeux commencent à piquer. Rien. Zéro notification.
+1b03|Et puis enfin, tu laisses tomber tes paupières et tu les rouvres aussitôt. Trois dollars.
+1b05|Tu regardes ton téléphone. Tu regardes le miroir en face.
+1b07|Sérieusement, on me paie un dollar à chaque fois que je cligne des yeux ?
+1b08|Tu balances la couette, tu fonces dans la salle de bain et tu fixes ton reflet comme si tu avais complètement perdu la tête.
+1b09|Tu clignes, quatre dollars. Tu clignes, cinq dollars. Tu essaies juste l'œil gauche,
+1b10|rien. L'œil droit, toujours rien. Les deux doivent se fermer et s'ouvrir ensemble.
+1b12|Alors tu essaies de cligner aussi vite qu'un humain en est capable.
+1c01|Ton téléphone vibre si fort qu'il glisse du lavabo et tombe droit dans le gobelet des brosses à dents.
+1c02|Quarante-deux dollars en dix secondes.
+1c03|Le temps de finir de te brosser les dents, tu en as quatre-vingt-quatre.
+1c04|Et ce casque sans fil que tu as réclamé à ta mère toute la soirée ? Quatre-vingt-cinq.
+1c06|Face au miroir, tu clignes une fois, lentement, avec style, quatre-vingt-cinq. Tu appuies sur acheter et tu cries dans le couloir :
+1c08|Maman, je viens d'acheter mon casque en me brossant les dents !
+1c09|Commence déjà par les brosser vraiment !, crie-t-elle depuis la cuisine.
+2a01|Sur ton appli bancaire, ton solde retombe à zéro,
+2a02|et juste en dessous, un petit œil doré clignote, fermé par un gros cadenas :
+2a03|trois millions de clignements pour débloquer.
+2a04|Bon, c'est bizarre... peu importe. Là, tu as un projet bien plus grand.
+2b01|Dix minutes plus tard, tu vas au lycée avec ta meilleure amie, Nadia, et toutes les trois secondes, ton téléphone vibre dans ta poche.
+2b03|Bon, tu parles à qui ?, demande Nadia en t'attrapant la manche.
+2b05|Personne n'est aussi populaire à sept heures du matin.
+2b06|Je n'écris à personne, dis-tu en souriant, le doigt vers ton visage. Je cligne des yeux.
+2b09|Nadia s'arrête net et regarde tes paupières battre dix fois de suite,
+2b10|pendant que ton appli grimpe, un, deux, trois, dix dollars, et sa mâchoire tombe par terre.
+2b12|C'est pas vrai ! Attends... ça coûte combien, une vieille décapotable ?
+2b13|Cligne plus vite, on sèche le premier cours !
+2c01|D'un coup, toutes les étiquettes de prix du monde changent dans ta tête.
+2c02|Un matcha glacé ? Six clignements.
+2c03|Un blouson en cuir tout neuf ? Deux cents clignements.
+2c04|Un penthouse ? Cinq cent mille clignements.
+2d01|Attends... et si chaque personne qui regarde, en likant et en s'abonnant, me volait un dollar dans la poche ?
+2d03|Allez-y, essayez ! Hé, stop, ça marche vraiment !
+2d05|Mais vous êtes combien ? Regardez les chiffres baisser, deux, dix, cinquante, trois cents dollars envolés !
+2d07|Si vous voulez une partie deux, où j'essaie de tenir une semaine entière sans cligner, commentez "partie deux" maintenant,
+2d09|et dites-moi la première chose que vous achèteriez si vos yeux payaient le loyer !
+2e01|Bon, retour à la vraie vie. Après les cours, Nadia déboule dans ta chambre avec un carton géant, comme si elle braquait une banque.
+2e03|Pousse-toi, dit-elle en te prenant ton téléphone. J'ai trouvé comment atteindre trois millions avant vendredi.
+2e06|Elle sort un ventilateur surpuissant, le branche et t'envoie de l'air glacé en pleine figure.
+2e07|Tes paupières battent comme des folles, vingt dollars, quarante, soixante, jusqu'à ce que tes yeux soient rouges comme des cerises.
+2e09|Tu repousses le ventilateur en criant : Tu veux me dessécher les yeux ou quoi ?
+3a01|OK, OK, plan B ! Nadia fonce dans la cuisine et revient avec une planche à découper et trois piments frais.
+3a03|Coupe ça et frotte près de tes joues !
+3a04|Cinq minutes plus tard, tu pleures toutes les larmes de ton corps en coupant des piments, pendant que ton téléphone vibre sans arrêt. Deux cents dollars. Trois cents.
+3a07|Ta mère entre, te voit en larmes devant une montagne de piments, un ventilateur en pleine face, et ressort tout doucement.
+3a09|Je préfère ne pas demander.
+3b01|Ce soir-là, tu trouves la vraie astuce : pas de ventilateur, pas de piment, juste le rythme.
+3b02|Nadia traîne sur son téléphone, et toi, assise à côté, tu clignes deux par deux, dix dollars toutes les trois secondes, sans le moindre effort.
+3c01|Le lendemain après-midi, devant le centre commercial, Nadia te montre dans la vitrine d'une boutique de luxe une veste de créateur à quatre cent quatre-vingts dollars.
+3c03|Bon, voilà le défi. Tu entres avec zéro dollar, et tu ne sors pas avant de l'avoir achetée.
+3c05|Sur le paillasson, tu vires jusqu'au dernier centime à ta mère pour les factures. Nadia vérifie : zéro dollar.
+3c07|Deux secondes après, ta mère écrit : Ma chérie, tu viens de m'envoyer quatre cent dix dollars ? Tu as braqué une tirelire ?
+3d01|Tu arrives à la caisse. La vendeuse te regarde, regarde l'étiquette et demande poliment : Vous réglez comment aujourd'hui ?
+3d04|Avec mes yeux. Pardon ? Donnez-moi... trois minutes.
+3d07|Tu te plantes devant le comptoir, les yeux levés vers l'enseigne au néon, et tu clignes comme un robot détraqué.
+3d09|La vendeuse recule lentement d'un demi-pas. Une cliente, côté chaussures, demande s'il faut appeler la sécurité.
+3d11|Nadia, adossée à la vitrine, mange des bonbons acidulés et compte tout haut : cent quatre-vingt-dix... trois cent quarante... quatre cent soixante-dix-neuf !
+3e01|Tu t'avances, tu passes ta carte, refusée. Toute la file soupire. La vendeuse lève un sourcil.
+3e03|Nadia jette un œil : quatre cent soixante-dix-neuf. Il te manque un dollar.
+3e05|Tu fixes la vendeuse droit dans les yeux et tu clignes une fois, lentement, lourdement, ding ! Tu repasses ta carte, et le ticket sort.
+3e07|Les lourdes portes vitrées se referment derrière toi, et Nadia te donne un coup de coude. Retourne-toi.
+3e09|Derrière le comptoir, la vendeuse regarde à gauche, à droite, pour être sûre que personne ne la voit... et cligne des yeux le plus vite possible face au néon.
+3f01|Lundi matin, au lycée, tu réalises que le premier cours est une vraie mine d'or.
+3f02|Pendant un examen de biologie de deux heures, silence de mort dans la salle, à part un petit bzz... bzz... bzz qui sort de ton sac.
+3f04|Tu fixes ta copie, dix clignements par question.
+3f05|À la moitié, ton prof, monsieur Brooks, remonte l'allée, s'arrête à ta table et te regarde en plissant les yeux.
+3f07|Tu... te sens bien ? Tu as des allergies ?
+3f08|Non, monsieur, réponds-tu en regardant droit devant. C'est juste que... la photosynthèse me passionne.
+3g01|Cinq minutes plus tard, Nadia te glisse un petit mot : Si tu clignes deux fois par seconde, ça fait combien par heure ?
+3g03|Tu retournes le papier et tu calcules : deux dollars la seconde, cent vingt la minute, donc sept mille deux cents dollars de l'heure.
+4a01|Sauf que tu murmures "sept mille deux cents de l'heure" à voix haute.
+4a04|Monsieur Brooks prend ton mot, le lit, sort son téléphone pour vérifier son salaire du mois...
+4a06|et se met soudain à cligner comme un fou en corrigeant ses copies.
+4b01|À midi, tu arrives la première au comptoir. Excusez-moi, c'est combien pour toutes les pizzas, les cookies et les thés glacés d'aujourd'hui ?
+4b03|La dame de la cantine rigole. Pour tout le lycée ? Environ quatre cents dollars.
+4b05|Tiens mon sac. Tu fixes la verrière pendant cinquante secondes, les yeux qui pleurent, en clignant comme un stroboscope,
+4b08|tu reviens au comptoir et tu passes ta carte. Acceptée.
+4b09|Le premier arrive avec son plateau. Range ton argent, c'est payé. Le deuxième. Payé.
+4b13|En dix secondes, toute la cantine est au courant, et une fille de terminale à qui tu n'as jamais parlé s'assoit à côté de toi :
+4b15|Coucou, ma belle... on a quoi comme cours, après ?
+4c01|Ce soir-là, tes parents fixent ton appli bancaire à la table de la cuisine : quatorze mille dollars en une seule journée.
+4c03|Ton père s'adosse à sa chaise, croise les bras et te ressort le discours que tu as entendu cent fois :
+4c04|Tu sais, à ton âge, on jouait à se fixer dans le bus scolaire, vingt minutes sans cligner une seule fois !
+4c05|Pour la première fois de ta vie, tu le regardes avec horreur. Vingt minutes ? Papa, c'est comme jeter deux mille dollars !
+4c08|Ta mère remonte ses lunettes et regarde ton téléphone d'un air méfiant. Attendez... il vient du compte de qui, cet argent ?
+4d01|Bonne question. Le lendemain matin, tu vas droit à la banque. Bonjour, je voudrais retirer du liquide, s'il vous plaît.
+4d03|La guichetière ouvre ton compte, fait défiler... encore et encore. Douze pages entières de dépôts d'un dollar, et elle n'en est qu'à ce matin.
+4d05|Lentement, elle lève les yeux de son écran. Vous faites quoi, exactement... dans la vie ?
+4d07|Je regarde des choses. D'accord, mais dans quel secteur ?
+4d09|Tu la fixes, tu clignes trois fois, ding, ding, ding ! Et trois nouveaux dépôts d'un dollar s'affichent en direct !
+4e01|Ensemble, vous ouvrez le journal, et tout en bas, en minuscules lettres grises : Nouvelle monnaie créée par clignement. Aucun compte externe débité.
+4e04|Elle fait glisser une liasse de billets de cent sur le marbre. Tu en lèves un à la lumière pour vérifier le filigrane.
+4e06|D'habitude, c'est moi qui vérifie s'ils sont vrais, dit-elle en riant.
+4f01|Vendredi soir, le secret est éventé. Dans un café, Nadia te filme en train de siroter un café glacé, l'air mystérieux, quand quelqu'un commente :
+4f04|Attendez, zoomez sur ses lunettes. Son téléphone s'allume à chaque fois qu'elle cligne !
+4f06|Samedi matin, internet est coupé en deux : la moitié crie au faux, l'autre te supplie de payer ses études.
+4g01|Alors tu lances un live. Bon, dis-tu à la caméra, sur le canapé avec Nadia. Vous voulez tester ? Envoyez vos défis les plus durs.
+4g05|Le tout premier commentaire est génial : Et si tu clignes dans le noir total ?
+4g07|Nadia et toi, vous vous enfermez dans le placard du couloir, une grosse serviette coincée sous la porte.
+4g08|Noir complet. Tu clignes une fois, ding ! Ça compte quand même !
+5a01|Défi suivant : peux-tu gagner de l'argent en dormant ?
+5a03|Ce soir-là, tu braques une caméra à vision nocturne sur ton oreiller, tu éteins et tu t'endors.
+5a05|Le lendemain, Nadia te secoue l'épaule en criant : Cinq cent dix-huit dollars pendant que tu ronflais !
+5a07|Et en effet, sur la vidéo, à trois heures quatorze, tu dors à poings fermés, tes paupières battent sans arrêt, et les dollars s'accumulent pendant que tu rêves de pancakes !
+5b01|La vidéo virale atterrit sur le bureau de deux chercheurs du sommeil. Trois jours plus tard, ils t'invitent dans leur labo,
+5b03|te collent de petits capteurs près des sourcils et allument une lumière douce qui pulse, pour déclencher des micro-clignements.
+5b05|En dix minutes, ton téléphone surchauffe de notifications, et le médecin-chef retire ses lunettes, incrédule :
+5b07|Nous venons d'assister à la sieste de quinze minutes la plus rentable de l'histoire de la médecine.
+5c01|Un mois plus tard, tu dépasses les six cent mille dollars. Tu donnes rendez-vous à tes parents dans la même banque.
+5c03|Ton père s'assoit, voit le dossier du crédit de la maison sur le bureau et devient tout pâle. Attendez... on a raté une échéance ?
+5c06|Il vous restait cent quatorze mille dollars, sourit la guichetière. Votre fille a tout remboursé il y a une heure.
+5c09|Ta mère reste bouche bée. Elle te serre si fort que tu peux à peine respirer,
+5c11|et ton père s'essuie les yeux, se racle la gorge et plaisante : Alors... ça a pris combien de flacons de collyre ?
+5c13|Tu lui montres une photo de ton étagère de salle de bain : quinze flacons de collyre vides, alignés comme des quilles.
+5d01|Et là... tu t'offres enfin des folies. Une décapotable bleu nuit pour Nadia.
+5d03|Un loft privé sur les toits, avec d'immenses baies vitrées et un home cinéma,
+5d04|sauf qu'au milieu d'un film de deux heures, tu réalises que fixer l'écran sans cligner te coûte de l'argent, alors tu t'assois au premier rang et tu clignes au rythme de la musique !
+5e01|Le lendemain, la vidéo arrive chez un immense animateur télé. Il t'appelle en direct avec une offre de dingue :
+5e03|Si tu tiens quatre-vingt-dix minutes, juste une heure et demie, sans cligner une seule fois, je te donne un chèque de cent cinquante mille dollars !
+5e06|Tu colles le téléphone à ton oreille. Attendez... vous me payez cent cinquante mille... pour ne pas cligner pendant quatre-vingt-dix minutes ?
+5e09|Exact. Pas de lunettes de soleil. Pas d'yeux fermés. Un seul clignement, et tu repars avec zéro.
+5e11|Nadia, annule tout. On s'entraîne.
+5f01|Pendant quatre jours, tu t'entraînes. Tu fixes des murs vides. Tu restes devant des congélateurs ouverts.
+5f03|Dès que tes yeux brûlent, Nadia vaporise de l'eau froide près de tes joues pour t'aider à tenir.
+5f04|Samedi après-midi, la place est bondée, des caméras, des camions de télé, et une énorme horloge qui fait le compte à rebours sur un écran géant.
+5f06|Huit millions de personnes regardent le live. Le buzzer retentit. Quatre-vingt-dix minutes.
+6a01|Tu fixes une seule pointe dorée, tout en haut du toit du tribunal, en face.
+6a02|Après vingt minutes, tes yeux pleurent. Après quarante, le vent te souffle de la poussière au visage, et tu ne bronches pas.
+6a05|À soixante-dix minutes, une minuscule coccinelle se pose pile sur ton nez. Nadia se fige et retient son souffle.
+6a07|Huit millions de spectateurs ne respirent plus. Tu regardes droit devant, jusqu'à ce que la coccinelle s'ennuie et s'envole.
+6b01|Quatre-vingt-neuf cinquante... Quatre-vingt-neuf cinquante-cinq...
+6b02|L'animateur vient se planter devant toi avec un chèque géant en carton de cent cinquante mille dollars, tout sourire face aux caméras.
+6b03|Plus que cinq secondes ! Quatre ! Trois ! Deux !
+6b04|Soudain, un gamin du premier rang lâche sans faire exprès un énorme ballon argenté, pop !
+6b06|Et la rafale de vent et de confettis te fonce en pleine figure !
+6b07|À zéro virgule quatre seconde de la fin... tes paupières se ferment et se rouvrent.
+6c01|Ding ! Un dollar déposé. Silence de mort sur toute la place.
+6c03|L'animateur baisse son chèque géant, le cœur vraiment brisé. Tes yeux sont rouges et brûlent comme du feu.
+6c05|Et là, Nadia lui arrache le micro des mains, passe un bras autour de tes épaules et crie à la foule :
+6c07|Félicitations ! Tu viens de gagner le dollar le plus cher de l'histoire de l'humanité !
+6c08|Toute la place éclate de rire et applaudit.
+6d01|Le lendemain, les ingénieurs du labo livrent à ton loft des lunettes anti-lumière bleue sur mesure, et tout est merveilleux...
+6d03|sauf que quelque chose te dérange. Depuis que tu es riche, tu as arrêté de vraiment regarder les gens.
+6d05|Quand ton père passe au loft, le dimanche matin, avec une boîte toute chaude de roulés à la cannelle maison, pour discuter sur l'escalier de secours, comme avant,
+6d07|tu es trop occupée à fixer le lampadaire et à voir ton téléphone grimper, ding, ding, ding, à compter tes clignements au lieu d'écouter.
+6d10|Ton père regarde ton téléphone, referme lentement la boîte et dit tout bas : C'est pas grave, ma grande. Dimanche prochain, peut-être.
+6e01|Et au dîner d'anniversaire de Nadia, pour ses dix-neuf ans, pendant que tout le monde chante autour du gâteau,
+7a01|À chaque clignement, la foule se met à compter tout haut : Un ! Deux ! Trois !
+7a03|Tu regardes Nadia qui t'acclame. Quatre ! Cinq ! Six !
+7a05|Tu regardes ta mère essuyer une larme. Sept ! Huit ! Neuf !
+7a07|Tu t'arrêtes à deux millions, neuf cent quatre-vingt-dix-neuf mille, neuf cent quatre-vingt-dix-neuf.
+7a08|Tout le monde retient son souffle. Mille personnes fixent tes yeux dans un silence absolu.
+7a10|Tu regardes ton père, tu souris... et tu clignes une fois, lentement, paisiblement.
+7a11|Trois millions !
+7b01|Les confettis explosent au-dessus de la fontaine ! Sur l'écran géant, le cadenas doré s'ouvre d'un coup, et un seul message apparaît :
+7b04|Voulez-vous recevoir un dollar pour chaque clignement, depuis le jour de votre naissance... jusqu'au matin où votre pouvoir a commencé ?
+7b06|Nadia t'attrape par les épaules. Attends... ça comptait avant ? Appuie sur oui !
+7b08|Tu appuies sur oui. Soudain, l'écran géant rembobine toute ta vie.
+7c02|Chaque nuit à réviser. Chaque fou rire avec Nadia sur le trottoir. Chaque chagrin d'enfant pour un genou écorché.
+7c05|De plus en plus petite... jusqu'à ce que l'image s'arrête dans une chambre d'hôpital silencieuse, sur un minuscule bébé qui ouvre les yeux pour la toute première fois et les cligne vers son papa.
+7c08|Le compteur s'arrête à : cent vingt-quatre millions, huit cent dix mille, quatre cent cinquante dollars.
+7d01|Ton père lève les yeux vers l'écran, retient ses larmes et murmure : Si j'avais su... je ne t'aurais jamais appris à fixer les gens sans cligner.
+7d03|Attends... une seconde. Tu regardes la chronologie de ta vie, et quelque chose attire ton attention.
+7d05|Chaque année, vers minuit, le jour de ton anniversaire, il y a un petit pic, des centaines de clignements rapides, alors que tu étais censée dormir.
+7d07|Tu zoomes sur le souvenir... et tu vois ton père, assis sans bruit au bord de ton lit, dans le noir,
+7d09|qui écarte doucement les cheveux de ton front et murmure joyeux anniversaire,
+7d10|et qui attend que tes yeux s'ouvrent juste assez pour lui sourire, avant que tu te rendormes.
+7e01|Tu quittes la foule, tu trouves ton père derrière la scène, qui enlève les confettis de sa veste, et tu demandes tout bas :
+7e03|Papa... pourquoi tu venais toujours me voir à minuit, le jour de mon anniversaire ?
+7e04|Il se fige une seconde, sourit doucement et pose une main sur ton épaule.
+7e05|Parce que tu as grandi si vite. Je voulais juste être sûr de ne pas rater ça... en un clin d'œil.
+7f01|Le dimanche suivant, à huit heures du matin, quelqu'un frappe chez tes parents.
+7f02|Ton père ouvre, et tu es là, dans ton vieux sweat beaucoup trop grand.

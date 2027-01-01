@@ -1,0 +1,179 @@
+1a01|Morgens bekommst du kaum die Augen auf und starrst an die Decke.
+1a02|Einmal blinzeln, und dein Handy vibriert auf dem Nachttisch. Ein Dollar eingegangen.
+1a04|Moment! Was? Du reibst dir die Augen, starrst aufs Display und denkst, das ist ein Fehler.
+1a07|Bis du nochmal blinzelst. Zwei Dollar.
+1a09|Warte mal. Du sitzt kerzengerade im Bett, starrst mit großen Augen die Wand an und rührst keinen Muskel.
+1a11|Fünf Sekunden. Zehn Sekunden.
+1b01|Deine Augen brennen. Nichts. Keine einzige Nachricht.
+1b03|Dann lässt du endlich die Lider fallen und reißt sie wieder auf. Drei Dollar.
+1b05|Du schaust aufs Handy. Du schaust in den Spiegel gegenüber.
+1b07|Willst du mir ernsthaft sagen, ich kriege jedes Mal einen Dollar, wenn ich blinzle?
+1b08|Du wirfst die Decke weg, rennst ins Bad und starrst dein Spiegelbild an, als hättest du komplett den Verstand verloren.
+1b09|Blinzeln, vier Dollar. Blinzeln, fünf Dollar. Du zwinkerst nur mit dem linken Auge,
+1b10|nichts. Rechtes Auge, auch nichts. Beide Augen müssen zusammen auf und zu gehen.
+1b12|Und dann blinzelst du, so schnell ein Mensch nur kann.
+1c01|Dein Handy vibriert so heftig, dass es vom Waschbecken rutscht, direkt in den Zahnputzbecher.
+1c02|Zweiundvierzig Dollar in zehn Sekunden.
+1c03|Als du mit dem Zähneputzen fertig bist, hast du vierundachtzig Dollar.
+1c04|Und die Kopfhörer, um die du deine Mama gestern den ganzen Abend angebettelt hast? Fünfundachtzig.
+1c06|Du schaust in den Spiegel, blinzelst einmal langsam und dramatisch, fünfundachtzig. Jetzt kaufen! Und du rufst durch den Flur:
+1c08|Mama, ich hab mir grad beim Zähneputzen die Kopfhörer gekauft!
+1c09|Dann putz sie erst mal richtig!, ruft sie aus der Küche zurück.
+2a01|In der Banking-App fällt dein Kontostand zurück auf null,
+2a02|und direkt darunter blinkt ein kleines goldenes Auge mit einem dicken Schloss:
+2a03|Drei Millionen Mal blinzeln zum Freischalten.
+2a04|Okay, seltsam... was auch immer das heißt. Du hast gerade einen viel größeren Plan.
+2b01|Zehn Minuten später gehst du mit deiner besten Freundin Nadia zur Schule, und alle drei Sekunden vibriert das Handy in deiner Tasche.
+2b03|Okay, mit wem schreibst du da?, fragt Nadia und packt dich am Ärmel.
+2b05|So beliebt ist um sieben Uhr morgens niemand.
+2b06|Ich schreibe nicht, grinst du und zeigst auf dein Gesicht. Ich blinzle.
+2b09|Nadia bleibt wie angewurzelt stehen und sieht, wie deine Lider zehnmal hintereinander flattern,
+2b10|während die App hochzählt, eins, zwei, drei, zehn Dollar, und ihr die Kinnlade runterfällt.
+2b12|Nicht dein Ernst! Warte... was kostet ein altes Cabrio?
+2b13|Blinzel schneller, die erste Stunde fällt aus!
+2c01|Plötzlich ändert sich in deinem Kopf jedes Preisschild der Welt.
+2c02|Ein Eis-Matcha? Sechsmal blinzeln.
+2c03|Eine nagelneue Lederjacke? Zweihundertmal blinzeln.
+2c04|Ein Penthouse? Fünfhunderttausendmal blinzeln.
+2d01|Moment... was, wenn jeder, der gerade zuschaut, mir mit Like und Abo einen Dollar aus der Tasche klaut?
+2d03|Na los, probiert's! Hey, stopp, das klappt ja wirklich!
+2d05|Warum seid ihr so viele? Seht euch die Zahlen an, zwei, zehn, fünfzig, dreihundert Dollar weg!
+2d07|Wenn ihr einen zweiten Teil wollt, in dem ich eine ganze Woche nicht blinzle, schreibt jetzt "Teil zwei" in die Kommentare,
+2d09|und sagt mir, was ihr zuerst kaufen würdet, wenn eure Augen die Miete zahlen!
+2e01|Okay, zurück ins echte Leben. Nach der Schule stürmt Nadia mit einem riesigen Karton in dein Zimmer, als würde sie eine Bank ausrauben.
+2e03|Weg da, sagt sie und schnappt dein Handy. Ich weiß schon, wie wir bis Freitag drei Millionen schaffen.
+2e06|Sie holt einen superstarken Ventilator raus, steckt ihn ein und bläst dir eiskalte Luft mitten ins Gesicht.
+2e07|Deine Lider flattern wie verrückt, zwanzig Dollar, vierzig, sechzig, bis deine Augen rot sind wie zwei Kirschen.
+2e09|Du schiebst den Ventilator weg und schreist: Willst du mir die Augen austrocknen?
+3a01|Okay, okay, Plan B! Nadia rennt in die Küche und kommt mit einem Schneidebrett und drei frischen Jalapeños zurück.
+3a03|Schneid die klein und reib sie dir an die Wangen!
+3a04|Fünf Minuten später sitzt du heulend am Küchentisch und schneidest Chilis, während dein Handy pausenlos brummt. Zweihundert Dollar. Dreihundert.
+3a07|Deine Mama kommt rein, sieht dich weinend vor einem Berg Jalapeños, einen Ventilator im Gesicht, und geht leise rückwärts wieder raus.
+3a09|Ich frag gar nicht erst.
+3b01|Am Abend findest du den echten Trick: kein Ventilator, keine Chilis, nur Rhythmus.
+3b02|Nadia scrollt auf deinem Bett am Handy, und du blinzelst daneben im schnellen Doppeltakt, zehn Dollar alle drei Sekunden, ganz ohne Mühe.
+3c01|Am nächsten Nachmittag zeigt Nadia vor dem Einkaufszentrum durchs Schaufenster einer Luxusboutique auf eine Designerjacke für vierhundertachtzig Dollar.
+3c03|Also, die Challenge: Du gehst mit null Dollar rein und kommst erst raus, wenn du sie gekauft hast.
+3c05|Noch auf der Fußmatte überweist du jeden Cent an deine Mama, für die Rechnungen. Nadia prüft dein Display: null Dollar.
+3c07|Zwei Sekunden später schreibt deine Mama: Schatz, hast du mir grad vierhundertzehn Dollar geschickt? Hast du ein Sparschwein überfallen?
+3d01|Du gehst zur Kasse. Die Kassiererin schaut dich an, schaut aufs Preisschild und fragt höflich: Wie möchten Sie heute bezahlen?
+3d04|Mit meinen Augen. Wie bitte? Geben Sie mir... drei Minuten.
+3d07|Du stellst dich mitten vor den Tresen, starrst hoch zum Neonschild und blinzelst wie ein kaputter Roboter.
+3d09|Die Kassiererin macht langsam einen halben Schritt zurück. Eine Frau bei den Schuhen fragt, ob man die Security rufen soll.
+3d11|Nadia lehnt an der Vitrine, isst saure Gummibärchen und zählt laut mit: hundertneunzig... dreihundertvierzig... vierhundertneunundsiebzig!
+3e01|Du trittst vor, hältst die Karte hin, abgelehnt. Die ganze Schlange stöhnt. Die Kassiererin hebt eine Augenbraue.
+3e03|Nadia linst aufs Display: vierhundertneunundsiebzig. Dir fehlt einer.
+3e05|Du schaust der Kassiererin direkt in die Augen, blinzelst einmal, langsam und schwer, pling! Karte nochmal hin, und der Bon kommt raus.
+3e07|Als die schweren Glastüren hinter dir zufallen, stößt Nadia dich an. Dreh dich um.
+3e09|Hinter dem Tresen schaut die Kassiererin nach links und rechts, ob auch niemand guckt... und blinzelt, so schnell sie nur kann, das Neonschild an.
+3f01|Montagmorgen in der Schule merkst du: Die erste Stunde ist eine Goldgrube.
+3f02|In der zweistündigen Bioklausur ist es totenstill, nur aus deinem Rucksack kommt alle paar Sekunden ein leises brumm... brumm... brumm.
+3f04|Du starrst auf dein Blatt, zehnmal blinzeln pro Frage.
+3f05|Nach der Hälfte kommt dein Lehrer, Herr Brooks, durch den Gang, bleibt an deinem Tisch stehen und mustert dich.
+3f07|Geht's dir... gut? Hast du eine Allergie?
+3f08|Nein, sagst du und starrst geradeaus. Ich liebe einfach... Fotosynthese.
+3g01|Fünf Minuten später schiebt Nadia dir einen Zettel rüber: Wenn du zweimal pro Sekunde blinzelst, wie viel ist das pro Stunde?
+3g03|Du drehst ihn um und rechnest: zwei Dollar pro Sekunde, hundertzwanzig pro Minute, das sind siebentausendzweihundert Dollar pro Stunde.
+4a01|Nur murmelst du "siebentausendzweihundert pro Stunde" aus Versehen laut.
+4a04|Herr Brooks nimmt deinen Zettel, liest ihn, holt sein Handy raus und schaut nach seinem Monatsgehalt...
+4a06|und blinzelt plötzlich wie wild beim Korrigieren.
+4b01|Mittags bist du als Erste an der Essensausgabe. Entschuldigung, was kosten alle Pizzastücke, Kekse und Eistees hier, für heute?
+4b03|Die Frau lacht. Ach, für die ganze Schule? Ungefähr vierhundert Dollar.
+4b05|Halt mal meinen Rucksack. Fünfzig Sekunden starrst du hoch ins helle Dachfenster, die Augen tränen, du blinzelst wie ein Stroboskop,
+4b08|gehst zurück und hältst die Karte hin. Genehmigt.
+4b09|Der Erste kommt mit seinem Tablett. Steck dein Geld weg, ist bezahlt. Der Zweite. Bezahlt.
+4b13|In zehn Sekunden weiß es die ganze Cafeteria, und ein Mädchen aus der Oberstufe, mit dem du noch nie geredet hast, setzt sich neben dich und fragt:
+4b15|Hey, Süße... was haben wir gleich nochmal?
+4c01|Am Abend sitzen deine Eltern am Küchentisch und starren auf deine Banking-App: vierzehntausend Dollar an einem einzigen Tag.
+4c03|Dein Papa lehnt sich zurück, verschränkt die Arme und hält die Rede, die du schon hundertmal gehört hast:
+4c04|Weißt du, in deinem Alter haben wir im Schulbus Wettstarren gemacht, zwanzig Minuten, ohne ein einziges Mal zu blinzeln!
+4c05|Zum allerersten Mal schaust du ihn voller Entsetzen an. Zwanzig Minuten? Papa, da wirfst du ja zweitausend Dollar weg!
+4c08|Deine Mama schiebt die Brille hoch und mustert dein Handy. Moment mal... von wessen Konto kommt das Geld eigentlich?
+4d01|Gute Frage. Am nächsten Morgen gehst du direkt zur Bank. Hallo, ich möchte gern etwas Bargeld abheben.
+4d03|Die Angestellte öffnet dein Konto, scrollt... und scrollt. Zwölf volle Seiten mit Ein-Dollar-Einzahlungen, und sie ist immer noch bei heute Morgen.
+4d05|Langsam schaut sie über den Monitor. Was genau... machen Sie beruflich?
+4d07|Ich schaue mir Dinge an. Ja, aber in welcher Branche?
+4d09|Du schaust sie an, blinzelst dreimal, pling, pling, pling! Und live auf ihrem Bildschirm erscheinen drei neue Dollar!
+4e01|Zusammen öffnet ihr das Protokoll, und ganz unten steht in winziger grauer Schrift: Neue Währung pro Blinzeln erzeugt. Kein fremdes Konto belastet.
+4e04|Sie schiebt dir ein Bündel Hundertdollarscheine über den Marmor. Du hältst einen ins Licht und prüfst das Wasserzeichen.
+4e06|Normalerweise prüfe ich, ob die echt sind, lacht sie.
+4f01|Freitagabend ist das Geheimnis raus. Im Café filmt Nadia, wie du geheimnisvoll deinen Eiskaffee schlürfst, bis jemand kommentiert:
+4f04|Wartet, zoomt mal auf ihre Brille. Ihr Handy leuchtet jedes Mal auf, wenn sie blinzelt!
+4f06|Samstagmorgen ist das Internet gespalten: Die eine Hälfte schreit Fake, die andere bettelt, dass du ihr Studium bezahlst.
+4g01|Also gehst du live. Na gut, sagst du neben Nadia auf dem Sofa in die Kamera. Ihr wollt es testen? Her mit euren härtesten Challenges.
+4g05|Der erste Kommentar ist genial: Was passiert, wenn du im Stockdunkeln blinzelst?
+4g07|Du und Nadia schließt euch im Flurschrank ein und stopft ein dickes Handtuch unter die Tür.
+4g08|Stockfinster. Du blinzelst einmal, pling! Es zählt trotzdem!
+5a01|Nächste Challenge: Kannst du im Schlaf Geld verdienen?
+5a03|In der Nacht richtest du eine Nachtsichtkamera aufs Kissen, machst das Licht aus und schläfst ein.
+5a05|Am Morgen rüttelt Nadia dich wach und schreit: Fünfhundertachtzehn Dollar, während du geschnarcht hast!
+5a07|Und tatsächlich, im Video, um drei Uhr vierzehn, schläfst du tief und fest, deine Lider flattern ohne Pause, Dollar um Dollar kommt rein, und du träumst von Pfannkuchen!
+5b01|Der Clip landet bei zwei Schlafforschern auf dem Schreibtisch. Drei Tage später laden sie dich in ihr Labor ein,
+5b03|kleben dir winzige Sensoren an die Augenbrauen und lassen ein sanftes Licht pulsieren, das schnelle Mikroblinzler auslöst.
+5b05|Nach zehn Minuten läuft dein Handy vor lauter Nachrichten heiß, und der Chefarzt nimmt fassungslos die Brille ab:
+5b07|Wir haben gerade das lukrativste Viertelstunden-Nickerchen der Medizingeschichte erlebt.
+5c01|Einen Monat später knackst du die sechshunderttausend Dollar. Du bestellst deine Eltern in dieselbe Bank.
+5c03|Dein Papa setzt sich, sieht die Mappe mit dem Hauskredit auf dem Tisch und wird kreidebleich. Moment... haben wir eine Rate verpasst?
+5c06|Es waren noch hundertvierzehntausend Dollar offen, lächelt die Angestellte. Ihre Tochter hat vor einer Stunde alles abbezahlt.
+5c09|Deiner Mama klappt der Mund auf. Sie umarmt dich so fest, dass du kaum Luft bekommst,
+5c11|und dein Papa wischt sich die Augen, räuspert sich und scherzt: Und... wie viele Flaschen Augentropfen hat das gekostet?
+5c13|Du zeigst ihm ein Foto von deinem Badregal: fünfzehn leere Fläschchen Augentropfen, aufgereiht wie Bowlingkegel.
+5d01|Und dann... kaufst du endlich die verrückten Sachen. Ein nachtblaues Cabrio für Nadia.
+5d03|Ein eigenes Dachloft mit riesigen Fenstern und Heimkino,
+5d04|nur merkst du mitten im Zwei-Stunden-Film, dass Starren ohne Blinzeln dich Geld kostet, also sitzt du in der ersten Reihe und blinzelst im Takt der Filmmusik!
+5e01|Am nächsten Tag landet der Clip bei einem riesigen Late-Night-Moderator. Er ruft dich live an, mit einem irren Angebot:
+5e03|Wenn du neunzig Minuten schaffst, nur anderthalb Stunden, ohne ein einziges Mal zu blinzeln, bekommst du einen Scheck über hundertfünfzigtausend Dollar!
+5e06|Du drückst das Handy fester ans Ohr. Moment... du zahlst mir hundertfünfzigtausend... damit ich neunzig Minuten nicht blinzle?
+5e09|Genau. Keine Sonnenbrille. Kein Augenschließen. Einmal blinzeln, und du gehst mit null nach Hause.
+5e11|Nadia, sag alles ab. Wir trainieren.
+5f01|Vier Tage lang übst du. Du starrst leere Wände an. Du stehst vor offenen Gefriertruhen.
+5f03|Immer wenn deine Augen brennen, sprüht Nadia kaltes Wasser an deine Wangen, damit du durchhältst.
+5f04|Samstagnachmittag ist der ganze Platz voll mit Kameras, Übertragungswagen und einer riesigen Digitaluhr, die auf der Großleinwand runterzählt.
+5f06|Acht Millionen schauen live zu. Der Buzzer ertönt. Neunzig Minuten.
+6a01|Du fixierst eine einzige goldene Spitze auf dem Dach des Gerichtsgebäudes gegenüber.
+6a02|Nach zwanzig Minuten tränen deine Augen. Nach vierzig bläst dir der Wind Staub ins Gesicht, und du zuckst nicht mal.
+6a05|Nach siebzig Minuten landet ein kleiner Marienkäfer genau auf deiner Nase. Nadia erstarrt und hält die Luft an.
+6a07|Acht Millionen Zuschauer halten den Atem an. Du starrst einfach am Käfer vorbei, bis ihm langweilig wird und er wegfliegt.
+6b01|Neunundachtzig fünfzig... Neunundachtzig fünfundfünfzig...
+6b02|Der Moderator stellt sich direkt vor dich, mit einem riesigen Pappscheck über hundertfünfzigtausend Dollar, und grinst in die Kameras.
+6b03|Noch fünf Sekunden! Vier! Drei! Zwei!
+6b04|Plötzlich lässt ein Kind in der ersten Reihe aus Versehen einen riesigen Silberballon los, peng!
+6b06|Und der Windstoß pustet dir das Konfetti mitten ins Gesicht!
+6b07|Bei null Komma vier Sekunden auf der Uhr... klappen deine Lider zu und wieder auf.
+6c01|Pling! Ein Dollar eingegangen. Totenstille auf dem ganzen Platz.
+6c03|Der Moderator lässt den Scheck sinken, es bricht ihm wirklich das Herz. Deine Augen sind knallrot und brennen wie Feuer.
+6c05|Und dann reißt Nadia ihm das Mikro aus der Hand, legt den Arm um dich und ruft in die Menge:
+6c07|Glückwunsch! Du hast gerade den teuersten Dollar der Menschheitsgeschichte verdient!
+6c08|Der ganze Platz lacht und jubelt.
+6d01|Am nächsten Morgen bringen dir die Ingenieure vom Schlaflabor eine maßgefertigte Blaulichtbrille ins Loft, und alles fühlt sich toll an...
+6d03|nur eine Sache lässt dich nicht los. Seit du reich bist, schaust du die Menschen gar nicht mehr richtig an.
+6d05|Als dein Papa am Sonntagmorgen mit einer warmen Schachtel selbst gebackener Zimtschnecken vorbeikommt und mit dir auf der Feuertreppe reden will, so wie früher,
+6d07|bist du zu beschäftigt, in die Straßenlaterne zu starren und dein Handy hochzählen zu sehen, pling, pling, pling. Du zählst, statt zuzuhören.
+6d10|Dein Papa schaut auf dein Handy, macht langsam die Schachtel zu und sagt leise: Schon gut, Kleines. Vielleicht nächsten Sonntag.
+6e01|Und bei Nadias Essen zum neunzehnten Geburtstag, als alle um die Torte stehen und singen,
+7a01|Die Menge zählt jedes Blinzeln laut mit: Eins! Zwei! Drei!
+7a03|Du siehst Nadia jubeln. Vier! Fünf! Sechs!
+7a05|Du siehst, wie deine Mama eine Träne wegwischt. Sieben! Acht! Neun!
+7a07|Du stoppst bei zwei Millionen, neunhundertneunundneunzigtausend, neunhundertneunundneunzig.
+7a08|Alle halten den Atem an. Tausend Menschen starren dir in die Augen, es ist mucksmäuschenstill.
+7a10|Du schaust zu deinem Papa, lächelst... und blinzelst einmal, langsam und friedlich.
+7a11|Drei Millionen!
+7b01|Konfetti explodiert über dem Brunnen! Auf der großen Leinwand springt das goldene Schloss auf, und eine einzige Nachricht erscheint:
+7b04|Möchtest du einen Dollar für jedes Blinzeln, vom Tag deiner Geburt... bis zu dem Morgen, an dem deine Kraft begann?
+7b06|Nadia packt dich an den Schultern. Warte... das hat vorher schon gezählt? Drück auf Ja!
+7b08|Du tippst auf Ja. Plötzlich spult die Leinwand dein ganzes Leben zurück.
+7c02|Jede Nacht über den Büchern. Jedes Lachen mit Nadia auf dem Gehweg. Jede Träne wegen eines aufgeschürften Knies.
+7c05|Immer kleiner und kleiner... bis das Bild in einem stillen Krankenhauszimmer stehen bleibt, bei einem winzigen Baby, das zum allerersten Mal die Augen öffnet und seinen Papa anblinzelt.
+7c08|Der Zähler stoppt bei: hundertvierundzwanzig Millionen, achthundertzehntausend, vierhundertfünfzig Dollar.
+7d01|Dein Papa schaut hoch, kämpft mit den Tränen und flüstert: Hätte ich das gewusst... hätte ich dir das Wettstarren nie beigebracht.
+7d03|Moment... warte mal. Du siehst die Zeitleiste deines Lebens, und etwas fällt dir auf.
+7d05|Jedes Jahr, um Mitternacht an deinem Geburtstag, gibt es einen kleinen Ausschlag, hunderte schnelle Blinzler, obwohl du längst schlafen solltest.
+7d07|Du zoomst in die Erinnerung... und siehst deinen Papa, wie er im Dunkeln still an deinem Bett sitzt,
+7d09|dir sanft die Haare aus der Stirn streicht und "alles Gute zum Geburtstag" flüstert,
+7d10|und wartet, bis du die Augen gerade weit genug öffnest, um ihn anzulächeln, bevor du wieder einschläfst.
+7e01|Du lässt die Menge hinter dir, findest deinen Papa hinter der Bühne, wie er Konfetti von der Jacke wischt, und fragst leise:
+7e03|Papa... warum hast du an meinem Geburtstag um Mitternacht immer nach mir gesehen?
+7e04|Er hält kurz inne, lächelt sanft und legt dir die Hand auf die Schulter.
+7e05|Weil du so schnell groß geworden bist. Ich wollte es nur nicht verpassen... in einem Wimpernschlag.
+7f01|Am nächsten Sonntag, um acht Uhr morgens, klopft es an der Haustür deiner Eltern.
+7f02|Dein Papa macht auf, und da stehst du, in deinem alten, viel zu großen Hoodie.

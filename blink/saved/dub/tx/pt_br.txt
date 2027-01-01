@@ -1,0 +1,179 @@
+1a01|De manhã, você mal abre os olhos e fica olhando pro teto.
+1a02|Pisca uma vez, e o celular vibra na mesinha. Um dólar depositado.
+1a04|Espera! O quê? Você esfrega os olhos, encara a tela e acha que é um erro.
+1a07|Até piscar de novo. Dois dólares.
+1a09|Peraí. Você senta na cama de uma vez, de olhos arregalados pra parede, sem mexer um músculo.
+1a11|Cinco segundos. Dez segundos.
+1b01|Os olhos começam a arder. Nada. Zero notificações.
+1b03|Até que, enfim, você deixa as pálpebras caírem e abre de novo. Três dólares.
+1b05|Você olha pro celular. Olha pro espelho do outro lado do quarto.
+1b07|Você tá me dizendo que eu ganho um dólar toda vez que eu pisco?
+1b08|Você joga o cobertor longe, corre pro banheiro e encara o próprio reflexo como se tivesse perdido o juízo.
+1b09|Pisca, quatro dólares. Pisca, cinco dólares. Você tenta piscar só o olho esquerdo,
+1b10|nada. O direito, também nada. Os dois têm que fechar e abrir juntos.
+1b12|E aí você tenta piscar o mais rápido que um ser humano consegue.
+1c01|O celular vibra com tanta força que escorrega da pia e cai direto no copo das escovas de dente.
+1c02|Quarenta e dois dólares em dez segundos.
+1c03|Quando termina de escovar os dentes, você já fez oitenta e quatro.
+1c04|E aquele fone sem fio que você implorou pra sua mãe a noite inteira? Oitenta e cinco.
+1c06|Você olha pro espelho, dá uma piscada lenta e dramática, oitenta e cinco. Aperta comprar e grita pelo corredor:
+1c08|Mãe, acabei de comprar meu fone enquanto escovava os dentes!
+1c09|Então começa escovando de verdade!, ela grita da cozinha.
+2a01|No app do banco, seu saldo cai direto pra zero,
+2a02|e logo embaixo, um olhinho dourado pisca, com um cadeado pesado em cima:
+2a03|três milhões de piscadas para desbloquear.
+2a04|Tá, estranho... seja lá o que for. Agora você tem um plano bem maior.
+2b01|Dez minutos depois, você vai pra escola com a Nadia, sua melhor amiga, e a cada três segundos o celular vibra no bolso do moletom.
+2b03|Tá, com quem você tá falando?, pergunta a Nadia, puxando sua manga.
+2b05|Porque ninguém é tão popular às sete da manhã.
+2b06|Não tô falando com ninguém, você sorri, apontando pro próprio rosto. Tô piscando.
+2b09|A Nadia para na calçada e vê suas pálpebras baterem dez vezes seguidas,
+2b10|enquanto o app vai subindo, um, dois, três, dez dólares, e o queixo dela cai no chão.
+2b12|Não acredito! Peraí... quanto custa um conversível antigo?
+2b13|Pisca mais rápido, a gente vai matar a primeira aula!
+2c01|De repente, toda etiqueta de preço do mundo muda na sua cabeça.
+2c02|Um matcha gelado? Seis piscadas.
+2c03|Uma jaqueta de couro novinha? Duzentas piscadas.
+2c04|Uma cobertura? Quinhentas mil piscadas.
+2d01|Espera... e se cada pessoa que tá assistindo agora, ao curtir e se inscrever, roubar um dólar do meu bolso?
+2d03|Vai, tenta! Ei, para, funcionou mesmo!
+2d05|Por que vocês são tantos? Olha os números caindo, dois, dez, cinquenta, trezentos dólares já eram!
+2d07|Se quiserem a parte dois, em que eu tento passar uma semana inteira sem piscar, comenta "parte dois" aqui embaixo agora,
+2d09|e me conta qual seria sua primeira compra se seus olhos pagassem o aluguel!
+2e01|Tá, de volta à vida real. Depois da aula, a Nadia invade seu quarto com uma caixa gigante, como se fosse assaltar um banco.
+2e03|Sai, ela diz, arrancando seu celular. Já descobri como a gente chega em três milhões de piscadas até sexta.
+2e06|Ela tira um ventilador superpotente, liga na tomada e joga ar gelado bem na sua cara.
+2e07|Suas pálpebras batem feito loucas, vinte dólares, quarenta, sessenta, até os olhos ficarem vermelhos como cerejas.
+2e09|Você empurra o ventilador e grita: Você quer secar meus olhos, é?
+3a01|Tá, tá, plano B! A Nadia corre pra cozinha e volta com uma tábua e três pimentas jalapeño fresquinhas.
+3a03|Pica isso e passa perto da bochecha!
+3a04|Cinco minutos depois, você tá na mesa da cozinha, chorando rios, picando pimenta enquanto o celular vibra sem parar. Duzentos dólares. Trezentos.
+3a07|Sua mãe entra, te vê chorando em cima de uma montanha de pimenta, com um ventilador na cara, e sai de fininho, sem dizer nada.
+3a09|Eu nem vou perguntar.
+3b01|Naquela noite, você descobre o verdadeiro truque: sem ventilador, sem pimenta, só ritmo.
+3b02|Enquanto a Nadia mexe no celular na sua cama, você pisca ao lado dela, de duas em duas, dez dólares a cada três segundos, sem suar.
+3c01|Na tarde seguinte, em frente ao shopping, a Nadia aponta na vitrine de uma loja de luxo uma jaqueta de grife de quatrocentos e oitenta dólares.
+3c03|Beleza, o desafio é esse. Você entra com zero dólares e só sai depois de comprar a jaqueta.
+3c05|Parada na porta, você transfere cada centavo pra sua mãe pagar as contas. A Nadia confere: zero dólares.
+3c07|Dois segundos depois, sua mãe escreve: Filha, você me mandou quatrocentos e dez dólares? Assaltou um cofrinho?
+3d01|Você vai até o caixa. A atendente olha pra você, olha pra etiqueta e pergunta com educação: Qual vai ser a forma de pagamento?
+3d04|Com os meus olhos. Como é? Me dá... três minutos.
+3d07|Você para bem na frente do balcão, encarando o letreiro de neon, piscando feito um robô com defeito.
+3d09|A atendente dá meio passo pra trás, devagar. Uma mulher vendo sapatos pergunta se é pra chamar a segurança.
+3d11|A Nadia, encostada na vitrine, come balas azedas e conta em voz alta: cento e noventa... trezentos e quarenta... quatrocentos e setenta e nove!
+3e01|Você avança, encosta o cartão, recusado. A fila inteira reclama. A atendente levanta a sobrancelha.
+3e03|A Nadia espia sua tela: quatrocentos e setenta e nove. Falta um.
+3e05|Você olha nos olhos da atendente e dá uma piscada lenta, firme, pesada, plim! Encosta o cartão de novo, e a nota sai.
+3e07|Enquanto as portas de vidro se fecham atrás de você, a Nadia te dá uma cotovelada. Olha pra trás.
+3e09|Atrás do balcão, a atendente olha pros dois lados pra ver se ninguém tá vendo... e pisca o mais rápido que consegue pro letreiro de neon.
+3f01|Na segunda, na escola, você percebe que a primeira aula é uma mina de ouro.
+3f02|Numa prova de biologia de duas horas, a sala tá em silêncio total, tirando o bzz... bzz... bzz baixinho vindo da sua mochila.
+3f04|Você encara a prova, dez piscadas por questão.
+3f05|No meio da prova, seu professor, o senhor Brooks, vem pelo corredor, para do lado da sua mesa e te encara.
+3f07|Você... tá se sentindo bem? É alergia?
+3f08|Não, senhor, você diz, olhando pra frente. É que... eu sou apaixonada por fotossíntese.
+3g01|Cinco minutos depois, a Nadia te passa um bilhete dobrado: Se você piscar duas vezes por segundo, quanto dá por hora?
+3g03|Você vira o papel e faz a conta: dois dólares por segundo são cento e vinte por minuto, ou seja, sete mil e duzentos dólares por hora.
+4a01|Só que, sem querer, você murmura "sete mil e duzentos por hora" em voz alta.
+4a04|O senhor Brooks pega o bilhete, lê, puxa o celular pra conferir o próprio salário do mês...
+4a06|e de repente começa a piscar sem parar enquanto corrige as provas.
+4b01|No almoço, você é a primeira no balcão. Com licença, quanto custa comprar toda a pizza, os cookies e o chá gelado daqui hoje?
+4b03|A moça da cantina ri. Ah, pra escola inteira? Uns quatrocentos dólares.
+4b05|Segura minha mochila. Você encara a claraboia por cinquenta segundos, olhos lacrimejando, piscando feito luz de balada,
+4b08|volta pro balcão e encosta o cartão. Aprovado.
+4b09|O primeiro aluno chega com a bandeja. Guarda a carteira, já tá pago. O segundo. Pago.
+4b13|A notícia se espalha em dez segundos, e uma menina do último ano, com quem você nunca falou na vida, senta do seu lado e pergunta:
+4b15|Oi, amiga... qual é a nossa próxima aula mesmo?
+4c01|Naquela noite, seus pais encaram seu app do banco na mesa da cozinha: catorze mil dólares em um único dia.
+4c03|Seu pai se recosta na cadeira, cruza os braços e faz o discurso que você já ouviu cem vezes:
+4c04|Sabe, na sua idade, a gente brincava de encarar no ônibus da escola, vinte minutos sem piscar nem uma vez!
+4c05|Pela primeira vez na vida, você olha pra ele com puro horror. Vinte minutos? Pai, isso é jogar dois mil dólares no lixo!
+4c08|Sua mãe ajeita os óculos e olha desconfiada pro seu celular. Peraí... da conta de quem tá saindo esse dinheiro?
+4d01|Boa pergunta. Na manhã seguinte, você vai direto ao banco. Oi, eu queria sacar um dinheiro, por favor.
+4d03|A atendente abre sua conta e começa a rolar a tela... e continua rolando. Doze páginas inteiras de depósitos de um dólar, e ainda tá na manhã de hoje.
+4d05|Devagar, ela olha por cima do monitor. O que exatamente... você faz da vida?
+4d07|Eu olho pras coisas. Sim, senhora, mas em que ramo?
+4d09|Você olha bem pra ela, pisca três vezes, plim, plim, plim!, e três novos depósitos de um dólar aparecem ao vivo na tela!
+4e01|Juntas, vocês abrem o registro, e lá embaixo, em letrinhas cinza, tá escrito: Nova moeda gerada por piscada. Nenhuma conta externa debitada.
+4e04|Ela desliza um maço de notas de cem pelo balcão. Você levanta uma contra a luz, conferindo a marca d'água.
+4e06|Normalmente sou eu que confiro se é verdadeira, ela ri.
+4f01|Na sexta à noite, o segredo já vazou. Num café, a Nadia te filma fazendo cara de misteriosa com um café gelado, até que alguém comenta:
+4f04|Espera, dá zoom nos óculos dela. A tela do celular acende toda vez que ela pisca!
+4f06|No sábado de manhã, a internet se divide: metade grita que é falso, e a outra metade implora pra você pagar a faculdade deles.
+4g01|Então você abre uma live. Muito bem, você diz pra câmera, do lado da Nadia no sofá. Querem testar? Mandem os desafios mais difíceis.
+4g05|O primeiro comentário é genial: O que acontece se você piscar na escuridão total?
+4g07|Você e a Nadia se trancam no armário do corredor, com uma toalha grossa tapando a fresta da porta.
+4g08|Breu total. Você pisca uma vez, plim! Ainda conta!
+5a01|Próximo desafio: dá pra ganhar dinheiro dormindo?
+5a03|Naquela noite, você aponta uma câmera de visão noturna pro travesseiro, apaga a luz e dorme.
+5a05|De manhã, a Nadia tá sacudindo seu ombro e gritando: Quinhentos e dezoito dólares enquanto você roncava!
+5a07|E é verdade: no vídeo, às três e catorze da manhã, você tá no sono mais profundo, com as pálpebras tremendo sem parar, juntando dólar atrás de dólar enquanto sonha com panquecas!
+5b01|O vídeo viral vai parar na mesa de dois pesquisadores do sono. Três dias depois, eles te convidam pro laboratório,
+5b03|colam sensores pertinho das sobrancelhas e acendem uma luz suave e pulsante pra provocar micropiscadas rápidas.
+5b05|Em dez minutos, seu celular esquenta de tanta notificação, e o médico chefe tira os óculos, sem acreditar:
+5b07|Acabamos de presenciar o cochilo de quinze minutos mais lucrativo da história da medicina.
+5c01|Um mês depois, você passa dos seiscentos mil dólares. Você chama seus pais pro mesmo banco.
+5c03|Seu pai senta, vê a pasta do financiamento da casa em cima da mesa e fica branco. Espera... a gente atrasou uma parcela?
+5c06|Faltavam cento e catorze mil dólares da casa, sorri a atendente. Sua filha quitou cada centavo faz uma hora.
+5c09|Sua mãe fica de boca aberta. Ela te abraça tão forte que você mal consegue respirar,
+5c11|enquanto seu pai enxuga os olhos, limpa a garganta e brinca: E aí... quantos vidros de colírio isso custou?
+5c13|Você pega o celular e mostra a foto da prateleira do banheiro: quinze vidrinhos vazios de colírio, em fila, como pinos de boliche.
+5d01|E aí... finalmente você compra as loucuras. Um conversível azul-escuro pra Nadia.
+5d03|Uma cobertura só sua, com janelas do chão ao teto e cinema em casa,
+5d04|só que, no meio de um filme de duas horas, você percebe que encarar a tela sem piscar tá te custando dinheiro, então você senta na primeira fila e pisca no ritmo da trilha!
+5e01|No dia seguinte, esse vídeo chega num apresentador famosíssimo da TV. Ele te liga ao vivo com uma proposta maluca:
+5e03|Se você aguentar noventa minutos, só uma hora e meia, sem piscar nenhuma vez, eu te dou um cheque de cento e cinquenta mil dólares!
+5e06|Você aperta o celular no ouvido. Peraí... você vai me pagar cento e cinquenta mil... pra não piscar por noventa minutos?
+5e09|Isso. Sem óculos escuros. Sem fechar os olhos. Uma piscada, e você sai com zero.
+5e11|Nadia, cancela tudo. A gente vai treinar.
+5f01|Por quatro dias, você treina. Encara paredes vazias. Fica na frente de freezers abertos.
+5f03|Toda vez que os olhos ardem, a Nadia borrifa água gelada perto do seu rosto pra você aguentar.
+5f04|No sábado à tarde, a praça tá lotada de câmeras, vans de jornal e um relógio digital enorme em contagem regressiva num telão gigante.
+5f06|Oito milhões de pessoas assistem à live. Toca a sirene. Noventa minutos.
+6a01|Você fixa o olhar numa única ponta dourada, no alto do telhado do tribunal do outro lado da rua.
+6a02|Aos vinte minutos, seus olhos lacrimejam. Aos quarenta, um vento joga poeira na sua cara, e você nem se mexe.
+6a05|Aos setenta minutos, uma joaninha minúscula pousa bem no seu nariz. A Nadia congela, prendendo a respiração.
+6a07|Oito milhões de pessoas param de respirar. Você continua olhando pra frente até a joaninha se entediar e ir embora.
+6b01|Oitenta e nove e cinquenta... Oitenta e nove e cinquenta e cinco...
+6b02|O apresentador para bem na sua frente com um cheque gigante de papelão de cento e cinquenta mil dólares, sorrindo pras câmeras.
+6b03|Faltam cinco segundos! Quatro! Três! Dois!
+6b04|De repente, um menino da primeira fila solta sem querer um balão prateado enorme, pou!
+6b06|E a rajada de vento com confete vem direto na sua cara!
+6b07|Com zero vírgula quatro segundos no relógio... suas pálpebras fecham e abrem.
+6c01|Plim! Um dólar depositado. Silêncio total na praça.
+6c03|O apresentador abaixa o cheque gigante, de coração partido de verdade. Seus olhos estão vermelhos, ardendo como fogo.
+6c05|E aí a Nadia arranca o microfone da mão dele, passa o braço no seu ombro e grita pra multidão:
+6c07|Parabéns! Você acabou de ganhar o dólar mais caro da história da humanidade!
+6c08|A praça inteira cai na risada e aplaude.
+6d01|Na manhã seguinte, os engenheiros do laboratório entregam no seu loft um óculos de luz azul feito sob medida, e tudo parece incrível...
+6d03|só que uma coisa começa a incomodar. Desde que ficou rica, você parou de olhar de verdade pras pessoas.
+6d05|Quando seu pai aparece no seu loft no domingo de manhã, com uma caixa quentinha de rolinhos de canela, querendo sentar na escada e conversar como antigamente,
+6d07|você tá ocupada demais encarando o poste e vendo o celular subir, plim, plim, plim, contando piscadas em vez de escutar.
+6d10|Seu pai olha pro seu celular, fecha a caixa devagar e diz baixinho: Tudo bem, filha. Quem sabe no próximo domingo.
+6e01|E no jantar de aniversário de dezenove anos da Nadia, enquanto todo mundo canta em volta do bolo,
+7a01|A multidão começa a contar em voz alta cada piscada sua: Um! Dois! Três!
+7a03|Você olha pra Nadia, vibrando. Quatro! Cinco! Seis!
+7a05|Você olha pra sua mãe, enxugando uma lágrima. Sete! Oito! Nove!
+7a07|Você para em dois milhões, novecentos e noventa e nove mil, novecentos e noventa e nove.
+7a08|Todo mundo prende a respiração. Mil pessoas olhando nos seus olhos, num silêncio absoluto.
+7a10|Você olha pro seu pai, sorri... e dá uma piscada lenta, cheia de paz.
+7a11|Três milhões!
+7b01|O confete explode sobre a fonte! No telão, o cadeado dourado se abre de uma vez, e uma única mensagem aparece:
+7b04|Você gostaria de receber um dólar por cada vez que piscou desde o dia em que nasceu... até a manhã em que seu poder começou?
+7b06|A Nadia agarra seus ombros. Peraí... já contava antes? Aperta sim!
+7b08|Você toca em "sim". De repente, o telão rebobina sua vida inteira.
+7c02|Cada madrugada estudando. Cada risada com a Nadia na calçada. Cada choro de criança por um joelho ralado.
+7c05|Cada vez menor... até que a tela para num quarto de hospital silencioso, numa bebezinha recém-nascida que abre os olhos pela primeira vez e pisca pro pai.
+7c08|O contador para em: cento e vinte e quatro milhões, oitocentos e dez mil, quatrocentos e cinquenta dólares.
+7d01|Seu pai olha pra tela, segurando as lágrimas, e sussurra: Se eu soubesse... nunca teria te ensinado a brincar de encarar.
+7d03|Espera... peraí. Você olha a linha do tempo da sua vida na tela, e uma coisa chama sua atenção.
+7d05|Todo ano, perto da meia-noite do seu aniversário, tem um pequeno pico de centenas de piscadas rápidas, quando era pra você estar dormindo.
+7d07|Você dá zoom na memória... e vê seu pai, sentado em silêncio na beira da sua cama, no escuro,
+7d09|tirando com carinho o cabelo da sua testa, sussurrando feliz aniversário,
+7d10|esperando seus olhos se abrirem só o bastante pra sorrir pra ele, antes de você pegar no sono de novo.
+7e01|Você se afasta da multidão, encontra seu pai atrás do palco tirando confete do casaco, e pergunta baixinho:
+7e03|Pai... por que você sempre vinha me ver à meia-noite no meu aniversário?
+7e04|Ele fica parado um segundo, sorri de leve e põe a mão no seu ombro.
+7e05|Porque você cresceu rápido demais. Eu só queria ter certeza de não perder isso... num piscar de olhos.
+7f01|No domingo seguinte, às oito da manhã, alguém bate na porta dos seus pais.
+7f02|Seu pai abre, e lá está você, com seu velho moletom enorme de sempre.
