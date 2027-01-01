@@ -134,7 +134,7 @@
 6a02|A los veinte minutos, te lloran los ojos. A los cuarenta, una brisa te sopla polvo en la cara, y ni te inmutas.
 6a05|A los setenta minutos, una mariquita diminuta se posa justo en tu nariz. Nadia se congela, sin respirar.
 6a07|Ocho millones de espectadores dejan de respirar. Tú sigues mirando de frente hasta que la mariquita se aburre y se va volando.
-6b01|Ochenta y nueve cincuenta... Ochenta y nueve cincuenta y cinco...
+6b01|Ochenta y nueve cincuenta. Y ahora, cincuenta y cinco.
 6b02|El presentador se para justo frente a ti con un cheque gigante de cartón por ciento cincuenta mil dólares, sonriendo a las cámaras.
 6b03|¡Quedan cinco segundos! ¡Cuatro! ¡Tres! ¡Dos!
 6b04|De pronto, a un niño de la primera fila se le escapa un enorme globo plateado de helio, ¡pum!

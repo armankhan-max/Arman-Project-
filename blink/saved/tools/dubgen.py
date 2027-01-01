@@ -33,9 +33,10 @@ if __name__=='__main__':
         if only and k not in only or (not only and os.path.exists(p)): continue
         slot=SL[k][1]; by=len(t.encode()); best=None; cv=None
         for a in range(3):
-            o=m.generate(t,language=l,seed=seed0*100+n+a*1000,condition_values=cv,max_new_frames=int(15*(slot*2+4)),**kw); sr=o.sampling_rate; x=trim(o.waveform.numpy(),sr); d=len(x)/sr; over=d/(slot-.10); c=max(0,over-1.0)*3+max(0,.86-over)
+            o=m.generate(t,language=l,seed=seed0*100+n+a*1000,condition_values=cv,max_new_frames=int(15*(slot*2+4)),**kw); sr=o.sampling_rate; x=trim(o.waveform.numpy(),sr); d=len(x)/sr; over=d/(slot-.10); c=max(0,over-1.12)*3+max(0,.86-over)
             if best is None or c<best[0]: best=(c,x,d,a)
-            if .76<=over<=1.13: break
-            r=by/d; tgt=by/max(.5,slot-.14); cv=dict(speaking_rate=float(tgt*(1.06+.06*a if over>1 else .97)))
+            if .76<=over<=1.2: break
+            nat=d if a==0 else nat
+            r=by/d; tgt=by/max(.5,slot-.14); cv=dict(speaking_rate=float(min(tgt*(1.04+.04*a if over>1 else .97),by/nat*1.13)))      # never much faster than natural: the last word gets lost
         sf.write(p,best[1],sr); tot+=best[2]; print(k,f'slot {slot:.2f} dur {best[2]:.2f} x{best[2]/(slot-.1):.2f} tries {a+1}',flush=True)
     print('DONE',l,round(tot),'s speech in',round(time.time()-t00),flush=True)
